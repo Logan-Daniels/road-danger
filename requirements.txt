@@ -1,0 +1,8 @@
+pandas>=3.0
+geopandas>=1.1
+pyarrow
+pyogrio
+shapely>=2.0
+requests
+duckdb
+odfpy

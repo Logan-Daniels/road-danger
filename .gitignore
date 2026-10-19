@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/
+data/interim/
+logs/
+*.log
+*.part
+.env
+keys.env

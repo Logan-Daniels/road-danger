@@ -1,0 +1,27 @@
+# Sources
+
+Every dataset the pipeline uses: where it comes from, its licence, the attribution it requires and when it was fetched. Download scripts keep these URLs, so anything deleted to save space can be fetched again.
+
+## Shared: Great Britain
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| DfT road casualty statistics (STATS19): collisions and casualties, 1979 to the latest published year | https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-1979-latest-published-year.csv and the matching `casualty` file | Open Government Licence v3.0 | 19 October 2026 |
+| DfT road traffic statistics: annual average daily flow at every count point | https://storage.googleapis.com/dft-statistics/road-traffic/downloads/data-gov-uk/dft_traffic_counts_aadf.zip | Open Government Licence v3.0 | 19 October 2026 |
+| DfT road traffic statistics: traffic on all roads by local authority | https://storage.googleapis.com/dft-statistics/road-traffic/downloads/data-gov-uk/local_authority_traffic.csv | Open Government Licence v3.0 | 19 October 2026 |
+| DfT table RAS4001: average value of preventing a reported casualty | https://www.gov.uk/government/statistical-data-sets/reported-road-accidents-vehicles-and-casualties-tables-for-great-britain (file: https://assets.publishing.service.gov.uk/media/6ab260708cb3c0580e500f9a/ras4001.ods) | Open Government Licence v3.0 | 19 October 2026 |
+
+Attribution: "Contains public sector information licensed under the Open Government Licence v3.0."
+
+Kept on disk: `data/interim/gb/stats19_collisions.parquet` and `stats19_casualties.parquet` (2010 onwards, the columns listed in `pipeline/common/stats19.py`) and `dft_aadf.parquet` (2010 onwards). The national CSVs are deleted after the cut.
+
+## London
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| London Datastore statistical GIS boundary files: 2011 wards (City of London merged) and boroughs | https://data.london.gov.uk/dataset/statistical-gis-boundary-files-london | Open Government Licence v3.0 | 19 October 2026 |
+| 2011 Census WD102EW (workday population), KS101EW (usual residents) and QS701EW (method of travel to work), by 2011 ward and local authority, via Nomis | https://www.nomisweb.co.uk/ | Open Government Licence v3.0 | 19 October 2026 |
+| Census 2021 usual residents of Greater London (8,799,800) | https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/populationandhouseholdestimatesenglandandwales/census2021 | Open Government Licence v3.0 | 19 October 2026 |
+| Borough logos (linked, not copied) | Wikimedia, listed in `pipeline/cities/london/logos.json` | Each logo belongs to its council | 2024 |
+
+Attribution: "Contains National Statistics data © Crown copyright and database right. Contains Ordnance Survey data © Crown copyright and database right. Source: Office for National Statistics, licensed under the Open Government Licence v3.0."

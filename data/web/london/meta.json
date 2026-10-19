@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "slug": "london",
+ "name": "London",
+ "country": "United Kingdom",
+ "country_code": "GB",
+ "nation": "England",
+ "centre": [
+  51.5074,
+  -0.1278
+ ],
+ "boundary": {
+  "description": "Greater London: the 32 London boroughs and the City of London",
+  "source": "London Datastore, statistical GIS boundary files (2011 wards)",
+  "url": "https://data.london.gov.uk/dataset/statistical-gis-boundary-files-london"
+ },
+ "population": {
+  "value": 8799800,
+  "year": 2021,
+  "source": "ONS, Census 2021: usual residents of Greater London",
+  "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/populationandhouseholdestimatesenglandandwales/census2021"
+ },
+ "years": [
+  2010,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the collision",
+  "fatal_days": 30,
+  "serious": "Serious injury as defined in STATS19 (for example, a fracture or a hospital stay), using DfT's adjusted estimates, which correct for police forces moving to injury-based recording",
+  "slight": "Slight injury as defined in STATS19, adjusted in the same way",
+  "reported": "Collisions on public roads reported to the police, involving at least one vehicle and one casualty"
+ },
+ "severity_map": {
+  "fatal": "casualty_severity 1",
+  "serious": "casualty_adjusted_severity_serious",
+  "slight": "1 minus fatal and adjusted serious"
+ },
+ "user_map": {
+  "Pedestrian": "casualty_type 0",
+  "Cyclist": "1",
+  "Motorcyclist": "2, 3, 4, 5, 23, 97",
+  "Car occupant": "8 (taxi or private hire car), 9 (car)",
+  "Bus passenger": "10 (minibus), 11 (bus or coach)",
+  "Other": "every other casualty type, including goods vehicle occupants and e-scooter riders"
+ },
+ "comparable": {
+  "ksi": "stats19"
+ },
+ "levels": [
+  {
+   "key": "wards",
+   "label": "Wards",
+   "count": 625,
+   "boundary": "2011 wards, with the City of London as one area"
+  },
+  {
+   "key": "boroughs",
+   "label": "Boroughs",
+   "count": 33,
+   "boundary": "The 32 boroughs and the City of London"
+  }
+ ],
+ "match": "Collisions recorded by the Metropolitan Police and City of London Police, placed in the 2011 ward they happened in (strictly inside, or within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "DfT road casualty statistics (STATS19)",
+   "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-1979-latest-published-year.csv",
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "DfT road traffic statistics (count points and local authority estimates)",
+   "url": "https://roadtraffic.dft.gov.uk/downloads",
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "DfT RAS4001, average value of preventing a reported casualty",
+   "url": "https://www.gov.uk/government/statistical-data-sets/reported-road-accidents-vehicles-and-casualties-tables-for-great-britain",
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "2011 Census tables WD102EW, KS101EW and QS701EW, via Nomis",
+   "url": "https://www.nomisweb.co.uk/",
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "London Datastore statistical GIS boundary files",
+   "url": "https://data.london.gov.uk/download/statistical-gis-boundary-files-london/9ba8c833-6370-4b11-abdc-314aa020d5e0/statistical-gis-boundaries-london.zip",
+   "licence": "Open Government Licence v3.0"
+  }
+ ],
+ "attribution": "Contains public sector information licensed under the Open Government Licence v3.0: DfT, ONS (Nomis) and the Greater London Authority. Contains National Statistics and OS data, Crown copyright and database right.",
+ "caveats": [
+  "Only collisions reported to the police are included; many slight injuries are never reported.",
+  "Workday population comes from the 2011 Census because the 2021 Census took place during lockdown.",
+  "Traffic is counted only on major roads, so traffic rates compare casualties on major roads with the traffic on them.",
+  "2020 and 2021 include lockdowns, when traffic fell sharply."
+ ]
+}
