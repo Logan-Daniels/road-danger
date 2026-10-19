@@ -16,7 +16,7 @@
     2025
    ],
    "map": true,
-   "links": false,
+   "links": true,
    "ksi_group": "stats19",
    "recent": {
     "years": [

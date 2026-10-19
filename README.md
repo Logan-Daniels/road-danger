@@ -28,4 +28,4 @@ API keys, where a portal offers them, go in `~/.config/road-danger/keys.env` (`S
 
 | City | Areas | Years | Exposure |
 |---|---|---|---|
-| London | 625 wards (2011), 33 boroughs | 2010 to 2025 | Workday and resident population, walking to work (2011 Census); motor, cycle and bus traffic (DfT) |
+| London | 625 wards (2011), 33 boroughs, 1,950 counted road stretches | 2010 to 2025 | Workday and resident population, walking to work (2011 Census); motor, cycle and bus traffic (DfT) |

@@ -69,7 +69,12 @@ Polygons with three properties: `id` (matching `map.json`), `n` (name) and, opti
 
 ## `links.geojson`
 
-Where traffic counts come with road geometry: one line per counted road link, with properties `id`, `n` (road name or number), `t` (million vehicle-km a year, averaged over counted years), `k` and `x` (KSI and collisions a year), `rk` and `rx` (rates per 100 million vehicle-km, shrunk by empirical Bayes, `exposure.eb_rates`), and `yrs` (years counted). Built in Phase 1, step 4.
+Where traffic counts come with road geometry: one feature per counted stretch of road (the links around one count point), so danger can be rated for each road's own traffic rather than for an area. Properties:
+
+- `id` (count point), `n` (road number), `p` (local authority) and `km` (road length used for traffic, in km);
+- yearly series, one value per year in `map.json`'s `years`: `t` (million vehicle-km; 0 means not counted that year), `x` (collisions), and `f`, `s` and `l` (people killed, seriously injured and slightly injured, adjusted where the source adjusts).
+
+The page sums only the years in which a stretch was counted, then shrinks each stretch's rate toward the city's pooled rate by empirical Bayes (`exposure.eb_rates`, ported to the browser), so short or quiet stretches don't top the map by chance. `links_summary.json` holds the matching checks, the pooled rate and the highest stretches for the latest period, for any number quoted in text. The British method is in `pipeline/common/gb_links.py`.
 
 ## `summary.json`
 

@@ -87,8 +87,14 @@
    "name": "London Datastore statistical GIS boundary files",
    "url": "https://data.london.gov.uk/download/statistical-gis-boundary-files-london/9ba8c833-6370-4b11-abdc-314aa020d5e0/statistical-gis-boundaries-london.zip",
    "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "OS Open Roads (road geometry for the road-by-road map)",
+   "url": "https://www.ordnancesurvey.co.uk/products/os-open-roads",
+   "licence": "Open Government Licence v3.0"
   }
  ],
+ "links": "Stretches of motorway and A road around each DfT count point, rebuilt from OS Open Roads; collisions on a numbered major road are matched to the nearest link with that number within 50 m",
  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0: DfT, ONS (Nomis) and the Greater London Authority. Contains National Statistics and OS data, Crown copyright and database right.",
  "caveats": [
   "Only collisions reported to the police are included; many slight injuries are never reported.",

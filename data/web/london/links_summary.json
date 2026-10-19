@@ -1,0 +1,127 @@
+{
+ "schema": 1,
+ "slug": "london",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 24744,
+  "stretches": 1950,
+  "count_points": 1997,
+  "road_km": 1766.3,
+  "dft_link_km": 1960.3,
+  "major_collisions": 236974,
+  "matched_collisions": 228698,
+  "matched_share": 96.5,
+  "median_match_m": 4.6
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 13.41,
+  "collisions_per_100m_vkm": 73.07,
+  "mvkm_a_year": 17074,
+  "stretches": 1857
+ },
+ "top_ksi": [
+  {
+   "id": "56431",
+   "road": "A40",
+   "borough": "Westminster",
+   "km": 0.42,
+   "mvkm": 1.6,
+   "ksi": 4,
+   "rate": 256,
+   "rate_eb": 163
+  },
+  {
+   "id": "6426",
+   "road": "A40",
+   "borough": "Westminster",
+   "km": 0.5,
+   "mvkm": 1.5,
+   "ksi": 3.75,
+   "rate": 251.7,
+   "rate_eb": 157.6
+  },
+  {
+   "id": "7237",
+   "road": "A5202",
+   "borough": "Camden",
+   "km": 0.43,
+   "mvkm": 1,
+   "ksi": 2.5,
+   "rate": 261.1,
+   "rate_eb": 136.3
+  },
+  {
+   "id": "90042",
+   "road": "A40",
+   "borough": "Camden",
+   "km": 0.26,
+   "mvkm": 1,
+   "ksi": 2.5,
+   "rate": 250.6,
+   "rate_eb": 133.6
+  },
+  {
+   "id": "75257",
+   "road": "A23",
+   "borough": "Lambeth",
+   "km": 0.29,
+   "mvkm": 2.2,
+   "ksi": 4,
+   "rate": 185.2,
+   "rate_eb": 131.9
+  },
+  {
+   "id": "56771",
+   "road": "A215",
+   "borough": "Southwark",
+   "km": 1.57,
+   "mvkm": 7.3,
+   "ksi": 10.75,
+   "rate": 147.5,
+   "rate_eb": 131.7
+  },
+  {
+   "id": "46433",
+   "road": "A40",
+   "borough": "Westminster",
+   "km": 0.4,
+   "mvkm": 1.5,
+   "ksi": 3,
+   "rate": 202,
+   "rate_eb": 127.4
+  },
+  {
+   "id": "18465",
+   "road": "A3",
+   "borough": "Southwark",
+   "km": 0.16,
+   "mvkm": 1.2,
+   "ksi": 2.5,
+   "rate": 215.1,
+   "rate_eb": 123.2
+  },
+  {
+   "id": "28477",
+   "road": "A4",
+   "borough": "Westminster",
+   "km": 0.27,
+   "mvkm": 1.2,
+   "ksi": 2.5,
+   "rate": 214.1,
+   "rate_eb": 123
+  },
+  {
+   "id": "6897",
+   "road": "A315",
+   "borough": "Hammersmith and Fulham",
+   "km": 0.66,
+   "mvkm": 2.4,
+   "ksi": 4,
+   "rate": 166.8,
+   "rate_eb": 122.6
+  }
+ ]
+}

@@ -83,3 +83,20 @@ def report(folder: Path) -> float:
             print(f"  {f.name}: {f.stat().st_size / 1024:,.0f} KB")
     print(f"  total {total / 1e6:.2f} MB")
     return total / 1e6
+
+
+def _round_coords(c, p: int):
+    if isinstance(c, (int, float)):
+        return round(c, p)
+    return [_round_coords(v, p) for v in c]
+
+
+def write_features(gdf, path: Path, props: list[str], precision: int = 5) -> int:
+    """GeoJSON whose properties may hold lists (yearly series), which GDAL's writer can't. `gdf` must be WGS84."""
+    from shapely.geometry import mapping
+    feats = []
+    for _, r in gdf.iterrows():
+        g = mapping(r.geometry)
+        feats.append({"type": "Feature", "properties": {k: r[k] for k in props},
+                      "geometry": {"type": g["type"], "coordinates": _round_coords(g["coordinates"], precision)}})
+    return write_json(path, {"type": "FeatureCollection", "features": feats})

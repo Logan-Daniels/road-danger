@@ -25,3 +25,11 @@ Kept on disk: `data/interim/gb/stats19_collisions.parquet` and `stats19_casualti
 | Borough logos (linked, not copied) | Wikimedia, listed in `pipeline/cities/london/logos.json` | Each logo belongs to its council | 2024 |
 
 Attribution: "Contains National Statistics data © Crown copyright and database right. Contains Ordnance Survey data © Crown copyright and database right. Source: Office for National Statistics, licensed under the Open Government Licence v3.0."
+
+## Shared: Great Britain road geometry
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| OS Open Roads (April 2026 release), Esri Shapefile for Great Britain | https://api.os.uk/downloads/v1/products/OpenRoads/downloads?area=GB&format=ESRI%C2%AE+Shapefile&redirect | Open Government Licence v3.0 | 20 October 2026 |
+
+Attribution: "Contains OS data © Crown copyright and database right 2026." Kept on disk as the 606 MB zip in `data/raw/gb/`; each city reads only its own 100 km tiles from it.

@@ -54,6 +54,11 @@ def main() -> None:
     cas["counted"] = cas["first_road_class"].isin(stats19.MAJOR_ROAD_CLASSES)  # the roads DfT counts traffic on
     years = list(range(2010, int(cas["year"].max()) + 1))
     print(f"casualties: {len(cas):,}, {years[0]} to {years[-1]}; {cas['counted'].mean() * 100:.1f}% on major roads")
+    _, interim, _ = dirs(SLUG)  # London's matched records, for links.py
+    col.rename(columns={"collision_year": "year"})[["collision_index", "year", "gss_code", "lb_gss_cd"]].to_parquet(
+        interim / "collisions.parquet", index=False)
+    cas[["collision_index", "year", "road_user", "fatal", "serious", "slight", "gss_code", "lb_gss_cd", "counted"]].to_parquet(
+        interim / "casualties.parquet", index=False)
 
     # Exposure: 2011 Census populations, and DfT traffic (all roads for boroughs; counted major roads for both)
     wp = pd.read_csv(raw / "workday_population_2011.csv").set_index("geography_code")["population"]
@@ -150,7 +155,11 @@ def meta(years: list[int], n_wards: int, n_boroughs: int) -> dict:
              "licence": "Open Government Licence v3.0"},
             {"name": "London Datastore statistical GIS boundary files", "url": download.GIS_ZIP,
              "licence": "Open Government Licence v3.0"},
+            {"name": "OS Open Roads (road geometry for the road-by-road map)",
+             "url": "https://www.ordnancesurvey.co.uk/products/os-open-roads", "licence": "Open Government Licence v3.0"},
         ],
+        "links": "Stretches of motorway and A road around each DfT count point, rebuilt from OS Open Roads; collisions "
+                 "on a numbered major road are matched to the nearest link with that number within 50 m",
         "attribution": ("Contains public sector information licensed under the Open Government Licence v3.0: DfT, ONS "
                         "(Nomis) and the Greater London Authority. Contains National Statistics and OS data, Crown "
                         "copyright and database right."),
