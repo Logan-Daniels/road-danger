@@ -28,6 +28,32 @@
     "ksi": 3797.2,
     "ksi_per_100k": 43.2
    }
+  },
+  {
+   "slug": "toronto",
+   "name": "Toronto",
+   "country": "Canada",
+   "country_code": "CA",
+   "centre": [
+    43.6532,
+    -79.3832
+   ],
+   "population": 2794356,
+   "years": [
+    2006,
+    2023
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 49.2,
+    "deaths_per_100k": 1.76
+   }
   }
  ]
 }

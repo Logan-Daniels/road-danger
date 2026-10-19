@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "slug": "toronto",
+ "years": [
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 2794356,
+  "year": 2021
+ },
+ "deaths": [
+  51,
+  65,
+  78,
+  63,
+  66,
+  64,
+  40,
+  60,
+  50,
+  45,
+  49,
+  42
+ ],
+ "deaths_per_100k": [
+  1.825,
+  2.326,
+  2.791,
+  2.255,
+  2.362,
+  2.29,
+  1.431,
+  2.147,
+  1.789,
+  1.61,
+  1.754,
+  1.503
+ ],
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 49.2,
+  "deaths_per_100k": 1.76
+ },
+ "death_shares": {
+  "years": [
+   2019,
+   2023
+  ],
+  "Pedestrian": 53.3,
+  "Cyclist": 3.5,
+  "Motorcyclist": 16.2,
+  "Car occupant": 26.6,
+  "Bus passenger": 0.4,
+  "Other": 0
+ },
+ "checks": {
+  "ksi_deaths_match_30_day": true,
+  "hood_agreement_pct": 98.9
+ }
+}

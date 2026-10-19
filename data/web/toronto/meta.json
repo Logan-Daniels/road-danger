@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "slug": "toronto",
+ "name": "Toronto",
+ "country": "Canada",
+ "country_code": "CA",
+ "nation": "Ontario",
+ "centre": [
+  43.6532,
+  -79.3832
+ ],
+ "boundary": {
+  "description": "The City of Toronto, the amalgamated city that includes the former East York, Etobicoke, North York, Scarborough and York",
+  "source": "City of Toronto Open Data: Neighbourhoods (158)",
+  "url": "https://open.toronto.ca/dataset/neighbourhoods/"
+ },
+ "population": {
+  "value": 2794356,
+  "year": 2021,
+  "source": "Statistics Canada, 2021 Census: City of Toronto (census subdivision)",
+  "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053520005"
+ },
+ "years": [
+  2006,
+  2023
+ ],
+ "headline_years": [
+  2014,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the collision (TPS Traffic Collisions data, used for the headline). The map uses TPS's KSI data, which counts deaths within 365 days; its yearly totals match the 30-day count in every year both cover.",
+  "fatal_days": 30,
+  "serious": "Major injury: a non-fatal injury severe enough to need admission to hospital, including fractures, internal injuries, severe cuts, crushing, burns and concussion (TPS)",
+  "reported": "Collisions reported to Toronto Police in which someone was killed or seriously injured"
+ },
+ "severity_map": {
+  "fatal": "INJURY = Fatal",
+  "serious": "INJURY = Major"
+ },
+ "user_map": {
+  "Pedestrian": "INVTYPE Pedestrian or Wheelchair",
+  "Cyclist": "Cyclist, Cyclist Passenger",
+  "Motorcyclist": "Motorcycle or Moped Driver or Passenger",
+  "Car occupant": "Driver or Passenger, unless their vehicle was a bus, streetcar or goods vehicle",
+  "Bus passenger": "Driver or Passenger of a TTC bus, other bus or streetcar",
+  "Other": "Truck drivers, goods vehicle occupants and everyone else"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "neighbourhoods",
+   "label": "Neighbourhoods",
+   "count": 158,
+   "boundary": "The City of Toronto's 158 neighbourhoods (2021)"
+  }
+ ],
+ "match": "KSI records placed in the neighbourhood their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Toronto Police Service, KSI open data",
+   "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/ArcGIS/rest/services/TOTAL_KSI/FeatureServer/0",
+   "licence": "Open Government Licence – Ontario"
+  },
+  {
+   "name": "Toronto Police Service, Traffic Collisions open data (fatal collisions)",
+   "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/ArcGIS/rest/services/Traffic_Collisions_Open_Data/FeatureServer/0",
+   "licence": "Open Government Licence – Ontario"
+  },
+  {
+   "name": "City of Toronto, Neighbourhoods",
+   "url": "https://open.toronto.ca/dataset/neighbourhoods/",
+   "licence": "Open Government Licence – Toronto"
+  },
+  {
+   "name": "City of Toronto, Neighbourhood Profiles (2021 Census)",
+   "url": "https://open.toronto.ca/dataset/neighbourhood-profiles/",
+   "licence": "Open Government Licence – Toronto"
+  }
+ ],
+ "attribution": "Contains information licensed under the Open Government Licence – Ontario (Toronto Police Service) and the Open Government Licence – Toronto (City of Toronto).",
+ "caveats": [
+  "Toronto Police publish only collisions in which someone was killed or seriously injured, so slight injuries aren't available.",
+  "Toronto Police made the rules for reportable collisions stricter in 2014, so earlier years may not be fully comparable.",
+  "Walking to work comes from the 2021 Census, taken during the pandemic, when many people worked from home.",
+  "Traffic counts aren't available on the same basis, so Toronto's map has population measures only."
+ ]
+}

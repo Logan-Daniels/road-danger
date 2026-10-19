@@ -33,3 +33,15 @@ Attribution: "Contains National Statistics data © Crown copyright and database 
 | OS Open Roads (April 2026 release), Esri Shapefile for Great Britain | https://api.os.uk/downloads/v1/products/OpenRoads/downloads?area=GB&format=ESRI%C2%AE+Shapefile&redirect | Open Government Licence v3.0 | 20 October 2026 |
 
 Attribution: "Contains OS data © Crown copyright and database right 2026." Kept on disk as the 606 MB zip in `data/raw/gb/`; each city reads only its own 100 km tiles from it.
+
+## Toronto
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Toronto Police Service, KSI open data (people in collisions where someone was killed or seriously injured, 2006 to 2023) | https://services.arcgis.com/S9th0jAJ7bqgIRjw/ArcGIS/rest/services/TOTAL_KSI/FeatureServer/0 | Open Government Licence – Ontario | 20 October 2026 |
+| Toronto Police Service, Traffic Collisions open data (fatal collisions only; deaths within 30 days, 2014 onwards) | https://services.arcgis.com/S9th0jAJ7bqgIRjw/ArcGIS/rest/services/Traffic_Collisions_Open_Data/FeatureServer/0 | Open Government Licence – Ontario | 20 October 2026 |
+| City of Toronto, Neighbourhoods (158) | https://open.toronto.ca/dataset/neighbourhoods/ | Open Government Licence – Toronto | 20 October 2026 |
+| City of Toronto, Neighbourhood Profiles, 2021 Census (residents; main mode of commuting) | https://open.toronto.ca/dataset/neighbourhood-profiles/ | Open Government Licence – Toronto | 20 October 2026 |
+| Statistics Canada, 2021 Census: City of Toronto population (2,794,356) | https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053520005 | Statistics Canada Open Licence | 19 October 2026 |
+
+Attribution: "Contains information licensed under the Open Government Licence – Ontario (Toronto Police Service) and the Open Government Licence – Toronto (City of Toronto)."
