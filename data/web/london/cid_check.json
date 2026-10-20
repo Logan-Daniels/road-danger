@@ -1,0 +1,38 @@
+{
+ "osm_year": 2019,
+ "survey": [
+  "2017-01",
+  "2019-09",
+  100.0
+ ],
+ "wards": 625,
+ "cid_km": {
+  "lane": 570.3,
+  "light": 250.7,
+  "off_road": 1669.2,
+  "other": 316.0,
+  "separated": 94.7
+ },
+ "osm_km": {
+  "track": 1061.6,
+  "lane": 265.4
+ },
+ "rank_correlation": {
+  "track_vs_all_separated_and_off_road": 0.7,
+  "track_vs_on_road_separated": 0.65,
+  "lane_vs_painted_lanes": 0.63,
+  "track_per_road_km_vs_all_separated_and_off_road": 0.67,
+  "lane_per_road_km_vs_painted_lanes": 0.61
+ },
+ "definitions": {
+  "separated": "CLT_SEGREG or CLT_STEPP",
+  "light": "CLT_PARSEG, not fully segregated or stepped",
+  "off_road": "off carriageway (CLT_CARR false), not segregated",
+  "lane": "on carriageway, mandatory or advisory, not segregated",
+  "other": "on carriageway, shared (such as bus lanes) or otherwise unmarked"
+ },
+ "source": {
+  "name": "Transport for London, Cycling Infrastructure Database",
+  "url": "https://cycling.data.tfl.gov.uk/"
+ }
+}
