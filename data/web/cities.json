@@ -1019,6 +1019,35 @@
    "unit": "people"
   },
   {
+   "slug": "guadalajara",
+   "name": "Guadalajara",
+   "country": "Mexico",
+   "country_code": "MX",
+   "centre": [
+    20.6597,
+    -103.3496
+   ],
+   "population": 5268642,
+   "years": [
+    2018,
+    2023
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2019,
+     2023
+    ],
+    "deaths": 188.2,
+    "deaths_per_100k": 3.57
+   },
+   "fatal_days": null,
+   "serious": false,
+   "unit": "people"
+  },
+  {
    "slug": "hamburg",
    "name": "Hamburg",
    "country": "Germany",

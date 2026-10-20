@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "slug": "guadalajara",
+ "years": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023
+ ],
+ "population": {
+  "value": 5268642,
+  "year": 2020
+ },
+ "deaths": [
+  242,
+  214,
+  125,
+  185,
+  219,
+  198
+ ],
+ "deaths_per_100k": [
+  4.593,
+  4.062,
+  2.373,
+  3.511,
+  4.157,
+  3.758
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   73,
+   58,
+   35,
+   65,
+   78,
+   53
+  ],
+  "Cyclist": [
+   8,
+   7,
+   8,
+   6,
+   11,
+   6
+  ],
+  "Motorcyclist": [
+   78,
+   64,
+   38,
+   75,
+   75,
+   93
+  ],
+  "Car occupant": [
+   83,
+   85,
+   44,
+   39,
+   55,
+   46
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2019,
+   2023
+  ],
+  "deaths": 188.2,
+  "deaths_per_100k": 3.57
+ },
+ "death_shares": {
+  "years": [
+   2019,
+   2023
+  ],
+  "Pedestrian": 30.7,
+  "Cyclist": 4,
+  "Motorcyclist": 36.7,
+  "Car occupant": 28.6,
+  "Bus passenger": 0,
+  "Other": 0
+ }
+}

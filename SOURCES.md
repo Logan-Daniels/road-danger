@@ -472,3 +472,11 @@ ASTRA's accident locations, STATPOP 2022 and OpenStreetMap as for Winterthur, pl
 | INEGI, Accidentes de tránsito terrestre en zonas urbanas y suburbanas (ATUS), open data (`atus_anual_csv.zip`) | https://www.inegi.org.mx/programas/accidentes/ | INEGI terms of free use | 20 October 2026 |
 | INEGI, Censo de Población y Vivienda 2020, ITER for Ciudad de México (`iter_09_cpv2020_csv.zip`) | https://www.inegi.org.mx/programas/ccpv/2020/ | INEGI terms of free use | 20 October 2026 |
 | OpenStreetMap contributors, the 16 alcaldías (admin level 6, `INEGI:MUNID`), via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |
+
+### Mexico: Guadalajara
+
+INEGI's ATUS and OpenStreetMap as for Mexico City, plus:
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| INEGI, Censo de Población y Vivienda 2020, ITER for Jalisco (`iter_14_cpv2020_csv.zip`) | https://www.inegi.org.mx/programas/ccpv/2020/ | INEGI terms of free use | 20 October 2026 |
