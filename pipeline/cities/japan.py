@@ -28,11 +28,19 @@ N03 = "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2024/N03-20240101_{pref}_GM
 OSAKA_WARDS = {"都島区": 102, "福島区": 103, "此花区": 104, "西区": 106, "港区": 107, "大正区": 108, "天王寺区": 109, "浪速区": 111,
                "西淀川区": 113, "東淀川区": 114, "東成区": 115, "生野区": 116, "旭区": 117, "城東区": 118, "阿倍野区": 119, "住吉区": 120,
                "東住吉区": 121, "西成区": 122, "淀川区": 123, "鶴見区": 124, "住之江区": 125, "平野区": 126, "北区": 127, "中央区": 128}
+YOKOHAMA_WARDS = {"鶴見区": 101, "神奈川区": 102, "西区": 103, "中区": 104, "南区": 105, "保土ケ谷区": 106, "磯子区": 107, "金沢区": 108,
+                  "港北区": 109, "戸塚区": 110, "港南区": 111, "旭区": 112, "緑区": 113, "瀬谷区": 114, "栄区": 115, "泉区": 116, "青葉区": 117,
+                  "都筑区": 118}
 CITIES = {
     "osaka": {"name": "Osaka", "police": "62", "pref": "27", "wards": (102, 128), "centre": [34.6937, 135.5023],
               "pop_url": "https://www.city.osaka.lg.jp/hodoshiryo/cmsfiles/contents/0000686/686882/R8-9_suikei.xlsx",
               "pop_when": "1 September 2026", "pop_page": "https://www.city.osaka.lg.jp/hodoshiryo/toshikeikaku/0000686882.html",
               "government": "the City of Osaka", "names": OSAKA_WARDS},
+    "yokohama": {"name": "Yokohama", "police": "45", "pref": "14", "wards": (101, 118), "centre": [35.4437, 139.6380],
+                 "pop_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/maitsuki/suii.files/t020400.xlsx",
+                 "pop_kind": "monthly", "pop_when": "the latest month of 2026",
+                 "pop_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/maitsuki/suii.html",
+                 "government": "the City of Yokohama", "names": YOKOHAMA_WARDS},
 }
 
 
@@ -96,6 +104,8 @@ def residents(raw, cfg: dict) -> tuple[pd.Series, int]:
         r = requests.get(cfg["pop_url"], headers=BROWSER, timeout=300)
         r.raise_for_status()
         f.write_bytes(r.content)
+    if cfg.get("pop_kind") == "monthly":
+        return monthly(f, cfg)
     d = pd.read_excel(f, header=None)
     out, total = {}, None
     for _, r in d.iterrows():
@@ -108,6 +118,30 @@ def residents(raw, cfg: dict) -> tuple[pd.Series, int]:
         elif name in cfg["names"] and f"{cfg['pref']}{cfg['names'][name]:03d}" not in out:  # the first table is the population;
             out[f"{cfg['pref']}{cfg['names'][name]:03d}"] = int(val)                                # later ones are changes
     return pd.Series(out), total
+
+
+def monthly(f, cfg: dict) -> tuple[pd.Series, int]:
+    """A table of wards by month (total, men and women for each month, in blocks of six months, each under its own
+    header row): the latest month with every ward filled in."""
+    import calendar
+    import unicodedata
+    d = pd.read_excel(f, sheet_name=0, header=None)
+    names = d[1].astype(str).str.strip().str.replace("\u3000", "", regex=False)
+    heads = [i for i, n in names.items() if n == "行政区"] + [len(d)]
+    months = {}
+    for h, nxt in zip(heads, heads[1:]):
+        rows = {n: i for i, n in names.iloc[h + 1:nxt].items() if n in cfg["names"] or n == "全市"}
+        for c in range(2, d.shape[1]):
+            m = re.search(r"令和(\d+)年(\d+)月", unicodedata.normalize("NFKC", str(d.at[h, c])))
+            if not m:
+                continue
+            vals = pd.to_numeric(pd.Series({n: d.at[i, c] for n, i in rows.items()}), errors="coerce")
+            if len(vals) == len(cfg["names"]) + 1 and vals.notna().all():
+                months[(2018 + int(m.group(1)), int(m.group(2)))] = vals
+    (year, month), vals = max(months.items())
+    cfg["pop_when"] = f"1 {calendar.month_name[month]} {year}"  # the table counts residents on the first of each month
+    out = {f"{cfg['pref']}{cfg['names'][n]:03d}": int(v) for n, v in vals.items() if n in cfg["names"]}
+    return pd.Series(out), int(vals["全市"])
 
 
 def build(slug: str) -> None:

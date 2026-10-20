@@ -998,6 +998,32 @@
     "ksi": 61.2,
     "ksi_per_100k": 30.2
    }
+  },
+  {
+   "slug": "yokohama",
+   "name": "Yokohama",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    35.4437,
+    139.638
+   ],
+   "population": 3753462,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 42.8,
+    "deaths_per_100k": 1.14
+   }
   }
  ]
 }
