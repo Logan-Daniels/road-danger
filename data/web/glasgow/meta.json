@@ -87,12 +87,27 @@
    "name": "National Records of Scotland, mid-year population estimates, via Nomis",
    "url": "https://www.nomisweb.co.uk/",
    "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "National Records of Scotland, small area population estimates (everyone, and children under 16), via statistics.gov.scot",
+   "url": "https://statistics.gov.scot/data/population-estimates-young-and-old",
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "National Records of Scotland, Scotland's Census 2022: workplace and daytime population tables (data zone)",
+   "url": "https://www.scotlandscensus.gov.uk/documents/scotlands-census-2022-workplace-and-daytime-population-tables-datazone",
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "Scottish Government, Data Zone Boundaries 2011",
+   "url": "https://maps.gov.scot/ATOM/shapefiles/SG_DataZoneBdry_2011.zip",
+   "licence": "Open Government Licence v3.0"
   }
  ],
  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0: DfT, the Scottish Government and National Records of Scotland. Contains OS data, Crown copyright and database right.",
  "caveats": [
   "Only collisions reported to the police are included; many slight injuries are never reported.",
-  "Scotland's small-area census figures are for residents only, so this map has no workday population.",
+  "Residents are NRS's small area estimates for mid-2020. Workday population is Scotland's Census 2022 daytime population of people aged 16 and over (people in work counted where they work, everyone else where they live), plus children under 16 where they live (mid-2020).",
   "Traffic is counted only on major roads, so traffic rates compare casualties on major roads with the traffic on them.",
   "2020 and 2021 include lockdowns, when traffic fell sharply.",
   "The map uses the 2011 council boundary; the headline population uses the current one."

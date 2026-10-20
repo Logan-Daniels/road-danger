@@ -23,6 +23,58 @@ from ..common.summary import summarize
 from .gb import LADS, ons, road_by_road
 
 IZ_URL = "https://maps.gov.scot/ATOM/shapefiles/SG_IntermediateZoneBdry_2011.zip"
+DZ_URL = "https://maps.gov.scot/ATOM/shapefiles/SG_DataZoneBdry_2011.zip"
+DAYTIME_URL = "https://www.scotlandscensus.gov.uk/media/atid2oif/workplace-and-daytime-populations-lower-geographies-1.xlsx"
+DAYTIME_PAGE = "https://www.scotlandscensus.gov.uk/documents/scotlands-census-2022-workplace-and-daytime-population-tables-datazone"
+SPARQL = "https://statistics.gov.scot/sparql"
+SAPE_YEAR = 2020  # the latest year statistics.gov.scot has on the 2011 intermediate zones
+SAPE_QUERY = """PREFIX qb: <http://purl.org/linked-data/cube#>
+PREFIX sdmx: <http://purl.org/linked-data/sdmx/2009/dimension#>
+SELECT ?area ?age ?value WHERE {
+  ?o qb:dataSet <http://statistics.gov.scot/data/population-estimates-young-and-old> ;
+     sdmx:refArea ?area ; sdmx:refPeriod <http://reference.data.gov.uk/id/year/%d> ;
+     <http://statistics.gov.scot/def/dimension/age> ?age ;
+     <http://statistics.gov.scot/def/dimension/sex> <http://statistics.gov.scot/def/concept/sex/all> ;
+     qb:measureType <http://statistics.gov.scot/def/measure-properties/count> ;
+     <http://statistics.gov.scot/def/measure-properties/count> ?value .
+  FILTER(STRSTARTS(STR(?area), "http://statistics.gov.scot/id/statistical-geography/S02"))
+  FILTER(?age IN (<http://statistics.gov.scot/def/concept/age/children-under-16-years>, <http://statistics.gov.scot/def/concept/age/all>))
+}"""
+
+
+def small_area_population() -> pd.DataFrame:
+    """NRS small area population estimates for every 2011 intermediate zone: everyone and children under 16, mid-SAPE_YEAR."""
+    shared = dirs("scotland", web=False)[0]
+    shared.mkdir(parents=True, exist_ok=True)
+    f = shared / f"iz_population_{SAPE_YEAR}.csv"
+    if not f.exists():
+        r = requests.post(SPARQL, data={"query": SAPE_QUERY % SAPE_YEAR}, headers={**UA, "Accept": "text/csv"}, timeout=300)
+        r.raise_for_status()
+        f.write_bytes(r.content)
+    d = pd.read_csv(f)
+    d["code"], d["age"] = d.area.str.rsplit("/", n=1).str[-1], d.age.str.rsplit("/", n=1).str[-1]
+    return d.pivot_table(index="code", columns="age", values="value", aggfunc="sum").rename(columns={"all": "all", "children-under-16-years": "children"})
+
+
+def daytime(z: gpd.GeoDataFrame) -> pd.Series:
+    """Scotland's Census 2022 daytime population of people aged 16 and over (workers at their workplace, everyone else at
+    home; Table 5b, on 2011 data zones), summed into the 2011 intermediate zones the data zones nest in."""
+    shared = dirs("scotland", web=False)[0]
+    shared.mkdir(parents=True, exist_ok=True)
+    x = shared / "workplace_daytime_dz_2022.xlsx"
+    if not x.exists():
+        r = requests.get(DAYTIME_URL, headers={"User-Agent": "Mozilla/5.0"}, timeout=600)
+        r.raise_for_status()
+        x.write_bytes(r.content)
+    d = pd.read_excel(x, sheet_name="Table 5b", header=None)
+    top = d.index[d.iloc[:, 0].astype(str).str.strip() == "Data zone name"][0]
+    t = d.iloc[top + 1:, :4].set_axis(["name", "code", "industry", "count"], axis=1)
+    by_dz = pd.to_numeric(t["count"], errors="coerce").fillna(0).groupby(t["code"].astype(str).str.strip()).sum()
+    dzf = fetch(DZ_URL, dirs("gb", web=False)[0] / "SG_DataZoneBdry_2011.zip")
+    dz = gpd.read_file(f"zip://{dzf}").to_crs(27700)
+    pts = gpd.GeoDataFrame({"code": dz["DataZone"].astype(str)}, geometry=dz.representative_point(), crs=27700)
+    j = gpd.sjoin(pts, z[["id", "geometry"]], how="inner", predicate="within")
+    return by_dz.reindex(j["code"]).fillna(0).groupby(j["id"].values).sum()
 CITIES = {
     "glasgow": {"name": "Glasgow", "lad2011": "S12000046", "code": "S12000049", "centre": [55.8642, -4.2518],
                 "council": "Glasgow City Council", "dft": "Glasgow City"},
@@ -78,19 +130,26 @@ def build(slug: str) -> None:
     j = gpd.sjoin_nearest(pts, z[["id", "geometry"]], how="inner", max_distance=150)
     j = j[~j.index.duplicated()]
     tr = {k: j.pivot_table(index="id", columns="year", values=k, aggfunc="sum") for k in ("t", "cy", "bu")}
-    codes, res = list(z["id"]), z.set_index("id")["resident"]
+    codes = list(z["id"])
+    sape = small_area_population().reindex(codes)
+    res = sape["all"].fillna(z.set_index("id")["resident"])  # mid-2020 estimates, falling back to the 2011 Census
+    wd = daytime(z).reindex(codes).fillna(0) + sape["children"].fillna(0)
+    print(f"{cfg['name']}: workday population {int(wd.sum()):,} against {int(res.sum()):,} residents (mid-{SAPE_YEAR}); "
+          f"zones without estimates {int(sape['all'].isna().sum())}")
     c = flat_counts(cas, "id", codes, years, USERS, SEVERITIES)
     m = flat_counts(cas[cas["counted"]], "id", codes, years, USERS, SEVERITIES)
     data = {
         "schema": SCHEMA_VERSION, "slug": slug, "years": years, "users": USERS, "severities": SEVERITIES,
         "values": dft.casualty_values(),
-        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2011}],
+        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": SAPE_YEAR, "when": f"NRS small area population estimates, mid-{SAPE_YEAR}"},
+                       {"key": "w", "label": "Workday population", "per": 10_000, "year": 2022,
+                        "when": f"Scotland's Census 2022 daytime population, with mid-{SAPE_YEAR} children"}],
         "traffic": [{"key": "t", "label": "Motor traffic", "unit": "vehicle-km", "per": 100},
                     {"key": "cy", "label": "Cycle traffic", "unit": "km cycled", "per": 10, "user": "Cyclist"},
                     {"key": "bu", "label": "Bus traffic", "unit": "bus-km", "per": 10, "user": "Bus passenger"}],
         "counted_roads": "major roads (motorways and A roads)",
         "levels": [{"key": "zones", "label": "Neighbourhoods", "file": "areas.geojson", "roads": {"t": "counted", "cy": "counted", "bu": "counted"},
-                    "areas": {k: {"pop": [int(res.get(k, 0))], "c": c[k], "m": m[k],
+                    "areas": {k: {"pop": [int(res.get(k, 0)), int(wd.get(k, 0))], "c": c[k], "m": m[k],
                                   **{t: yearly(tr[t], k, years, 1 if t == "t" else 2) for t in tr}} for k in codes}}],
         "extras": {},
     }
@@ -126,10 +185,15 @@ def meta(slug: str, cfg: dict, years: list[int], n: int, people: int, year: int)
             {"name": "Scottish Government, Intermediate Zone Boundaries 2011 (with 2011 Census residents)", "url": IZ_URL,
              "licence": "Open Government Licence v3.0"},
             {"name": "National Records of Scotland, mid-year population estimates, via Nomis", "url": "https://www.nomisweb.co.uk/",
-             "licence": "Open Government Licence v3.0"}],
+             "licence": "Open Government Licence v3.0"},
+            {"name": "National Records of Scotland, small area population estimates (everyone, and children under 16), via statistics.gov.scot",
+             "url": "https://statistics.gov.scot/data/population-estimates-young-and-old", "licence": "Open Government Licence v3.0"},
+            {"name": "National Records of Scotland, Scotland's Census 2022: workplace and daytime population tables (data zone)", "url": DAYTIME_PAGE,
+             "licence": "Open Government Licence v3.0"},
+            {"name": "Scottish Government, Data Zone Boundaries 2011", "url": DZ_URL, "licence": "Open Government Licence v3.0"}],
         "attribution": ("Contains public sector information licensed under the Open Government Licence v3.0: DfT, the Scottish "
                         "Government and National Records of Scotland. Contains OS data, Crown copyright and database right."),
-        "caveats": [stats19.CAVEATS[0], "Scotland's small-area census figures are for residents only, so this map has no workday population.",
+        "caveats": [stats19.CAVEATS[0], f"Residents are NRS's small area estimates for mid-{SAPE_YEAR}. Workday population is Scotland's Census 2022 daytime population of people aged 16 and over (people in work counted where they work, everyone else where they live), plus children under 16 where they live (mid-{SAPE_YEAR}).",
                     *stats19.CAVEATS[2:], "The map uses the 2011 council boundary; the headline population uses the current one."],
     }
 
