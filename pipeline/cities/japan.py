@@ -1,0 +1,183 @@
+"""Japanese cities other than Tokyo from the National Police Agency's open accident data (honhyo), by ward, as for
+Tokyo (see pipeline.cities.tokyo for the method): deaths within 24 hours, injuries without a serious/slight split, and
+road users from the first two parties. The national files are filtered once to the wards of the big designated cities
+(data/raw/japan/honhyo_city_wards.csv). Ward boundaries come from MLIT's National Land Numerical Information (N03).
+
+    .venv/bin/python -m pipeline.cities.japan osaka
+"""
+from __future__ import annotations
+
+import io
+import re
+import sys
+import zipfile
+
+import geopandas as gpd
+import pandas as pd
+import requests
+
+from ..common.export import flat_counts, report, write_areas, write_json
+from ..common.schema import ROOT, SCHEMA_VERSION, SEVERITIES, USERS, dirs
+from ..common.summary import summarize
+from .tokyo import BROWSER, NPA, NPA_PAGE, kind
+
+START, LAST = 2019, 2025
+SHARED = ROOT / "data" / "raw" / "japan"
+POLICE = {"30", "62", "45", "54", "10", "90", "63", "61", "73", "22"}
+N03 = "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2024/N03-20240101_{pref}_GML.zip"
+OSAKA_WARDS = {"都島区": 102, "福島区": 103, "此花区": 104, "西区": 106, "港区": 107, "大正区": 108, "天王寺区": 109, "浪速区": 111,
+               "西淀川区": 113, "東淀川区": 114, "東成区": 115, "生野区": 116, "旭区": 117, "城東区": 118, "阿倍野区": 119, "住吉区": 120,
+               "東住吉区": 121, "西成区": 122, "淀川区": 123, "鶴見区": 124, "住之江区": 125, "平野区": 126, "北区": 127, "中央区": 128}
+CITIES = {
+    "osaka": {"name": "Osaka", "police": "62", "pref": "27", "wards": (102, 128), "centre": [34.6937, 135.5023],
+              "pop_url": "https://www.city.osaka.lg.jp/hodoshiryo/cmsfiles/contents/0000686/686882/R8-9_suikei.xlsx",
+              "pop_when": "1 September 2026", "pop_page": "https://www.city.osaka.lg.jp/hodoshiryo/toshikeikaku/0000686882.html",
+              "government": "the City of Osaka", "names": OSAKA_WARDS},
+}
+
+
+def city_rows() -> pd.DataFrame:
+    f = SHARED / "honhyo_city_wards.csv"
+    if not f.exists():
+        SHARED.mkdir(parents=True, exist_ok=True)
+        frames = []
+        for y in range(START, LAST + 1):
+            r = requests.get(NPA.format(y=y), headers=BROWSER, timeout=900)
+            r.raise_for_status()
+            d = pd.read_csv(io.BytesIO(r.content), encoding="cp932", dtype=str)
+            d.columns = [c.replace("\u3000", " ").strip() for c in d.columns]
+            m = pd.to_numeric(d["市区町村コード"], errors="coerce")
+            frames.append(d[d["都道府県コード"].str.strip().isin(POLICE) & m.between(100, 199)])
+        pd.concat(frames).to_csv(f, index=False)
+    return pd.read_csv(f, dtype=str)
+
+
+def casualties(d: pd.DataFrame, pref: str) -> pd.DataFrame:
+    col = lambda key: next(c for c in d.columns if c.replace(" ", "").startswith(key))
+    num = lambda c: pd.to_numeric(d[c], errors="coerce").fillna(0).astype(int)
+    year, ward = num(col("発生日時年")), pref + d[col("市区町村コード")].str.strip().str.zfill(3)
+    deaths, injured = num(col("死者数")), num(col("負傷者数"))
+    ua, ub = kind(d[col("当事者種別（当事者A）")]), kind(d[col("当事者種別（当事者B）")])
+    la, lb = num(col("人身損傷程度（当事者A）")), num(col("人身損傷程度（当事者B）"))
+    rows = []
+    for sev, level, total in (("fatal", 1, deaths), ("slight", 2, injured)):
+        a_hit, b_hit = (la == level).astype(int), (lb == level).astype(int)
+        rest = (total - a_hit - b_hit).clip(lower=0)
+        for who, n in ((ua, a_hit), (ub, b_hit), (ua, rest)):
+            part = pd.DataFrame({"year": year, "id": ward, "road_user": who, sev: n})
+            rows.append(part[part[sev] > 0])
+    p = pd.concat(rows, ignore_index=True)
+    for s in SEVERITIES:
+        if s not in p:
+            p[s] = 0
+    p[SEVERITIES] = p[SEVERITIES].fillna(0)
+    return p[p.year.between(START, LAST)]
+
+
+def wards(raw, cfg: dict) -> gpd.GeoDataFrame:
+    z = raw / f"n03_{cfg['pref']}.zip"
+    if not z.exists():
+        r = requests.get(N03.format(pref=cfg["pref"]), headers=BROWSER, timeout=600)
+        r.raise_for_status()
+        z.write_bytes(r.content)
+    with zipfile.ZipFile(z) as f:
+        name = next(n for n in f.namelist() if n.endswith(".geojson"))
+        g = gpd.read_file(io.BytesIO(f.read(name)))
+    lo, hi = cfg["wards"]
+    g = g[pd.to_numeric(g["N03_007"], errors="coerce").between(int(cfg["pref"]) * 1000 + lo, int(cfg["pref"]) * 1000 + hi)]
+    g = g.dissolve(by="N03_007", aggfunc="first").reset_index()
+    g["id"], g["name"] = g["N03_007"].astype(str), g["N03_005"].fillna(g.get("N03_004"))
+    return g.to_crs(6674 if cfg["pref"] in ("27", "28", "26") else 6677)
+
+
+def residents(raw, cfg: dict) -> tuple[pd.Series, int]:
+    f = raw / "population.xlsx"
+    if not f.exists():
+        r = requests.get(cfg["pop_url"], headers=BROWSER, timeout=300)
+        r.raise_for_status()
+        f.write_bytes(r.content)
+    d = pd.read_excel(f, header=None)
+    out, total = {}, None
+    for _, r in d.iterrows():
+        name = str(r[0]).strip().replace("\u3000", "")
+        val = pd.to_numeric(r[1], errors="coerce")
+        if pd.isna(val):
+            continue
+        if name == "総数" and total is None:
+            total = int(val)
+        elif name in cfg["names"] and f"{cfg['pref']}{cfg['names'][name]:03d}" not in out:  # the first table is the population;
+            out[f"{cfg['pref']}{cfg['names'][name]:03d}"] = int(val)                                # later ones are changes
+    return pd.Series(out), total
+
+
+def build(slug: str) -> None:
+    cfg = CITIES[slug]
+    raw, _, web = dirs(slug)
+    g = wards(raw, cfg)
+    res, total = residents(raw, cfg)
+    codes = sorted(g["id"])
+    d = city_rows()
+    lo, hi = cfg["wards"]
+    d = d[(d["都道府県コード"].str.strip() == cfg["police"]) & pd.to_numeric(d["市区町村コード"], errors="coerce").between(lo, hi)]
+    p = casualties(d, cfg["pref"])
+    years = list(range(START, LAST + 1))
+    counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
+    data = {
+        "schema": SCHEMA_VERSION, "slug": slug, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
+        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2026, "when": f"city population estimate, {cfg['pop_when']}"}],
+        "traffic": [],
+        "levels": [{"key": "wards", "label": "Wards", "file": "areas.geojson", "roads": {},
+                    "areas": {k: {"pop": [int(res.get(k, 0))], "c": counts[k]} for k in codes}}],
+        "extras": {},
+    }
+    write_json(web / "map.json", data)
+    write_areas(g, web / "areas.geojson", "id", "name", tolerance=15)
+    write_json(web / "summary.json", summarize(slug, p, years, USERS, total, 2026, ksi=False), pretty=True)
+    write_json(web / "meta.json", meta(slug, cfg, years, len(codes), total), pretty=True)
+    print(f"{cfg['name']}: {int(p.fatal.sum())} deaths within 24 hours and {int(p.slight.sum()):,} injured, {years[0]} to {years[-1]}; "
+          f"deaths by user {p.groupby('road_user')['fatal'].sum().astype(int).to_dict()}; residents {total:,} ({int(res.sum()):,} in {len(res)} wards); "
+          f"wards without population {[k for k in codes if k not in res.index]}")
+    report(web)
+
+
+def meta(slug: str, cfg: dict, years: list[int], n: int, pop: int) -> dict:
+    return {
+        "schema": SCHEMA_VERSION, "slug": slug, "name": cfg["name"], "country": "Japan", "country_code": "JP", "nation": None,
+        "centre": cfg["centre"],
+        "boundary": {"description": f"{cfg['government'][0].upper() + cfg['government'][1:]}, mapped by its {n} wards",
+                     "source": "MLIT, National Land Numerical Information: administrative areas (N03), 2024",
+                     "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2024.html"},
+        "population": {"value": pop, "year": 2026, "source": f"{cfg['government'][0].upper() + cfg['government'][1:]}, population estimate, {cfg['pop_when']}",
+                       "url": cfg["pop_page"], "when": cfg["pop_when"]},
+        "years": [years[0], years[-1]],
+        "definitions": {
+            "fatal": "Died within 24 hours of the accident", "fatal_days": 1,
+            "serious": "Not available: Japan's open accident data don't separate serious from slight injuries",
+            "slight": "Injured, needing treatment", "reported": "Injury accidents recorded by the prefectural police",
+        },
+        "severity_map": {"fatal": "死者数 (deaths within 24 hours)", "serious": "none", "slight": "負傷者数 (injured)"},
+        "user_map": {"Pedestrian": "当事者種別 61", "Cyclist": "51, 52 (bicycles, including power-assisted)", "Motorcyclist": "31 to 36 (motorcycles and mopeds)",
+                     "Bus passenger": "01 (large passenger vehicles)", "Car occupant": "02 to 07 (other passenger cars)",
+                     "Other": "goods vehicles, e-scooters, trams, trains and others"},
+        "comparable": {"ksi": None},
+        "levels": [{"key": "wards", "label": "Wards", "count": n, "boundary": f"the {n} wards of {cfg['government']}"}],
+        "match": "Accidents counted in the ward the police recorded (市区町村コード)",
+        "sources": [
+            {"name": "National Police Agency, 交通事故統計情報のオープンデータ (main table, honhyo), 2019 to 2025", "url": NPA_PAGE,
+             "licence": "Public Data License (Japan), compatible with CC BY 4.0"},
+            {"name": f"{cfg['government'][0].upper() + cfg['government'][1:]}, population estimate by ward", "url": cfg["pop_page"], "licence": "Creative Commons Attribution 4.0"},
+            {"name": "MLIT, National Land Numerical Information: administrative areas (N03)", "url": "https://nlftp.mlit.go.jp/ksj/", "licence": "Creative Commons Attribution 4.0"},
+        ],
+        "attribution": "National Police Agency, MLIT and the city government, licensed under CC BY 4.0 or compatible terms.",
+        "caveats": [
+            f"Deaths count only if they happen within 24 hours of the accident, so {cfg['name']}'s figures run below those of cities that count 30 days.",
+            f"Japan's open data don't separate serious from slight injuries, so every injury is counted as slight and {cfg['name']} isn't compared on serious injuries.",
+            "Each casualty goes to a road user from the accident's first two parties; further casualties, mostly passengers, go to the first party's vehicle.",
+            "There are no citywide traffic counts on the same basis, so the map has residents only.",
+        ],
+    }
+
+
+if __name__ == "__main__":
+    for s in sys.argv[1:] or list(CITIES):
+        build(s)

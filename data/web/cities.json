@@ -726,6 +726,32 @@
    }
   },
   {
+   "slug": "osaka",
+   "name": "Osaka",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    34.6937,
+    135.5023
+   ],
+   "population": 2817490,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 43.6,
+    "deaths_per_100k": 1.55
+   }
+  },
+  {
    "slug": "ottawa",
    "name": "Ottawa",
    "country": "Canada",
