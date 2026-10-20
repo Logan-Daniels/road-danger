@@ -354,3 +354,7 @@ The same four sources as the nine NRW cities above (Unfallatlas; IT.NRW tables 4
 ### Germany: Augsburg, Würzburg and Ingolstadt
 
 The same sources as Nuremberg (Unfallatlas; LfStat's H1100D and H1101C reports; Destatis's Gemeindeverzeichnis; Zensus 2022 100 m grid), with districts from OpenStreetMap through Geofabrik's regional extracts (https://download.geofabrik.de/europe/germany/bayern.html, Open Database Licence 1.0), accessed 20 October 2026.
+
+### Germany: Krefeld and Solingen
+
+The same sources as the other NRW cities (Unfallatlas; IT.NRW tables 46241-05i and 12411-01i; Zensus 2022 100 m grid), with districts from OpenStreetMap through Geofabrik's extract for the Regierungsbezirk Düsseldorf (https://download.geofabrik.de/europe/germany/nordrhein-westfalen.html, Open Database Licence 1.0), accessed 20 October 2026.

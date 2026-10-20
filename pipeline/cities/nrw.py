@@ -50,6 +50,9 @@ CITIES = {
     "leverkusen": {"name": "Leverkusen", "ags": "05316000", "centre": [51.0459, 7.0192]},
     "solingen": {"name": "Solingen", "ags": "05122000", "centre": [51.1652, 7.0671]},
     "herne": {"name": "Herne", "ags": "05916000", "centre": [51.5369, 7.2009]},
+    "krefeld": {"name": "Krefeld", "ags": "05114000", "centre": [51.3388, 6.5853], "pbf": "nordrhein-westfalen/duesseldorf-regbez"},
+    "solingen": {"name": "Solingen", "ags": "05122000", "centre": [51.1652, 7.0671], "pbf": "nordrhein-westfalen/duesseldorf-regbez",
+                 "small": "Stadtbezirke", "exclude": ["Burg an der Wupper"]},  # OSM maps Solingen's Stadtbezirke at level 10, with Burg inside one
 }
 SHARED = ROOT / "data" / "raw" / "nrw"
 FILES = ["areas.geojson", "districts.geojson"]
@@ -134,6 +137,7 @@ def levels_for(c: dict, raw) -> list[tuple[str, str, gpd.GeoDataFrame]]:
         return []
     g = g.to_crs(CRS)
     g["geometry"] = g.geometry.buffer(0)
+    g = g[~g["name"].isin(c.get("exclude", []))]  # areas that overlap others, such as a locality inside a district
     big, small = g[g.level == "9"], g[g.level == "10"]
     promote = set(c.get("promote", []))  # Stadtbezirke that OSM maps at level 10
     if promote:
