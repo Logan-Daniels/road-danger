@@ -18,7 +18,7 @@ import requests
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.fetch import UA, fetch, get_json
 from ..common.geo import points_in_areas
-from ..common.schema import SCHEMA_VERSION, SEVERITIES, USERS, dirs
+from ..common.schema import ROOT, SCHEMA_VERSION, SEVERITIES, USERS, dirs
 from ..common.summary import summarize
 
 DATASET = "https://www.data.gouv.fr/api/1/datasets/53698f4ca3a729239d2036df/"
@@ -73,6 +73,28 @@ def road_user(people: pd.DataFrame) -> pd.Series:
     return out
 
 
+FLUX = "https://www.insee.fr/fr/statistiques/fichier/8582949/base-flux-mobilite-domicile-lieu-travail-2022_csv.zip"
+FLUX_PAGE = "https://www.insee.fr/fr/statistiques/8582949"
+
+
+def commuting() -> tuple[pd.Series, pd.Series]:
+    """People leaving each commune or arrondissement to work elsewhere, and people arriving from elsewhere to work there,
+    from INSEE's 2022 census home-to-work flows (employed people aged 15 and over; Paris, Lyon and Marseille by arrondissement)."""
+    import io
+    import zipfile
+    f = ROOT / "data" / "raw" / "france" / "flux_domicile_travail_2022.zip"
+    if not f.exists():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        r = requests.get(FLUX, headers={"User-Agent": "Mozilla/5.0"}, timeout=600)
+        r.raise_for_status()
+        f.write_bytes(r.content)
+    z = zipfile.ZipFile(f)
+    d = pd.read_csv(z.open(next(n for n in z.namelist() if n.endswith(".csv"))), sep=";", dtype={"CODGEO": str, "DCLT": str},
+                    usecols=["CODGEO", "DCLT", "NBFLUX_C22_ACTOCC15P"])
+    d = d[d.CODGEO != d.DCLT]
+    return d.groupby("CODGEO").NBFLUX_C22_ACTOCC15P.sum(), d.groupby("DCLT").NBFLUX_C22_ACTOCC15P.sum()
+
+
 def build(slug: str) -> None:
     cfg = CITIES[slug]
     raw, _, web = dirs(slug)
@@ -99,12 +121,16 @@ def build(slug: str) -> None:
     codes = list(arr["id"])
     counts = flat_counts(p, "id", codes, YEARS, USERS, SEVERITIES)
     pop = arr.set_index("id")["population"]
+    out, inn = commuting()
+    wd = (pop - out.reindex(pop.index).fillna(0) + inn.reindex(pop.index).fillna(0)).clip(lower=0)
+    print(f"{cfg['name']}: workday population {int(wd.sum()):,} against {int(pop.sum()):,} residents")
     data = {
         "schema": SCHEMA_VERSION, "slug": slug, "years": YEARS, "users": USERS, "severities": SEVERITIES, "values": None,
-        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": None, "when": "latest INSEE legal population"}],
+        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": None, "when": "latest INSEE legal population"},
+                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2022, "when": "INSEE 2022 census home-to-work flows"}],
         "traffic": [],
         "levels": [{"key": "arrondissements", "label": "Arrondissements", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(pop.get(k, 0))], "c": counts[k]} for k in codes}}],
+                    "areas": {k: {"pop": [int(pop.get(k, 0)), int(round(wd.get(k, 0)))], "c": counts[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
@@ -148,12 +174,15 @@ def meta(slug: str, cfg: dict, pop: int, n: int) -> dict:
              "url": "https://www.data.gouv.fr/datasets/53698f4ca3a729239d2036df/", "licence": "Licence Ouverte / Open Licence (Etalab)"},
             {"name": "geo.api.gouv.fr: commune and arrondissement boundaries and populations", "url": "https://geo.api.gouv.fr/",
              "licence": "Licence Ouverte / Open Licence (Etalab)"},
+            {"name": "INSEE, Mobilités professionnelles en 2022 : déplacements domicile - lieu de travail (base flux de mobilité)", "url": FLUX_PAGE,
+             "licence": "Licence Ouverte / Open Licence (Etalab)"},
         ],
         "attribution": "Source: Observatoire national interministériel de la sécurité routière (BAAC), data.gouv.fr; IGN and INSEE via geo.api.gouv.fr. Licence Ouverte.",
         "caveats": [
             "France's national files changed format in 2019, so the map starts in 2019.",
             "A serious injury in France means more than 24 hours in hospital, so serious injuries aren't compared with other countries.",
-            "There are no citywide traffic counts on the same basis, so the map has residents only.",
+            "Workday population is residents, minus those who work in another arrondissement or commune, plus those who come in to work, from INSEE's 2022 census home-to-work flows (employed people aged 15 and over).",
+            "There are no citywide traffic counts on the same basis, so the map has residents and workday population only.",
         ],
     }
 

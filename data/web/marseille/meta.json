@@ -66,12 +66,18 @@
    "name": "geo.api.gouv.fr: commune and arrondissement boundaries and populations",
    "url": "https://geo.api.gouv.fr/",
    "licence": "Licence Ouverte / Open Licence (Etalab)"
+  },
+  {
+   "name": "INSEE, Mobilités professionnelles en 2022 : déplacements domicile - lieu de travail (base flux de mobilité)",
+   "url": "https://www.insee.fr/fr/statistiques/8582949",
+   "licence": "Licence Ouverte / Open Licence (Etalab)"
   }
  ],
  "attribution": "Source: Observatoire national interministériel de la sécurité routière (BAAC), data.gouv.fr; IGN and INSEE via geo.api.gouv.fr. Licence Ouverte.",
  "caveats": [
   "France's national files changed format in 2019, so the map starts in 2019.",
   "A serious injury in France means more than 24 hours in hospital, so serious injuries aren't compared with other countries.",
-  "There are no citywide traffic counts on the same basis, so the map has residents only."
+  "Workday population is residents, minus those who work in another arrondissement or commune, plus those who come in to work, from INSEE's 2022 census home-to-work flows (employed people aged 15 and over).",
+  "There are no citywide traffic counts on the same basis, so the map has residents and workday population only."
  ]
 }
