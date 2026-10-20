@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "hamburg",
+ "name": "Hamburg",
+ "country": "Germany",
+ "country_code": "DE",
+ "nation": null,
+ "centre": [
+  53.5511,
+  9.9937
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The city-state of Hamburg, mapped by its 99 Stadtteile",
+  "source": "Freie und Hansestadt Hamburg, regionalstatistische Daten der Stadtteile (Statistikamt Nord), via api.hamburg.de",
+  "url": "https://api.hamburg.de/datasets/v1/regionalstatistische_daten_stadtteile"
+ },
+ "population": {
+  "value": 1862565,
+  "year": 2024,
+  "source": "Statistikamt Nord, official population at 31 December 2024 (Census 2022 basis); the map's Stadtteile use registered residents at 31 December 2024 (1,968,531 in all)",
+  "url": "https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/HHHeft_derivate_00008400/A_I_1_j_2024_Zensus2022_HH.pdf",
+  "when": "31 December 2024"
+ },
+ "years": [
+  2018,
+  2023
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured: admitted to hospital for at least 24 hours",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury recorded by the police",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
+ },
+ "severity_map": {
+  "fatal": "UKATEGORIE 1 (map); Getötete (totals)",
+  "serious": "UKATEGORIE 2 (map); seriously injured, estimated (totals)",
+  "slight": "UKATEGORIE 3 (map); Verletzte minus seriously injured (totals)"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a cyclist (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle or moped (and no pedestrian or cyclist)",
+  "Other": "involving another kind of road user, such as an e-scooter, bus or tram, and no one more vulnerable",
+  "Car occupant": "involving cars and goods vehicles only"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "stadtteile",
+   "label": "Stadtteile",
+   "count": 99,
+   "boundary": "Hamburg's 99 Stadtteile"
+  }
+ ],
+ "match": "Accidents placed in the Stadtteil their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)",
+   "url": "https://unfallatlas.statistikportal.de/",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Statistikamt Nord, Statistischer Bericht H I 1 - j 23 HH: Straßenverkehrsunfälle in Hamburg 2023",
+   "url": "https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/HHHeft_derivate_00007959/H_I_1_j_2023_HH.pdf",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Statistikamt Nord, regionalstatistische Daten der Stadtteile (residents and boundaries), via api.hamburg.de",
+   "url": "https://api.hamburg.de/datasets/v1/regionalstatistische_daten_stadtteile",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Statistikamt Nord, Statistischer Bericht A I 1 - j 24 HH: Bevölkerungsentwicklung in Hamburg 2024",
+   "url": "https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/HHHeft_derivate_00008400/A_I_1_j_2024_Zensus2022_HH.pdf",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  }
+ ],
+ "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas) and Statistisches Amt für Hamburg und Schleswig-Holstein.",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's deaths by road user share the statistical office's totals in those proportions.",
+  "The statistical office's yearly table doesn't split off the seriously injured, so they're estimated from the atlas's serious accidents, scaled to the office's count for 2023. The map stops at 2023, the latest year with the office's totals.",
+  "Registered residents (used for the map's Stadtteile) run about 6% above the official population, which uses the 2022 Census.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

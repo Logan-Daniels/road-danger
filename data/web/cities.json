@@ -366,6 +366,34 @@
    }
   },
   {
+   "slug": "hamburg",
+   "name": "Hamburg",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    53.5511,
+    9.9937
+   ],
+   "population": 1862565,
+   "years": [
+    2018,
+    2023
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2019,
+     2023
+    ],
+    "deaths": 23,
+    "deaths_per_100k": 1.23,
+    "ksi": 774.1,
+    "ksi_per_100k": 41.6
+   }
+  },
+  {
    "slug": "leeds",
    "name": "Leeds",
    "country": "United Kingdom",

@@ -70,7 +70,11 @@ def accidents(raw) -> pd.DataFrame:
             d.columns = [c.strip() for c in d.columns]
             frames.append(d[d["ULAND"].str.strip().str.lstrip("0") == "11"].assign(year_file=y))
         pd.concat(frames).to_csv(path, index=False)
-    d = pd.read_csv(path, dtype=str)
+    return frame(pd.read_csv(path, dtype=str), START, LAST)
+
+
+def frame(d: pd.DataFrame, start: int, last: int) -> pd.DataFrame:
+    """Accident atlas rows as one row per accident: year, coordinates, its worst injury and its most vulnerable party."""
     coord = lambda s: pd.to_numeric(s.str.replace(",", ".", regex=False), errors="coerce")
     k = d["UKATEGORIE"].astype(int)
     # the atlas says who was involved, not who was hurt: take the most vulnerable party, who is usually the worst hurt
@@ -79,7 +83,7 @@ def accidents(raw) -> pd.DataFrame:
                      ["Pedestrian", "Cyclist", "Motorcyclist", "Other", "Car occupant"], "Other")
     a = pd.DataFrame({"year": d["UJAHR"].astype(int), "lon": coord(d["XGCSWGS84"]), "lat": coord(d["YGCSWGS84"]),
                       "fatal": (k == 1).astype(int), "serious": (k == 2).astype(int), "slight": (k == 3).astype(int), "road_user": user})
-    return a[a.year.between(START, LAST)]
+    return a[a.year.between(start, last)]
 
 
 def areas(raw) -> gpd.GeoDataFrame:
