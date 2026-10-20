@@ -556,3 +556,12 @@ Statbel's geolocated accidents as for Brussels, plus:
 | Policija (Slovenian police), road accident data, one file a year, 2015 to 2025 (`https://www.policija.si/baza/pn<year>.zip`) | https://www.policija.si/o-slovenski-policiji/statistika/prometna-varnost | Public information, free reuse with attribution | 20 October 2026 |
 | Eurostat, Census 2021 population grid (1 km), version 3 | https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids | Free reuse with attribution | 20 October 2026 |
 | OpenStreetMap contributors, the City Municipality of Ljubljana and 14 četrtne skupnosti, via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |
+
+### Italy: Milan
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Comune di Milano, incidenti stradali e persone infortunate per mese e zona di decentramento (ds177), 2020 to 2025 | https://dati.comune.milano.it/dataset/ds177-trafficotrasporti-incidenti-stradali-persone-infortunate-mese-zo | CC BY 4.0 | 20 October 2026 |
+| Comune di Milano, incidenti stradali e persone infortunate per mese (ds175), 2001 to 2025 | https://dati.comune.milano.it/dataset/ds175-trafficotrasporti-incidenti-stradali-persone-infortunate-mese | CC BY 4.0 | 20 October 2026 |
+| Comune di Milano, popolazione residente per cittadinanza e municipio (ds29) | https://dati.comune.milano.it/dataset/ds29-popolazione-residenti-cittadinanza-municipio | CC BY 4.0 | 20 October 2026 |
+| OpenStreetMap contributors, Milan's nine Municipi (admin level 10), via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |

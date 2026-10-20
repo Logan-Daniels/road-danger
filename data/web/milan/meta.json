@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "milan",
+ "name": "Milan",
+ "country": "Italy",
+ "country_code": "IT",
+ "centre": [
+  45.4642,
+  9.19
+ ],
+ "counts": "people",
+ "boundary": {
+  "description": "The Comune di Milano, mapped by its nine Municipi",
+  "source": "OpenStreetMap's administrative boundaries (admin level 10)",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "population": {
+  "value": 1399079,
+  "year": 2025,
+  "source": "Comune di Milano, residents by Municipio from the population register, 2025",
+  "url": "https://dati.comune.milano.it/dataset/ds29-popolazione-residenti-cittadinanza-municipio",
+  "when": "2025"
+ },
+ "years": [
+  2020,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Killed in a road accident, as the City's statistics record it",
+  "fatal_days": null,
+  "slight": "Injured: everyone hurt but not killed (the tables don't separate serious injuries)",
+  "reported": "Road accidents with injuries recorded in the City of Milan's statistics, from the Polizia Locale's records"
+ },
+ "severity_map": {
+  "fatal": "Morti",
+  "slight": "Feriti"
+ },
+ "user_map": {
+  "Other": "everyone: the tables don't say who was hurt"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "municipio",
+   "label": "Municipi",
+   "count": 9,
+   "boundary": "Milan's nine Municipi (OpenStreetMap)"
+  }
+ ],
+ "match": "The City's own Municipio for each accident",
+ "sources": [
+  {
+   "name": "Comune di Milano, incidenti stradali e persone infortunate per mese e zona di decentramento (ds177)",
+   "url": "https://dati.comune.milano.it/dataset/ds177-trafficotrasporti-incidenti-stradali-persone-infortunate-mese-zo",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "Comune di Milano, incidenti stradali e persone infortunate per mese (ds175), for the citywide totals",
+   "url": "https://dati.comune.milano.it/dataset/ds175-trafficotrasporti-incidenti-stradali-persone-infortunate-mese",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "Comune di Milano, popolazione residente per cittadinanza e municipio (ds29)",
+   "url": "https://dati.comune.milano.it/dataset/ds29-popolazione-residenti-cittadinanza-municipio",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "OpenStreetMap, administrative boundaries via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database License 1.0"
+  }
+ ],
+ "attribution": "Comune di Milano (CC BY 4.0) and © OpenStreetMap contributors.",
+ "caveats": [
+  "The City's tables count the people killed and injured but not whether each was walking, cycling, riding or in a vehicle, or how badly they were hurt, so the map shows deaths and all injuries for everyone together.",
+  "The totals are the City's citywide tables; 437 of the people killed or injured have no Municipio, so they count in the totals but not on the map.",
+  "The tables by Municipio start in 2020, so the map does too. The latest year's figures may still be revised.",
+  "Municipio populations are the residents in 2025, used for every year.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

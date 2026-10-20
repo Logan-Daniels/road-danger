@@ -2311,6 +2311,37 @@
    "fatal_rule": "scene"
   },
   {
+   "slug": "milan",
+   "name": "Milan",
+   "country": "Italy",
+   "country_code": "IT",
+   "centre": [
+    45.4642,
+    9.19
+   ],
+   "population": 1399079,
+   "years": [
+    2020,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 35,
+    "deaths_per_100k": 2.5
+   },
+   "fatal_days": null,
+   "serious": false,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "monchengladbach",
    "name": "Mönchengladbach",
    "country": "Germany",
