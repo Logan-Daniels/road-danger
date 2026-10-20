@@ -22,6 +22,8 @@ def main() -> None:
     shutil.copytree(WEB, public)
     src.mkdir(parents=True)
     shutil.copy2(WEB / "cities.json", src / "cities.json")
+    if (WEB / "infra_gb.json").exists():
+        shutil.copy2(WEB / "infra_gb.json", src / "infra_gb.json")
     for city in sorted(p for p in WEB.iterdir() if p.is_dir()):
         for name in QUOTED:
             if (city / name).exists():

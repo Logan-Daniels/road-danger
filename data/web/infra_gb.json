@@ -1,0 +1,251 @@
+{
+ "cities_used": [
+  "birmingham",
+  "bristol",
+  "cardiff",
+  "edinburgh",
+  "glasgow",
+  "leeds",
+  "liverpool",
+  "manchester",
+  "newcastle",
+  "sheffield"
+ ],
+ "years": [
+  2010,
+  2025
+ ],
+ "before": [
+  2010,
+  2014
+ ],
+ "after": [
+  2021,
+  2025
+ ],
+ "cities": [
+  {
+   "slug": "edinburgh",
+   "name": "Edinburgh",
+   "areas": 111,
+   "share20_first": 0.013,
+   "share20_last": 0.723,
+   "track_km_first": 132.293,
+   "track_km_last": 194.762,
+   "ksi_before": 318.704,
+   "ksi_after": 158.8,
+   "ksi_change_pct": -50.173
+  },
+  {
+   "slug": "bristol",
+   "name": "Bristol",
+   "areas": 35,
+   "share20_first": 0.001,
+   "share20_last": 0.587,
+   "track_km_first": 51.208,
+   "track_km_last": 113.643,
+   "ksi_before": 266.302,
+   "ksi_after": 224.132,
+   "ksi_change_pct": -15.835
+  },
+  {
+   "slug": "manchester",
+   "name": "Manchester",
+   "areas": 32,
+   "share20_first": 0.0,
+   "share20_last": 0.451,
+   "track_km_first": 58.588,
+   "track_km_last": 153.445,
+   "ksi_before": 284.23,
+   "ksi_after": 233.422,
+   "ksi_change_pct": -17.876
+  },
+  {
+   "slug": "cardiff",
+   "name": "Cardiff",
+   "areas": 29,
+   "share20_first": 0.0,
+   "share20_last": 0.422,
+   "track_km_first": 27.761,
+   "track_km_last": 69.465,
+   "ksi_before": 103.368,
+   "ksi_after": 57.592,
+   "ksi_change_pct": -44.284
+  },
+  {
+   "slug": "liverpool",
+   "name": "Liverpool",
+   "areas": 30,
+   "share20_first": 0.0,
+   "share20_last": 0.316,
+   "track_km_first": 22.342,
+   "track_km_last": 67.159,
+   "ksi_before": 291.666,
+   "ksi_after": 268.934,
+   "ksi_change_pct": -7.794
+  },
+  {
+   "slug": "sheffield",
+   "name": "Sheffield",
+   "areas": 28,
+   "share20_first": 0.001,
+   "share20_last": 0.298,
+   "track_km_first": 62.802,
+   "track_km_last": 76.111,
+   "ksi_before": 336.022,
+   "ksi_after": 288.324,
+   "ksi_change_pct": -14.195
+  },
+  {
+   "slug": "newcastle",
+   "name": "Newcastle upon Tyne",
+   "areas": 26,
+   "share20_first": 0.0,
+   "share20_last": 0.233,
+   "track_km_first": 33.821,
+   "track_km_last": 119.673,
+   "ksi_before": 136.99,
+   "ksi_after": 104.4,
+   "ksi_change_pct": -23.79
+  },
+  {
+   "slug": "leeds",
+   "name": "Leeds",
+   "areas": 33,
+   "share20_first": 0.0,
+   "share20_last": 0.202,
+   "track_km_first": 94.403,
+   "track_km_last": 299.637,
+   "ksi_before": 425.036,
+   "ksi_after": 484.664,
+   "ksi_change_pct": 14.029
+  },
+  {
+   "slug": "birmingham",
+   "name": "Birmingham",
+   "areas": 40,
+   "share20_first": 0.0,
+   "share20_last": 0.165,
+   "track_km_first": 67.536,
+   "track_km_last": 238.238,
+   "ksi_before": 451.956,
+   "ksi_after": 482.2,
+   "ksi_change_pct": 6.692
+  },
+  {
+   "slug": "glasgow",
+   "name": "Glasgow",
+   "areas": 136,
+   "share20_first": 0.0,
+   "share20_last": 0.118,
+   "track_km_first": 64.892,
+   "track_km_last": 166.953,
+   "ksi_before": 338.93,
+   "ksi_after": 240.0,
+   "ksi_change_pct": -29.189
+  }
+ ],
+ "groups": [
+  {
+   "group": "Neither",
+   "wards": 226,
+   "ksi_before": 1258.0,
+   "ksi_after": 1134.0,
+   "ksi_change_pct": -9.9,
+   "all_change_pct": -36.7
+  },
+  {
+   "group": "20 mph only",
+   "wards": 107,
+   "ksi_before": 430.0,
+   "ksi_after": 317.5,
+   "ksi_change_pct": -26.2,
+   "all_change_pct": -40.5
+  },
+  {
+   "group": "Cycle tracks only",
+   "wards": 118,
+   "ksi_before": 933.1,
+   "ksi_after": 879.6,
+   "ksi_change_pct": -5.7,
+   "all_change_pct": -32.1
+  },
+  {
+   "group": "Both",
+   "wards": 49,
+   "ksi_before": 332.2,
+   "ksi_after": 211.4,
+   "ksi_change_pct": -36.3,
+   "all_change_pct": -48.6
+  },
+  {
+   "group": "All ten cities",
+   "wards": 500,
+   "ksi_before": 2953.2,
+   "ksi_after": 2542.5,
+   "ksi_change_pct": -13.9,
+   "all_change_pct": -36.8
+  }
+ ],
+ "thresholds": {
+  "gain_20mph_points": 50.0,
+  "gain_track_km_per_10km": 0.389,
+  "gain_quantile": "top third of wards"
+ },
+ "regression": {
+  "n": 8000,
+  "wards": 500,
+  "clusters": 500,
+  "effects": {
+   "share20": {
+    "what": "all of a ward’s roads at 20 mph, against none",
+    "pct": -28.1,
+    "lo": -34.91,
+    "hi": -20.59,
+    "p": 0.0
+   },
+   "track10": {
+    "what": "one more km of cycle track per 10 km of road",
+    "pct": 0.23,
+    "lo": -4.36,
+    "hi": 5.04,
+    "p": 0.92
+   },
+   "lane10": {
+    "what": "one more km of painted cycle lane per 10 km of road",
+    "pct": -9.51,
+    "lo": -21.46,
+    "hi": 4.26,
+    "p": 0.17
+   }
+  }
+ },
+ "regression_city_years": {
+  "n": 8000,
+  "wards": 500,
+  "clusters": 500,
+  "effects": {
+   "share20": {
+    "what": "all of a ward’s roads at 20 mph, against none",
+    "pct": -13.07,
+    "lo": -21.93,
+    "hi": -3.19,
+    "p": 0.01
+   },
+   "track10": {
+    "what": "one more km of cycle track per 10 km of road",
+    "pct": -1.9,
+    "lo": -6.77,
+    "hi": 3.22,
+    "p": 0.46
+   },
+   "lane10": {
+    "what": "one more km of painted cycle lane per 10 km of road",
+    "pct": -6.49,
+    "lo": -14.78,
+    "hi": 2.61,
+    "p": 0.16
+   }
+  }
+ }
+}
