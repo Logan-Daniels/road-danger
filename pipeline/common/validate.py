@@ -51,6 +51,12 @@ def check(slug: str) -> tuple[list[str], list[str]]:
                 errors.append(f"{level['file']}: no shape for {len(missing)} areas, e.g. {sorted(missing)[:3]}")
             if ids - set(level["areas"]):
                 warnings.append(f"{level['key']}: {len(ids - set(level['areas']))} shapes have no data")
+            keys = [p["key"] for p in m.get("population", [])]
+            headline = meta.get("population", {}).get("value") or 0
+            if "r" in keys and headline:  # area residents should add up to roughly the city's published population
+                total = sum((a.get("pop") or [0] * len(keys))[keys.index("r")] for a in level["areas"].values())
+                if not 0.5 <= total / headline <= 2:
+                    errors.append(f"{level['key']}: residents add up to {total:,}, against a headline population of {headline:,}")
             for k, r in level.get("roads", {}).items():
                 if k not in traffic or r not in ("counted", "all"):
                     errors.append(f"{level['key']}: bad roads entry {k}: {r}")
