@@ -158,3 +158,118 @@ Attribution: "Ville de Montréal (CC BY 4.0); Statistics Canada (Statistics Cana
 |---|---|---|---|
 | Detran-SP, Infosiga SP: people, crashes and vehicles, 2015 onwards (dados_infosiga.zip, 141 MB) | https://dadosabertos.sp.gov.br/dataset/sinistros-infosiga | Creative Commons Attribution 4.0 | 20 October 2026 |
 | IBGE, 2022 Census population of the municipality (table 4714), aggregates API | https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93 | IBGE open data terms | 20 October 2026 |
+
+## Added on 20 October 2026 (runs 24 to 47), from each city's `meta.json`
+
+Sources not listed above, for the cities and measures added from run 24 onwards (Brisbane to Buenos Aires, plus workday population and traffic). All accessed on 20 October 2026. Each builder keeps its download URLs.
+
+### Argentina: Buenos Aires
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Observatorio de Movilidad y Seguridad Vial (GCBA), Siniestros viales 2019 to 2025: victims and crashes (Buenos Aires) | https://data.buenosaires.gob.ar/dataset/victimas-siniestros-viales | Creative Commons Attribution | 20 October 2026 |
+| INDEC, Censo Nacional de Población, Hogares y Viviendas 2022, by comuna (Buenos Aires) | https://censo.gob.ar/ | Open, with attribution | 20 October 2026 |
+| Buenos Aires Data, Comunas (boundaries) (Buenos Aires) | https://data.buenosaires.gob.ar/dataset/comunas | Creative Commons Attribution | 20 October 2026 |
+
+### Australia: Brisbane, Melbourne, Sydney
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Department of Transport and Main Roads, Crash data from Queensland roads (road crash locations) (Brisbane) | https://www.data.qld.gov.au/dataset/crash-data-from-queensland-roads | Creative Commons Attribution 4.0 International | 20 October 2026 |
+| Australian Bureau of Statistics, ASGS Edition 3 boundaries and estimated resident population by SA2 (Brisbane) | https://www.abs.gov.au/ | Creative Commons Attribution 4.0 International | 20 October 2026 |
+| Australian Bureau of Statistics, 2021 Census Working Population Profile DataPack (employed people by place of work, SA2) (Brisbane) | https://www.abs.gov.au/census/find-census-data/datapacks | Creative Commons Attribution 4.0 International | 20 October 2026 |
+| Australian Bureau of Statistics, 2021 Census G46 labour force status by SA2 (employed people by place of usual residence) (Brisbane) | https://data.api.abs.gov.au/ | Creative Commons Attribution 4.0 International | 20 October 2026 |
+| City of Melbourne Open Data: Census of Land Use and Employment (CLUE), jobs by block (Melbourne) | https://data.melbourne.vic.gov.au/explore/dataset/employment-by-block-by-clue-industry/ | Creative Commons Attribution 4.0 International | 20 October 2026 |
+| Transport for NSW, NSW Crash Data (2018-2022 and 2020-2024 releases) (Sydney) | https://opendata.transport.nsw.gov.au/dataset/nsw-crash-data | Creative Commons Attribution | 20 October 2026 |
+
+### Brazil: São Paulo
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| IBGE, 2022 Census population, through the IBGE aggregates API (São Paulo) | https://servicodados.ibge.gov.br/api/docs/agregados | IBGE open data terms | 20 October 2026 |
+
+### Canada: Montréal, Ottawa, Toronto
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Statistics Canada, 2021 Census, Table 98-10-0496-01 (employed labour force by census tract of work) (Montréal) | https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810049601 | Statistics Canada Open Licence | 20 October 2026 |
+| Statistics Canada, 2021 Census, Table 98-10-0478-01 (place of work status by census tract of residence) (Montréal) | https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810047801 | Statistics Canada Open Licence | 20 October 2026 |
+
+### France: Lyon, Marseille, Paris
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| INSEE, Mobilités professionnelles en 2022 : déplacements domicile - lieu de travail (base flux de mobilité) (Lyon) | https://www.insee.fr/fr/statistiques/8582949 | Licence Ouverte / Open Licence (Etalab) | 20 October 2026 |
+| Ville de Paris, Comptage routier : données trafic issues des capteurs permanents, and its référentiel géographique (Paris) | https://opendata.paris.fr/explore/dataset/comptages-routiers-permanents/ | Open Database License (ODbL) | 20 October 2026 |
+
+### Germany: Berlin, Hamburg, Munich
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations) (Berlin) | https://unfallatlas.statistikportal.de/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Amt für Statistik Berlin-Brandenburg, Statistischer Bericht H I 1 - m 11/25 (people killed and injured each year) (Berlin) | https://download.statistik-berlin-brandenburg.de/88c3fec9a5a34524/b8da07cf61ba/SB_H01-01-00_2025m11_BE.pdf | Creative Commons Attribution 3.0 Germany | 20 October 2026 |
+| Amt für Statistik Berlin-Brandenburg, Einwohnerbestand Berlin – LOR-Planungsräume, 31 December 2025 (Berlin) | https://download.statistik-berlin-brandenburg.de/1df9da7ea6dbfa3a/f6ac408f14cd/SB_A01-16-00_2025h02_BE.xlsx | Creative Commons Attribution 3.0 Germany | 20 October 2026 |
+| Geoportal Berlin, Lebensweltlich orientierte Räume (LOR) 2021 (Berlin) | https://gdi.berlin.de/services/wfs/lor_2021 | Datenlizenz Deutschland – Zero – Version 2.0 | 20 October 2026 |
+| Geoportal Berlin, Verkehrsmengen DTV 2019 (Umweltatlas): average daily traffic on main roads (Berlin) | https://gdi.berlin.de/services/wfs/ua_verkehrsmengen_2019 | Datenlizenz Deutschland – Zero – Version 2.0 | 20 October 2026 |
+| Statistikamt Nord, Statistischer Bericht H I 1 - j 23 HH: Straßenverkehrsunfälle in Hamburg 2023 (Hamburg) | https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/HHHeft_derivate_00007959/H_I_1_j_2023_HH.pdf | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Statistikamt Nord, regionalstatistische Daten der Stadtteile (residents and boundaries), via api.hamburg.de (Hamburg) | https://api.hamburg.de/datasets/v1/regionalstatistische_daten_stadtteile | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Statistikamt Nord, Statistischer Bericht A I 1 - j 24 HH: Bevölkerungsentwicklung in Hamburg 2024 (Hamburg) | https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/HHHeft_derivate_00008400/A_I_1_j_2024_Zensus2022_HH.pdf | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Bayerisches Landesamt für Statistik, Straßenverkehrsunfälle in Bayern (H1100D annual reports 2018 to 2024; H1101C monthly reports 2024) (Munich) | https://www.statistik.bayern.de/statistik/wirtschaft_handel/verkehr/index.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+| Landeshauptstadt München, Bevölkerung in den Stadtbezirken am 31.12.2024 (Munich) | https://opendata.muenchen.de/dataset/bevoelkerung-stadtbezirken | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Landeshauptstadt München, GeoPortal: Stadtbezirke (WFS) (Munich) | https://geoportal.muenchen.de/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+
+### Japan: Fukuoka, Hiroshima, Kawasaki, Kobe, Kyoto, Nagoya, Osaka, Sapporo, Sendai, Tokyo, Yokohama
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| National Police Agency, 交通事故統計情報のオープンデータ (main table, honhyo), 2019 to 2025 (Fukuoka) | https://www.npa.go.jp/publications/statistics/koutsuu/opendata/index_opendata.html | Public Data License (Japan), compatible with CC BY 4.0 | 20 October 2026 |
+| The City of Fukuoka, population estimate by ward (Fukuoka) | https://www.stat.go.jp/data/kokusei/2025/kekka.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+| MLIT, National Land Numerical Information: administrative areas (N03) (Fukuoka) | https://nlftp.mlit.go.jp/ksj/ | Creative Commons Attribution 4.0 | 20 October 2026 |
+| The City of Hiroshima, population estimate by ward (Hiroshima) | https://www.stat.go.jp/data/kokusei/2025/kekka.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+| The City of Kawasaki, population estimate by ward (Kawasaki) | https://www.stat.go.jp/data/kokusei/2025/kekka.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+| The City of Kobe, population estimate by ward (Kobe) | https://www.stat.go.jp/data/kokusei/2025/kekka.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+| The City of Kyoto, population estimate by ward (Kyoto) | https://www.stat.go.jp/data/kokusei/2025/kekka.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+| The City of Nagoya, population estimate by ward (Nagoya) | https://www.city.nagoya.jp/shisei/toukei/1003703/1003706/1003707.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+| The City of Osaka, population estimate by ward (Osaka) | https://www.city.osaka.lg.jp/hodoshiryo/toshikeikaku/0000686882.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+| The City of Sapporo, population estimate by ward (Sapporo) | https://www.stat.go.jp/data/kokusei/2025/kekka.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+| The City of Sendai, population estimate by ward (Sendai) | https://www.stat.go.jp/data/kokusei/2025/kekka.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+| Tokyo Metropolitan Government, 東京都の人口（推計） and 東京都昼間人口の予測 (Tokyo) | https://www.toukei.metro.tokyo.lg.jp/ | Creative Commons Attribution 4.0 | 20 October 2026 |
+| dataofjapan/land, Tokyo municipal boundaries (Tokyo) | https://github.com/dataofjapan/land | CC BY 4.0 (GSI data) | 20 October 2026 |
+| The City of Yokohama, population estimate by ward (Yokohama) | https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/maitsuki/suii.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+
+### New Zealand: Auckland, Christchurch, Wellington
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Stats NZ, 2023 Census main means of travel to work by SA2 (Auckland) | https://www.arcgis.com/home/item.html?id=fedc12523d4f4da08f094cf13bb21807 | Creative Commons Attribution 4.0 International | 20 October 2026 |
+
+### Spain: Madrid
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Ayuntamiento de Madrid, Accidentes de tráfico de la ciudad de Madrid (Madrid) | https://datos.madrid.es/dataset/300228-0-accidentes-trafico-detalle | Creative Commons Attribution 4.0 | 20 October 2026 |
+| Ayuntamiento de Madrid, Población por distrito y barrio a 1 de enero (Madrid) | https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio | Creative Commons Attribution 4.0 | 20 October 2026 |
+| Ayuntamiento de Madrid, Geoportal: Barrios municipales (Madrid) | https://datos.madrid.es/dataset/300496-0-barrios-madrid | Creative Commons Attribution 4.0 | 20 October 2026 |
+
+### United Kingdom: Birmingham, Bristol, Cardiff, Edinburgh, Glasgow, Leeds, Liverpool, London, Manchester, Newcastle upon Tyne, Sheffield
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| DfT road traffic statistics (count points) (Birmingham) | https://roadtraffic.dft.gov.uk/downloads | Open Government Licence v3.0 | 20 October 2026 |
+| OS Open Roads (road geometry for the road-by-road map) (Birmingham) | https://www.ordnancesurvey.co.uk/products/os-open-roads | Open Government Licence v3.0 | 20 October 2026 |
+| ONS Open Geography Portal boundaries (Birmingham) | https://geoportal.statistics.gov.uk/ | Open Government Licence v3.0 | 20 October 2026 |
+| National Records of Scotland, small area population estimates (everyone, and children under 16), via statistics.gov.scot (Edinburgh) | https://statistics.gov.scot/data/population-estimates-young-and-old | Open Government Licence v3.0 | 20 October 2026 |
+| National Records of Scotland, Scotland's Census 2022: workplace and daytime population tables (data zone) (Edinburgh) | https://www.scotlandscensus.gov.uk/documents/scotlands-census-2022-workplace-and-daytime-population-tables-datazone | Open Government Licence v3.0 | 20 October 2026 |
+| Scottish Government, Data Zone Boundaries 2011 (Edinburgh) | https://maps.gov.scot/ATOM/shapefiles/SG_DataZoneBdry_2011.zip | Open Government Licence v3.0 | 20 October 2026 |
+| DfT road traffic statistics (count points and local authority estimates) (London) | https://roadtraffic.dft.gov.uk/downloads | Open Government Licence v3.0 | 20 October 2026 |
+| London Datastore statistical GIS boundary files (London) | https://data.london.gov.uk/download/statistical-gis-boundary-files-london/9ba8c833-6370-4b11-abdc-314aa020d5e0/statistical-gis-boundaries-london.zip | Open Government Licence v3.0 | 20 October 2026 |
+
+### United States: Austin, Chicago, New York City, San Francisco, Washington, DC
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| U.S. Census Bureau: 2020 Census, ACS 2019 to 2023 American Community Survey 5-year estimates (B01003, B08301) and 2023 cartographic boundary files (Austin) | https://www.census.gov/data/developers.html | Public domain (U.S. government work) | 20 October 2026 |
+| U.S. Census Bureau, LEHD Origin-Destination Employment Statistics (LODES 8), primary jobs by workplace and residence (Austin) | https://lehd.ces.census.gov/data/ | Public domain (U.S. government work) | 20 October 2026 |
+| Federal Highway Administration, Highway Performance Monitoring System (HPMS) road sections with AADT, via geo.dot.gov (Austin) | https://geo.dot.gov/server/rest/services/Hosted | Public domain (U.S. government work) | 20 October 2026 |
+| U.S. Census Bureau: 2020 Census, ACS 2019 to 2023 5-year estimates (B01003, B08301) and cartographic boundary files (Chicago) | https://www.census.gov/data/developers.html | Public domain (U.S. government work) | 20 October 2026 |
+| District of Columbia, Crashes in DC (DDOT and MPD, Open Data DC) (Washington, DC) | https://opendata.dc.gov/datasets/crashes-in-dc | Creative Commons Attribution 4.0 (Open Data DC) | 20 October 2026 |
