@@ -11,3 +11,4 @@ matplotlib
 statsmodels
 osm2geojson
 osmium
+xlrd

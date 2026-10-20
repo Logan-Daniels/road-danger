@@ -362,3 +362,11 @@ The same sources as the other NRW cities (Unfallatlas; IT.NRW tables 46241-05i a
 ### Japan: Saitama, Chiba, Sagamihara, Niigata, Shizuoka, Okayama, Kitakyushu, Kumamoto and Sakai
 
 The same sources as the other Japanese designated cities (National Police Agency open accident data, honhyo, 2019 to 2025; the 2025 Census basic tabulation, table 1-1, on e-Stat; MLIT's National Land Numerical Information N03 administrative areas, 2024), accessed 20 October 2026.
+
+### Hong Kong
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Transport Department, Road Traffic Accident Statistics 2018 to 2025 (Figures 1.6 and 2.6, Excel; `https://www.td.gov.hk/filemanager/en/content_<id>/f2_6.xls`, ids in `CONTENT`) | https://www.td.gov.hk/en/road_safety/road_traffic_accident_statistics/2025/index.html | DATA.GOV.HK terms of use | 20 October 2026 |
+| Census and Statistics Department, table 110-02001: land area, mid-year population and population density by District Council district (API: `https://www.censtatd.gov.hk/api/get.php?id=110-02001&lang=en&full_series=1`) | https://www.censtatd.gov.hk/en/web_table.html?id=110-02001 | DATA.GOV.HK terms of use | 20 October 2026 |
+| Home Affairs Department, District boundary (JSON) | https://data.gov.hk/en-data/dataset/hk-had-json1-hong-kong-administrative-boundaries | DATA.GOV.HK terms of use | 20 October 2026 |

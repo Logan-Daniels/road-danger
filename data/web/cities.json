@@ -1017,6 +1017,35 @@
    "unit": "people"
   },
   {
+   "slug": "hongkong",
+   "name": "Hong Kong",
+   "country": "Hong Kong",
+   "country_code": "HK",
+   "centre": [
+    22.37,
+    114.13
+   ],
+   "population": 7497800,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 93.2,
+    "deaths_per_100k": 1.24
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "ingolstadt",
    "name": "Ingolstadt",
    "country": "Germany",
