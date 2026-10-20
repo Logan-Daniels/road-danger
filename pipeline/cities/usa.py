@@ -460,6 +460,75 @@ def pittsburgh() -> None:
         "caveats": ["The crash files count deaths and serious injuries by road user but not other injuries, so the map shows deaths and serious injuries only."],
     }, people.dropna(subset=["lat", "lon"]), ["fatal", "serious"], totals=people)
 
+VA = "https://services.arcgis.com/p5v98VHDX9Atv3l7/ArcGIS/rest/services/Full_Crash/FeatureServer/0"
+VA_CITIES = {  # PHYSICAL_JURIS is VDOT's locality code; independent cities are their own counties
+    "virginiabeach": {"name": "Virginia Beach", "juris": "134", "place": "82000", "county": "810", "centre": [36.8529, -75.9780]},
+    "richmond": {"name": "Richmond", "juris": "127", "place": "67000", "county": "760", "centre": [37.5407, -77.4360]},
+    "norfolk": {"name": "Norfolk", "juris": "122", "place": "57000", "county": "710", "centre": [36.8508, -76.2859]},
+}
+
+
+def virginia(slug: str) -> None:
+    """VDOT's statewide crash layer (DMV's TREDS records) cut to one independent city: people killed (K), seriously
+    injured (A) and with minor or possible injuries (B and C) in each crash, given to its most vulnerable party."""
+    v = VA_CITIES[slug]
+    raw, _, _ = dirs(slug)
+    path = raw / "crashes.csv"
+    if not path.exists():
+        raw.mkdir(parents=True, exist_ok=True)
+        where = (f"PHYSICAL_JURIS = '{v['juris']}' AND CRASH_YEAR >= '2016' AND "
+                 "(K_PEOPLE > 0 OR A_PEOPLE > 0 OR B_PEOPLE > 0 OR C_PEOPLE > 0)")
+        fields = "CRASH_YEAR,K_PEOPLE,A_PEOPLE,B_PEOPLE,C_PEOPLE,PED_NONPED,BIKE_NONBIKE,MOTOR_NONMOTOR"
+        pd.DataFrame(arcgis(VA, where, fields, geometry=True)).to_csv(path, index=False)
+    c = pd.read_csv(path, low_memory=False)
+    c["year"] = pd.to_numeric(c["CRASH_YEAR"], errors="coerce")
+    c = c.dropna(subset=["year"]).astype({"year": int})
+    def flag(col: str, word: str) -> pd.Series:  # 1/0 in the current layer, "Pedestrian"/"Non-Pedestrian" in older extracts
+        t = c[col].astype(str).str.strip().str.lower()
+        return t.isin(["1", "1.0", "yes", "y", "true"]) | t.str.startswith(word)
+    c["road_user"] = "Car occupant"
+    c.loc[flag("MOTOR_NONMOTOR", "motor"), "road_user"] = "Motorcyclist"
+    c.loc[flag("BIKE_NONBIKE", "bike") | flag("BIKE_NONBIKE", "bicy"), "road_user"] = "Cyclist"
+    c.loc[flag("PED_NONPED", "ped"), "road_user"] = "Pedestrian"
+    c["fatal"], c["serious"] = c["K_PEOPLE"].fillna(0), c["A_PEOPLE"].fillna(0)
+    c["slight"] = c["B_PEOPLE"].fillna(0) + c["C_PEOPLE"].fillna(0)
+    c = c.rename(columns={"_lon": "lon", "_lat": "lat"})
+    if c["year"].max() >= pd.Timestamp.now().year:
+        c = c[c["year"] < pd.Timestamp.now().year]  # the current year is still coming in
+    print(f"{v['name']} flags:", {k: c[k].value_counts().head(3).to_dict() for k in ("PED_NONPED", "BIKE_NONBIKE", "MOTOR_NONMOTOR")})
+    print(f"{v['name']} by year:", c.groupby("year")[["fatal", "serious", "slight"]].sum().astype(int).to_dict("index"))
+    print("Deaths by road user:", c.groupby("road_user")["fatal"].sum().to_dict(), "| unlocated:", int(c["lat"].isna().sum()))
+    us_build.build({
+        "slug": slug, "name": v["name"], "nation": "Virginia", "state": "51", "place": v["place"], "counties": [v["county"]],
+        "crs": 32618, "centre": v["centre"], "start": int(c["year"].min()), "census_name": f"{v['name']} city, Virginia",
+        "boundary": f"The City of {v['name']}, an independent city, within its limits",
+        "definitions": {"fatal": "Killed (K): died within 30 days of the crash", "fatal_days": 30,
+                        "serious": "Suspected serious injury (A), as the officer recorded it on the Virginia crash report",
+                        "slight": "Suspected minor or possible injury (B and C)",
+                        "reported": "Reportable crashes on Virginia police crash reports, in the DMV's Traffic Records Electronic Data System, published by VDOT"},
+        "severity_map": {"fatal": "K_PEOPLE", "serious": "A_PEOPLE", "slight": "B_PEOPLE + C_PEOPLE"},
+        "user_map": {"Pedestrian": "crashes involving a pedestrian (PED_NONPED)", "Cyclist": "involving a bicycle (BIKE_NONBIKE) and no pedestrian",
+                     "Motorcyclist": "involving a motorcycle (MOTOR_NONMOTOR)", "Car occupant": "every other crash",
+                     "Bus passenger": "not separated", "Other": "not separated"},
+        "sources": [{"name": "Virginia Department of Transportation, Virginia Roads: crash data (Full Crash layer), from the DMV's TREDS",
+                     "url": "https://www.virginiaroads.org/", "licence": "VDOT open data terms of use"}],
+        "attribution": "Virginia Department of Transportation and Department of Motor Vehicles (TREDS crash records); U.S. Census Bureau.",
+        "caveats": ["VDOT's crash records count the people killed and injured in each crash but not who they were, so everyone in a crash goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, then car occupant.",
+                    "The latest year's data are preliminary and may still change."],
+    }, c.dropna(subset=["lat", "lon"]), ["fatal", "serious", "slight"], totals=c)
+
+
+def virginiabeach() -> None:
+    virginia("virginiabeach")
+
+
+def richmond() -> None:
+    virginia("richmond")
+
+
+def norfolk() -> None:
+    virginia("norfolk")
+
 if __name__ == "__main__":
     for name in sys.argv[1:]:
         globals()[name]()

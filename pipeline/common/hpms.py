@@ -90,8 +90,8 @@ def traffic(areas: gpd.GeoDataFrame, st: str, years: list[int], slug: str, crs: 
         try:
             g = sections(avail[a], bbox, CACHE / f"{slug}_{a}.geojson").to_crs(crs)
         except requests.HTTPError as e:  # a few listed layers don't answer (Texas 2021): use the others
-            if e.response is not None and e.response.status_code == 404:
-                print(f"  HPMS {st} {a}: layer not found, skipped")
+            if e.response is not None and (e.response.status_code == 404 or e.response.status_code >= 500):
+                print(f"  HPMS {st} {a}: layer not found or failing (HTTP {e.response.status_code}), skipped")
                 continue
             raise
         g["aadt"] = pd.to_numeric(g["aadt"], errors="coerce").fillna(0)

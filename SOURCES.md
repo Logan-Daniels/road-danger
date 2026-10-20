@@ -392,3 +392,10 @@ The same sources as the other Japanese designated cities (National Police Agency
 |---|---|---|---|
 | Western Pennsylvania Regional Data Center, Allegheny County Crash Data (from PennDOT), 2016 to 2025 | https://data.wprdc.org/dataset/allegheny-county-crash-data | Open Data Commons Public Domain Dedication and License | 20 October 2026 |
 | U.S. Census Bureau (2020 Census, ACS 5-year, cartographic boundaries), LEHD LODES 8 and FHWA HPMS, as for the other US cities | https://www.census.gov/data/developers.html | Public domain | 20 October 2026 |
+
+### United States: Virginia Beach, Richmond and Norfolk
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Virginia Department of Transportation, Virginia Roads crash data (`https://services.arcgis.com/p5v98VHDX9Atv3l7/ArcGIS/rest/services/Full_Crash/FeatureServer/0`), from the DMV's Traffic Records Electronic Data System | https://www.virginiaroads.org/ | VDOT open data terms of use | 20 October 2026 |
+| U.S. Census Bureau (2020 Census, ACS 5-year, cartographic boundaries), LEHD LODES 8 and FHWA HPMS, as for the other US cities | https://www.census.gov/data/developers.html | Public domain | 20 October 2026 |

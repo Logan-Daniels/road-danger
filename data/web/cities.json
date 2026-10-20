@@ -1805,6 +1805,37 @@
    "unit": "people"
   },
   {
+   "slug": "norfolk",
+   "name": "Norfolk",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    36.8508,
+    -76.2859
+   ],
+   "population": 238005,
+   "years": [
+    2017,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 22.4,
+    "deaths_per_100k": 9.41,
+    "ksi": 201.6,
+    "ksi_per_100k": 84.7
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
+  },
+  {
    "slug": "nuremberg",
    "name": "Nuremberg",
    "country": "Germany",
@@ -2072,6 +2103,37 @@
     "deaths_per_100k": 7.2,
     "ksi": 157.6,
     "ksi_per_100k": 52
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
+  },
+  {
+   "slug": "richmond",
+   "name": "Richmond",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    37.5407,
+    -77.436
+   ],
+   "population": 226610,
+   "years": [
+    2017,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 24.2,
+    "deaths_per_100k": 10.68,
+    "ksi": 270.6,
+    "ksi_per_100k": 119.4
    },
    "fatal_days": 30,
    "serious": true,
@@ -2490,6 +2552,37 @@
     ],
     "deaths": 49.2,
     "deaths_per_100k": 1.76
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
+  },
+  {
+   "slug": "virginiabeach",
+   "name": "Virginia Beach",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    36.8529,
+    -75.978
+   ],
+   "population": 459470,
+   "years": [
+    2017,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 30.2,
+    "deaths_per_100k": 6.57,
+    "ksi": 243,
+    "ksi_per_100k": 52.9
    },
    "fatal_days": 30,
    "serious": true,
