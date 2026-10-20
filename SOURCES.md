@@ -425,3 +425,11 @@ ASTRA's accident locations, STATPOP 2022 and OpenStreetMap as for Winterthur, pl
 | Dataset | URL | Licence | Accessed |
 |---|---|---|---|
 | Kantonspolizei Basel-Stadt, Jahresstatistik Strassenverkehrsunfälle 2021 to 2025 (report 110, accidents and casualties by Gemeinde) | 2021: https://media.bs.ch/dynamic/noop/53e4ecc7500e66f5879f1cc2c744785dcb3c447a/jahresunfallstatistik-2021-28-03-2022.pdf; 2022: https://media.bs.ch/dynamic/noop/94ba91802838c15a719c4ea7aff58e2838f6ebc5/230316-mm-jahresunfallstatistik-2022.pdf; 2023: https://media.bs.ch/original_file/26ce537f931c192bc0e45a319650a537b418d283/76836029-3317-416e-87d5-81002bbbca04.pdf; 2024: https://media.bs.ch/original_file/1263035b6ea3feaf2de43f98e2a99dbe71aeb680/jahresunfallstatistik-2024-kanton-basel-stadt.pdf; 2025: https://media.bs.ch/original_file/0a2f9968f7253cd8c47b07967f16572660edc2b5/jahresunfallstatistik-2025-kanton-basel-stadt.pdf | Free use with attribution | 20 October 2026 |
+
+### Switzerland: Bern
+
+ASTRA's accident locations, STATPOP 2022 and OpenStreetMap as for Winterthur, plus:
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| City of Bern, Direktion für Tiefbau, Verkehr und Stadtgrün: casualties in the city from ASTRA's register, 2019 to 2024 and 2025 (media-release tables) | https://bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/weniger-verletzte-bei-verkehrsunfaellen/dokumente/verkehrsunfallstatistik-stadt-bern-zahlen-2019.pdf/download; https://www.bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/veloverkehr-in-der-stadt-bern-nimmt-weiter-zu/dokumente/grafiken-verkehrszahlen-2025.pdf | Free use with attribution | 20 October 2026 |

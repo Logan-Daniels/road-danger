@@ -39,6 +39,16 @@ CITIES = {
                             "licence": "Free use with attribution (Kanton Basel-Stadt)"},
         "canton": "Basel-Stadt",
     },
+    "bern": {
+        "name": "Bern", "ags": "351", "osm_key": "swisstopo:BFS_NUMMER", "centre": [46.9480, 7.4474], "big": "Stadtteile",
+        "small": "Statistische Bezirke",
+        # the City of Bern's yearly figures from ASTRA's accident register, all roads including the motorways
+        "official": {2021: (1, 63, 315), 2022: (0, 72, 355), 2023: (1, 44, 375), 2024: (1, 35, 280), 2025: (1, 34, 298)},
+        "official_source": {"name": "City of Bern, Direktion für Tiefbau, Verkehr und Stadtgrün: casualties in the city from ASTRA's register (media releases for 2024 and 2025)",
+                            "url": "https://www.bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/veloverkehr-in-der-stadt-bern-nimmt-weiter-zu/dokumente/grafiken-verkehrszahlen-2025.pdf",
+                            "licence": "Free use with attribution (Stadt Bern)"},
+        "canton": "Bern",
+    },
 }
 FILES = ["areas.geojson", "districts.geojson"]
 

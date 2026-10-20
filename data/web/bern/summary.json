@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "slug": "bern",
+ "years": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 134506,
+  "year": 2022
+ },
+ "deaths": [
+  1,
+  0,
+  1,
+  1,
+  1
+ ],
+ "deaths_per_100k": [
+  0.743,
+  0,
+  0.743,
+  0.743,
+  0.743
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   0,
+   0,
+   0,
+   0.33,
+   1
+  ],
+  "Cyclist": [
+   0,
+   0,
+   1,
+   0.33,
+   0
+  ],
+  "Motorcyclist": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Car occupant": [
+   1,
+   0,
+   0,
+   0.33,
+   0
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 0.8,
+  "deaths_per_100k": 0.59,
+  "ksi": 50.4,
+  "ksi_per_100k": 37.5
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 33.3,
+  "Cyclist": 33.3,
+  "Motorcyclist": 0,
+  "Car occupant": 33.3,
+  "Bus passenger": 0,
+  "Other": 0
+ },
+ "ksi": [
+  64,
+  72,
+  45,
+  36,
+  35
+ ],
+ "ksi_per_100k": [
+  47.58,
+  53.53,
+  33.46,
+  26.76,
+  26.02
+ ]
+}
