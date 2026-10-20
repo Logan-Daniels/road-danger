@@ -548,3 +548,11 @@ Statbel's geolocated accidents as for Brussels, plus:
 | Dataset | URL | Licence | Accessed |
 |---|---|---|---|
 | Metro Nashville Police Department, Traffic Accidents (`https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Traffic_Accidents_2/FeatureServer/0`) | https://datanashvillegov-nashville.hub.arcgis.com/ | Metro Nashville open data terms | 20 October 2026 |
+
+### Slovenia: Ljubljana
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Policija (Slovenian police), road accident data, one file a year, 2015 to 2025 (`https://www.policija.si/baza/pn<year>.zip`) | https://www.policija.si/o-slovenski-policiji/statistika/prometna-varnost | Public information, free reuse with attribution | 20 October 2026 |
+| Eurostat, Census 2021 population grid (1 km), version 3 | https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids | Free reuse with attribution | 20 October 2026 |
+| OpenStreetMap contributors, the City Municipality of Ljubljana and 14 četrtne skupnosti, via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |

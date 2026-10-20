@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "ljubljana",
+ "name": "Ljubljana",
+ "country": "Slovenia",
+ "country_code": "SI",
+ "centre": [
+  46.0569,
+  14.5058
+ ],
+ "counts": "people",
+ "boundary": {
+  "description": "The City Municipality of Ljubljana (Mestna občina Ljubljana), mapped by its četrtne skupnosti",
+  "source": "OpenStreetMap's municipal boundary and district communities",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "population": {
+  "value": 294115,
+  "year": 2021,
+  "source": "Eurostat, 2021 Census population grid (1 km), shared out over the city's areas",
+  "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids",
+  "when": "1 January 2021"
+ },
+ "years": [
+  2015,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Killed in the accident, as the police record it",
+  "fatal_days": null,
+  "serious": "Seriously injured (huda telesna poškodba)",
+  "slight": "Slightly injured (lažja telesna poškodba)",
+  "reported": "Road accidents recorded by the Slovenian police"
+ },
+ "severity_map": {
+  "fatal": "PoskodbaUdelezenca SMRT",
+  "serious": "HUDA TELESNA POŠKODBA",
+  "slight": "LAŽJA TELESNA POŠKODBA"
+ },
+ "user_map": {
+  "Pedestrian": "PEŠEC",
+  "Cyclist": "KOLESAR and e-bike riders",
+  "Motorcyclist": "motorcycle, moped and quadricycle riders",
+  "Bus passenger": "bus drivers (passengers aren't told apart by vehicle)",
+  "Car occupant": "car, van and lorry drivers and every passenger",
+  "Other": "light electric vehicles such as e-scooters, and others"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "cs",
+   "label": "Četrtne skupnosti",
+   "count": 15,
+   "boundary": "14 četrtne skupnosti from OpenStreetMap, and Črnuče, Šmarna gora and Sostro together as the rest of the city"
+  }
+ ],
+ "match": "Each person placed at their accident's coordinates, in the area they fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Policija (Slovenian police), road accident data, one file a year (pn<year>.zip)",
+   "url": "https://www.policija.si/o-slovenski-policiji/statistika/prometna-varnost",
+   "licence": "Public information, free reuse with attribution"
+  },
+  {
+   "name": "Eurostat, Census 2021 population grid (1 km), version 3",
+   "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids",
+   "licence": "Free reuse with attribution (© EuroGeographics for the administrative boundaries)"
+  },
+  {
+   "name": "OpenStreetMap, municipal boundary and district communities via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database License 1.0"
+  }
+ ],
+ "attribution": "Policija (Republic of Slovenia); Eurostat (Census 2021 grid); © OpenStreetMap contributors.",
+ "caveats": [
+  "The police files are for the Ljubljana administrative unit, which is wider than the city; only the 12,008 people whose accident's coordinates fall inside the City Municipality of Ljubljana are counted, out of 14,710 in the unit.",
+  "No open table gives the četrtne skupnosti residents, so they're shared out from Eurostat's 1 km Census grid by area, and three of the seventeen (Črnuče, Šmarna gora and Sostro) aren't mapped separately in OpenStreetMap, so they're one area here.",
+  "Passengers aren't told apart by vehicle in the files, so every passenger counts as a car occupant.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}
