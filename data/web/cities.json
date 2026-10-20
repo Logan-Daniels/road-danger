@@ -372,6 +372,37 @@
    "unit": "people"
   },
   {
+   "slug": "cologne",
+   "name": "Cologne",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    50.9375,
+    6.9603
+   ],
+   "population": 1025523,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 16.6,
+    "deaths_per_100k": 1.62,
+    "ksi": 711.2,
+    "ksi_per_100k": 69.3
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "dc",
    "name": "Washington, DC",
    "country": "United States",

@@ -281,3 +281,11 @@ Sources not listed above, for the cities and measures added from run 24 onwards 
 | Secretaría Distrital de Movilidad, Siniestralidad_BD (SIGAT): people killed, people injured and vehicles, via ArcGIS Hub's download API | https://www.arcgis.com/home/item.html?id=ea243e7de8e846c8bd27e47c08771d66 | Creative Commons Attribution (the SDM's open data licence) | 20 October 2026 |
 | DANE and SDP, Proyecciones de población desagregadas por localidades 2018-2035 y UPZ 2018-2024 | https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-poblacion/proyecciones-de-poblacion-bogota | Open, with attribution | 20 October 2026 |
 | IDECA, UPZ and localidad boundaries (Secretaría de Cultura, Recreación y Deporte's ArcGIS layers) | https://www.arcgis.com/home/item.html?id=0578d646f3fa4b01ba184caab47a3c06 | Open, with attribution | 20 October 2026 |
+
+### Germany: Cologne
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations, 2019 to 2025) | https://unfallatlas.statistikportal.de/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| IT.NRW, Landesdatenbank NRW: tables 46241-05i (accidents and casualties by Kreis and month) and 12411-01i (population) | https://www.landesdatenbank.nrw.de/ldbnrw/online | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Stadt Köln, geoportal: Bevölkerungszahl Stadtteil and Stadtbezirk | https://geoportal.stadt-koeln.de/arcgis/rest/services/statistische_daten/bevoelkerungszahl_stt_stb/MapServer | Datenlizenz Deutschland – Zero – Version 2.0 (Offene Daten Köln) | 20 October 2026 |

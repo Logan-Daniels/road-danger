@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "cologne",
+ "name": "Cologne",
+ "country": "Germany",
+ "country_code": "DE",
+ "nation": "North Rhine-Westphalia",
+ "centre": [
+  50.9375,
+  6.9603
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The City of Cologne (Köln), mapped by its 86 Stadtteile and 9 Stadtbezirke",
+  "source": "Stadt Köln, Amt für Stadtentwicklung und Statistik: population by Stadtteil and Stadtbezirk (geoportal)",
+  "url": "https://geoportal.stadt-koeln.de/arcgis/rest/services/statistische_daten/bevoelkerungszahl_stt_stb/MapServer"
+ },
+ "population": {
+  "value": 1025523,
+  "year": 2025,
+  "source": "IT.NRW, official population at 31 December 2025 (Census 2022 basis, table 12411-01i); the map's areas use the city's count of people with a main or second home there (1,100,076 at 31 December 2025)",
+  "url": "https://www.landesdatenbank.nrw.de/ldbnrw/online",
+  "when": "31 December 2025"
+ },
+ "years": [
+  2019,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured: admitted to hospital for at least 24 hours",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury recorded by the police",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
+ },
+ "severity_map": {
+  "fatal": "UKATEGORIE 1 (map); Getötete Personen (totals)",
+  "serious": "UKATEGORIE 2 (map); Schwerverletzte (totals)",
+  "slight": "UKATEGORIE 3 (map); Verunglückte minus the killed and seriously injured (totals)"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a cyclist (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle or moped",
+  "Other": "other road users, such as e-scooters, buses and trams",
+  "Car occupant": "involving cars and goods vehicles only"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "stadtteile",
+   "label": "Stadtteile",
+   "count": 86,
+   "boundary": "Cologne's 86 Stadtteile"
+  },
+  {
+   "key": "stadtbezirke",
+   "label": "Stadtbezirke",
+   "count": 9,
+   "boundary": "Cologne's 9 Stadtbezirke"
+  }
+ ],
+ "match": "Accidents placed in the Stadtteil their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)",
+   "url": "https://unfallatlas.statistikportal.de/",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "IT.NRW, Landesdatenbank NRW: tables 46241-05i (accidents and casualties by Kreis and month) and 12411-01i (population)",
+   "url": "https://www.landesdatenbank.nrw.de/ldbnrw/online",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Stadt Köln, geoportal: Bevölkerungszahl Stadtteil and Stadtbezirk",
+   "url": "https://geoportal.stadt-koeln.de/arcgis/rest/services/statistische_daten/bevoelkerungszahl_stt_stb/MapServer",
+   "licence": "Datenlizenz Deutschland – Zero – Version 2.0 (Offene Daten Köln)"
+  }
+ ],
+ "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas), IT.NRW and Stadt Köln.",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's totals by road user share IT.NRW's yearly counts of people out in the atlas's proportions.",
+  "The city's count of residents (used for the map's areas) includes people with a second home in Cologne, so it runs 7% above the official population, which uses the 2022 Census.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}
