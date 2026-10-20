@@ -2016,6 +2016,37 @@
    "unit": "people"
   },
   {
+   "slug": "philadelphia",
+   "name": "Philadelphia",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    39.9526,
+    -75.1652
+   ],
+   "population": 1603797,
+   "years": [
+    2018,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 129.4,
+    "deaths_per_100k": 8.07,
+    "ksi": 546,
+    "ksi_per_100k": 34
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
+  },
+  {
    "slug": "sagamihara",
    "name": "Sagamihara",
    "country": "Japan",

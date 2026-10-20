@@ -378,3 +378,10 @@ The same sources as the other Japanese designated cities (National Police Agency
 | Seattle Department of Transportation, SDOT Collisions All Years (`https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/SDOT_Collisions_All_Years_1/FeatureServer/0`) | https://data-seattlecitygis.opendata.arcgis.com/datasets/SeattleCityGIS::sdot-collisions-all-years | City of Seattle open data terms of use | 20 October 2026 |
 | Seattle Department of Transportation, SDOT Collisions Vehicles (`SDOT_Collisions_Vehicles/FeatureServer/0`) | https://data-seattlecitygis.opendata.arcgis.com/ | City of Seattle open data terms of use | 20 October 2026 |
 | U.S. Census Bureau (2020 Census, ACS 5-year, cartographic boundaries), LEHD LODES 8 and FHWA HPMS, as for the other US cities | https://www.census.gov/data/developers.html | Public domain | 20 October 2026 |
+
+### United States: Philadelphia
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| City of Philadelphia (OTIS), Crashes: crash data 2018 to 2022 and 2020 to 2024, from PennDOT (`https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/collision_crash_2020_2024/FeatureServer/0`) | https://opendataphilly.org/datasets/crashes/ | City of Philadelphia open data license | 20 October 2026 |
+| U.S. Census Bureau (2020 Census, ACS 5-year, cartographic boundaries), LEHD LODES 8 and FHWA HPMS, as for the other US cities | https://www.census.gov/data/developers.html | Public domain | 20 October 2026 |

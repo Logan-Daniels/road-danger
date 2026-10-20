@@ -5,6 +5,7 @@
 from __future__ import annotations
 
 import sys
+import zipfile
 
 import geopandas as gpd
 import pandas as pd
@@ -268,6 +269,133 @@ def seattle() -> None:
         "caveats": ["SDOT's collision records count the people killed and injured in each collision but not who they were, so everyone in a collision goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, then car occupant.",
                     "Deaths match SDOT's own yearly totals (27 in 2023, 30 in 2025); its serious injuries run a little higher than the figures SDOT presents (298 against more than 250 in 2023)."],
     }, c.dropna(subset=["lat", "lon"]), ["fatal", "serious", "slight"], totals=c)
+
+PA = "https://gis.penndot.pa.gov/gishub/crashZip/Statewide/Statewide_{}.zip"
+PA_PAGE = "https://crashinfo.penndot.pa.gov/"
+PA_VEH = {1: "Car occupant", 4: "Car occupant", 6: "Car occupant", 7: "Car occupant", 2: "Motorcyclist", 8: "Motorcyclist",
+          3: "Bus passenger", 20: "Cyclist", 21: "Cyclist", 31: "Pedestrian", 32: "Pedestrian"}  # anything else: Other
+PA_SEV = {1: "fatal", 2: "serious", 3: "slight", 4: "slight", 8: "slight"}
+
+
+def pa_year(raw, year: int, county: int):
+    """One year of PennDOT's statewide crash files cut to one county's injured people, kept as Parquet (the zip,
+    about 24 MB, is deleted afterwards)."""
+    lean = raw / f"people_{year}.parquet"
+    if lean.exists():
+        return pd.read_parquet(lean)
+    z = fetch(PA.format(year), raw / f"Statewide_{year}.zip")
+    with zipfile.ZipFile(z) as zf:
+        names = {n.split("/")[-1].split("_")[0].upper(): n for n in zf.namelist()}
+
+        def read(key: str, want: set[str]) -> pd.DataFrame:
+            head = pd.read_csv(zf.open(names[key]), nrows=0, encoding="latin1").columns
+            return pd.read_csv(zf.open(names[key]), usecols=[c for c in head if c in want], encoding="latin1", low_memory=False)
+
+        crash = read("CRASH", {"CRN", "COUNTY", "DEC_LATITUDE", "DEC_LONGITUDE", "DEC_LAT", "DEC_LONG"})
+        crash = crash[pd.to_numeric(crash["COUNTY"], errors="coerce") == county]
+        crash = crash.rename(columns={"DEC_LATITUDE": "lat", "DEC_LONGITUDE": "lon", "DEC_LAT": "lat", "DEC_LONG": "lon"})
+        crns = set(crash["CRN"])
+        people = read("PERSON", {"CRN", "UNIT_NUM", "PERSON_TYPE", "INJ_SEVERITY"})
+        people = people[people["CRN"].isin(crns)]
+        people = people[pd.to_numeric(people["INJ_SEVERITY"], errors="coerce").isin(list(PA_SEV))]
+        veh = read("VEHICLE", {"CRN", "UNIT_NUM", "VEH_TYPE"})
+        veh = veh[veh["CRN"].isin(crns)].drop_duplicates(["CRN", "UNIT_NUM"])
+    p = people.merge(veh, on=["CRN", "UNIT_NUM"], how="left").merge(crash[["CRN", "lat", "lon"]], on="CRN", how="left")
+    p["year"] = year
+    for c in ("PERSON_TYPE", "INJ_SEVERITY", "VEH_TYPE", "lat", "lon"):
+        p[c] = pd.to_numeric(p[c], errors="coerce")
+    p = p[["CRN", "year", "lat", "lon", "PERSON_TYPE", "INJ_SEVERITY", "VEH_TYPE"]]
+    p.to_parquet(lean, index=False)
+    z.unlink()
+    return p
+
+
+def philadelphia() -> None:
+    """PennDOT's crash, person and vehicle files: every injured person in Philadelphia County (the city), with their
+    own severity and road user (pedestrians from their person type, everyone else from their unit's vehicle type)."""
+    raw, _, _ = dirs("philadelphia")
+    p = pd.concat([pa_year(raw, y, 67) for y in range(2016, 2026)], ignore_index=True)
+    p["road_user"] = p["VEH_TYPE"].map(PA_VEH).fillna("Other")
+    p.loc[p["PERSON_TYPE"] == 7, "road_user"] = "Pedestrian"
+    sev = p["INJ_SEVERITY"].map(PA_SEV)
+    for s in ("fatal", "serious", "slight"):
+        p[s] = (sev == s).astype(int)
+    p.loc[(p["lat"] == 0) | (p["lon"] == 0), ["lat", "lon"]] = None
+    print("Philadelphia by year:", p.groupby("year")[["fatal", "serious", "slight"]].sum().astype(int).to_dict("index"))
+    print("Deaths by road user:", p.groupby("road_user")["fatal"].sum().to_dict(), "| unlocated:", int(p["lat"].isna().sum()))
+    us_build.build({
+        "slug": "philadelphia", "name": "Philadelphia", "nation": "Pennsylvania", "state": "42", "place": "60000", "counties": ["101"],
+        "crs": 32618, "centre": [39.9526, -75.1652], "start": 2016, "census_name": "Philadelphia city, Pennsylvania",
+        "boundary": "The City of Philadelphia, which is also Philadelphia County",
+        "definitions": {"fatal": "Fatal injury: died within 30 days of the crash", "fatal_days": 30,
+                        "serious": "Suspected serious injury (KABCO A), as the officer recorded it",
+                        "slight": "Suspected minor injury, possible injury or injury of unknown severity (KABCO B and C)",
+                        "reported": "Reportable crashes on police crash reports submitted to PennDOT, in Philadelphia County"},
+        "severity_map": {"fatal": "INJ_SEVERITY 1", "serious": "INJ_SEVERITY 2", "slight": "INJ_SEVERITY 3, 4 and 8"},
+        "user_map": {"Pedestrian": "PERSON_TYPE 7 (pedestrians), and people in wheelchairs or mobility devices",
+                     "Cyclist": "people on bicycles and other pedalcycles (VEH_TYPE 20, 21)",
+                     "Motorcyclist": "people on motorcycles and autocycles (VEH_TYPE 2, 8)", "Bus passenger": "people on buses (VEH_TYPE 3)",
+                     "Car occupant": "people in cars, SUVs, vans and small trucks (VEH_TYPE 1, 4, 6, 7)",
+                     "Other": "large trucks, trains and trolleys, scooters, skateboards and other or unknown vehicles"},
+        "sources": [{"name": "Pennsylvania Department of Transportation, public crash data (statewide CRASH, PERSON and VEHICLE files)",
+                     "url": PA_PAGE, "licence": "PennDOT open data (public)"}],
+        "attribution": "Pennsylvania Department of Transportation (police crash reports); U.S. Census Bureau.",
+        "caveats": ["Each person's road user is their own: pedestrians from their person type, everyone else from the vehicle or conveyance they were on.",
+                    "PennDOT's public files leave out a few details for privacy, but every reportable crash and injured person is included."],
+    }, p.dropna(subset=["lat", "lon"]), ["fatal", "serious", "slight"], totals=p)
+
+PHL = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/{}/FeatureServer/0"
+PHL_MODES = {"Pedestrian": "ped", "Cyclist": "bicycle", "Motorcyclist": "mcycle"}
+
+
+def philadelphia() -> None:
+    """PennDOT's crash records for Philadelphia, as the City publishes them in five-year files: deaths and suspected
+    serious injuries for each crash, with pedestrians, cyclists, motorcyclists and other non-motorists counted apart."""
+    raw, _, _ = dirs("philadelphia")
+    kinds = ("death_count", "susp_serious_inj_count")
+    cols = ["crash_year", "dec_latitude", "dec_longitude", "fatal_count", "susp_serious_inj_count"] + \
+        [f"{m}_{k}" for m in [*PHL_MODES.values(), "nonmotr"] for k in kinds]
+    short = {c[:10] if c != "dec_latitude" and c != "dec_longitude" else {"dec_latitude": "dec_lat", "dec_longitude": "dec_long"}[c]: c
+             for c in cols}  # the 2018-2022 file has shapefile-style names, cut to 10 characters
+    parts = []
+    for table, (y0, y1), names in (("collision_crash_2018_2022", (2018, 2019), short), ("collision_crash_2020_2024", (2020, 2024), None)):
+        path = raw / f"{table}.csv"
+        if not path.exists():
+            raw.mkdir(parents=True, exist_ok=True)
+            back = {v: k for k, v in (names or {}).items()}
+            fat, ser = back.get("fatal_count", "fatal_count"), back.get("susp_serious_inj_count", "susp_serious_inj_count")
+            where = f"crash_year >= {y0} AND crash_year <= {y1} AND ({fat} > 0 OR {ser} > 0)"
+            rows = arcgis(PHL.format(table), where, ",".join(back.get(c, c) for c in cols))
+            pd.DataFrame(rows).rename(columns=names or {}).to_csv(path, index=False)
+        parts.append(pd.read_csv(path))
+    c = pd.concat(parts, ignore_index=True).rename(columns={"crash_year": "year", "dec_latitude": "lat", "dec_longitude": "lon"})
+    c = c.dropna(subset=["year"]).astype({"year": int})
+    for k in kinds:
+        c[f"other_{k}"] = (c[f"nonmotr_{k}"].fillna(0) - c[f"ped_{k}"].fillna(0) - c[f"bicycle_{k}"].fillna(0)).clip(lower=0)  # other non-motorists
+        total = "fatal_count" if k == "death_count" else "susp_serious_inj_count"
+        c[f"car_{k}"] = (c[total].fillna(0) - sum(c[f"{m}_{k}"].fillna(0) for m in [*PHL_MODES.values(), "other"])).clip(lower=0)
+    print("Philadelphia deaths and serious injuries by year:", c.groupby("year")[["fatal_count", "susp_serious_inj_count"]].sum().astype(int).to_dict("index"))
+    users = {**PHL_MODES, "Other": "other", "Car occupant": "car"}
+    people = us_build.melt(c, {u: {"fatal": f"{m}_death_count", "serious": f"{m}_susp_serious_inj_count"} for u, m in users.items()})
+    print("Deaths by road user:", people.groupby("road_user")["fatal"].sum().to_dict(), "| deaths in total:", int(c["fatal_count"].sum()),
+          "| unlocated crashes:", int(c["lat"].isna().sum()))
+    us_build.build({
+        "slug": "philadelphia", "name": "Philadelphia", "nation": "Pennsylvania", "state": "42", "place": "60000", "counties": ["101"],
+        "crs": 32618, "centre": [39.9526, -75.1652], "start": 2018, "census_name": "Philadelphia city, Pennsylvania",
+        "boundary": "The City of Philadelphia, within its city limits (the same as Philadelphia County)",
+        "definitions": {"fatal": "Died within 30 days of the crash (PennDOT's definition)", "fatal_days": 30,
+                        "serious": "Suspected serious injury (KABCO A), as the officer recorded it on the Pennsylvania crash report",
+                        "reported": "Reportable crashes (with an injury or a vehicle towed away) on Pennsylvania police crash reports, compiled by PennDOT"},
+        "severity_map": {"fatal": "*_death_count (fatal_count in all)", "serious": "*_susp_serious_inj_count (susp_serious_inj_count in all)"},
+        "user_map": {"Pedestrian": "ped", "Cyclist": "bicycle", "Motorcyclist": "mcycle",
+                     "Other": "other non-motorists (nonmotr minus ped and bicycle)",
+                     "Car occupant": "everyone else: occupants of cars, trucks, buses and other motor vehicles"},
+        "sources": [{"name": "City of Philadelphia (Office of Transportation, Infrastructure and Sustainability), Crashes: crash data 2018 to 2022 and 2020 to 2024, from PennDOT",
+                     "url": "https://opendataphilly.org/datasets/crashes/", "licence": "City of Philadelphia open data license"}],
+        "attribution": "City of Philadelphia (PennDOT crash records); U.S. Census Bureau.",
+        "caveats": ["Philadelphia's crash files count deaths and serious injuries by road user but not other injuries, so the map shows deaths and serious injuries only.",
+                    "The latest published file covers 2020 to 2024, so the map ends in 2024."],
+    }, people, ["fatal", "serious"])
 
 if __name__ == "__main__":
     for name in sys.argv[1:]:
