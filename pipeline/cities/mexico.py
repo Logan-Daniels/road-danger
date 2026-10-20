@@ -12,6 +12,7 @@ from __future__ import annotations
 import io
 import re
 import sys
+import unicodedata
 import zipfile
 
 import geopandas as gpd
@@ -29,7 +30,7 @@ ITER = "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/it
 ITER_PAGE = "https://www.inegi.org.mx/programas/ccpv/2020/"
 RAW = ROOT / "data" / "raw" / "mx"
 SEVS, CRS, START = ["fatal", "slight"], 6372, 2015  # Mexico ITRF2008 / LCC
-STATES = (9, 14, 19)  # the states kept in the cut: Ciudad de México, Jalisco, Nuevo León
+STATES = (9, 14, 19, 15)  # the states kept in the cut: Ciudad de México, Jalisco, Nuevo León, Estado de México
 CITIES = {
     "mexicocity": {"name": "Mexico City", "state": 9, "iso": "MX-CMX", "munis": None, "centre": [19.4326, -99.1332],
                    "level": "alcaldia", "label": "Alcaldías", "unit": "alcaldía", "pop_label": "Alcaldía", "osm": "osm_cdmx_alcaldias.json",
@@ -42,7 +43,21 @@ CITIES = {
                   "centre": [25.6866, -100.3161], "level": "municipio", "label": "Municipalities", "unit": "municipality", "pop_label": "Municipal",
                   "osm": "osm_monterrey_municipios.json",
                   "boundary": "The Monterrey Metropolitan Area (Zona Metropolitana de Monterrey, as delimited in Metrópolis de México 2020), mapped by its 16 municipalities"},
+    # names: the municipalities as OpenStreetMap names them, for metropolitan areas listed by name rather than code
+    # held: INEGI's records for these municipalities jump from about 10 deaths a year (2015 to 2018) to 54 (2019) and 164
+    # (2022), and Toluca's own accidents treble in 2023, so the series isn't yet usable
+    "toluca": {"hold": True, "name": "Toluca", "state": 15, "iso": "MX-MEX", "munis": None, "centre": [19.2826, -99.6557], "level": "municipio",
+               "label": "Municipalities", "unit": "municipality", "pop_label": "Municipal", "osm": "osm_edomex_municipios.json",
+               "names": ["Toluca", "Almoloya de Juárez", "Calimaya", "Chapultepec", "Lerma", "Metepec", "Mexicaltzingo", "Ocoyoacac",
+                         "Otzolotepec", "Rayón", "San Antonio la Isla", "San Mateo Atenco", "Temoaya", "Tenango del Valle", "Xonacatlán",
+                         "Zinacantepec"],
+               "boundary": "The Toluca Metropolitan Area (Zona Metropolitana de Toluca, as delimited in Metrópolis de México 2020), mapped by its 16 municipalities"},
 }
+
+
+def plain(name: str) -> str:
+    """A municipality name without accents or case, for matching OpenStreetMap's names."""
+    return "".join(c for c in unicodedata.normalize("NFD", name) if unicodedata.category(c) != "Mn").lower().strip()
 PARTS = {"COND": "driver", "PASA": "passenger", "PEAT": "Pedestrian", "CICL": "Cyclist", "OTRO": "Other", "NE": "Other"}
 
 
@@ -103,6 +118,8 @@ def areas(cfg: dict) -> gpd.GeoDataFrame:
             continue
         if cfg["munis"] and int(code[2:]) not in cfg["munis"]:
             continue
+        if cfg.get("names") and plain(t.get("name", "")) not in {plain(n) for n in cfg["names"]}:
+            continue
         shell, hole = _rings(e.get("members", []), "outer"), _rings(e.get("members", []), "inner")
         rows.append({"id": str(int(code[2:])), "name": t.get("name"),
                      "geometry": shell.difference(hole) if hole is not None and not hole.is_empty else shell})
@@ -124,6 +141,10 @@ def build(slug: str) -> None:
     cfg = CITIES[slug]
     _, _, web = dirs(slug)
     RAW.mkdir(parents=True, exist_ok=True)
+    g = areas(cfg)
+    if cfg.get("names"):
+        assert len(g) == len(cfg["names"]), f"OpenStreetMap matched {len(g)} of {len(cfg['names'])}: {sorted(g['name'])}"
+        cfg = {**cfg, "munis": sorted(int(i) for i in g["id"])}
     a = accidents()
     st, mu, yr = (pd.to_numeric(a[c], errors="coerce") for c in ("ID_ENTIDAD", "ID_MUNICIPIO", "ANIO"))
     mine = (st == cfg["state"]) & (mu.isin(cfg["munis"]) if cfg["munis"] else mu.between(1, 999))
@@ -133,7 +154,6 @@ def build(slug: str) -> None:
     early = {int(y): int(v) for y, v in p[p.year.between(START, start - 1)].groupby("year").fatal.sum().items()}
     years = sorted(int(y) for y in p.year.unique() if y >= start)
     p = p[p.year.isin(years)]
-    g = areas(cfg)
     pop = {k: v for k, v in population(cfg["state"]).items() if k in set(g["id"])}
     ids = sorted(g["id"], key=int)
     by = p.groupby(["mun", "year", "road_user"])[SEVS].sum()
@@ -206,5 +226,5 @@ def meta(slug, cfg, years, pop, n_areas, recorded, dead, early) -> dict:
 
 
 if __name__ == "__main__":
-    for slug in sys.argv[1:] or list(CITIES):
+    for slug in sys.argv[1:] or [k for k, c in CITIES.items() if not c.get("hold")]:
         build(slug)
