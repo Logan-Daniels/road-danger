@@ -6,7 +6,7 @@ from __future__ import annotations
 import geopandas as gpd
 import pandas as pd
 
-from ..common import us
+from ..common import lodes, us
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.geo import points_in_areas
 from ..common.schema import SCHEMA_VERSION, USERS, dirs
@@ -38,10 +38,12 @@ def build(cfg: dict, people: pd.DataFrame, severities: list[str], zones: gpd.Geo
     _, _, web = dirs(slug)
     tracts, _ = us.city_tracts(cfg["state"], cfg["place"], cfg["crs"])
     tracts = tracts.join(us.acs_tracts(cfg["state"], cfg["counties"]), on="id")
+    jobs, lyear = lodes.tract_jobs(cfg["state"])
+    tracts["workday"] = lodes.workday(tracts.set_index("id")["resident"], jobs).values
     if zones is not None:
         z = zones.to_crs(cfg["crs"])
-        pts = gpd.GeoDataFrame(tracts[["resident", "walk"]], geometry=tracts.representative_point(), crs=cfg["crs"])
-        pop = gpd.sjoin(pts, z[["zid", "geometry"]], how="inner", predicate="within").groupby("zid")[["resident", "walk"]].sum()
+        pts = gpd.GeoDataFrame(tracts[["resident", "walk", "workday"]], geometry=tracts.representative_point(), crs=cfg["crs"])
+        pop = gpd.sjoin(pts, z[["zid", "geometry"]], how="inner", predicate="within").groupby("zid")[["resident", "walk", "workday"]].sum()
         areas = z[z["zid"].isin(pop.index)].rename(columns={"zid": "id"}).join(pop, on="id")
         label = cfg["zone_label"]
     else:
@@ -53,26 +55,29 @@ def build(cfg: dict, people: pd.DataFrame, severities: list[str], zones: gpd.Geo
     codes = list(areas["id"])
     counts = flat_counts(p, "id", codes, years, USERS, severities)
     res, walk = areas.set_index("id")["resident"].fillna(0), areas.set_index("id")["walk"].fillna(0)
+    wd = areas.set_index("id")["workday"].fillna(0)
     data = {
         "schema": SCHEMA_VERSION, "slug": slug, "years": years, "users": USERS, "severities": severities, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": us.ACS_YEAR, "when": ACS},
-                       {"key": "walk", "label": "Walking to work", "per": 1_000, "year": us.ACS_YEAR, "when": ACS, "user": "Pedestrian"}],
+                       {"key": "walk", "label": "Walking to work", "per": 1_000, "year": us.ACS_YEAR, "when": ACS, "user": "Pedestrian"},
+                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": lyear, "when": f"LODES {lyear} jobs with {ACS} residents"}],
         "traffic": [],
         "levels": [{"key": "areas", "label": label, "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(res.get(k, 0)), int(walk.get(k, 0))], "c": counts[k]} for k in codes}}],
+                    "areas": {k: {"pop": [int(res.get(k, 0)), int(walk.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
     write_areas(areas, web / "areas.geojson", "id", "name", "p" if "p" in areas.columns else None, tolerance=10)
     pop2020 = us.census_2020(cfg["state"], cfg["place"])
     write_json(web / "summary.json", summarize(slug, p if totals is None else totals[totals['year'].isin(years)], years, USERS, pop2020, 2020, ksi="serious" in severities), pretty=True)
-    write_json(web / "meta.json", meta(cfg, years, len(codes), pop2020, label), pretty=True)
+    write_json(web / "meta.json", meta(cfg, years, len(codes), pop2020, label, lyear), pretty=True)
     print(f"{cfg['name']}: {len(p):,} rows in {len(codes)} {label.lower()} ({outside:,} outside), {years[0]} to {years[-1]}; "
-          f"{ {s: int(p[s].sum()) for s in severities} }; users {p.groupby('road_user')[severities[0]].sum().round().to_dict()}; 2020 population {pop2020:,}")
+          f"{ {s: int(p[s].sum()) for s in severities} }; users {p.groupby('road_user')[severities[0]].sum().round().to_dict()}; 2020 population {pop2020:,}; "
+          f"workday population {int(wd.sum()):,} against {int(res.sum()):,} residents (LODES {lyear})")
     report(web)
 
 
-def meta(cfg: dict, years: list[int], n: int, pop: int, label: str) -> dict:
+def meta(cfg: dict, years: list[int], n: int, pop: int, label: str, lyear: int) -> dict:
     return {
         "schema": SCHEMA_VERSION, "slug": cfg["slug"], "name": cfg["name"], "country": "United States", "country_code": "US",
         "nation": cfg["nation"], "centre": cfg["centre"],
@@ -85,8 +90,8 @@ def meta(cfg: dict, years: list[int], n: int, pop: int, label: str) -> dict:
         "comparable": {"ksi": None},
         "levels": [{"key": "areas", "label": label, "count": n, "boundary": cfg.get("zone_boundary", "2020 census tracts inside the city limits")}],
         "match": "Records placed in the area where the crash happened (within 100 m of an edge)",
-        "sources": cfg["sources"] + [CENSUS_SOURCE],
+        "sources": cfg["sources"] + [CENSUS_SOURCE, lodes.SOURCE],
         "attribution": cfg["attribution"],
-        "caveats": cfg["caveats"] + [f"Residents and walking to work are {ACS} estimates, with margins of error.",
+        "caveats": cfg["caveats"] + [f"Residents and walking to work are {ACS} estimates, with margins of error.", lodes.caveat(lyear),
                                      f"There are no citywide traffic counts on the same basis, so {cfg['name']}'s map has population measures only."],
     }

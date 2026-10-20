@@ -9,7 +9,7 @@ import geopandas as gpd
 import numpy as np
 import pandas as pd
 
-from ..common import us
+from ..common import lodes, us
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.fetch import fetch, socrata
 from ..common.geo import points_in_areas
@@ -82,22 +82,29 @@ def main() -> None:
           f"fatal {int(p['fatal'].sum())}, serious {int(p['serious'].sum())}, slight {int(p['slight'].sum())}")
 
     acs = us.acs_tracts(STATE, COUNTIES)
+    jobs, lyear = lodes.tract_jobs(STATE)
+    wd = lodes.workday(acs["resident"], jobs)
     codes = list(tracts["id"])
     counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": us.ACS_YEAR, "when": ACS},
-                       {"key": "walk", "label": "Walking to work", "per": 1_000, "year": us.ACS_YEAR, "when": ACS, "user": "Pedestrian"}],
+                       {"key": "walk", "label": "Walking to work", "per": 1_000, "year": us.ACS_YEAR, "when": ACS, "user": "Pedestrian"},
+                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": lyear, "when": f"LODES {lyear} jobs with {ACS} residents"}],
         "traffic": [],
         "levels": [{"key": "tracts", "label": "Census tracts", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(acs["resident"].get(k, 0)), int(acs["walk"].get(k, 0))], "c": counts[k]} for k in codes}}],
+                    "areas": {k: {"pop": [int(acs["resident"].get(k, 0)), int(acs["walk"].get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
     write_areas(tracts, web / "areas.geojson", "id", "name", "p", tolerance=10)
     pop = us.census_2020(STATE, PLACE)
     write_json(web / "summary.json", summarize(SLUG, p, years, USERS, pop, 2020, ksi=True), pretty=True)
-    write_json(web / "meta.json", meta(years, len(codes), pop), pretty=True)
+    m = meta(years, len(codes), pop)
+    m["sources"].append(lodes.SOURCE)
+    m["caveats"].insert(-1, lodes.caveat(lyear))
+    write_json(web / "meta.json", m, pretty=True)
+    print(f"Chicago workday population {int(wd.reindex(codes).sum()):,} against {int(acs['resident'].reindex(codes).sum()):,} residents (LODES {lyear})")
     report(web)
 
 
