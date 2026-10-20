@@ -450,3 +450,11 @@ ASTRA's accident locations, STATPOP 2022 and OpenStreetMap as for Winterthur, pl
 | Statbel (BeStat), people killed within 30 days, seriously and slightly injured, by region, 2017 to 2024 | https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=5f1235c3-fa23-4878-a26c-c1a753bdd2cd | Statbel open data | 20 October 2026 |
 | Statbel, population by place of residence, 1 January 2025 (`TF_SOC_POP_STRUCT_2025.zip`) | https://statbel.fgov.be/en/open-data | Statbel open data | 20 October 2026 |
 | OpenStreetMap contributors, the region's communes (`ref:INS`), via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |
+
+### Austria: Vienna
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Stadt Wien (MA 23), Straßenverkehrsunfälle: Verunglückte Personen nach Geschlecht und Gemeindebezirken, 2011 to 2024 (`https://www.wien.gv.at/downloads/ma23/ogd/tab-3-3-2-verke.xlsx`), from Statistik Austria | https://www.wien.gv.at/statistik/verkehr-wohnen/strassen/ | CC BY 4.0 | 20 October 2026 |
+| Stadt Wien (MA 23), Bevölkerung nach Bezirken, 2002 to 2025 (`tab-5-1-2-bevoe.xlsx`) | https://www.wien.gv.at/statistik/bevoelkerung/bevoelkerungsstand/ | CC BY 4.0 | 20 October 2026 |
+| Stadt Wien, Bezirksgrenzen (WFS `ogdwien:BEZIRKSGRENZEOGD`) | https://www.data.gv.at/katalog/dataset/stadt-wien_bezirksgrenzenwien | CC BY 4.0 | 20 October 2026 |

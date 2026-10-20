@@ -12,3 +12,4 @@ statsmodels
 osm2geojson
 osmium
 xlrd
+python-calamine

@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "slug": "vienna",
+ "name": "Vienna",
+ "country": "Austria",
+ "country_code": "AT",
+ "centre": [
+  48.2082,
+  16.3738
+ ],
+ "counts": "people",
+ "boundary": {
+  "description": "The City of Vienna, mapped by its 23 Gemeindebezirke",
+  "source": "Stadt Wien, Bezirksgrenzen (Open Government Data)",
+  "url": "https://www.data.gv.at/katalog/dataset/stadt-wien_bezirksgrenzenwien"
+ },
+ "population": {
+  "value": 2028289,
+  "year": 2025,
+  "source": "Stadt Wien (MA 23), population by district, 2025",
+  "url": "https://www.wien.gv.at/statistik/bevoelkerung/bevoelkerungsstand/",
+  "when": "2025"
+ },
+ "years": [
+  2011,
+  2024
+ ],
+ "definitions": {
+  "fatal": "Killed: died within 30 days of the accident",
+  "fatal_days": 30,
+  "slight": "Injured: everyone hurt but not killed (the tables don't separate serious injuries)",
+  "reported": "Road accidents with personal injury recorded by the police (Statistik Austria's road accident statistics)"
+ },
+ "severity_map": {
+  "fatal": "Getötete Personen",
+  "slight": "Verletzte Personen"
+ },
+ "user_map": {
+  "Other": "everyone: the district tables don't say who was hurt"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "bezirk",
+   "label": "Bezirke",
+   "count": 23,
+   "boundary": "Vienna's 23 Gemeindebezirke (Stadt Wien)"
+  }
+ ],
+ "match": "The statistics office's own district for each person killed or injured",
+ "sources": [
+  {
+   "name": "Stadt Wien (MA 23 Wirtschaft, Arbeit und Statistik), Straßenverkehrsunfälle: Verunglückte Personen nach Geschlecht und Gemeindebezirken, from Statistik Austria",
+   "url": "https://www.wien.gv.at/statistik/verkehr-wohnen/strassen/",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Stadt Wien (MA 23), Bevölkerung nach Bezirken",
+   "url": "https://www.wien.gv.at/statistik/bevoelkerung/bevoelkerungsstand/",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Stadt Wien, Bezirksgrenzen Wien (WFS)",
+   "url": "https://www.data.gv.at/katalog/dataset/stadt-wien_bezirksgrenzenwien",
+   "licence": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "attribution": "Stadt Wien (data.wien.gv.at) and Statistik Austria.",
+ "caveats": [
+  "The City's district tables count people killed and injured, but don't separate serious from slight injuries or say whether each was walking, cycling, riding or in a vehicle, so the map shows deaths and all injuries for everyone together.",
+  "District populations are the residents in 2025, used for every year.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

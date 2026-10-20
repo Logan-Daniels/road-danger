@@ -2682,6 +2682,35 @@
    "unit": "people"
   },
   {
+   "slug": "vienna",
+   "name": "Vienna",
+   "country": "Austria",
+   "country_code": "AT",
+   "centre": [
+    48.2082,
+    16.3738
+   ],
+   "population": 2028289,
+   "years": [
+    2011,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 15.6,
+    "deaths_per_100k": 0.77
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "people"
+  },
+  {
    "slug": "virginiabeach",
    "name": "Virginia Beach",
    "country": "United States",
