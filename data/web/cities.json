@@ -1687,6 +1687,35 @@
    "unit": "people"
   },
   {
+   "slug": "mexicocity",
+   "name": "Mexico City",
+   "country": "Mexico",
+   "country_code": "MX",
+   "centre": [
+    19.4326,
+    -99.1332
+   ],
+   "population": 9209944,
+   "years": [
+    2015,
+    2023
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2019,
+     2023
+    ],
+    "deaths": 220,
+    "deaths_per_100k": 2.39
+   },
+   "fatal_days": null,
+   "serious": false,
+   "unit": "people"
+  },
+  {
    "slug": "monchengladbach",
    "name": "Mönchengladbach",
    "country": "Germany",

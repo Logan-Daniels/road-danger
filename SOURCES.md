@@ -464,3 +464,11 @@ ASTRA's accident locations, STATPOP 2022 and OpenStreetMap as for Winterthur, pl
 | Dataset | URL | Licence | Accessed |
 |---|---|---|---|
 | City of Ottawa, Traffic Collisions by Location 2017-2024 (excluding 2023) (`https://services.arcgis.com/G6F8XLCl5KtAlZ2G/arcgis/rest/services/Traffic_Collisions_by_Location_2017-2024_(excluding_2023)/FeatureServer/0`) | https://open.ottawa.ca/ | Open Government Licence – City of Ottawa | 20 October 2026 |
+
+### Mexico: Mexico City
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| INEGI, Accidentes de tránsito terrestre en zonas urbanas y suburbanas (ATUS), open data (`atus_anual_csv.zip`) | https://www.inegi.org.mx/programas/accidentes/ | INEGI terms of free use | 20 October 2026 |
+| INEGI, Censo de Población y Vivienda 2020, ITER for Ciudad de México (`iter_09_cpv2020_csv.zip`) | https://www.inegi.org.mx/programas/ccpv/2020/ | INEGI terms of free use | 20 October 2026 |
+| OpenStreetMap contributors, the 16 alcaldías (admin level 6, `INEGI:MUNID`), via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |
