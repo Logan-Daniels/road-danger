@@ -2,6 +2,34 @@
  "schema": 1,
  "cities": [
   {
+   "slug": "auckland",
+   "name": "Auckland",
+   "country": "New Zealand",
+   "country_code": "NZ",
+   "centre": [
+    -36.8485,
+    174.7633
+   ],
+   "population": 1656417,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 45.8,
+    "deaths_per_100k": 2.77,
+    "ksi": 621.2,
+    "ksi_per_100k": 37.5
+   }
+  },
+  {
    "slug": "austin",
    "name": "Austin",
    "country": "United States",
@@ -637,6 +665,34 @@
     ],
     "deaths": 49.2,
     "deaths_per_100k": 1.76
+   }
+  },
+  {
+   "slug": "wellington",
+   "name": "Wellington",
+   "country": "New Zealand",
+   "country_code": "NZ",
+   "centre": [
+    -41.2865,
+    174.7762
+   ],
+   "population": 202683,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.8,
+    "deaths_per_100k": 1.87,
+    "ksi": 61.2,
+    "ksi_per_100k": 30.2
    }
   }
  ]

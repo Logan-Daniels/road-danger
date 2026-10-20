@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "slug": "wellington",
+ "name": "Wellington",
+ "country": "New Zealand",
+ "country_code": "NZ",
+ "nation": null,
+ "centre": [
+  -41.2865,
+  174.7762
+ ],
+ "boundary": {
+  "description": "The area governed by Wellington City Council (territorial authority Wellington City)",
+  "source": "Stats NZ, Territorial Authority 2023 and Statistical Area 2 2023",
+  "url": "https://datafinder.stats.govt.nz/"
+ },
+ "population": {
+  "value": 202683,
+  "year": 2023,
+  "source": "Stats NZ, 2023 Census usually resident population, summed over the 86 SA2s in Wellington City",
+  "url": "https://www.stats.govt.nz/"
+ },
+ "years": [
+  2010,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the crash",
+  "fatal_days": 30,
+  "serious": "Serious injury: fractures, concussion, internal injuries, crushing, severe cuts, or any injury needing a stay in hospital (CAS)",
+  "slight": "Minor injury",
+  "reported": "Crashes reported to the police, as recorded in Waka Kotahi's Crash Analysis System"
+ },
+ "severity_map": {
+  "fatal": "fatalCount",
+  "serious": "seriousInjuryCount",
+  "slight": "minorInjuryCount"
+ },
+ "user_map": {
+  "Other": "everyone: CAS counts the people hurt in each crash, but not who they were"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "sa2",
+   "label": "Neighbourhoods",
+   "count": 86,
+   "boundary": "Stats NZ's 2023 statistical area 2 (SA2) units"
+  }
+ ],
+ "match": "Crashes placed in the SA2 their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Waka Kotahi NZ Transport Agency, Crash Analysis System (CAS) data",
+   "url": "https://services.arcgis.com/CXBb7LAjgIIdcsPt/arcgis/rest/services/CAS_Data_Public/FeatureServer",
+   "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "Stats NZ, 2023 Census population change by SA2, and Territorial Authority 2023 boundaries",
+   "url": "https://www.stats.govt.nz/",
+   "licence": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "attribution": "Waka Kotahi NZ Transport Agency (CAS) and Stats NZ, licensed under CC BY 4.0.",
+ "caveats": [
+  "CAS counts the people killed and injured in each crash but not who they were, so the map can't be split by road user.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

@@ -135,3 +135,11 @@ Attribution: "Ville de Montréal (CC BY 4.0); Statistics Canada (Statistics Cana
 |---|---|---|---|
 | City of Ottawa, Tabular Transportation Collision Data, 2013 to 2020 (one ArcGIS layer a year, found through open.ottawa.ca) | https://open.ottawa.ca/ | Open Government Licence – City of Ottawa | 20 October 2026 |
 | Statistics Canada, 2021 Census populations and boundaries, as for Montréal | https://www150.statcan.gc.ca/ | Statistics Canada Open Licence | 20 October 2026 |
+
+## New Zealand: Auckland and Wellington
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Waka Kotahi NZ Transport Agency, Crash Analysis System (CAS) data (injury crashes from 2010) | https://services.arcgis.com/CXBb7LAjgIIdcsPt/arcgis/rest/services/CAS_Data_Public/FeatureServer | Creative Commons Attribution 4.0 International | 20 October 2026 |
+| Stats NZ, 2023 Census population change by SA2 (clipped; VAR_1_3 is the 2023 usually resident population) | https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/2023_Census_population_change_by_SA2/FeatureServer | Creative Commons Attribution 4.0 International | 20 October 2026 |
+| Stats NZ, Territorial Authority 2023 boundaries (found through ArcGIS Online, owner StatsNZGeospatial) | https://www.stats.govt.nz/ | Creative Commons Attribution 4.0 International | 20 October 2026 |
