@@ -74,6 +74,11 @@
    "name": "Geoportal Berlin, Lebensweltlich orientierte Räume (LOR) 2021",
    "url": "https://gdi.berlin.de/services/wfs/lor_2021",
    "licence": "Datenlizenz Deutschland – Zero – Version 2.0"
+  },
+  {
+   "name": "Geoportal Berlin, Verkehrsmengen DTV 2019 (Umweltatlas): average daily traffic on main roads",
+   "url": "https://gdi.berlin.de/services/wfs/ua_verkehrsmengen_2019",
+   "licence": "Datenlizenz Deutschland – Zero – Version 2.0"
   }
  ],
  "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas), Amt für Statistik Berlin-Brandenburg and Geoportal Berlin.",
@@ -81,6 +86,6 @@
   "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
   "The accident atlas holds about 90% of the injury accidents the police recorded; the rest have no usable location.",
   "Registered residents (used for the map's areas) run about 5% above the official population, which uses the 2022 Census.",
-  "There are no citywide traffic counts on the same basis, so the map has residents only."
+  "Traffic is Berlin's 2019 traffic volume map (average daily motor vehicles on main roads), the latest published, held at its 2019 level for every year. The traffic view counts only collisions within 20 m of those roads."
  ]
 }

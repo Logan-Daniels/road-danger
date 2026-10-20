@@ -36,6 +36,21 @@ OFFICIAL = {2018: (45, 18171, 2541), 2019: (40, 17771, 2301), 2020: (50, 15326, 
             2022: (34, 16281, 2159), 2023: (33, 16212, 2073), 2024: (55, 16421, 1919)}
 POPULATION = (3_685_265, 2024)  # official population (Bevölkerungsfortschreibung, Census 2022 basis), 31 December 2024
 POP_URL = "https://www.berlin.de/umweltatlas/nutzung/einwohnerdichte/2024/datengrundlage/"
+DTV = ("https://gdi.berlin.de/services/wfs/ua_verkehrsmengen_2019?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature"
+       "&TYPENAMES=ua_verkehrsmengen_2019:verkehrsmengen_2019&OUTPUTFORMAT=application/json&SRSNAME=EPSG:25833")
+NEAR = 20  # metres: a collision this close to a counted road counts as on it
+
+
+def traffic_links(raw) -> gpd.GeoDataFrame:
+    """Berlin's 2019 traffic volume map (Umweltatlas): average daily motor vehicles (DTV) on each main-road link."""
+    f = raw / "dtv_2019.geojson"
+    if not f.exists():
+        r = requests.get(DTV, headers=UA, timeout=600)
+        r.raise_for_status()
+        f.write_bytes(r.content)
+    g = gpd.read_file(f).to_crs(CRS)
+    g["dtv"] = pd.to_numeric(g["dtv"], errors="coerce").fillna(0)
+    return g[g.dtv > 0]
 
 
 def accidents(raw) -> pd.DataFrame:
@@ -95,12 +110,23 @@ def build() -> None:
     years = list(range(START, LAST + 1))
     p, outside = points_in_areas(a.dropna(subset=["lat", "lon"]), "lon", "lat", 4326, z, ["id"], 100)
     counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
+    links = traffic_links(raw)
+    pieces = gpd.overlay(links[["dtv", "geometry"]], z[["id", "geometry"]], how="intersection", keep_geom_type=True)
+    mvkm = (pieces.dtv * pieces.length / 1000 * 365 / 1e6).groupby(pieces["id"]).sum()  # million vehicle-km a year
+    pts = gpd.GeoDataFrame(p[["id"]].copy(), geometry=gpd.points_from_xy(p.lon, p.lat), crs=4326).to_crs(CRS)
+    near = gpd.sjoin_nearest(pts, links[["geometry"]], how="left", max_distance=NEAR, distance_col="d")
+    on = near.groupby(level=0).d.min().notna().reindex(p.index, fill_value=False)
+    counted = flat_counts(p[on.values], "id", codes, years, USERS, SEVERITIES)
+    print(f"Berlin: {len(links):,} counted links, {links.length.sum() / 1000:,.0f} km, {mvkm.sum():,.0f} million vehicle-km a year; "
+          f"{int(on.sum()):,} of {len(p):,} collisions within {NEAR} m of them")
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None, "unit": "collisions",
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2025, "when": "registered residents, 31 December 2025"}],
-        "traffic": [],
-        "levels": [{"key": "plr", "label": "Planning areas", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(res.get(k, 0))], "c": counts[k]} for k in codes}}],
+        "traffic": [{"key": "t", "label": "Motor traffic", "unit": "vehicle-km", "per": 100}],
+        "counted_roads": "main roads on Berlin's 2019 traffic volume map",
+        "levels": [{"key": "plr", "label": "Planning areas", "file": "areas.geojson", "roads": {"t": "counted"},
+                    "areas": {k: {"pop": [int(res.get(k, 0))], "c": counts[k], "m": counted[k],
+                                  "t": [round(float(mvkm.get(k, 0)), 2)] * len(years)} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
@@ -148,13 +174,15 @@ def meta(years: list[int], n: int, registered: int) -> dict:
              "licence": "Creative Commons Attribution 3.0 Germany"},
             {"name": "Geoportal Berlin, Lebensweltlich orientierte Räume (LOR) 2021", "url": "https://gdi.berlin.de/services/wfs/lor_2021",
              "licence": "Datenlizenz Deutschland – Zero – Version 2.0"},
+            {"name": "Geoportal Berlin, Verkehrsmengen DTV 2019 (Umweltatlas): average daily traffic on main roads", "url": "https://gdi.berlin.de/services/wfs/ua_verkehrsmengen_2019",
+             "licence": "Datenlizenz Deutschland – Zero – Version 2.0"},
         ],
         "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas), Amt für Statistik Berlin-Brandenburg and Geoportal Berlin.",
         "caveats": [
             "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
             "The accident atlas holds about 90% of the injury accidents the police recorded; the rest have no usable location.",
             "Registered residents (used for the map's areas) run about 5% above the official population, which uses the 2022 Census.",
-            "There are no citywide traffic counts on the same basis, so the map has residents only.",
+            f"Traffic is Berlin's 2019 traffic volume map (average daily motor vehicles on main roads), the latest published, held at its 2019 level for every year. The traffic view counts only collisions within {NEAR} m of those roads.",
         ],
     }
 
