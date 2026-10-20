@@ -9,6 +9,7 @@
   4.4025
  ],
  "counts": "collisions",
+ "totals": "collisions",
  "boundary": {
   "description": "The municipality of Antwerp, mapped by its districts, built from Statbel's statistical sectors",
   "source": "Statbel, statistical sectors on 1 January 2024",

@@ -9,6 +9,7 @@
   6.5665
  ],
  "counts": "collisions",
+ "totals": "collisions",
  "boundary": {
   "description": "The municipality of Groningen, mapped by its CBS wijken (districts)",
   "source": "CBS, Wijk- en buurtkaart 2024, via PDOK",

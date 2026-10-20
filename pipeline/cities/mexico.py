@@ -196,7 +196,7 @@ def meta(slug, cfg, years, pop, n_areas, recorded, dead, early) -> dict:
         "years": [years[0], years[-1]],
         "definitions": {
             "fatal": "Killed at the scene of the accident (INEGI's urban accident statistics don't count later deaths in hospital)",
-            "fatal_days": None,
+            "fatal_days": None, "fatal_rule": "scene",
             "slight": "Injured: everyone hurt but not killed at the scene (the statistics don't separate serious injuries)",
             "reported": "Road accidents in urban and suburban areas recorded by the authorities and compiled by INEGI (ATUS)",
         },

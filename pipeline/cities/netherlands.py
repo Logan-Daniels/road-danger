@@ -135,7 +135,7 @@ def meta(slug, cfg, years, pop, n_areas, n, placed, a) -> dict:
     inj = a.groupby("year").slight.sum()
     return {
         "schema": SCHEMA_VERSION, "slug": slug, "name": cfg["name"], "country": "Netherlands", "country_code": "NL",
-        "centre": cfg["centre"], "counts": "collisions",
+        "centre": cfg["centre"], "counts": "collisions", "totals": "collisions",
         "boundary": {"description": f"The municipality of {cfg['name']}, mapped by its CBS wijken (districts)",
                      "source": "CBS, Wijk- en buurtkaart 2024, via PDOK", "url": WFS_PAGE},
         "population": {"value": pop, "year": 2024, "source": "CBS, Kerncijfers wijken en buurten 2024 (residents on 1 January 2024)",

@@ -9,6 +9,7 @@
   4.3007
  ],
  "counts": "collisions",
+ "totals": "collisions",
  "boundary": {
   "description": "The municipality of The Hague, mapped by its CBS wijken (districts)",
   "source": "CBS, Wijk- en buurtkaart 2024, via PDOK",

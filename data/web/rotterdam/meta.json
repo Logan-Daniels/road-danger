@@ -9,6 +9,7 @@
   4.4777
  ],
  "counts": "collisions",
+ "totals": "collisions",
  "boundary": {
   "description": "The municipality of Rotterdam, mapped by its CBS wijken (districts)",
   "source": "CBS, Wijk- en buurtkaart 2024, via PDOK",

@@ -29,6 +29,9 @@ def main() -> None:
             "fatal_days": meta["definitions"].get("fatal_days"),
             "serious": str(meta.get("severity_map", {}).get("serious", "")).lower() not in ("", "none"),
             "unit": json.loads((d / "map.json").read_text(encoding="utf-8")).get("unit", "people") if (d / "map.json").exists() else "people",
+            # whether the totals and headline count fatal collisions rather than people killed (no count of people is
+            # published), and deaths counted only at the scene rather than within a period
+            "totals_unit": meta.get("totals", "people"), "fatal_rule": meta["definitions"].get("fatal_rule"),
         })
     write_json(WEB / "cities.json", {"schema": SCHEMA_VERSION, "cities": cities}, pretty=True)
     print(f"cities.json: {len(cities)} cities: {', '.join(c['name'] for c in cities)}")

@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "taipei",
+ "name": "Taipei",
+ "country": "Taiwan",
+ "country_code": "TW",
+ "nation": null,
+ "centre": [
+  25.0375,
+  121.5637
+ ],
+ "boundary": {
+  "description": "Taipei City, mapped by its 456 villages (里)",
+  "source": "National Land Surveying and Mapping Center village boundaries, via the taiwan-atlas package",
+  "url": "https://unpkg.com/taiwan-atlas/villages-10t.json"
+ },
+ "population": {
+  "value": 2418872,
+  "year": 2026,
+  "source": "Taipei City Government, household registration by village, 2026-09",
+  "url": "https://data.gov.tw/dataset/136896",
+  "when": "2026-09"
+ },
+ "years": [
+  2016,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident (within 24 hours, or 2 to 30 days later)",
+  "fatal_days": 30,
+  "serious": "Not recorded: the police records don't separate serious from slight injuries",
+  "slight": "Injured",
+  "reported": "A1 and A2 accidents (with deaths or injuries) recorded by the Taipei City Police"
+ },
+ "severity_map": {
+  "fatal": "受傷程度 1 or 5",
+  "serious": "none",
+  "slight": "受傷程度 2"
+ },
+ "user_map": {
+  "Pedestrian": "車種 H01",
+  "Cyclist": "車種 F01, F02 (bicycles, pedal-assisted bicycles)",
+  "Motorcyclist": "車種 C (motorcycles, mopeds)",
+  "Car occupant": "車種 B (cars, taxis, light goods vehicles)",
+  "Bus passenger": "車種 A0 (buses)",
+  "Other": "lorries, special and military vehicles, e-bikes and other light vehicles, and passengers (H02), whose vehicle isn't recorded"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "li",
+   "label": "Villages",
+   "count": 456,
+   "boundary": "Taipei's 456 villages (里)"
+  }
+ ],
+ "match": "People placed in the village their accident's coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Taipei City Police Department, A1 and A2 traffic accident data (臺北市死傷交通事故資料)",
+   "url": "https://data.gov.tw/dataset/130110",
+   "licence": "Open Government Data License, version 1.0"
+  },
+  {
+   "name": "Taipei City Government, population by village (臺北市各里人口數按年齡分)",
+   "url": "https://data.gov.tw/dataset/136896",
+   "licence": "Open Government Data License, version 1.0"
+  },
+  {
+   "name": "taiwan-atlas (village boundaries from the National Land Surveying and Mapping Center)",
+   "url": "https://github.com/dkaoster/taiwan-atlas",
+   "licence": "MIT; boundaries under the Open Government Data License"
+  }
+ ],
+ "attribution": "Taipei City Government and the National Land Surveying and Mapping Center, under the Open Government Data License.",
+ "caveats": [
+  "Taipei's records don't separate serious from slight injuries, so its map's serious category is empty and every injury counts as slight.",
+  "Passengers are recorded without their vehicle, so they count under Other, whatever they were riding in.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

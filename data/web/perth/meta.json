@@ -10,6 +10,7 @@
   115.8613
  ],
  "counts": "collisions",
+ "totals": "collisions",
  "boundary": {
   "description": "Greater Perth (the ABS's greater capital city statistical area)",
   "source": "Australian Bureau of Statistics, ASGS 2021",

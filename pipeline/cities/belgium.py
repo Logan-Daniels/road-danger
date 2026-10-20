@@ -137,7 +137,7 @@ def build(slug: str, a: pd.DataFrame) -> None:
 def meta(slug, cfg, years, pop, n_areas, n, placed) -> dict:
     return {
         "schema": SCHEMA_VERSION, "slug": slug, "name": cfg["name"], "country": "Belgium", "country_code": "BE",
-        "centre": cfg["centre"], "counts": "collisions",
+        "centre": cfg["centre"], "counts": "collisions", "totals": "collisions",
         "boundary": {"description": f"The municipality of {cfg['name']}, mapped by its {cfg['label'].lower()}, built from Statbel's statistical sectors",
                      "source": "Statbel, statistical sectors on 1 January 2024", "url": SECTORS_PAGE},
         "population": {"value": pop, "year": 2024, "source": "Statbel, population by statistical sector, 1 January 2024", "url": POP_PAGE, "when": "1 January 2024"},

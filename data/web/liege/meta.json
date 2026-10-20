@@ -9,6 +9,7 @@
   5.5797
  ],
  "counts": "collisions",
+ "totals": "collisions",
  "boundary": {
   "description": "The municipality of Liège, mapped by its sections, built from Statbel's statistical sectors",
   "source": "Statbel, statistical sectors on 1 January 2024",

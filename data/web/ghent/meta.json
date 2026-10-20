@@ -9,6 +9,7 @@
   3.7174
  ],
  "counts": "collisions",
+ "totals": "collisions",
  "boundary": {
   "description": "The municipality of Ghent, mapped by its deelgemeenten, built from Statbel's statistical sectors",
   "source": "Statbel, statistical sectors on 1 January 2024",

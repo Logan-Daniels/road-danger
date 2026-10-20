@@ -9,6 +9,7 @@
   5.2647
  ],
  "counts": "collisions",
+ "totals": "collisions",
  "boundary": {
   "description": "The municipality of Almere, mapped by its CBS wijken (districts)",
   "source": "CBS, Wijk- en buurtkaart 2024, via PDOK",

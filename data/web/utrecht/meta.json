@@ -9,6 +9,7 @@
   5.1214
  ],
  "counts": "collisions",
+ "totals": "collisions",
  "boundary": {
   "description": "The municipality of Utrecht, mapped by its CBS wijken (districts)",
   "source": "CBS, Wijk- en buurtkaart 2024, via PDOK",

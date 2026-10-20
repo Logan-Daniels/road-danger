@@ -91,7 +91,7 @@ def build() -> None:
 def meta(years, n, pop, pop_year) -> dict:
     return {
         "schema": SCHEMA_VERSION, "slug": SLUG, "name": "Perth", "country": "Australia", "country_code": "AU", "nation": "Western Australia",
-        "centre": [-31.9523, 115.8613], "counts": "collisions",
+        "centre": [-31.9523, 115.8613], "counts": "collisions", "totals": "collisions",
         "boundary": {"description": "Greater Perth (the ABS's greater capital city statistical area)", "source": "Australian Bureau of Statistics, ASGS 2021",
                      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3"},
         "population": {"value": pop, "year": pop_year, "source": f"Australian Bureau of Statistics, estimated resident population at 30 June {pop_year}, summed over the {n} SA2s in Greater Perth",
