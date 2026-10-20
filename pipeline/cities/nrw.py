@@ -40,6 +40,16 @@ CITIES = {
     "bielefeld": {"name": "Bielefeld", "ags": "05711000", "centre": [52.0302, 8.5325]},
     "bonn": {"name": "Bonn", "ags": "05314000", "centre": [50.7374, 7.0982], "small": "Ortsteile"},
     "munster": {"name": "Münster", "ags": "05515000", "centre": [51.9607, 7.6261]},
+    "monchengladbach": {"name": "Mönchengladbach", "ags": "05116000", "centre": [51.1805, 6.4428]},
+    "gelsenkirchen": {"name": "Gelsenkirchen", "ags": "05513000", "centre": [51.5177, 7.0857]},
+    "krefeld": {"name": "Krefeld", "ags": "05114000", "centre": [51.3388, 6.5853]},
+    "oberhausen": {"name": "Oberhausen", "ags": "05119000", "centre": [51.4963, 6.8638]},
+    "hagen": {"name": "Hagen", "ags": "05914000", "centre": [51.3671, 7.4633], "promote": ["Haspe"]},  # OSM maps the Stadtbezirk Haspe at level 10
+    "hamm": {"name": "Hamm", "ags": "05915000", "centre": [51.6739, 7.8159]},
+    "mulheim": {"name": "Mülheim an der Ruhr", "ags": "05117000", "centre": [51.4275, 6.8825]},
+    "leverkusen": {"name": "Leverkusen", "ags": "05316000", "centre": [51.0459, 7.0192]},
+    "solingen": {"name": "Solingen", "ags": "05122000", "centre": [51.1652, 7.0671]},
+    "herne": {"name": "Herne", "ags": "05916000", "centre": [51.5369, 7.2009]},
 }
 SHARED = ROOT / "data" / "raw" / "nrw"
 FILES = ["areas.geojson", "districts.geojson"]
@@ -122,6 +132,10 @@ def levels_for(c: dict, raw) -> list[tuple[str, str, gpd.GeoDataFrame]]:
     g = g.to_crs(CRS)
     g["geometry"] = g.geometry.buffer(0)
     big, small = g[g.level == "9"], g[g.level == "10"]
+    promote = set(c.get("promote", []))  # Stadtbezirke that OSM maps at level 10
+    if promote:
+        big = gpd.GeoDataFrame(pd.concat([big, small[small["name"].isin(promote)]]), crs=CRS)
+        small = small[~small["name"].isin(promote)]
     out = []
     use_big = c.get("big", "Stadtbezirke") is not None and len(big) >= 3
     if use_big:
@@ -156,6 +170,8 @@ def build(slug: str) -> None:
     a = a[a.year.isin(years)]
     first = lv[0][2]
     p, outside = points_in_areas(a.dropna(subset=["lat", "lon"]), "lon", "lat", 4326, first, ["id"], 100)
+    if outside > 0.03 * max(len(a), 1):  # OSM's districts don't cover the city
+        raise RuntimeError(f"OSM districts miss {outside:,} of {len(a):,} accidents")
     two = len(lv) == 2
     if two:
         p["pid"] = p["id"].map(first.set_index("id")["parent"])

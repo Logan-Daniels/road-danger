@@ -326,3 +326,7 @@ Sources not listed above, for the cities and measures added from run 24 onwards 
 | IT.NRW, Landesdatenbank NRW: tables 46241-05i (accidents and casualties by Kreis and month) and 12411-01i (population) | https://www.landesdatenbank.nrw.de/ldbnrw/online | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
 | OpenStreetMap contributors, administrative boundaries (admin levels 9 and 10), via the Overpass API | https://www.openstreetmap.org/copyright | Open Database Licence (ODbL) 1.0 | 20 October 2026 |
 | Statistische Ämter des Bundes und der Länder, Zensus 2022: population in 100 m grid cells | https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+
+### Germany: Mönchengladbach, Gelsenkirchen, Oberhausen, Hamm, Mülheim an der Ruhr, Leverkusen and Herne
+
+The same four sources as the nine NRW cities above (Unfallatlas; IT.NRW tables 46241-05i and 12411-01i; OpenStreetMap administrative boundaries; Zensus 2022 100 m grid), accessed 20 October 2026.

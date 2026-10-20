@@ -742,6 +742,37 @@
    "unit": "people"
   },
   {
+   "slug": "gelsenkirchen",
+   "name": "Gelsenkirchen",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.5177,
+    7.0857
+   ],
+   "population": 266199,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.6,
+    "deaths_per_100k": 1.35,
+    "ksi": 120.4,
+    "ksi_per_100k": 45.2
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "glasgow",
    "name": "Glasgow",
    "country": "United Kingdom",
@@ -798,6 +829,68 @@
     "deaths_per_100k": 1.42,
     "ksi": 750.2,
     "ksi_per_100k": 40.3
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
+   "slug": "hamm",
+   "name": "Hamm",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.6739,
+    7.8159
+   ],
+   "population": 179108,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5,
+    "deaths_per_100k": 2.79,
+    "ksi": 129.6,
+    "ksi_per_100k": 72.4
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
+   "slug": "herne",
+   "name": "Herne",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.5369,
+    7.2009
+   ],
+   "population": 156266,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 2.2,
+    "deaths_per_100k": 1.41,
+    "ksi": 75.4,
+    "ksi_per_100k": 48.3
    },
    "fatal_days": 30,
    "serious": true,
@@ -976,6 +1069,37 @@
     "deaths_per_100k": 1.64,
     "ksi": 270.4,
     "ksi_per_100k": 42.7
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
+   "slug": "leverkusen",
+   "name": "Leverkusen",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.0459,
+    7.0192
+   ],
+   "population": 168299,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3,
+    "deaths_per_100k": 1.78,
+    "ksi": 81.6,
+    "ksi_per_100k": 48.5
    },
    "fatal_days": 30,
    "serious": true,
@@ -1199,6 +1323,37 @@
    "unit": "people"
   },
   {
+   "slug": "monchengladbach",
+   "name": "Mönchengladbach",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.1805,
+    6.4428
+   ],
+   "population": 267176,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5.8,
+    "deaths_per_100k": 2.17,
+    "ksi": 172.2,
+    "ksi_per_100k": 64.5
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "montreal",
    "name": "Montréal",
    "country": "Canada",
@@ -1226,6 +1381,37 @@
    "fatal_days": null,
    "serious": false,
    "unit": "people"
+  },
+  {
+   "slug": "mulheim",
+   "name": "Mülheim an der Ruhr",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.4275,
+    6.8825
+   ],
+   "population": 171674,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3,
+    "deaths_per_100k": 1.75,
+    "ksi": 97.6,
+    "ksi_per_100k": 56.9
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
   },
   {
    "slug": "munich",
@@ -1377,6 +1563,37 @@
    "fatal_days": null,
    "serious": false,
    "unit": "people"
+  },
+  {
+   "slug": "oberhausen",
+   "name": "Oberhausen",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.4963,
+    6.8638
+   ],
+   "population": 213178,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.2,
+    "deaths_per_100k": 1.5,
+    "ksi": 90,
+    "ksi_per_100k": 42.2
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
   },
   {
    "slug": "osaka",
