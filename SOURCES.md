@@ -441,3 +441,12 @@ ASTRA's accident locations, STATPOP 2022 and OpenStreetMap as for Winterthur, pl
 | Dataset | URL | Licence | Accessed |
 |---|---|---|---|
 | Canton of Geneva (Office cantonal du génie civil), Accidents de la circulation depuis 2010 (SITG `OTC_ACCIDENTS`, from ASTRA's register; FeatureServer `https://vector.sitg.ge.ch/arcgis/rest/services/OTC_ACCIDENTS/FeatureServer/0`) | https://ckan.opendata.swiss/perma/OTC_ACCIDENTS@canton-geneve | Open use with attribution (SITG) | 20 October 2026 |
+
+### Belgium: Brussels
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Statbel, geolocation of road traffic accidents 2017 to 2024 (`OPENDATA_MAP_2017-2024.zip`) | https://statbel.fgov.be/en/open-data/geolocation-road-traffic-accidents-2017-2024 | Statbel open data (Licence Ouverte) | 20 October 2026 |
+| Statbel (BeStat), people killed within 30 days, seriously and slightly injured, by region, 2017 to 2024 | https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=5f1235c3-fa23-4878-a26c-c1a753bdd2cd | Statbel open data | 20 October 2026 |
+| Statbel, population by place of residence, 1 January 2025 (`TF_SOC_POP_STRUCT_2025.zip`) | https://statbel.fgov.be/en/open-data | Statbel open data | 20 October 2026 |
+| OpenStreetMap contributors, the region's communes (`ref:INS`), via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |

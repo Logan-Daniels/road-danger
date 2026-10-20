@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "brussels",
+ "name": "Brussels",
+ "country": "Belgium",
+ "country_code": "BE",
+ "centre": [
+  50.8466,
+  4.3528
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The Brussels-Capital Region, mapped by its 19 communes",
+  "source": "OpenStreetMap's administrative boundaries (admin level 8)",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "population": {
+  "value": 1255795,
+  "year": 2025,
+  "source": "Statbel, population by place of residence, 1 January 2025",
+  "url": "https://statbel.fgov.be/en/open-data/population-place-residence-nationality-marital-status-age-and-sex-13",
+  "when": "1 January 2025"
+ },
+ "years": [
+  2017,
+  2024
+ ],
+ "definitions": {
+  "fatal": "Died at the scene or within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured: in hospital for more than 24 hours",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Road accidents with casualties on public roads, recorded by the police and completed by Statbel",
+  "map": "The map counts accidents, each by its worst injury; the region's totals count people"
+ },
+ "severity_map": {
+  "fatal": "CD_CLASS_ACCIDENTS 1 and 2 (killed, mortally injured)",
+  "serious": "CD_CLASS_ACCIDENTS 3",
+  "slight": "CD_CLASS_ACCIDENTS 4"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a bicycle (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle or moped",
+  "Other": "involving another light vehicle, such as an e-scooter",
+  "Car occupant": "every other accident: cars, vans, lorries and buses",
+  "Bus passenger": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "commune",
+   "label": "Communes",
+   "count": 19,
+   "boundary": "The Brussels-Capital Region's 19 communes (OpenStreetMap)"
+  }
+ ],
+ "match": "Accidents placed in the commune their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statbel, geolocation of road traffic accidents 2017 to 2024",
+   "url": "https://statbel.fgov.be/en/open-data/geolocation-road-traffic-accidents-2017-2024",
+   "licence": "Licence Ouverte / Open Licence (Statbel open data)"
+  },
+  {
+   "name": "Statbel, people killed, seriously and slightly injured in road accidents, by region",
+   "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=5f1235c3-fa23-4878-a26c-c1a753bdd2cd",
+   "licence": "Statbel open data"
+  },
+  {
+   "name": "Statbel, population by place of residence, 1 January 2025",
+   "url": "https://statbel.fgov.be/en/open-data/population-place-residence-nationality-marital-status-age-and-sex-13",
+   "licence": "Statbel open data"
+  },
+  {
+   "name": "OpenStreetMap, administrative boundaries via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database License 1.0"
+  }
+ ],
+ "attribution": "Statbel (Directorate-General Statistics, Statistics Belgium) and © OpenStreetMap contributors.",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "Statbel's file names the two main parties in each accident, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other light vehicles, then car occupant. 3,687 of the 30,022 accidents have no coordinates and are left off the map, but not out of the totals.",
+  "The region's yearly totals are Statbel's people killed and injured, shared out by road user in the proportions of the accidents.",
+  "Commune populations are the residents on 1 January 2025, used for every year.",
+  "There are no region-wide traffic counts on the same basis, so the map has residents only."
+ ]
+}

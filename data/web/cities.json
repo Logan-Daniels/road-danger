@@ -434,6 +434,37 @@
    "unit": "people"
   },
   {
+   "slug": "brussels",
+   "name": "Brussels",
+   "country": "Belgium",
+   "country_code": "BE",
+   "centre": [
+    50.8466,
+    4.3528
+   ],
+   "population": 1255795,
+   "years": [
+    2017,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 13,
+    "deaths_per_100k": 1.04,
+    "ksi": 182.4,
+    "ksi_per_100k": 14.5
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "buenos-aires",
    "name": "Buenos Aires",
    "country": "Argentina",
