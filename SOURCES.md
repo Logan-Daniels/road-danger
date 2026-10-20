@@ -496,3 +496,10 @@ INEGI's ATUS and OpenStreetMap as for Mexico City, plus:
 |---|---|---|---|
 | Rijkswaterstaat, Verkeersongevallen: Bestand geRegistreerde Ongevallen in Nederland (BRON), 2016 to 2025 (`https://downloads.rijkswaterstaatdata.nl/bron/01-01-2016_31-12-2025.zip`) | https://data.overheid.nl/dataset/9841-verkeersongevallen---bestand-geregistreerde-ongevallen-nederland | CC0 1.0 | 20 October 2026 |
 | CBS, Wijk- en buurtkaart 2024 with Kerncijfers wijken en buurten, via PDOK's WFS (`https://service.pdok.nl/cbs/wijkenbuurten/2024/wfs/v1_0`, layer `wijkenbuurten:wijken`) | https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2024 | CC BY 4.0 | 20 October 2026 |
+
+### Brazil: São Paulo's districts (added in run 87)
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| IBGE, 2022 Census, table 9923 (residents by district, level N10), through the aggregates API | https://sidra.ibge.gov.br/tabela/9923 | IBGE open data terms | 20 October 2026 |
+| OpenStreetMap contributors, São Paulo's 96 districts (admin level 9, `IBGE:GEOCODIGO`), via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |

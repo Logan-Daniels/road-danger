@@ -9,16 +9,17 @@
   -23.5505,
   -46.6333
  ],
+ "counts": "people",
  "boundary": {
-  "description": "The municipality of São Paulo (IBGE code 3550308)",
-  "source": "IBGE municipal boundaries, as used by Infosiga SP",
-  "url": "https://www.ibge.gov.br/"
+  "description": "The municipality of São Paulo (IBGE code 3550308), mapped by its 96 districts",
+  "source": "OpenStreetMap's district boundaries (admin level 9, with IBGE district codes)",
+  "url": "https://www.openstreetmap.org/copyright"
  },
  "population": {
   "value": 11451999,
   "year": 2022,
-  "source": "IBGE, 2022 Census (table 4714), municipality of São Paulo",
-  "url": "https://sidra.ibge.gov.br/tabela/4714"
+  "source": "IBGE, 2022 Census (table 4714), municipality of São Paulo; districts from table 9923",
+  "url": "https://sidra.ibge.gov.br/tabela/9923"
  },
  "years": [
   2015,
@@ -47,6 +48,15 @@
  "comparable": {
   "ksi": null
  },
+ "levels": [
+  {
+   "key": "distrito",
+   "label": "Distritos",
+   "count": 96,
+   "boundary": "São Paulo's 96 districts (OpenStreetMap, IBGE codes)"
+  }
+ ],
+ "match": "Each person placed at their crash's coordinates, in the district they fall in (within 100 m of an edge)",
  "sources": [
   {
    "name": "Detran-SP, Infosiga SP: people, crashes and vehicles",
@@ -54,14 +64,21 @@
    "licence": "Creative Commons Attribution 4.0"
   },
   {
-   "name": "IBGE, 2022 Census population, through the IBGE aggregates API",
+   "name": "IBGE, 2022 Census population by municipality (table 4714) and district (table 9923), through the IBGE aggregates API",
    "url": "https://servicodados.ibge.gov.br/api/docs/agregados",
    "licence": "IBGE open data terms"
+  },
+  {
+   "name": "OpenStreetMap, district boundaries via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database License 1.0"
   }
  ],
- "attribution": "Detran-SP, Infosiga SP (CC BY 4.0); IBGE.",
+ "attribution": "Detran-SP, Infosiga SP (CC BY 4.0); IBGE; © OpenStreetMap contributors.",
  "caveats": [
-  "São Paulo appears in the comparison without a map for now: its crashes are located, but there's no open population by district to measure them against.",
+  "The map places each person at their crash's coordinates: 91% of the people killed, 97% of those seriously injured and 97% of those slightly injured have a crash location inside the city. The rest count in the totals but not on the map.",
+  "Infosiga records injuries only from 2019: for 2015 to 2018 it has deaths alone, so the injury figures on the map start in 2019.",
+  "District populations are the 2022 Census residents (11,451,999 in the 96 districts), used for every year.",
   "The longest time from crash to death in the records is 30 days."
  ]
 }
