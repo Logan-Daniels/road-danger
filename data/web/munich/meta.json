@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "munich",
+ "name": "Munich",
+ "country": "Germany",
+ "country_code": "DE",
+ "nation": "Bavaria",
+ "centre": [
+  48.1372,
+  11.5756
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The City of Munich (Landeshauptstadt München), mapped by its 25 Stadtbezirke",
+  "source": "Landeshauptstadt München, GeoPortal: Stadtbezirke",
+  "url": "https://geoportal.muenchen.de/"
+ },
+ "population": {
+  "value": 1505005,
+  "year": 2024,
+  "source": "Bayerisches Landesamt für Statistik, official population at 31 December 2024 (Census 2022 basis); the map's Stadtbezirke use the city's register of residents with their main home there (1,603,776 in all)",
+  "url": "https://stadt.muenchen.de/dam/jcr:f81dbae2-43c0-4e14-8634-f012eba0e7d1/jaz_2024_regionaldaten.pdf",
+  "when": "31 December 2024"
+ },
+ "years": [
+  2018,
+  2024
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured: admitted to hospital for at least 24 hours",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury recorded by the police",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
+ },
+ "severity_map": {
+  "fatal": "UKATEGORIE 1 (map); Getötete (totals)",
+  "serious": "UKATEGORIE 2 (map); seriously injured, estimated (totals)",
+  "slight": "UKATEGORIE 3 (map); Verletzte minus seriously injured (totals)"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian; in the totals, pedestrians killed or hurt",
+  "Cyclist": "involving a cyclist (and no pedestrian); in the totals, people on bicycles and pedelecs",
+  "Motorcyclist": "involving a motorcycle or moped; in the totals, people on motorcycles and mopeds",
+  "Other": "other road users, such as e-scooters, buses and trams; in the totals, goods vehicles and others",
+  "Car occupant": "involving cars and goods vehicles only; in the totals, people in cars"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "bezirke",
+   "label": "Stadtbezirke",
+   "count": 25,
+   "boundary": "Munich's 25 Stadtbezirke"
+  }
+ ],
+ "match": "Accidents placed in the Stadtbezirk their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)",
+   "url": "https://unfallatlas.statistikportal.de/",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Bayerisches Landesamt für Statistik, Straßenverkehrsunfälle in Bayern (H1100D annual reports 2018 to 2024; H1101C monthly reports 2024)",
+   "url": "https://www.statistik.bayern.de/statistik/wirtschaft_handel/verkehr/index.html",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Landeshauptstadt München, Bevölkerung in den Stadtbezirken am 31.12.2024",
+   "url": "https://opendata.muenchen.de/dataset/bevoelkerung-stadtbezirken",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Landeshauptstadt München, GeoPortal: Stadtbezirke (WFS)",
+   "url": "https://geoportal.muenchen.de/",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  }
+ ],
+ "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas), Bayerisches Landesamt für Statistik and Landeshauptstadt München.",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's deaths by road user are the statistical office's own counts by vehicle.",
+  "The statistical office's annual tables don't split off the seriously injured, so they're estimated: 6.4% of people hurt in 2024's monthly reports were seriously injured, and other years scale the atlas's serious accidents to match.",
+  "The city's register of residents (used for the map's Stadtbezirke) runs about 7% above the official population, which uses the 2022 Census.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

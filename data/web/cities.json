@@ -644,6 +644,34 @@
    }
   },
   {
+   "slug": "munich",
+   "name": "Munich",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    48.1372,
+    11.5756
+   ],
+   "population": 1505005,
+   "years": [
+    2018,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 13.8,
+    "deaths_per_100k": 0.92,
+    "ksi": 450.4,
+    "ksi_per_100k": 29.9
+   }
+  },
+  {
    "slug": "newcastle",
    "name": "Newcastle upon Tyne",
    "country": "United Kingdom",
