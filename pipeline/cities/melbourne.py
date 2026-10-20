@@ -8,6 +8,7 @@ from __future__ import annotations
 import geopandas as gpd
 import pandas as pd
 
+from ..common import abs as absau
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.fetch import fetch, get_json
 from ..common.geo import points_in_areas
@@ -18,6 +19,20 @@ SLUG, CRS, POP_YEAR = "melbourne", 28355, 2021
 VIC = "https://discover.data.vic.gov.au/api/3/action/package_show"
 COM = "https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets"
 AREAS, POP = "small-areas-for-census-of-land-use-and-employment-clue", "city-of-melbourne-population-forecasts-by-small-area-2020-2040"
+JOBS = "employment-by-block-by-clue-industry"  # Census of Land Use and Employment (CLUE), jobs by block
+
+
+def clue_jobs(raw) -> tuple[pd.Series, int]:
+    """Jobs by CLUE small area in the latest CLUE census year (the city surveys the CBD every year, other areas in turn)."""
+    f = raw / "clue_jobs_by_small_area.csv"
+    if not f.exists():
+        d = get_json(f"{COM}/{JOBS}/records", {"select": "census_year,clue_small_area,sum(total_jobs_in_block) as jobs",
+                                              "group_by": "census_year,clue_small_area", "limit": 100, "order_by": "census_year desc"})
+        pd.DataFrame(d["results"]).to_csv(f, index=False)
+    d = pd.read_csv(f)
+    d["year"] = d.census_year.astype(str).str[:4].astype(int)
+    d = d[d.year == d.year.max()]
+    return d.set_index(d.clue_small_area.str.lower().str.replace(r"\W+", "-", regex=True)).jobs, int(d.year.max())
 
 
 def road_user(p: pd.DataFrame) -> pd.Series:
@@ -71,12 +86,18 @@ def main() -> None:
     placed, outside = points_in_areas(p.dropna(subset=["lat", "lon"]), "lon", "lat", 4326, areas, ["id"], 100)
     codes = list(areas["id"])
     counts = flat_counts(placed, "id", codes, years, USERS, SEVERITIES)
+    jobs, jobs_year = clue_jobs(raw)
+    employed = absau.employed_in(areas, CRS)
+    wd = (resident.reindex(codes).fillna(0) - employed.reindex(codes).fillna(0) + jobs.reindex(codes).fillna(0)).clip(lower=0)
+    print(f"Melbourne: workday population {int(wd.sum()):,} against {int(resident.sum()):,} residents ({int(jobs.sum()):,} CLUE jobs in {jobs_year}, "
+          f"{int(employed.sum()):,} employed residents in 2021); unmatched job areas {sorted(set(jobs.index) - set(codes))}")
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
-        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": POP_YEAR, "when": f"City of Melbourne estimate for {POP_YEAR}"}],
+        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": POP_YEAR, "when": f"City of Melbourne estimate for {POP_YEAR}"},
+                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": jobs_year, "when": f"CLUE {jobs_year} jobs with {POP_YEAR} residents"}],
         "traffic": [],
         "levels": [{"key": "areas", "label": "Small areas", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(resident.get(k, 0))], "c": counts[k]} for k in codes}}],
+                    "areas": {k: {"pop": [int(resident.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
@@ -117,12 +138,16 @@ def meta(years: list[int], n: int, pop: int) -> dict:
              "url": "https://discover.data.vic.gov.au/dataset/victoria-road-crash-data", "licence": "Creative Commons Attribution 4.0 International"},
             {"name": "City of Melbourne Open Data: CLUE small areas and population forecasts by small area", "url": "https://data.melbourne.vic.gov.au/",
              "licence": "Creative Commons Attribution 4.0 International"},
+            {"name": "City of Melbourne Open Data: Census of Land Use and Employment (CLUE), jobs by block",
+             "url": "https://data.melbourne.vic.gov.au/explore/dataset/employment-by-block-by-clue-industry/", "licence": "Creative Commons Attribution 4.0 International"},
+            absau.WORKDAY_SOURCES[1],
         ],
         "attribution": "Victoria Department of Transport and Planning and City of Melbourne, licensed under CC BY 4.0.",
         "caveats": [
             "The City of Melbourne is the small central council area, not the whole metropolitan area, and many people hurt there live elsewhere.",
             "Residents come from the city's own figures for 2021, part of its population forecasts.",
-            "There are no citywide traffic counts on the same basis, so the map has residents only.",
+            "Workday population is residents, minus employed residents (2021 Census, shared from SA2s by area), plus the jobs the city's own Census of Land Use and Employment counts in each small area. CLUE surveys the CBD every year and other areas in turn, so some areas' jobs are a few years old.",
+            "There are no citywide traffic counts on the same basis, so the map has residents and workday population only.",
         ],
     }
 

@@ -66,12 +66,23 @@
    "name": "City of Melbourne Open Data: CLUE small areas and population forecasts by small area",
    "url": "https://data.melbourne.vic.gov.au/",
    "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "City of Melbourne Open Data: Census of Land Use and Employment (CLUE), jobs by block",
+   "url": "https://data.melbourne.vic.gov.au/explore/dataset/employment-by-block-by-clue-industry/",
+   "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "Australian Bureau of Statistics, 2021 Census G46 labour force status by SA2 (employed people by place of usual residence)",
+   "url": "https://data.api.abs.gov.au/",
+   "licence": "Creative Commons Attribution 4.0 International"
   }
  ],
  "attribution": "Victoria Department of Transport and Planning and City of Melbourne, licensed under CC BY 4.0.",
  "caveats": [
   "The City of Melbourne is the small central council area, not the whole metropolitan area, and many people hurt there live elsewhere.",
   "Residents come from the city's own figures for 2021, part of its population forecasts.",
-  "There are no citywide traffic counts on the same basis, so the map has residents only."
+  "Workday population is residents, minus employed residents (2021 Census, shared from SA2s by area), plus the jobs the city's own Census of Land Use and Employment counts in each small area. CLUE surveys the CBD every year and other areas in turn, so some areas' jobs are a few years old.",
+  "There are no citywide traffic counts on the same basis, so the map has residents and workday population only."
  ]
 }

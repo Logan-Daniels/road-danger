@@ -84,11 +84,30 @@ def workday_sa2(residents: pd.Series) -> pd.Series:
     z = zipfile.ZipFile(WPP_FILE)
     name = next(n for n in z.namelist() if n.endswith("W01B_AUST_POW_SA2.csv"))
     w = pd.read_csv(z.open(name), dtype={"POW_SA2_CODE_2021": str}).set_index("POW_SA2_CODE_2021")["P_Tot_Tot"]
+    e = employed_sa2()
+    idx = residents.index
+    return (residents - e.reindex(idx).fillna(0) + w.reindex(idx).fillna(0)).clip(lower=0)
+
+
+def employed_sa2() -> pd.Series:
+    """Employed people by SA2 of usual residence, 2021 Census (G46, persons, all ages)."""
     if not G46_FILE.exists():
+        G46_FILE.parent.mkdir(parents=True, exist_ok=True)
         r = requests.get(G46, params={"startPeriod": 2021}, headers={**UA, "Accept": "application/vnd.sdmx.data+csv"}, timeout=600)
         r.raise_for_status()
         G46_FILE.write_bytes(r.content)
     e = pd.read_csv(G46_FILE, dtype=str)
-    e = pd.Series(pd.to_numeric(e["OBS_VALUE"], errors="coerce").values, index=e["REGION"].values)
-    idx = residents.index
-    return (residents - e.reindex(idx).fillna(0) + w.reindex(idx).fillna(0)).clip(lower=0)
+    return pd.Series(pd.to_numeric(e["OBS_VALUE"], errors="coerce").values, index=e["REGION"].values)
+
+
+def employed_in(areas: gpd.GeoDataFrame, crs: int) -> pd.Series:
+    """Employed residents (2021 Census) in areas that aren't SA2s, sharing each overlapping SA2's count by area."""
+    x0, y0, x1, y1 = areas.to_crs(4326).total_bounds
+    sa = layer("SA2", {"where": "1=1", "geometry": f"{x0},{y0},{x1},{y1}", "geometryType": "esriGeometryEnvelope", "inSR": 4326,
+                       "spatialRel": "esriSpatialRelIntersects"}).to_crs(crs)
+    code = next(c for c in sa.columns if c.lower() == "sa2_code_2021")
+    sa["emp"] = employed_sa2().reindex(sa[code].astype(str)).fillna(0).values
+    sa["whole"] = sa.area
+    bits = gpd.overlay(sa[["emp", "whole", "geometry"]], areas[["id", "geometry"]].to_crs(crs), how="intersection")
+    bits["share"] = bits.emp * bits.area / bits.whole
+    return bits.groupby("id").share.sum()
