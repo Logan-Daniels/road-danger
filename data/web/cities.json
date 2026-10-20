@@ -114,6 +114,34 @@
    }
   },
   {
+   "slug": "brisbane",
+   "name": "Brisbane",
+   "country": "Australia",
+   "country_code": "AU",
+   "centre": [
+    -27.4698,
+    153.0251
+   ],
+   "population": 1375046,
+   "years": [
+    2010,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 26.4,
+    "deaths_per_100k": 1.92,
+    "ksi": 1521.8,
+    "ksi_per_100k": 110.7
+   }
+  },
+  {
    "slug": "bristol",
    "name": "Bristol",
    "country": "United Kingdom",
