@@ -489,3 +489,10 @@ INEGI's ATUS and OpenStreetMap as for Mexico City, plus:
 |---|---|---|---|
 | SEDATU, CONAPO and INEGI, Metrópolis de México 2020, part 17 (the Zona Metropolitana de Monterrey's 16 municipalities) | https://www.gob.mx/cms/uploads/attachment/file/864734/METRO_POLIS_DE_ME_XICO_2020_18102023_Parte17.pdf | Free use citing the source | 20 October 2026 |
 | INEGI, Censo de Población y Vivienda 2020, ITER for Nuevo León (`iter_19_cpv2020_csv.zip`) | https://www.inegi.org.mx/programas/ccpv/2020/ | INEGI terms of free use | 20 October 2026 |
+
+### Netherlands: Amsterdam, Rotterdam, The Hague, Utrecht
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Rijkswaterstaat, Verkeersongevallen: Bestand geRegistreerde Ongevallen in Nederland (BRON), 2016 to 2025 (`https://downloads.rijkswaterstaatdata.nl/bron/01-01-2016_31-12-2025.zip`) | https://data.overheid.nl/dataset/9841-verkeersongevallen---bestand-geregistreerde-ongevallen-nederland | CC0 1.0 | 20 October 2026 |
+| CBS, Wijk- en buurtkaart 2024 with Kerncijfers wijken en buurten, via PDOK's WFS (`https://service.pdok.nl/cbs/wijkenbuurten/2024/wfs/v1_0`, layer `wijkenbuurten:wijken`) | https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2024 | CC BY 4.0 | 20 October 2026 |

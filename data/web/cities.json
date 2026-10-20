@@ -2,6 +2,35 @@
  "schema": 1,
  "cities": [
   {
+   "slug": "amsterdam",
+   "name": "Amsterdam",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "centre": [
+    52.3676,
+    4.9041
+   ],
+   "population": 931290,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 16.8,
+    "deaths_per_100k": 1.8
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "collisions"
+  },
+  {
    "slug": "auckland",
    "name": "Auckland",
    "country": "New Zealand",
@@ -2351,6 +2380,35 @@
    "unit": "people"
   },
   {
+   "slug": "rotterdam",
+   "name": "Rotterdam",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "centre": [
+    51.9244,
+    4.4777
+   ],
+   "population": 670595,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 14.6,
+    "deaths_per_100k": 2.18
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "collisions"
+  },
+  {
    "slug": "sagamihara",
    "name": "Sagamihara",
    "country": "Japan",
@@ -2711,6 +2769,35 @@
    "unit": "people"
   },
   {
+   "slug": "thehague",
+   "name": "The Hague",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "centre": [
+    52.0705,
+    4.3007
+   ],
+   "population": 566210,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 10.4,
+    "deaths_per_100k": 1.84
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "collisions"
+  },
+  {
    "slug": "tokyo",
    "name": "Tokyo",
    "country": "Japan",
@@ -2767,6 +2854,35 @@
    "fatal_days": 30,
    "serious": true,
    "unit": "people"
+  },
+  {
+   "slug": "utrecht",
+   "name": "Utrecht",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "centre": [
+    52.0907,
+    5.1214
+   ],
+   "population": 374215,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 6,
+    "deaths_per_100k": 1.6
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "collisions"
   },
   {
    "slug": "vienna",
