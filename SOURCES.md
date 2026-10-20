@@ -511,3 +511,11 @@ INEGI's ATUS and OpenStreetMap as for Mexico City, plus:
 | Statistics Finland, road traffic accidents with personal injuries, located (WFS `https://geo.stat.fi/geoserver/tieliikenne/wfs`, layers `tieliikenne_2015` to `tieliikenne_2024`) | https://www.stat.fi/en/statistics/ton | CC BY 4.0 | 20 October 2026 |
 | Statistics Finland, StatFin table 12z7: personal injuries in road traffic accidents by area, road class, place of accident and road user (PxWeb API) | https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ton/statfin_ton_pxt_12z7.px/ | CC BY 4.0 | 20 October 2026 |
 | Statistics Finland, Paavo: open data by postal code area, 2024 (WFS `postialue:pno_tilasto_2024`) | https://www.stat.fi/en/services/statistical-data-services/paavo | CC BY 4.0 | 20 October 2026 |
+
+### Estonia: Tallinn
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Transpordiamet, Inimkannatanutega liiklusõnnetuste andmed, 2011 to 2026 (`https://pilv.transpordiamet.ee/s/Iiee4OAYFq4lT1v/download?path=%2F&files=lo_2011_2026.csv`) | https://andmed.eesti.ee/datasets/inimkannatanutega-liiklusonnetuste-andmed | CC BY 3.0 | 20 October 2026 |
+| Statistics Estonia, RV0240: population by sex, age and place of residence, 1 January 2025 (PxWeb API) | https://andmed.stat.ee/en/stat/rahvastik__rahvastikunaitajad-ja-koosseis__rahvaarv-ja-rahvastiku-koosseis/RV0240 | CC BY 4.0 | 20 October 2026 |
+| OpenStreetMap contributors, Tallinn's linnaosad (admin level 9), via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |

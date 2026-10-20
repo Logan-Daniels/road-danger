@@ -3007,6 +3007,35 @@
    "unit": "people"
   },
   {
+   "slug": "tallinn",
+   "name": "Tallinn",
+   "country": "Estonia",
+   "country_code": "EE",
+   "centre": [
+    59.437,
+    24.7536
+   ],
+   "population": 456518,
+   "years": [
+    2011,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 6,
+    "deaths_per_100k": 1.31
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "people"
+  },
+  {
    "slug": "tampere",
    "name": "Tampere",
    "country": "Finland",

@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "tallinn",
+ "name": "Tallinn",
+ "country": "Estonia",
+ "country_code": "EE",
+ "centre": [
+  59.437,
+  24.7536
+ ],
+ "counts": "people",
+ "boundary": {
+  "description": "The City of Tallinn, mapped by its eight city districts (linnaosad)",
+  "source": "OpenStreetMap's administrative boundaries (admin level 9)",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "population": {
+  "value": 456518,
+  "year": 2025,
+  "source": "Statistics Estonia, RV0240: population by place of residence, 1 January 2025",
+  "url": "https://andmed.stat.ee/en/stat/rahvastik__rahvastikunaitajad-ja-koosseis__rahvaarv-ja-rahvastiku-koosseis/RV0240",
+  "when": "1 January 2025"
+ },
+ "years": [
+  2011,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Killed: died within 30 days of the accident",
+  "fatal_days": 30,
+  "slight": "Injured: everyone hurt but not killed (the open file doesn't separate serious injuries)",
+  "reported": "Road accidents with casualties recorded by the Police and Border Guard Board, compiled by the Transport Administration"
+ },
+ "severity_map": {
+  "fatal": "Hukkunuid",
+  "slight": "Vigastatuid"
+ },
+ "user_map": {
+  "Pedestrian": "accidents with a pedestrian",
+  "Cyclist": "with a cyclist (and no pedestrian)",
+  "Other": "with a light electric vehicle, such as an e-scooter",
+  "Motorcyclist": "with a motorcycle or moped",
+  "Car occupant": "every other accident (cars, buses, lorries)",
+  "Bus passenger": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "linnaosa",
+   "label": "City districts",
+   "count": 8,
+   "boundary": "Tallinn's eight linnaosad (OpenStreetMap)"
+  }
+ ],
+ "match": "Each accident's casualties placed in the district its coordinates fall in (within 150 m of an edge)",
+ "sources": [
+  {
+   "name": "Transpordiamet, Inimkannatanutega liiklusõnnetuste andmed (data on road accidents with casualties), 2011 to 2026",
+   "url": "https://andmed.eesti.ee/datasets/inimkannatanutega-liiklusonnetuste-andmed",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "name": "Statistics Estonia, RV0240: population by sex, age and place of residence, 1 January 2025",
+   "url": "https://andmed.stat.ee/en/stat/rahvastik__rahvastikunaitajad-ja-koosseis__rahvaarv-ja-rahvastiku-koosseis/RV0240",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "OpenStreetMap, administrative boundaries via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database License 1.0"
+  }
+ ],
+ "attribution": "Transpordiamet (CC BY 3.0); Statistics Estonia; © OpenStreetMap contributors.",
+ "caveats": [
+  "The file counts the people killed and injured in each accident but not who they were, so each accident's casualties go to its most vulnerable party: pedestrian, then cyclist, then e-scooter or other light vehicle, then motorcyclist or moped rider, then car occupant.",
+  "99% of the casualties have coordinates inside a district; the rest count in the totals but not on the map.",
+  "District populations are the residents on 1 January 2025, used for every year.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}
