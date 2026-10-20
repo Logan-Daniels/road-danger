@@ -62,12 +62,15 @@ def main() -> None:
     codes = list(tracts["id"])
     counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
     res = tracts.set_index("id")["resident"]
+    wd = (res + canada.workday_delta().reindex(res.index).fillna(0)).clip(lower=0)
+    print(f"Ottawa: workday population {int(wd.sum()):,} against {int(res.sum()):,} residents")
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
-        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2021}],
+        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2021},
+                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2021, "when": "2021 Census residents and places of work"}],
         "traffic": [],
         "levels": [{"key": "tracts", "label": "Census tracts", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(res.get(k, 0))], "c": counts[k]} for k in codes}}],
+                    "areas": {k: {"pop": [int(res.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
@@ -100,6 +103,7 @@ def meta(years: list[int], n: int, pop: int) -> dict:
         "levels": [{"key": "tracts", "label": "Census tracts", "count": n, "boundary": "2021 census tracts inside the city"}],
         "match": "Collisions placed in the census tract their coordinates fall in (within 100 m of an edge)",
         "sources": [
+            *canada.WORKDAY_SOURCES,
             {"name": "City of Ottawa, Tabular Transportation Collision Data (yearly)", "url": "https://open.ottawa.ca/",
              "licence": "Open Government Licence – City of Ottawa"},
             {"name": "Statistics Canada, 2021 Census population (tables 98-10-0002 and 98-10-0015) and cartographic boundary files",
@@ -108,7 +112,8 @@ def meta(years: list[int], n: int, pop: int) -> dict:
         "attribution": "City of Ottawa (Open Government Licence – City of Ottawa); Statistics Canada (Statistics Canada Open Licence).",
         "caveats": [
             "Ottawa's data count the people killed and injured in each collision but not who they were, so the map can't be split by road user.",
-            "There are no citywide traffic counts on the same basis, so the map has residents only.",
+            canada.WORKDAY_CAVEAT,
+            "There are no citywide traffic counts on the same basis, so the map has residents and workday population only.",
         ],
     }
 

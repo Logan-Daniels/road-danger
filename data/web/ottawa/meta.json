@@ -53,6 +53,16 @@
  "match": "Collisions placed in the census tract their coordinates fall in (within 100 m of an edge)",
  "sources": [
   {
+   "name": "Statistics Canada, 2021 Census, Table 98-10-0496-01 (employed labour force by census tract of work)",
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810049601",
+   "licence": "Statistics Canada Open Licence"
+  },
+  {
+   "name": "Statistics Canada, 2021 Census, Table 98-10-0478-01 (place of work status by census tract of residence)",
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810047801",
+   "licence": "Statistics Canada Open Licence"
+  },
+  {
    "name": "City of Ottawa, Tabular Transportation Collision Data (yearly)",
    "url": "https://open.ottawa.ca/",
    "licence": "Open Government Licence – City of Ottawa"
@@ -66,6 +76,7 @@
  "attribution": "City of Ottawa (Open Government Licence – City of Ottawa); Statistics Canada (Statistics Canada Open Licence).",
  "caveats": [
   "Ottawa's data count the people killed and injured in each collision but not who they were, so the map can't be split by road user.",
-  "There are no citywide traffic counts on the same basis, so the map has residents only."
+  "Workday population is residents, minus employed residents who work at home or at a usual workplace, plus the people who work in each area (at home or at a usual workplace), from the 2021 Census, taken in May 2021 during the pandemic, when many people worked from home. People with no fixed workplace are counted at home.",
+  "There are no citywide traffic counts on the same basis, so the map has residents and workday population only."
  ]
 }

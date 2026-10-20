@@ -8,6 +8,7 @@ import geopandas as gpd
 import numpy as np
 import pandas as pd
 
+from ...common import canada
 from ...common.export import flat_counts, report, write_areas, write_json
 from ...common.geo import points_in_areas
 from ...common.schema import SCHEMA_VERSION, USERS, dirs
@@ -67,14 +68,21 @@ def main() -> None:
 
     prof = profiles(raw)
     codes = list(hoods["id"])
+    tracts, _, _ = canada.city_tracts("3520005", "535", CRS)  # the City of Toronto's census tracts, which build its neighbourhoods
+    tracts["delta"] = canada.workday_delta().reindex(tracts["CTUID"]).fillna(0).values
+    pts = gpd.GeoDataFrame(tracts[["delta"]], geometry=tracts.representative_point(), crs=CRS)
+    delta = gpd.sjoin(pts, hoods[["id", "geometry"]], how="inner", predicate="within").groupby("id")["delta"].sum()
+    wd = (prof["resident"].reindex(codes).fillna(0) + delta.reindex(codes).fillna(0)).clip(lower=0)
+    print(f"Toronto: workday population {int(wd.sum()):,} against {int(prof['resident'].reindex(codes).sum()):,} residents")
     c = flat_counts(k, "id", codes, years, USERS, SEVERITIES)
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2021},
-                       {"key": "walk", "label": "Walking to work", "per": 1_000, "year": 2021, "user": "Pedestrian"}],
+                       {"key": "walk", "label": "Walking to work", "per": 1_000, "year": 2021, "user": "Pedestrian"},
+                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2021, "when": "2021 Census residents and places of work"}],
         "traffic": [],
         "levels": [{"key": "neighbourhoods", "label": "Neighbourhoods", "file": "areas.geojson", "roads": {},
-                    "areas": {code: {"pop": [int(prof["resident"].get(code, 0)), int(prof["walk"].get(code, 0))],
+                    "areas": {code: {"pop": [int(prof["resident"].get(code, 0)), int(prof["walk"].get(code, 0)), int(wd.get(code, 0))],
                                      "c": c[code]} for code in codes}}],
         "extras": {},
     }
@@ -133,6 +141,7 @@ def meta(years: list[int], y30: list[int], n: int) -> dict:
                     "boundary": "The City of Toronto's 158 neighbourhoods (2021)"}],
         "match": "KSI records placed in the neighbourhood their coordinates fall in (within 100 m of an edge)",
         "sources": [
+            *canada.WORKDAY_SOURCES,
             {"name": "Toronto Police Service, KSI open data", "url": download.KSI, "licence": "Open Government Licence – Ontario"},
             {"name": "Toronto Police Service, Traffic Collisions open data (fatal collisions)", "url": download.COLLISIONS,
              "licence": "Open Government Licence – Ontario"},
@@ -146,6 +155,7 @@ def meta(years: list[int], y30: list[int], n: int) -> dict:
             "Toronto Police publish only collisions in which someone was killed or seriously injured, so slight injuries aren't available.",
             "Toronto Police made the rules for reportable collisions stricter in 2014, so earlier years may not be fully comparable.",
             "Walking to work comes from the 2021 Census, taken during the pandemic, when many people worked from home.",
+            canada.WORKDAY_CAVEAT,
             "Traffic counts aren't available on the same basis, so Toronto's map has population measures only.",
         ],
     }

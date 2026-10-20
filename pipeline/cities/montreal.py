@@ -42,8 +42,11 @@ def main() -> None:
     arr["name"] = arr[cols["nom"]]
 
     tracts, city, people_2021 = canada.city_tracts(CSDUID, CMAUID, CRS)
-    pts = gpd.GeoDataFrame(tracts[["resident"]], geometry=tracts.representative_point(), crs=CRS)
-    pop = gpd.sjoin(pts, arr[["id", "geometry"]], how="inner", predicate="within").groupby("id")["resident"].sum()
+    tracts["delta"] = canada.workday_delta().reindex(tracts["CTUID"]).fillna(0).values
+    pts = gpd.GeoDataFrame(tracts[["resident", "delta"]], geometry=tracts.representative_point(), crs=CRS)
+    joined = gpd.sjoin(pts, arr[["id", "geometry"]], how="inner", predicate="within").groupby("id")[["resident", "delta"]].sum()
+    pop, wd = joined["resident"], (joined["resident"] + joined["delta"]).clip(lower=0)
+    print(f"Montréal: workday population {int(wd.sum()):,} against {int(pop.sum()):,} residents")
 
     c = pd.read_csv(csv, low_memory=False)
     c["year"] = pd.to_numeric(c["AN"], errors="coerce")
@@ -62,10 +65,11 @@ def main() -> None:
     counts = flat_counts(p, "id", codes, years, USERS, ["fatal"])
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": ["fatal"], "values": None,
-        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2021}],
+        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2021},
+                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2021, "when": "2021 Census residents and places of work"}],
         "traffic": [],
         "levels": [{"key": "arrondissements", "label": "Boroughs", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(pop.get(k, 0))], "c": counts[k]} for k in codes}}],
+                    "areas": {k: {"pop": [int(pop.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
@@ -101,6 +105,7 @@ def meta(years: list[int], n: int, pop: int, days30: bool) -> dict:
         "levels": [{"key": "arrondissements", "label": "Boroughs", "count": n, "boundary": "The city's 19 boroughs (arrondissements)"}],
         "match": "Collisions placed in the borough their coordinates fall in (within 100 m of an edge)",
         "sources": [
+            *canada.WORKDAY_SOURCES,
             {"name": "Ville de Montréal, Collisions routières", "url": "https://donnees.montreal.ca/dataset/collisions-routieres",
              "licence": "Creative Commons Attribution 4.0"},
             {"name": "Ville de Montréal, Limites administratives de l'agglomération", "url": "https://donnees.montreal.ca/dataset/limites-administratives-agglomeration",
@@ -112,7 +117,8 @@ def meta(years: list[int], n: int, pop: int, days30: bool) -> dict:
         "caveats": [
             "Montréal's data give deaths and injuries for pedestrians, cyclists and motorcyclists, but don't split injuries by how serious they were, so the map shows deaths only.",
             "Deaths of people in cars, trucks and buses can't be told apart, so they're all counted as car occupants.",
-            "There are no citywide traffic counts on the same basis, so the map has residents only.",
+            canada.WORKDAY_CAVEAT,
+            "There are no citywide traffic counts on the same basis, so the map has residents and workday population only.",
         ],
     }
 
