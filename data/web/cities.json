@@ -754,6 +754,34 @@
    }
   },
   {
+   "slug": "sydney",
+   "name": "Sydney",
+   "country": "Australia",
+   "country_code": "AU",
+   "centre": [
+    -33.8688,
+    151.2093
+   ],
+   "population": 248706,
+   "years": [
+    2018,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 5,
+    "deaths_per_100k": 2.01,
+    "ksi": 114.4,
+    "ksi_per_100k": 46
+   }
+  },
+  {
    "slug": "toronto",
    "name": "Toronto",
    "country": "Canada",

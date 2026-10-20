@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "slug": "sydney",
+ "name": "Sydney",
+ "country": "Australia",
+ "country_code": "AU",
+ "nation": "New South Wales",
+ "centre": [
+  -33.8688,
+  151.2093
+ ],
+ "boundary": {
+  "description": "The City of Sydney, the area governed by the City of Sydney council (the ABS's local government area 'Sydney')",
+  "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021): local government areas and statistical area 2 units",
+  "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3"
+ },
+ "population": {
+  "value": 248706,
+  "year": 2025,
+  "source": "Australian Bureau of Statistics, estimated resident population at 30 June 2025, summed over the 16 SA2s in the City of Sydney",
+  "url": "https://www.abs.gov.au/statistics/people/population/regional-population",
+  "when": "June 2025 estimate"
+ },
+ "years": [
+  2018,
+  2024
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the crash",
+  "fatal_days": 30,
+  "serious": "Seriously injured, as Transport for NSW records it (people admitted to hospital)",
+  "slight": "Moderately injured or minor and other injuries",
+  "reported": "Crashes on roads open to the public, reported to the NSW Police Force"
+ },
+ "severity_map": {
+  "fatal": "No. killed",
+  "serious": "No. seriously injured",
+  "slight": "No. moderately injured + No. minor-other injured"
+ },
+ "user_map": {
+  "Other": "everyone: the crash table counts the people hurt in each crash, but not who they were"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "sa2",
+   "label": "Neighbourhoods",
+   "count": 16,
+   "boundary": "the ABS's 2021 statistical area 2 (SA2) units inside the City of Sydney"
+  }
+ ],
+ "match": "Crashes in the City of Sydney placed in the SA2 their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Transport for NSW, NSW Crash Data (2018-2022 and 2020-2024 releases)",
+   "url": "https://opendata.transport.nsw.gov.au/dataset/nsw-crash-data",
+   "licence": "Creative Commons Attribution"
+  },
+  {
+   "name": "Australian Bureau of Statistics, ASGS Edition 3 boundaries and estimated resident population by SA2",
+   "url": "https://www.abs.gov.au/",
+   "licence": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "attribution": "Transport for NSW and the Australian Bureau of Statistics, licensed under Creative Commons Attribution.",
+ "caveats": [
+  "The City of Sydney is the central council area: far more people work and visit there than live there, so rates per resident are high.",
+  "The crash table counts the people killed and injured in each crash but not who they were, so the map can't be split by road user.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}
