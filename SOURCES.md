@@ -97,3 +97,13 @@ Attribution: the City of Chicago's required disclaimer is in `pipeline/cities/ch
 | City and County of San Francisco, Traffic Crashes Resulting in Injury: Victims Involved (DataSF) | https://data.sfgov.org/d/nwes-mmgh | Open Data Commons PDDL | 20 October 2026 |
 | District of Columbia, Crashes in DC (crashes with an injury or death) | https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Safety_WebMercator/MapServer/24 | Creative Commons Attribution 4.0 | 20 October 2026 |
 | U.S. Census Bureau boundary files, ACS and 2020 Census, as for Chicago, for Texas, New York, California and DC | https://www2.census.gov/geo/tiger/GENZ2023/shp/ and https://api.census.gov/data/ | Public domain | 20 October 2026 |
+
+## France: Paris, Lyon and Marseille
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| ONISR, Bases de données annuelles des accidents corporels de la circulation routière (BAAC), 2019 to 2024: caractéristiques, usagers, véhicules | https://www.data.gouv.fr/datasets/53698f4ca3a729239d2036df/ | Licence Ouverte / Open Licence (Etalab) | 20 October 2026 |
+| geo.api.gouv.fr: arrondissement boundaries and populations, and commune populations (IGN, INSEE) | https://geo.api.gouv.fr/ | Licence Ouverte / Open Licence (Etalab) | 20 October 2026 |
+
+Kept on disk: `data/interim/fr/baac_accidents.parquet` and `baac_people.parquet`, cut to departments 75, 69 and 13; the national CSVs are deleted after the cut.
+Attribution: "Source: Observatoire national interministériel de la sécurité routière (BAAC), data.gouv.fr; IGN and INSEE via geo.api.gouv.fr. Licence Ouverte."

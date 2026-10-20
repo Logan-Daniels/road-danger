@@ -22,7 +22,7 @@ def summarize(slug: str, cas: pd.DataFrame, years: list[int], users: list[str], 
     share = share / share.sum() * 100 if share.sum() > 0 else share * 0
     out = {
         "schema": SCHEMA_VERSION, "slug": slug, "years": years,
-        "population": {"value": int(population), "year": int(population_year)},
+        "population": {"value": int(population), "year": int(population_year) if population_year else None},
         "deaths": deaths.round(2).tolist(),
         "deaths_per_100k": (deaths / p).round(3).tolist(),
         "deaths_by_user": {u: du.loc[u].round(2).tolist() for u in users},

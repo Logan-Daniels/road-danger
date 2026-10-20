@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "slug": "lyon",
+ "name": "Lyon",
+ "country": "France",
+ "country_code": "FR",
+ "nation": null,
+ "centre": [
+  45.764,
+  4.8357
+ ],
+ "boundary": {
+  "description": "The commune of Lyon, made up of its 9 arrondissements",
+  "source": "geo.api.gouv.fr (IGN boundaries, INSEE codes)",
+  "url": "https://geo.api.gouv.fr/"
+ },
+ "population": {
+  "value": 519127,
+  "year": null,
+  "source": "INSEE, latest legal population of the commune, via geo.api.gouv.fr",
+  "url": "https://geo.api.gouv.fr/"
+ },
+ "years": [
+  2019,
+  2024
+ ],
+ "definitions": {
+  "fatal": "Killed: died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "In hospital for more than 24 hours (a French definition, unlike Britain's serious injury)",
+  "slight": "Slightly injured: treated, but in hospital for no more than 24 hours",
+  "reported": "Injury accidents on public roads reported to the police or gendarmerie (BAAC, ONISR)"
+ },
+ "severity_map": {
+  "fatal": "grav 2 (tué)",
+  "serious": "grav 3 (blessé hospitalisé)",
+  "slight": "grav 4 (blessé léger)"
+ },
+ "user_map": {
+  "Pedestrian": "catu 3",
+  "Cyclist": "occupants of bicycles and e-bikes (catv 01, 80)",
+  "Motorcyclist": "occupants of mopeds, scooters, motorcycles, quads and three-wheelers",
+  "Car occupant": "occupants of cars, light quadricycles and vans (catv 03, 07, 10)",
+  "Bus passenger": "occupants of buses and coaches (catv 37, 38)",
+  "Other": "occupants of goods vehicles, trams, e-scooters and everything else"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "arrondissements",
+   "label": "Arrondissements",
+   "count": 9,
+   "boundary": "Municipal arrondissements"
+  }
+ ],
+ "match": "Accidents placed in the arrondissement their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "ONISR, Bases de données annuelles des accidents corporels de la circulation routière (BAAC), 2019 to 2024",
+   "url": "https://www.data.gouv.fr/datasets/53698f4ca3a729239d2036df/",
+   "licence": "Licence Ouverte / Open Licence (Etalab)"
+  },
+  {
+   "name": "geo.api.gouv.fr: commune and arrondissement boundaries and populations",
+   "url": "https://geo.api.gouv.fr/",
+   "licence": "Licence Ouverte / Open Licence (Etalab)"
+  }
+ ],
+ "attribution": "Source: Observatoire national interministériel de la sécurité routière (BAAC), data.gouv.fr; IGN and INSEE via geo.api.gouv.fr. Licence Ouverte.",
+ "caveats": [
+  "France's national files changed format in 2019, so the map starts in 2019.",
+  "A serious injury in France means more than 24 hours in hospital, so serious injuries aren't compared with other countries.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

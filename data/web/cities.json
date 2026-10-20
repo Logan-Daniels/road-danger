@@ -310,6 +310,34 @@
    }
   },
   {
+   "slug": "lyon",
+   "name": "Lyon",
+   "country": "France",
+   "country_code": "FR",
+   "centre": [
+    45.764,
+    4.8357
+   ],
+   "population": 519127,
+   "years": [
+    2019,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 9.6,
+    "deaths_per_100k": 1.85,
+    "ksi": 134.8,
+    "ksi_per_100k": 26
+   }
+  },
+  {
    "slug": "manchester",
    "name": "Manchester",
    "country": "United Kingdom",
@@ -335,6 +363,34 @@
     "deaths_per_100k": 2.14,
     "ksi": 233.4,
     "ksi_per_100k": 42.3
+   }
+  },
+  {
+   "slug": "marseille",
+   "name": "Marseille",
+   "country": "France",
+   "country_code": "FR",
+   "centre": [
+    43.2965,
+    5.3698
+   ],
+   "population": 886040,
+   "years": [
+    2019,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 27.2,
+    "deaths_per_100k": 3.07,
+    "ksi": 305.8,
+    "ksi_per_100k": 34.5
    }
   },
   {
@@ -389,6 +445,34 @@
     ],
     "deaths": 272.8,
     "deaths_per_100k": 3.1
+   }
+  },
+  {
+   "slug": "paris",
+   "name": "Paris",
+   "country": "France",
+   "country_code": "FR",
+   "centre": [
+    48.8566,
+    2.3522
+   ],
+   "population": 2103778,
+   "years": [
+    2019,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 38.4,
+    "deaths_per_100k": 1.83,
+    "ksi": 397.8,
+    "ksi_per_100k": 18.9
    }
   },
   {

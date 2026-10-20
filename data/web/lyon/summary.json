@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "lyon",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "population": {
+  "value": 519127,
+  "year": null
+ },
+ "deaths": [
+  13,
+  5,
+  13,
+  7,
+  14,
+  9
+ ],
+ "deaths_per_100k": [
+  2.504,
+  0.963,
+  2.504,
+  1.348,
+  2.697,
+  1.734
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   6,
+   1,
+   7,
+   0,
+   4,
+   3
+  ],
+  "Cyclist": [
+   2,
+   1,
+   1,
+   2,
+   4,
+   3
+  ],
+  "Motorcyclist": [
+   3,
+   2,
+   2,
+   2,
+   3,
+   0
+  ],
+  "Car occupant": [
+   2,
+   1,
+   3,
+   0,
+   2,
+   2
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   0,
+   0,
+   3,
+   1,
+   1
+  ]
+ },
+ "recent": {
+  "years": [
+   2020,
+   2024
+  ],
+  "deaths": 9.6,
+  "deaths_per_100k": 1.85,
+  "ksi": 134.8,
+  "ksi_per_100k": 26
+ },
+ "death_shares": {
+  "years": [
+   2020,
+   2024
+  ],
+  "Pedestrian": 31.2,
+  "Cyclist": 22.9,
+  "Motorcyclist": 18.8,
+  "Car occupant": 16.7,
+  "Bus passenger": 0,
+  "Other": 10.4
+ },
+ "ksi": [
+  209,
+  141,
+  146,
+  149,
+  136,
+  102
+ ],
+ "ksi_per_100k": [
+  40.26,
+  27.16,
+  28.12,
+  28.7,
+  26.2,
+  19.65
+ ]
+}
