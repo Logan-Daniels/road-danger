@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "nagoya",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 2354205,
+  "year": 2026
+ },
+ "deaths": [
+  35,
+  42,
+  22,
+  33,
+  38,
+  35,
+  27
+ ],
+ "deaths_per_100k": [
+  1.487,
+  1.784,
+  0.934,
+  1.402,
+  1.614,
+  1.487,
+  1.147
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   8,
+   19,
+   11,
+   10,
+   14,
+   13,
+   13
+  ],
+  "Cyclist": [
+   9,
+   6,
+   4,
+   6,
+   12,
+   12,
+   1
+  ],
+  "Motorcyclist": [
+   6,
+   9,
+   3,
+   10,
+   5,
+   6,
+   6
+  ],
+  "Car occupant": [
+   8,
+   7,
+   4,
+   3,
+   3,
+   3,
+   6
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   4,
+   1,
+   0,
+   2,
+   4,
+   1,
+   1
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 31,
+  "deaths_per_100k": 1.32
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 39.4,
+  "Cyclist": 22.6,
+  "Motorcyclist": 19.4,
+  "Car occupant": 12.3,
+  "Bus passenger": 1.3,
+  "Other": 5.2
+ }
+}

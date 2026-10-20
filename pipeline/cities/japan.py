@@ -31,6 +31,8 @@ OSAKA_WARDS = {"都島区": 102, "福島区": 103, "此花区": 104, "西区": 1
 YOKOHAMA_WARDS = {"鶴見区": 101, "神奈川区": 102, "西区": 103, "中区": 104, "南区": 105, "保土ケ谷区": 106, "磯子区": 107, "金沢区": 108,
                   "港北区": 109, "戸塚区": 110, "港南区": 111, "旭区": 112, "緑区": 113, "瀬谷区": 114, "栄区": 115, "泉区": 116, "青葉区": 117,
                   "都筑区": 118}
+NAGOYA_WARDS = {"千種区": 101, "東区": 102, "北区": 103, "西区": 104, "中村区": 105, "中区": 106, "昭和区": 107, "瑞穂区": 108, "熱田区": 109,
+                "中川区": 110, "港区": 111, "南区": 112, "守山区": 113, "緑区": 114, "名東区": 115, "天白区": 116}
 CITIES = {
     "osaka": {"name": "Osaka", "police": "62", "pref": "27", "wards": (102, 128), "centre": [34.6937, 135.5023],
               "pop_url": "https://www.city.osaka.lg.jp/hodoshiryo/cmsfiles/contents/0000686/686882/R8-9_suikei.xlsx",
@@ -41,6 +43,11 @@ CITIES = {
                  "pop_kind": "monthly", "pop_when": "the latest month of 2026",
                  "pop_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/maitsuki/suii.html",
                  "government": "the City of Yokohama", "names": YOKOHAMA_WARDS},
+    "nagoya": {"name": "Nagoya", "police": "54", "pref": "23", "wards": (101, 116), "centre": [35.1815, 136.9066], "crs": 6675,
+               "pop_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/707/ca0010f_20261020.xlsx",
+               "pop_kind": "wide", "pop_when": "the latest month",
+               "pop_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003706/1003707.html",
+               "government": "the City of Nagoya", "names": NAGOYA_WARDS},
 }
 
 
@@ -95,7 +102,7 @@ def wards(raw, cfg: dict) -> gpd.GeoDataFrame:
     g = g[pd.to_numeric(g["N03_007"], errors="coerce").between(int(cfg["pref"]) * 1000 + lo, int(cfg["pref"]) * 1000 + hi)]
     g = g.dissolve(by="N03_007", aggfunc="first").reset_index()
     g["id"], g["name"] = g["N03_007"].astype(str), g["N03_005"].fillna(g.get("N03_004"))
-    return g.to_crs(6674 if cfg["pref"] in ("27", "28", "26") else 6677)
+    return g.to_crs(cfg.get("crs") or (6674 if cfg["pref"] in ("27", "28", "26") else 6677))
 
 
 def residents(raw, cfg: dict) -> tuple[pd.Series, int]:
@@ -106,6 +113,8 @@ def residents(raw, cfg: dict) -> tuple[pd.Series, int]:
         f.write_bytes(r.content)
     if cfg.get("pop_kind") == "monthly":
         return monthly(f, cfg)
+    if cfg.get("pop_kind") == "wide":
+        return wide(f, cfg)
     d = pd.read_excel(f, header=None)
     out, total = {}, None
     for _, r in d.iterrows():
@@ -140,6 +149,24 @@ def monthly(f, cfg: dict) -> tuple[pd.Series, int]:
                 months[(2018 + int(m.group(1)), int(m.group(2)))] = vals
     (year, month), vals = max(months.items())
     cfg["pop_when"] = f"1 {calendar.month_name[month]} {year}"  # the table counts residents on the first of each month
+    out = {f"{cfg['pref']}{cfg['names'][n]:03d}": int(v) for n, v in vals.items() if n in cfg["names"]}
+    return pd.Series(out), int(vals["全市"])
+
+
+def wide(f, cfg: dict) -> tuple[pd.Series, int]:
+    """Nagoya's layout: wards down the side, every month since 1998 across, in blocks (households, then population)."""
+    import calendar
+    import unicodedata
+    d = pd.read_excel(f, sheet_name="区別世帯数と人口", header=None)
+    top = next(i for i in range(6, len(d)) if "人口" in str(d.at[i, 0]))
+    block = d.iloc[top:top + len(cfg["names"]) + 1]
+    names = block[1].astype(str).str.strip()
+    c = [c for c in range(2, d.shape[1]) if pd.to_numeric(block[c], errors="coerce").notna().all()][-1]
+    vals = pd.Series(pd.to_numeric(block[c]).values, index=names.values)
+    y = re.search(r"令和(\d+)年", unicodedata.normalize("NFKC", str(d.at[3, c])))
+    m = re.search(r"(\d+)月", unicodedata.normalize("NFKC", str(d.at[4, c])))
+    if y and m:
+        cfg["pop_when"] = f"1 {calendar.month_name[int(m.group(1))]} {2018 + int(y.group(1))}"
     out = {f"{cfg['pref']}{cfg['names'][n]:03d}": int(v) for n, v in vals.items() if n in cfg["names"]}
     return pd.Series(out), int(vals["全市"])
 
