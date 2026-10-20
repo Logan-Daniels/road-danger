@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "slug": "leipzig",
+ "name": "Leipzig",
+ "country": "Germany",
+ "country_code": "DE",
+ "nation": "Saxony",
+ "centre": [
+  51.3397,
+  12.3731
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The City of Leipzig, mapped by its 63 Ortsteile and 10 Stadtbezirke",
+  "source": "Stadt Leipzig, Amt für Statistik und Wahlen: Geodaten der Ortsteile and der Stadtbezirke",
+  "url": "https://opendata.leipzig.de/"
+ },
+ "population": {
+  "value": 633592,
+  "year": 2025,
+  "source": "Stadt Leipzig, Amt für Statistik und Wahlen: residents with their main home in Leipzig, 31 December 2025 (the city's register)",
+  "url": "https://statistik.leipzig.de/opendata/api/kdvalues?kategorie_nr=2&rubrik_nr=1&periode=y&format=csv",
+  "when": "31 December 2025"
+ },
+ "years": [
+  2016,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured: admitted to hospital for at least 24 hours",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury recorded by the police",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
+ },
+ "severity_map": {
+  "fatal": "UKATEGORIE 1 (map); Getötete Personen (totals)",
+  "serious": "UKATEGORIE 2 (map); Schwerverletzte (totals)",
+  "slight": "UKATEGORIE 3 (map); Leichtverletzte (totals)"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a cyclist (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle or moped",
+  "Other": "other road users, such as e-scooters, buses and trams",
+  "Car occupant": "involving cars and goods vehicles only"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "ortsteile",
+   "label": "Ortsteile",
+   "count": 63,
+   "boundary": "Leipzig's 63 Ortsteile"
+  },
+  {
+   "key": "stadtbezirke",
+   "label": "Stadtbezirke",
+   "count": 10,
+   "boundary": "Leipzig's 10 Stadtbezirke"
+  }
+ ],
+ "match": "Accidents placed in the Ortsteil their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)",
+   "url": "https://unfallatlas.statistikportal.de/",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Stadt Leipzig, Amt für Statistik und Wahlen: Verkehrsunfälle (yearly) and Einwohner by Ortsteil (yearly)",
+   "url": "https://statistik.leipzig.de/opendata/api/values?kategorie_nr=10&rubrik_nr=3&periode=y&format=csv",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Stadt Leipzig, Geodaten der Ortsteile and der Stadtbezirke (GeoJSON)",
+   "url": "https://static.leipzig.de/fileadmin/mediendatenbank/leipzig-de/Stadt/02.1_Dez1_Allgemeine_Verwaltung/12_Statistik_und_Wahlen/Geodaten/Ortsteile_Leipzig_UTM33N.json",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Statistisches Landesamt des Freistaates Sachsen, table 46241-003Z (cross-check)",
+   "url": "https://www.statistik.sachsen.de/genonline/online?sequenz=tabelleDownload&selectionname=46241-003Z&regionalschluessel=14713000&format=csv",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  }
+ ],
+ "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas) and Stadt Leipzig, Amt für Statistik und Wahlen.",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's totals by road user share its yearly counts of people out in the atlas's proportions.",
+  "The totals are the city statistics office's; for 2025, it counted 8 deaths, 256 serious and 2,118 slight injuries, and Saxony's statistics office 9, 266 and 2,162.",
+  "Residents are the city's register of people with their main home in Leipzig at 31 December 2025, for the map and the headline rate alike.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

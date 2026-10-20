@@ -289,3 +289,13 @@ Sources not listed above, for the cities and measures added from run 24 onwards 
 | Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations, 2019 to 2025) | https://unfallatlas.statistikportal.de/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
 | IT.NRW, Landesdatenbank NRW: tables 46241-05i (accidents and casualties by Kreis and month) and 12411-01i (population) | https://www.landesdatenbank.nrw.de/ldbnrw/online | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
 | Stadt Köln, geoportal: Bevölkerungszahl Stadtteil and Stadtbezirk | https://geoportal.stadt-koeln.de/arcgis/rest/services/statistische_daten/bevoelkerungszahl_stt_stb/MapServer | Datenlizenz Deutschland – Zero – Version 2.0 (Offene Daten Köln) | 20 October 2026 |
+
+### Germany: Leipzig
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations, 2016 to 2025) | https://unfallatlas.statistikportal.de/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Stadt Leipzig, Amt für Statistik und Wahlen: Verkehrsunfälle (yearly) | https://statistik.leipzig.de/opendata/api/values?kategorie_nr=10&rubrik_nr=3&periode=y&format=csv | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Stadt Leipzig, Amt für Statistik und Wahlen: Einwohner by Ortsteil (yearly) | https://statistik.leipzig.de/opendata/api/kdvalues?kategorie_nr=2&rubrik_nr=1&periode=y&format=csv | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Stadt Leipzig, Geodaten der Ortsteile and der Stadtbezirke (GeoJSON) | https://opendata.leipzig.de/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Statistisches Landesamt des Freistaates Sachsen, table 46241-003Z (latest year, cross-check) | https://www.statistik.sachsen.de/genonline/online | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |

@@ -703,6 +703,37 @@
    "unit": "people"
   },
   {
+   "slug": "leipzig",
+   "name": "Leipzig",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.3397,
+    12.3731
+   ],
+   "population": 633592,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 10.4,
+    "deaths_per_100k": 1.64,
+    "ksi": 270.4,
+    "ksi_per_100k": 42.7
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "liverpool",
    "name": "Liverpool",
    "country": "United Kingdom",
