@@ -77,6 +77,38 @@ FLUX = "https://www.insee.fr/fr/statistiques/fichier/8582949/base-flux-mobilite-
 FLUX_PAGE = "https://www.insee.fr/fr/statistiques/8582949"
 
 
+COUNTERS = "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets"
+NEAR = 20  # metres: an accident this close to a counted arc counts as on it
+
+
+def paris_traffic(arr: gpd.GeoDataFrame) -> tuple[pd.Series, gpd.GeoDataFrame, str]:
+    """Million vehicle-km a year on the arcs of Paris's permanent traffic counters (the City's comptages routiers
+    permanents: mean hourly flow over the 13 months the portal keeps, times 24 x 365 x the arc's length), by
+    arrondissement; the counted arcs; and the period the means cover. Arcs are one direction each."""
+    raw = ROOT / "data" / "raw" / "paris"
+    raw.mkdir(parents=True, exist_ok=True)
+    mf, gf = raw / "arcs_mean_flow.csv", raw / "arcs.geojson"
+    if not mf.exists():
+        r = requests.get(f"{COUNTERS}/comptages-routiers-permanents/exports/csv", headers=UA, timeout=900, params={
+            "select": "iu_ac, avg(q) as q, count(q) as n, min(t_1h) as first, max(t_1h) as last", "group_by": "iu_ac", "delimiter": ";"})
+        r.raise_for_status()
+        mf.write_bytes(r.content)
+    if not gf.exists():
+        r = requests.get(f"{COUNTERS}/referentiel-comptages-routiers/exports/geojson", headers=UA, timeout=900)
+        r.raise_for_status()
+        gf.write_bytes(r.content)
+    f = pd.read_csv(mf, sep=";", dtype={"iu_ac": str})
+    f = f[(f.iu_ac != "*") & (pd.to_numeric(f.n, errors="coerce") >= 24 * 30)]  # at least a month of hours
+    period = f"{str(f['first'].min())[:7]} to {str(f['last'].max())[:7]}"
+    arcs = gpd.read_file(gf).to_crs(2154)
+    arcs["iu_ac"] = arcs["iu_ac"].astype(str)
+    arcs = arcs.merge(f[["iu_ac", "q"]], on="iu_ac", how="inner")
+    arcs["daily"] = pd.to_numeric(arcs.q, errors="coerce").fillna(0) * 24
+    arcs = arcs[arcs.daily > 0]
+    pieces = gpd.overlay(arcs[["daily", "geometry"]], arr[["id", "geometry"]], how="intersection", keep_geom_type=True)
+    return (pieces.daily * pieces.length / 1000 * 365 / 1e6).groupby(pieces["id"]).sum(), arcs, period
+
+
 def commuting() -> tuple[pd.Series, pd.Series]:
     """People leaving each commune or arrondissement to work elsewhere, and people arriving from elsewhere to work there,
     from INSEE's 2022 census home-to-work flows (employed people aged 15 and over; Paris, Lyon and Marseille by arrondissement)."""
@@ -124,13 +156,28 @@ def build(slug: str) -> None:
     out, inn = commuting()
     wd = (pop - out.reindex(pop.index).fillna(0) + inn.reindex(pop.index).fillna(0)).clip(lower=0)
     print(f"{cfg['name']}: workday population {int(wd.sum()):,} against {int(pop.sum()):,} residents")
+    traffic, roads, extra, note = [], {}, {k: {} for k in codes}, None
+    if slug == "paris":
+        mvkm, arcs, period = paris_traffic(arr)
+        pts = gpd.GeoDataFrame(acc[["Num_Acc"]].copy(), geometry=gpd.points_from_xy(acc.lon, acc.lat), crs=4326).to_crs(2154)
+        near = gpd.sjoin_nearest(pts, arcs[["geometry"]], how="left", max_distance=NEAR, distance_col="d")
+        on_ids = set(near.loc[near.d.notna(), "Num_Acc"])
+        counted = flat_counts(p[p["Num_Acc"].isin(on_ids)], "id", codes, YEARS, USERS, SEVERITIES)
+        traffic, roads = [{"key": "t", "label": "Motor traffic", "unit": "vehicle-km", "per": 100}], {"t": "counted"}
+        extra = {k: {"m": counted[k], "t": [round(float(mvkm.get(k, 0)), 2)] * len(YEARS)} for k in codes}
+        note = (f"Traffic is the mean flow on the {len(arcs):,} road arcs of the City of Paris's permanent counters, {period} (the 13 months its open "
+                f"data portal keeps), held at that level for every year; Paris's traffic has fallen since 2019, so earlier years' rates per vehicle-km "
+                f"are overstated. The traffic view counts only casualties within {NEAR} m of a counted arc.")
+        print(f"Paris: {len(arcs):,} counted arcs, {arcs.length.sum() / 1000:,.0f} km, {mvkm.sum():,.0f} million vehicle-km a year ({period}); "
+              f"{len(on_ids):,} of {len(acc):,} accidents within {NEAR} m")
     data = {
         "schema": SCHEMA_VERSION, "slug": slug, "years": YEARS, "users": USERS, "severities": SEVERITIES, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": None, "when": "latest INSEE legal population"},
                        {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2022, "when": "INSEE 2022 census home-to-work flows"}],
-        "traffic": [],
-        "levels": [{"key": "arrondissements", "label": "Arrondissements", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(pop.get(k, 0)), int(round(wd.get(k, 0)))], "c": counts[k]} for k in codes}}],
+        "traffic": traffic,
+        **({"counted_roads": "roads with the City of Paris's permanent traffic counters (its main roads and the Boulevard Périphérique)"} if traffic else {}),
+        "levels": [{"key": "arrondissements", "label": "Arrondissements", "file": "areas.geojson", "roads": roads,
+                    "areas": {k: {"pop": [int(pop.get(k, 0)), int(round(wd.get(k, 0)))], "c": counts[k], **extra[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
@@ -138,7 +185,12 @@ def build(slug: str) -> None:
     write_areas(arr, web / "areas.geojson", "id", "name", tolerance=10)
     city = get_json(GEO, {"code": cfg["commune"], "fields": "nom,population"})[0]
     write_json(web / "summary.json", summarize(slug, p, YEARS, USERS, int(city["population"]), None, ksi=True), pretty=True)
-    write_json(web / "meta.json", meta(slug, cfg, int(city["population"]), len(codes)), pretty=True)
+    m = meta(slug, cfg, int(city["population"]), len(codes))
+    if note:
+        m["caveats"][-1] = note
+        m["sources"].append({"name": "Ville de Paris, Comptage routier : données trafic issues des capteurs permanents, and its référentiel géographique",
+                             "url": "https://opendata.paris.fr/explore/dataset/comptages-routiers-permanents/", "licence": "Open Database License (ODbL)"})
+    write_json(web / "meta.json", m, pretty=True)
     print(f"{cfg['name']}: {len(acc):,} accidents in {len(codes)} arrondissements ({outside:,} in the department but outside); "
           f"killed {int(p['fatal'].sum())}, hospitalised {int(p['serious'].sum())}, slightly injured {int(p['slight'].sum())}; "
           f"users {p.groupby('road_user')['fatal'].sum().astype(int).to_dict()}; population {int(city['population']):,}")

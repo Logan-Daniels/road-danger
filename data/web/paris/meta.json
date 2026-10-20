@@ -71,6 +71,11 @@
    "name": "INSEE, Mobilités professionnelles en 2022 : déplacements domicile - lieu de travail (base flux de mobilité)",
    "url": "https://www.insee.fr/fr/statistiques/8582949",
    "licence": "Licence Ouverte / Open Licence (Etalab)"
+  },
+  {
+   "name": "Ville de Paris, Comptage routier : données trafic issues des capteurs permanents, and its référentiel géographique",
+   "url": "https://opendata.paris.fr/explore/dataset/comptages-routiers-permanents/",
+   "licence": "Open Database License (ODbL)"
   }
  ],
  "attribution": "Source: Observatoire national interministériel de la sécurité routière (BAAC), data.gouv.fr; IGN and INSEE via geo.api.gouv.fr. Licence Ouverte.",
@@ -78,6 +83,6 @@
   "France's national files changed format in 2019, so the map starts in 2019.",
   "A serious injury in France means more than 24 hours in hospital, so serious injuries aren't compared with other countries.",
   "Workday population is residents, minus those who work in another arrondissement or commune, plus those who come in to work, from INSEE's 2022 census home-to-work flows (employed people aged 15 and over).",
-  "There are no citywide traffic counts on the same basis, so the map has residents and workday population only."
+  "Traffic is the mean flow on the 2,205 road arcs of the City of Paris's permanent counters, 2025-09 to 2026-10 (the 13 months its open data portal keeps), held at that level for every year; Paris's traffic has fallen since 2019, so earlier years' rates per vehicle-km are overstated. The traffic view counts only casualties within 20 m of a counted arc."
  ]
 }
