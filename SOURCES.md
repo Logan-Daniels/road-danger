@@ -399,3 +399,12 @@ The same sources as the other Japanese designated cities (National Police Agency
 |---|---|---|---|
 | Virginia Department of Transportation, Virginia Roads crash data (`https://services.arcgis.com/p5v98VHDX9Atv3l7/ArcGIS/rest/services/Full_Crash/FeatureServer/0`), from the DMV's Traffic Records Electronic Data System | https://www.virginiaroads.org/ | VDOT open data terms of use | 20 October 2026 |
 | U.S. Census Bureau (2020 Census, ACS 5-year, cartographic boundaries), LEHD LODES 8 and FHWA HPMS, as for the other US cities | https://www.census.gov/data/developers.html | Public domain | 20 October 2026 |
+
+### Switzerland: Zurich
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Federal Roads Office (ASTRA), road traffic accident locations with personal injury since 2011 (`unfaelle-personenschaeden_alle_2056.csv.zip` on data.geo.admin.ch) | https://opendata.swiss/de/dataset/strassenverkehrsunfallorte | Open use with attribution (opendata.swiss) | 20 October 2026 |
+| Kantonspolizei Zürich, Verkehrsunfallstatistik (VUSTA) 2021 to 2025 (`vusta<year>.pdf`) | https://www.zh.ch/de/sicherheit-justiz/sicher-unterwegs/verkehrsunfallstatistiken.html | Free use with attribution | 20 October 2026 |
+| Statistik Stadt Zürich, population by Stadtquartier (BEV324OD3240) | https://data.stadt-zuerich.ch/dataset/bev_bestand_jahr_quartier_od3240 | CC0 | 20 October 2026 |
+| City of Zurich, statistical Quartiere (WFS `adm_statistische_quartiere_map`) | https://data.stadt-zuerich.ch/dataset/geo_statistische_quartiere | CC0 | 20 October 2026 |

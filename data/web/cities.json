@@ -2709,6 +2709,37 @@
    "fatal_days": 1,
    "serious": false,
    "unit": "people"
+  },
+  {
+   "slug": "zurich",
+   "name": "Zurich",
+   "country": "Switzerland",
+   "country_code": "CH",
+   "centre": [
+    47.3769,
+    8.5417
+   ],
+   "population": 452421,
+   "years": [
+    2021,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 6.4,
+    "deaths_per_100k": 1.41,
+    "ksi": 182.8,
+    "ksi_per_100k": 40.4
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
   }
  ]
 }

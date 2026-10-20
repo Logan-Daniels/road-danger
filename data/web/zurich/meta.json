@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "slug": "zurich",
+ "name": "Zurich",
+ "country": "Switzerland",
+ "country_code": "CH",
+ "centre": [
+  47.3769,
+  8.5417
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The City of Zurich, mapped by its statistical Quartiere and Stadtkreise",
+  "source": "City of Zurich, statistical Quartiere (Geoportal)",
+  "url": "https://data.stadt-zuerich.ch/dataset/geo_statistische_quartiere"
+ },
+ "population": {
+  "value": 452421,
+  "year": 2025,
+  "source": "Statistik Stadt Zürich, population by Stadtquartier (BEV324OD3240), end of 2025",
+  "url": "https://data.stadt-zuerich.ch/dataset/bev_bestand_jahr_quartier_od3240",
+  "when": "31 December 2025"
+ },
+ "years": [
+  2021,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured, as the police recorded it (life-threatening and other serious injuries)",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury registered by the police",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
+ },
+ "severity_map": {
+  "fatal": "AccidentSeverityCategory as1 (map); Getötete (totals)",
+  "serious": "as2 (map); Schwerverletzte (totals)",
+  "slight": "as3 (map); Leichtverletzte (totals)"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a bicycle or e-bike (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle (and no pedestrian or bicycle)",
+  "Car occupant": "every other accident: cars, goods vehicles, buses, trams and the rest",
+  "Bus passenger": "not separated",
+  "Other": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "quartier",
+   "label": "Quartiere",
+   "count": 34,
+   "boundary": "Zurich's 34 statistical Quartiere"
+  },
+  {
+   "key": "kreis",
+   "label": "Stadtkreise",
+   "count": 12,
+   "boundary": "Zurich's 12 Stadtkreise (made of whole Quartiere)"
+  }
+ ],
+ "match": "Accidents placed in the Quartier their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Federal Roads Office (ASTRA), road traffic accident locations with personal injury since 2011",
+   "url": "https://opendata.swiss/de/dataset/strassenverkehrsunfallorte",
+   "licence": "Open use with attribution (opendata.swiss)"
+  },
+  {
+   "name": "Kantonspolizei Zürich, Verkehrsunfallstatistik (VUSTA) 2021 to 2025: accidents and casualties by Gemeinde",
+   "url": "https://www.zh.ch/de/sicherheit-justiz/sicher-unterwegs/verkehrsunfallstatistiken.html",
+   "licence": "Free use with attribution (Kanton Zürich)"
+  },
+  {
+   "name": "Statistik Stadt Zürich, population by Stadtquartier since 1970",
+   "url": "https://data.stadt-zuerich.ch/dataset/bev_bestand_jahr_quartier_od3240",
+   "licence": "Creative Commons CC0"
+  },
+  {
+   "name": "City of Zurich, statistical Quartiere",
+   "url": "https://data.stadt-zuerich.ch/dataset/geo_statistische_quartiere",
+   "licence": "Creative Commons CC0"
+  }
+ ],
+ "attribution": "City of Zurich (Dienstabteilung Verkehr, Statistik Stadt Zürich, Geomatik + Vermessung), Kantonspolizei Zürich and the Federal Roads Office (ASTRA).",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The accident records say whether a pedestrian, bicycle or motorcycle was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, then motorcyclist; all others count as car occupants.",
+  "The city's yearly totals are the Kantonspolizei's figures for the City of Zurich, shared out by road user in the proportions of the mapped accidents.",
+  "Quartier populations are the residents at the end of 2025, used for every year.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

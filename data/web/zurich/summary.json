@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "slug": "zurich",
+ "years": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 452421,
+  "year": 2025
+ },
+ "deaths": [
+  5,
+  8,
+  4,
+  10,
+  5
+ ],
+ "deaths_per_100k": [
+  1.105,
+  1.768,
+  0.884,
+  2.21,
+  1.105
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   5,
+   7,
+   3,
+   6,
+   3
+  ],
+  "Cyclist": [
+   0,
+   1,
+   0,
+   2,
+   0
+  ],
+  "Motorcyclist": [
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  "Car occupant": [
+   0,
+   0,
+   1,
+   0,
+   2
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 6.4,
+  "deaths_per_100k": 1.41,
+  "ksi": 182.8,
+  "ksi_per_100k": 40.4
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 75,
+  "Cyclist": 9.4,
+  "Motorcyclist": 6.2,
+  "Car occupant": 9.4,
+  "Bus passenger": 0,
+  "Other": 0
+ },
+ "ksi": [
+  181,
+  169,
+  183,
+  176,
+  205
+ ],
+ "ksi_per_100k": [
+  40.01,
+  37.35,
+  40.45,
+  38.9,
+  45.31
+ ]
+}
