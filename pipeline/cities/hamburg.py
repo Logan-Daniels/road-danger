@@ -4,7 +4,8 @@ and boundaries from the city's open data (api.hamburg.de, regionalstatistische D
 As for Berlin, the map counts accidents, each by its worst injury and given to its most vulnerable party. The city's
 totals of people come from Statistikamt Nord's annual report "Straßenverkehrsunfälle in Hamburg 2023"
 (H I 1 - j 23 HH, table "Straßenverkehrsunfälle und Verunglückte in Hamburg 2018 - 2023", inside plus outside
-built-up areas), transcribed below. That table has people killed and injured but doesn't split off the seriously
+built-up areas), transcribed below, with 2024 and 2025 from the January-to-December sums in Table 1 of
+the monthly report for December 2025 (H I 1 - m 12/25 HH). That table has people killed and injured but doesn't split off the seriously
 injured, so their yearly numbers are the atlas's accidents with a serious injury, scaled to the report's 701 seriously
 injured people in 2023.
 
@@ -27,13 +28,15 @@ from ..common.schema import SCHEMA_VERSION, SEVERITIES, USERS, dirs
 from ..common.summary import summarize
 from .berlin import ATLAS, frame
 
-SLUG, CRS, START, LAST, LAND = "hamburg", 25832, 2018, 2023, "2"
+SLUG, CRS, START, LAST, LAND = "hamburg", 25832, 2018, 2025, "2"
 STADTTEILE = "https://api.hamburg.de/datasets/v1/regionalstatistische_daten_stadtteile/collections/regionalstatistische_daten_stadtteile/items"
 REPORT = "https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/HHHeft_derivate_00007959/H_I_1_j_2023_HH.pdf"
+MONTHLY = "https://www.statistik-nord.de/fileadmin/Dokumente/H_I_1-m2512_HH.pdf"
 POP_REPORT = "https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/HHHeft_derivate_00008400/A_I_1_j_2024_Zensus2022_HH.pdf"
-# killed and injured, inside plus outside built-up areas (H I 1 - j 23 HH)
+# killed and injured, inside plus outside built-up areas (H I 1 - j 23 HH; 2024 and 2025 from H I 1 - m 12/25 HH, Table 1)
 OFFICIAL = {2018: (26 + 3, 9194 + 497), 2019: (26 + 2, 8685 + 583), 2020: (14 + 1, 7527 + 367), 2021: (17 + 3, 7791 + 336),
-            2022: (19 + 5, 8889 + 432), 2023: (23 + 5, 8858 + 445)}
+            2022: (19 + 5, 8889 + 432), 2023: (23 + 5, 8858 + 445),
+            2024: (39, 8902), 2025: (21, 8882)}
 SERIOUS_2023 = 701  # seriously injured people in 2023 (same report, table of casualties by age)
 POPULATION = (1_862_565, 2024)  # official population, 31 December 2024, Census 2022 basis (A I 1 - j 24 HH)
 
@@ -142,6 +145,7 @@ def meta(years: list[int], n: int, registered: int) -> dict:
              "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"},
             {"name": "Statistikamt Nord, regionalstatistische Daten der Stadtteile (residents and boundaries), via api.hamburg.de",
              "url": "https://api.hamburg.de/datasets/v1/regionalstatistische_daten_stadtteile", "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"},
+            {"name": "Statistikamt Nord, Statistischer Bericht H I 1 - m 12/25 HH: Straßenverkehrsunfälle in Hamburg, Dezember 2025 (2024 and 2025 totals)", "url": MONTHLY, "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"},
             {"name": "Statistikamt Nord, Statistischer Bericht A I 1 - j 24 HH: Bevölkerungsentwicklung in Hamburg 2024", "url": POP_REPORT,
              "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"},
         ],
@@ -149,7 +153,7 @@ def meta(years: list[int], n: int, registered: int) -> dict:
         "caveats": [
             "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
             "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's deaths by road user share the statistical office's totals in those proportions.",
-            "The statistical office's yearly table doesn't split off the seriously injured, so they're estimated from the atlas's serious accidents, scaled to the office's count for 2023. The map stops at 2023, the latest year with the office's totals.",
+            "The statistical office's yearly table doesn't split off the seriously injured, so they're estimated from the atlas's serious accidents, scaled to the office's count for 2023. Totals for 2024 and 2025 come from the office's monthly report for December 2025 (its January-to-December sums).",
             "Registered residents (used for the map's Stadtteile) run about 6% above the official population, which uses the 2022 Census.",
             "There are no citywide traffic counts on the same basis, so the map has residents only.",
         ],

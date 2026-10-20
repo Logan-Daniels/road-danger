@@ -106,20 +106,20 @@
    "population": 3685265,
    "years": [
     2018,
-    2024
+    2025
    ],
    "map": true,
    "links": false,
    "ksi_group": null,
    "recent": {
     "years": [
-     2020,
-     2024
+     2021,
+     2025
     ],
-    "deaths": 42.4,
-    "deaths_per_100k": 1.15,
-    "ksi": 2079.6,
-    "ksi_per_100k": 56.4
+    "deaths": 39.8,
+    "deaths_per_100k": 1.08,
+    "ksi": 2034,
+    "ksi_per_100k": 55.2
    },
    "fatal_days": 30,
    "serious": true,
@@ -567,20 +567,20 @@
    "population": 1862565,
    "years": [
     2018,
-    2023
+    2025
    ],
    "map": true,
    "links": false,
    "ksi_group": null,
    "recent": {
     "years": [
-     2019,
-     2023
+     2021,
+     2025
     ],
-    "deaths": 23,
-    "deaths_per_100k": 1.23,
-    "ksi": 774.1,
-    "ksi_per_100k": 41.6
+    "deaths": 26.4,
+    "deaths_per_100k": 1.42,
+    "ksi": 750.2,
+    "ksi_per_100k": 40.3
    },
    "fatal_days": 30,
    "serious": true,
@@ -1022,20 +1022,20 @@
    "population": 1505005,
    "years": [
     2018,
-    2024
+    2025
    ],
    "map": true,
    "links": false,
    "ksi_group": null,
    "recent": {
     "years": [
-     2020,
-     2024
+     2021,
+     2025
     ],
-    "deaths": 13.8,
-    "deaths_per_100k": 0.92,
-    "ksi": 450.4,
-    "ksi_per_100k": 29.9
+    "deaths": 14.8,
+    "deaths_per_100k": 0.98,
+    "ksi": 440.6,
+    "ksi_per_100k": 29.3
    },
    "fatal_days": 30,
    "serious": true,

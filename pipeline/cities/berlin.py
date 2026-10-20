@@ -5,7 +5,7 @@ The atlas has one row per accident with personal injury, classed by its worst in
 slightly injured), not one row per person, and it lacks the roughly 10% of accidents without coordinates. So the map
 counts accidents, each by its worst injury, while the city's totals of people killed and injured, which feed the
 comparison across cities, come from the statistical office's own counts (Table 11 of its monthly report
-SB H I 1 - m 11/25), transcribed below.
+SB H I 1 - m 11/25 for 2018 to 2024, and Table 1.1 of its annual report SB H I 2 - j/25 for 2025), transcribed below.
 
     .venv/bin/python -m pipeline.cities.berlin
 """
@@ -25,15 +25,17 @@ from ..common.geo import points_in_areas
 from ..common.schema import SCHEMA_VERSION, SEVERITIES, USERS, dirs
 from ..common.summary import summarize
 
-SLUG, CRS, START, LAST = "berlin", 25833, 2018, 2024
+SLUG, CRS, START, LAST = "berlin", 25833, 2018, 2025
 ATLAS = "https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/Unfallorte{y}_EPSG25832_CSV.zip"
 PLR = ("https://gdi.berlin.de/services/wfs/lor_2021?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=lor_2021:a_lor_plr_2021"
        "&OUTPUTFORMAT=application/json&SRSNAME=EPSG:4326")
 EWR = "https://download.statistik-berlin-brandenburg.de/1df9da7ea6dbfa3a/f6ac408f14cd/SB_A01-16-00_2025h02_BE.xlsx"
 REPORT = "https://download.statistik-berlin-brandenburg.de/88c3fec9a5a34524/b8da07cf61ba/SB_H01-01-00_2025m11_BE.pdf"
-# Table 11 of SB H I 1 - m 11/25: people killed, injured, and seriously injured among the injured, each year
+ANNUAL = "https://download.statistik-berlin-brandenburg.de/eaa91d722426712b/529975472ed3/SB_H01-02-00_2025j01_BE.pdf"
+# Table 11 of SB H I 1 - m 11/25 (2018 to 2024) and Table 1.1 of SB H I 2 - j/25 (2025: 37 killed, 1,840 seriously and
+# 15,127 slightly injured): people killed, injured, and seriously injured among the injured, each year
 OFFICIAL = {2018: (45, 18171, 2541), 2019: (40, 17771, 2301), 2020: (50, 15326, 2055), 2021: (40, 14742, 1980),
-            2022: (34, 16281, 2159), 2023: (33, 16212, 2073), 2024: (55, 16421, 1919)}
+            2022: (34, 16281, 2159), 2023: (33, 16212, 2073), 2024: (55, 16421, 1919), 2025: (37, 16967, 1840)}
 POPULATION = (3_685_265, 2024)  # official population (Bevölkerungsfortschreibung, Census 2022 basis), 31 December 2024
 POP_URL = "https://www.berlin.de/umweltatlas/nutzung/einwohnerdichte/2024/datengrundlage/"
 DTV = ("https://gdi.berlin.de/services/wfs/ua_verkehrsmengen_2019?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature"
@@ -187,7 +189,7 @@ def meta(years: list[int], n: int, registered: int) -> dict:
         "sources": [
             {"name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)", "url": "https://unfallatlas.statistikportal.de/",
              "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"},
-            {"name": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht H I 1 - m 11/25 (people killed and injured each year)", "url": REPORT,
+            {"name": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht H I 1 - m 11/25 (people killed and injured each year to 2024) and H I 2 - j/25 (2025)", "url": REPORT,
              "licence": "Creative Commons Attribution 3.0 Germany"},
             {"name": "Amt für Statistik Berlin-Brandenburg, Einwohnerbestand Berlin – LOR-Planungsräume, 31 December 2025", "url": EWR,
              "licence": "Creative Commons Attribution 3.0 Germany"},

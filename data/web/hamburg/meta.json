@@ -24,7 +24,7 @@
  },
  "years": [
   2018,
-  2023
+  2025
  ],
  "definitions": {
   "fatal": "Died within 30 days of the accident",
@@ -75,6 +75,11 @@
    "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
   },
   {
+   "name": "Statistikamt Nord, Statistischer Bericht H I 1 - m 12/25 HH: Straßenverkehrsunfälle in Hamburg, Dezember 2025 (2024 and 2025 totals)",
+   "url": "https://www.statistik-nord.de/fileadmin/Dokumente/H_I_1-m2512_HH.pdf",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
    "name": "Statistikamt Nord, Statistischer Bericht A I 1 - j 24 HH: Bevölkerungsentwicklung in Hamburg 2024",
    "url": "https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/HHHeft_derivate_00008400/A_I_1_j_2024_Zensus2022_HH.pdf",
    "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
@@ -84,7 +89,7 @@
  "caveats": [
   "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
   "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's deaths by road user share the statistical office's totals in those proportions.",
-  "The statistical office's yearly table doesn't split off the seriously injured, so they're estimated from the atlas's serious accidents, scaled to the office's count for 2023. The map stops at 2023, the latest year with the office's totals.",
+  "The statistical office's yearly table doesn't split off the seriously injured, so they're estimated from the atlas's serious accidents, scaled to the office's count for 2023. Totals for 2024 and 2025 come from the office's monthly report for December 2025 (its January-to-December sums).",
   "Registered residents (used for the map's Stadtteile) run about 6% above the official population, which uses the 2022 Census.",
   "There are no citywide traffic counts on the same basis, so the map has residents only."
  ]

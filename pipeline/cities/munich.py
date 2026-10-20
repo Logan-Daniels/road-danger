@@ -28,7 +28,7 @@ from ..common.schema import SCHEMA_VERSION, SEVERITIES, USERS, dirs
 from ..common.summary import summarize
 from .berlin import ATLAS, frame
 
-SLUG, CRS, START, LAST = "munich", 25832, 2018, 2024
+SLUG, CRS, START, LAST = "munich", 25832, 2018, 2025
 LFSTAT = "https://www.statistik.bayern.de/mam/produkte/veroffentlichungen/statistische_berichte"
 BEZIRKE = ("https://geoportal.muenchen.de/geoserver/gsm_wfs/ows?service=WFS&version=1.0.0&request=GetFeature"
            "&typeName=gsm_wfs:vablock_stadtbezirk&outputFormat=application/json")

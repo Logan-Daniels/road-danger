@@ -309,3 +309,11 @@ Sources not listed above, for the cities and measures added from run 24 onwards 
 | Landeshauptstadt Dresden, Kommunale Statistikstelle: residents by Stadtteil, 31 December 2025, and the official population | https://opendata.dresden.de/dcat-ap/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
 | OpenStreetMap contributors, administrative boundaries (admin_level 9), via the Overpass API | https://www.openstreetmap.org/copyright | Open Database Licence (ODbL) | 20 October 2026 |
 | Statistisches Landesamt des Freistaates Sachsen, table 46241-003Z (latest year, cross-check) | https://www.statistik.sachsen.de/genonline/online | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+
+### Germany: 2025 updates for Berlin, Hamburg and Munich
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Amt für Statistik Berlin-Brandenburg, Statistischer Bericht SB H I 2 - j/25: Straßenverkehrsunfälle in Berlin 2025 | https://download.statistik-berlin-brandenburg.de/eaa91d722426712b/529975472ed3/SB_H01-02-00_2025j01_BE.pdf | Creative Commons Attribution 3.0 Germany (Amt für Statistik Berlin-Brandenburg) | 20 October 2026 |
+| Statistikamt Nord, Statistischer Bericht H I 1 - m 12/25 HH: Straßenverkehrsunfälle in Hamburg, Dezember 2025 | https://www.statistik-nord.de/fileadmin/Dokumente/H_I_1-m2512_HH.pdf | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Bayerisches Landesamt für Statistik, Straßenverkehrsunfälle in Bayern 2025 (H1100D) | https://www.statistik.bayern.de/mam/produkte/veroffentlichungen/statistische_berichte/h1100d_202500.xlsx | Creative Commons Attribution 4.0 | 20 October 2026 |
