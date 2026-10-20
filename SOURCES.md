@@ -45,3 +45,9 @@ Attribution: "Contains OS data © Crown copyright and database right 2026." Kept
 | Statistics Canada, 2021 Census: City of Toronto population (2,794,356) | https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053520005 | Statistics Canada Open Licence | 19 October 2026 |
 
 Attribution: "Contains information licensed under the Open Government Licence – Ontario (Toronto Police Service) and the Open Government Licence – Toronto (City of Toronto)."
+
+## World
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Natural Earth 1:10m populated places (simple), for each country's population-weighted centre | https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places_simple.zip | Public domain | 20 October 2026 |
