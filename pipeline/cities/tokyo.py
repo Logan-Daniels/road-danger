@@ -21,6 +21,8 @@ from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.schema import SCHEMA_VERSION, SEVERITIES, USERS, dirs
 from ..common.summary import summarize
 
+SEVS = ["fatal", "slight"]  # the open data don't separate serious injuries, so the map offers killed and injured only
+
 SLUG, START, LAST = "tokyo", 2019, 2025
 NPA = "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/{y}/honhyo_{y}.csv"
 NPA_PAGE = "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/index_opendata.html"
@@ -99,9 +101,9 @@ def build() -> None:
     res, wd = pop.reindex(codes).fillna(0), day.reindex(codes).fillna(0)
     p = accidents(raw)
     years = list(range(START, LAST + 1))
-    counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
+    counts = flat_counts(p, "id", codes, years, USERS, SEVS)
     data = {
-        "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
+        "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVS, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2026, "when": "TMG population estimate, 1 September 2026"},
                        {"key": "wd", "label": "Daytime population", "per": 10_000, "year": 2020, "when": "TMG daytime population, 2020"}],
         "traffic": [],

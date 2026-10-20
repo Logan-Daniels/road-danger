@@ -21,6 +21,8 @@ from ..common.schema import ROOT, SCHEMA_VERSION, SEVERITIES, USERS, dirs
 from ..common.summary import summarize
 from .tokyo import BROWSER, NPA, NPA_PAGE, kind
 
+SEVS = ["fatal", "slight"]  # the open data don't separate serious injuries, so the map offers killed and injured only
+
 START, LAST = 2019, 2025
 CENSUS = "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040506423&fileKind=0"  # 2025 Census, basic tabulation, table 1-1
 SHARED = ROOT / "data" / "raw" / "japan"
@@ -220,9 +222,9 @@ def build(slug: str) -> None:
     d = d[(d["都道府県コード"].str.strip() == cfg["police"]) & pd.to_numeric(d["市区町村コード"], errors="coerce").between(lo, hi)]
     p = casualties(d, cfg["pref"])
     years = list(range(START, LAST + 1))
-    counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
+    counts = flat_counts(p, "id", codes, years, USERS, SEVS)
     data = {
-        "schema": SCHEMA_VERSION, "slug": slug, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
+        "schema": SCHEMA_VERSION, "slug": slug, "years": years, "users": USERS, "severities": SEVS, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2026, "when": f"city population estimate, {cfg['pop_when']}"}],
         "traffic": [],
         "levels": [{"key": "wards", "label": "Wards", "file": "areas.geojson", "roads": {},
