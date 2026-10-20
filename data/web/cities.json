@@ -478,6 +478,34 @@
    }
   },
   {
+   "slug": "madrid",
+   "name": "Madrid",
+   "country": "Spain",
+   "country_code": "ES",
+   "centre": [
+    40.4168,
+    -3.7038
+   ],
+   "population": 3497277,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 27.8,
+    "deaths_per_100k": 0.79,
+    "ksi": 556.2,
+    "ksi_per_100k": 15.9
+   }
+  },
+  {
    "slug": "manchester",
    "name": "Manchester",
    "country": "United Kingdom",

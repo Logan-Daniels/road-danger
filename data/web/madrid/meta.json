@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "madrid",
+ "name": "Madrid",
+ "country": "Spain",
+ "country_code": "ES",
+ "nation": null,
+ "centre": [
+  40.4168,
+  -3.7038
+ ],
+ "boundary": {
+  "description": "The municipality of Madrid (Ayuntamiento de Madrid), mapped by its 131 barrios",
+  "source": "Ayuntamiento de Madrid, Geoportal: Barrios municipales",
+  "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid"
+ },
+ "population": {
+  "value": 3497277,
+  "year": 2026,
+  "source": "Ayuntamiento de Madrid, municipal register (Padrón municipal), 1 de enero de 2026, summed over the 131 barrios",
+  "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio",
+  "when": "1 de enero de 2026"
+ },
+ "years": [
+  2019,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 24 hours of the accident (Fallecido 24 horas)",
+  "fatal_days": 1,
+  "serious": "Admitted to hospital for more than 24 hours",
+  "slight": "Other injuries needing medical care",
+  "reported": "Accidents recorded by the Policía Municipal de Madrid"
+ },
+ "severity_map": {
+  "fatal": "cod_lesividad 4",
+  "serious": "cod_lesividad 3",
+  "slight": "cod_lesividad 1, 2, 5, 6, 7"
+ },
+ "user_map": {
+  "Pedestrian": "tipo_persona Peatón",
+  "Cyclist": "bicycles, including pedal-assisted",
+  "Motorcyclist": "motorcycles, mopeds and quadricycles",
+  "Car occupant": "cars, SUVs, vans and other light vehicles",
+  "Bus passenger": "buses and minibuses",
+  "Other": "lorries, e-scooters and other personal vehicles, machinery, trains and unknown"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "barrio",
+   "label": "Barrios",
+   "count": 131,
+   "boundary": "Madrid's 131 barrios"
+  }
+ ],
+ "match": "People placed in the barrio their accident's coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Ayuntamiento de Madrid, Accidentes de tráfico de la ciudad de Madrid",
+   "url": "https://datos.madrid.es/dataset/300228-0-accidentes-trafico-detalle",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Ayuntamiento de Madrid, Población por distrito y barrio a 1 de enero",
+   "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Ayuntamiento de Madrid, Geoportal: Barrios municipales",
+   "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+   "licence": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "attribution": "Ayuntamiento de Madrid, licensed under CC BY 4.0.",
+ "caveats": [
+  "Deaths count only if they happen within 24 hours of the accident, so Madrid's figures run below those of cities that count 30 days.",
+  "Accidents on the M-30 ring road's tunnels and some major roads may be recorded by other bodies and missing here.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}
