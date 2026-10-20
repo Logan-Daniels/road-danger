@@ -40,7 +40,11 @@
   "slight": "UKATEGORIE 3 (map); Verletzte minus schwer Verletzte (totals)"
  },
  "user_map": {
-  "Other": "everyone: the atlas records which kinds of road user were involved, not who was hurt"
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a cyclist (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle or moped (and no pedestrian or cyclist)",
+  "Other": "involving another kind of road user, such as an e-scooter, bus or tram, and no one more vulnerable",
+  "Car occupant": "involving cars and goods vehicles only"
  },
  "comparable": {
   "ksi": null
@@ -84,6 +88,7 @@
  "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas), Amt für Statistik Berlin-Brandenburg and Geoportal Berlin.",
  "caveats": [
   "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's deaths by road user share the statistical office's totals in those proportions.",
   "The accident atlas holds about 90% of the injury accidents the police recorded; the rest have no usable location.",
   "Registered residents (used for the map's areas) run about 5% above the official population, which uses the 2022 Census.",
   "Traffic is Berlin's 2019 traffic volume map (average daily motor vehicles on main roads), the latest published, held at its 2019 level for every year. The traffic view counts only collisions within 20 m of those roads."

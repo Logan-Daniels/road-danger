@@ -15,17 +15,17 @@ import io
 import zipfile
 
 import geopandas as gpd
+import numpy as np
 import pandas as pd
 import requests
 
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.fetch import UA
 from ..common.geo import points_in_areas
-from ..common.schema import SCHEMA_VERSION, SEVERITIES, dirs
+from ..common.schema import SCHEMA_VERSION, SEVERITIES, USERS, dirs
 from ..common.summary import summarize
 
 SLUG, CRS, START, LAST = "berlin", 25833, 2018, 2024
-USERS = ["Other"]
 ATLAS = "https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/Unfallorte{y}_EPSG25832_CSV.zip"
 PLR = ("https://gdi.berlin.de/services/wfs/lor_2021?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=lor_2021:a_lor_plr_2021"
        "&OUTPUTFORMAT=application/json&SRSNAME=EPSG:4326")
@@ -73,8 +73,12 @@ def accidents(raw) -> pd.DataFrame:
     d = pd.read_csv(path, dtype=str)
     coord = lambda s: pd.to_numeric(s.str.replace(",", ".", regex=False), errors="coerce")
     k = d["UKATEGORIE"].astype(int)
+    # the atlas says who was involved, not who was hurt: take the most vulnerable party, who is usually the worst hurt
+    flag = lambda *cols: pd.concat([d[c].fillna("0").astype(str).str.strip() == "1" for c in cols if c in d.columns], axis=1).any(axis=1)
+    user = np.select([flag("IstFuss"), flag("IstRad"), flag("IstKrad"), flag("IstSonstig", "IstSonstige"), flag("IstPKW")],
+                     ["Pedestrian", "Cyclist", "Motorcyclist", "Other", "Car occupant"], "Other")
     a = pd.DataFrame({"year": d["UJAHR"].astype(int), "lon": coord(d["XGCSWGS84"]), "lat": coord(d["YGCSWGS84"]),
-                      "fatal": (k == 1).astype(int), "serious": (k == 2).astype(int), "slight": (k == 3).astype(int), "road_user": "Other"})
+                      "fatal": (k == 1).astype(int), "serious": (k == 2).astype(int), "slight": (k == 3).astype(int), "road_user": user})
     return a[a.year.between(START, LAST)]
 
 
@@ -131,7 +135,15 @@ def build() -> None:
     }
     write_json(web / "map.json", data)
     write_areas(z, web / "areas.geojson", "id", "name", parent_col="parent", tolerance=10)
-    off = pd.DataFrame([{"year": y, "road_user": "Other", "fatal": k, "serious": s, "slight": i - s} for y, (k, i, s) in OFFICIAL.items()])
+    # the office's yearly totals of people, shared among road users in the proportions the atlas gives each severity
+    sh = a.groupby(["year", "road_user"])[["fatal", "serious", "slight"]].sum()
+    rows = []
+    for y, (k, i, s) in OFFICIAL.items():
+        part = sh.loc[y]
+        for u in part.index:
+            rows.append({"year": y, "road_user": u, **{sev: tot * part.at[u, sev] / max(part[sev].sum(), 1)
+                                                       for sev, tot in (("fatal", k), ("serious", s), ("slight", i - s))}})
+    off = pd.DataFrame(rows)
     write_json(web / "summary.json", summarize(SLUG, off, years, USERS, POPULATION[0], POPULATION[1], ksi=True), pretty=True)
     write_json(web / "meta.json", meta(years, len(codes), int(res.sum())), pretty=True)
     print(f"Berlin: {len(a):,} injury accidents {years[0]} to {years[-1]}, {len(p):,} placed in {len(codes)} planning areas ({outside:,} outside); "
@@ -161,7 +173,10 @@ def meta(years: list[int], n: int, registered: int) -> dict:
         },
         "severity_map": {"fatal": "UKATEGORIE 1 (map); Getötete (totals)", "serious": "UKATEGORIE 2 (map); schwer Verletzte (totals)",
                          "slight": "UKATEGORIE 3 (map); Verletzte minus schwer Verletzte (totals)"},
-        "user_map": {"Other": "everyone: the atlas records which kinds of road user were involved, not who was hurt"},
+        "user_map": {"Pedestrian": "accidents involving a pedestrian", "Cyclist": "involving a cyclist (and no pedestrian)",
+                     "Motorcyclist": "involving a motorcycle or moped (and no pedestrian or cyclist)",
+                     "Other": "involving another kind of road user, such as an e-scooter, bus or tram, and no one more vulnerable",
+                     "Car occupant": "involving cars and goods vehicles only"},
         "comparable": {"ksi": None},
         "levels": [{"key": "plr", "label": "Planning areas", "count": n, "boundary": "Berlin's 542 LOR planning areas (Planungsräume), 2021"}],
         "match": "Accidents placed in the planning area their coordinates fall in (within 100 m of an edge)",
@@ -180,6 +195,7 @@ def meta(years: list[int], n: int, registered: int) -> dict:
         "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas), Amt für Statistik Berlin-Brandenburg and Geoportal Berlin.",
         "caveats": [
             "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+            "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's deaths by road user share the statistical office's totals in those proportions.",
             "The accident atlas holds about 90% of the injury accidents the police recorded; the rest have no usable location.",
             "Registered residents (used for the map's areas) run about 5% above the official population, which uses the 2022 Census.",
             f"Traffic is Berlin's 2019 traffic volume map (average daily motor vehicles on main roads), the latest published, held at its 2019 level for every year. The traffic view counts only collisions within {NEAR} m of those roads.",
