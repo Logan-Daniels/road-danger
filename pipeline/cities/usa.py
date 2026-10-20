@@ -11,7 +11,7 @@ import geopandas as gpd
 import pandas as pd
 import requests
 
-from ..common.fetch import UA, arcgis, fetch, keys, socrata
+from ..common.fetch import UA, arcgis, fetch, get_json, keys, socrata
 from ..common.schema import dirs
 from . import us_build
 
@@ -396,6 +396,69 @@ def philadelphia() -> None:
         "caveats": ["Philadelphia's crash files count deaths and serious injuries by road user but not other injuries, so the map shows deaths and serious injuries only.",
                     "The latest published file covers 2020 to 2024, so the map ends in 2024."],
     }, people, ["fatal", "serious"])
+
+WPRDC = "https://data.wprdc.org/api/3/action/package_show"
+PENNDOT_OLD = {"MAJ_INJ_COUNT": "SUSP_SERIOUS_INJ_COUNT", "PED_MAJ_INJ_COUNT": "PED_SUSP_SERIOUS_INJ_COUNT",  # names before about 2019
+               "BICYCLE_MAJ_INJ_COUNT": "BICYCLE_SUSP_SERIOUS_INJ_COUNT", "MCYCLE_MAJ_INJ_COUNT": "MCYCLE_SUSP_SERIOUS_INJ_COUNT",
+               "NONMOTR_MAJ_INJ_COUNT": "NONMOTR_SUSP_SERIOUS_INJ_COUNT", "DEC_LAT": "DEC_LATITUDE", "DEC_LONG": "DEC_LONGITUDE"}
+
+
+def penndot_people(c: pd.DataFrame) -> pd.DataFrame:
+    """PennDOT crash rows (lower-case columns) to one row per crash and road user, as for Philadelphia: pedestrians,
+    cyclists, motorcyclists and other non-motorists counted apart, and car occupants as the remainder."""
+    for k in ("death_count", "susp_serious_inj_count"):
+        c[f"other_{k}"] = (c[f"nonmotr_{k}"].fillna(0) - c[f"ped_{k}"].fillna(0) - c[f"bicycle_{k}"].fillna(0)).clip(lower=0)
+        total = "fatal_count" if k == "death_count" else "susp_serious_inj_count"
+        c[f"car_{k}"] = (c[total].fillna(0) - sum(c[f"{m}_{k}"].fillna(0) for m in [*PHL_MODES.values(), "other"])).clip(lower=0)
+    users = {**PHL_MODES, "Other": "other", "Car occupant": "car"}
+    return us_build.melt(c, {u: {"fatal": f"{m}_death_count", "serious": f"{m}_susp_serious_inj_count"} for u, m in users.items()})
+
+
+def pittsburgh() -> None:
+    """PennDOT's crash records for Allegheny County, published yearly by the Western Pennsylvania Regional Data Center,
+    cut to the City of Pittsburgh (PennDOT municipality 02301) and to crashes with a death or a serious injury."""
+    raw, _, _ = dirs("pittsburgh")
+    lean = raw / "pittsburgh_ksi.csv"
+    cols = ["CRASH_YEAR", "DEC_LATITUDE", "DEC_LONGITUDE", "FATAL_COUNT", "SUSP_SERIOUS_INJ_COUNT"] + \
+        [f"{m}_{k}" for m in ("PED", "BICYCLE", "MCYCLE", "NONMOTR") for k in ("DEATH_COUNT", "SUSP_SERIOUS_INJ_COUNT")]
+    if not lean.exists():
+        res = get_json(WPRDC, {"id": "allegheny-county-crash-data"})["result"]["resources"]
+        parts = []
+        for y in range(2016, 2026):
+            r = next(x for x in res if x.get("name", "").startswith(f"{y} Crash Data"))
+            full = fetch(r["url"], raw / f"crash_{y}_full.csv")
+            d = pd.read_csv(full, low_memory=False)
+            d = d.rename(columns={k: v for k, v in PENNDOT_OLD.items() if k in d.columns and v not in d.columns})
+            d = d[(pd.to_numeric(d["MUNICIPALITY"], errors="coerce") == 2301) &
+                  ((d["FATAL_COUNT"].fillna(0) > 0) | (d["SUSP_SERIOUS_INJ_COUNT"].fillna(0) > 0))]
+            parts.append(d[[x for x in cols if x in d.columns]])
+            full.unlink()  # keep only the city's serious crashes (storage rules)
+        pd.concat(parts, ignore_index=True).to_csv(lean, index=False)
+    c = pd.read_csv(lean)
+    c.columns = [x.lower() for x in c.columns]
+    c = c.rename(columns={"crash_year": "year", "dec_latitude": "lat", "dec_longitude": "lon"}).dropna(subset=["year"]).astype({"year": int})
+    for x in [f"{m}_{k}" for m in ("ped", "bicycle", "mcycle", "nonmotr") for k in ("death_count", "susp_serious_inj_count")]:
+        if x not in c.columns:
+            c[x] = 0
+    print("Pittsburgh deaths and serious injuries by year:", c.groupby("year")[["fatal_count", "susp_serious_inj_count"]].sum().astype(int).to_dict("index"))
+    people = penndot_people(c)
+    print("Deaths by road user:", people.groupby("road_user")["fatal"].sum().to_dict(), "| unlocated crashes:", int(c["lat"].isna().sum()))
+    us_build.build({
+        "slug": "pittsburgh", "name": "Pittsburgh", "nation": "Pennsylvania", "state": "42", "place": "61000", "counties": ["003"],
+        "crs": 32617, "centre": [40.4406, -79.9959], "start": 2016, "census_name": "Pittsburgh city, Pennsylvania",
+        "boundary": "The City of Pittsburgh, within its city limits",
+        "definitions": {"fatal": "Died within 30 days of the crash (PennDOT's definition)", "fatal_days": 30,
+                        "serious": "Suspected serious injury (KABCO A), as the officer recorded it on the Pennsylvania crash report",
+                        "reported": "Reportable crashes (with an injury or a vehicle towed away) on Pennsylvania police crash reports, compiled by PennDOT"},
+        "severity_map": {"fatal": "*_DEATH_COUNT (FATAL_COUNT in all)", "serious": "*_SUSP_SERIOUS_INJ_COUNT (SUSP_SERIOUS_INJ_COUNT in all)"},
+        "user_map": {"Pedestrian": "PED", "Cyclist": "BICYCLE", "Motorcyclist": "MCYCLE",
+                     "Other": "other non-motorists (NONMOTR minus PED and BICYCLE)",
+                     "Car occupant": "everyone else: occupants of cars, trucks, buses and other motor vehicles"},
+        "sources": [{"name": "Western Pennsylvania Regional Data Center, Allegheny County Crash Data (from PennDOT), 2016 to 2025",
+                     "url": "https://data.wprdc.org/dataset/allegheny-county-crash-data", "licence": "Open Data Commons Public Domain Dedication and License"}],
+        "attribution": "PennDOT, via the Western Pennsylvania Regional Data Center; U.S. Census Bureau.",
+        "caveats": ["The crash files count deaths and serious injuries by road user but not other injuries, so the map shows deaths and serious injuries only."],
+    }, people.dropna(subset=["lat", "lon"]), ["fatal", "serious"], totals=people)
 
 if __name__ == "__main__":
     for name in sys.argv[1:]:
