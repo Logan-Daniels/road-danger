@@ -56,7 +56,7 @@ The data behind the area map. Present only where located records allow a map.
 ```
 
 - `values` (optional): the cost to society of each casualty, for the cost view. `null` where there's no official figure.
-- `population`: the population exposures, in the order of each area's `pop` array. A rate is casualties a year ÷ population × `per`. `user` (optional) is the road-user group the measure suits, which the page selects with it (walking to work suits pedestrians).
+- `population`: the population exposures, in the order of each area's `pop` array. A rate is casualties a year ÷ population × `per`. `user` (optional) is the road-user group the measure suits, which the page selects with it (walking to work suits pedestrians). `when` (optional) names the source period where it isn't a census year, such as "2019 to 2023 American Community Survey".
 - `traffic`: the traffic exposures. Each area has one yearly series per key. A rate is casualties ÷ traffic (millions of km) × `per`, so `per: 100` means per 100 million km. Rates use only the years in which the area had counted traffic, for both casualties and traffic (`exposure.matched_years`).
 - `levels[].roads`: for each traffic key, `counted` compares the traffic with casualties on counted roads (array `m`), and `all` compares it with casualties on all roads (array `c`), for traffic estimates that cover every road.
 - `areas[id].c`: casualties on all roads, a flat array laid out year × road user × severity: the value for year `y`, user `u` and severity `s` is at `(y * U + u) * S + s`.

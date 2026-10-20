@@ -86,6 +86,34 @@
    }
   },
   {
+   "slug": "chicago",
+   "name": "Chicago",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    41.8781,
+    -87.6298
+   ],
+   "population": 2746388,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 135.8,
+    "deaths_per_100k": 4.94,
+    "ksi": 2237.4,
+    "ksi_per_100k": 81.5
+   }
+  },
+  {
    "slug": "edinburgh",
    "name": "Edinburgh",
    "country": "United Kingdom",

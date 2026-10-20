@@ -73,3 +73,16 @@ Attribution: "Source: Office for National Statistics, licensed under the Open Go
 | National Records of Scotland, mid-year population estimates by council area, via Nomis (dataset NM_2002_1, latest year) | https://www.nomisweb.co.uk/datasets/pestsyoala | Open Government Licence v3.0 | 20 October 2026 |
 
 Attribution: "Contains public sector information licensed under the Open Government Licence v3.0: the Scottish Government and National Records of Scotland."
+
+## United States: Chicago
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| City of Chicago, Traffic Crashes: People (injured people only, 2018 onwards) | https://data.cityofchicago.org/d/u6pd-qa9d | City of Chicago Data Portal terms of use | 20 October 2026 |
+| City of Chicago, Traffic Crashes: Crashes (crashes with injuries, for locations) | https://data.cityofchicago.org/d/85ca-t3if | City of Chicago Data Portal terms of use | 20 October 2026 |
+| City of Chicago, Traffic Crashes: Vehicles (motorcycles, mopeds, buses and goods vehicles only, for occupants' road-user group) | https://data.cityofchicago.org/d/68nd-jvt3 | City of Chicago Data Portal terms of use | 20 October 2026 |
+| City of Chicago, Boundaries: Community Areas | https://data.cityofchicago.org/d/igwz-8jzy | City of Chicago Data Portal terms of use | 20 October 2026 |
+| U.S. Census Bureau, 2023 cartographic boundary files (Illinois places and tracts, 1:500,000) | https://www2.census.gov/geo/tiger/GENZ2023/shp/ | Public domain | 20 October 2026 |
+| U.S. Census Bureau, ACS 2019 to 2023 5-year estimates B01003 and B08301 by tract, and 2020 Census P1 for the city (Census API) | https://api.census.gov/data/ | Public domain | 20 October 2026 |
+
+Attribution: the City of Chicago's required disclaimer is in `pipeline/cities/chicago.py` and in Chicago's `meta.json`, so the site shows it with the map.

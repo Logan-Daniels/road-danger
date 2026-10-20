@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "slug": "chicago",
+ "name": "Chicago",
+ "country": "United States",
+ "country_code": "US",
+ "nation": "Illinois",
+ "centre": [
+  41.8781,
+  -87.6298
+ ],
+ "boundary": {
+  "description": "The City of Chicago, within its city limits",
+  "source": "U.S. Census Bureau, 2023 cartographic boundary files (places)",
+  "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_17_place_500k.zip"
+ },
+ "population": {
+  "value": 2746388,
+  "year": 2020,
+  "source": "U.S. Census Bureau, 2020 Census (P.L. 94-171), City of Chicago",
+  "url": "https://data.census.gov/"
+ },
+ "years": [
+  2018,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days: the City updates fatalities in these records for up to 30 days after the crash",
+  "fatal_days": 30,
+  "serious": "Incapacitating injury, as the responding officer recorded it (KABCO A)",
+  "slight": "Non-incapacitating injury, or an injury reported but not evident (KABCO B and C)",
+  "reported": "Crashes reported to the Chicago Police Department"
+ },
+ "severity_map": {
+  "fatal": "FATAL",
+  "serious": "INCAPACITATING INJURY",
+  "slight": "NONINCAPACITATING INJURY, REPORTED, NOT EVIDENT"
+ },
+ "user_map": {
+  "Pedestrian": "PEDESTRIAN",
+  "Cyclist": "BICYCLE",
+  "Motorcyclist": "drivers and passengers of motorcycles and mopeds",
+  "Car occupant": "drivers and passengers of every other vehicle",
+  "Bus passenger": "drivers and passengers of buses",
+  "Other": "goods vehicle occupants, other non-motor vehicles and everyone else"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "tracts",
+   "label": "Census tracts",
+   "count": 793,
+   "boundary": "2020 census tracts inside the city limits"
+  }
+ ],
+ "match": "Injured people placed in the census tract where their crash happened (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "City of Chicago, Traffic Crashes: People, Crashes and Vehicles",
+   "url": "https://data.cityofchicago.org/d/u6pd-qa9d",
+   "licence": "City of Chicago Data Portal terms of use"
+  },
+  {
+   "name": "City of Chicago, Boundaries: Community Areas",
+   "url": "https://data.cityofchicago.org/d/igwz-8jzy",
+   "licence": "City of Chicago Data Portal terms of use"
+  },
+  {
+   "name": "U.S. Census Bureau: 2020 Census, ACS 2019 to 2023 5-year estimates (B01003, B08301) and cartographic boundary files",
+   "url": "https://www.census.gov/data/developers.html",
+   "licence": "Public domain (U.S. government work)"
+  }
+ ],
+ "attribution": "City of Chicago and U.S. Census Bureau. This site provides applications using data that has been modified for use from its original source, www.cityofchicago.org, the official website of the City of Chicago. The City of Chicago makes no claims as to the content, accuracy, timeliness, or completeness of any of the data provided at this site. The data provided at this site is subject to change at any time. It is understood that the data provided at this site is being used at one's own risk.",
+ "caveats": [
+  "Chicago's records cover the whole city only from September 2017, so the map starts in 2018.",
+  "Injuries are as the responding officer recorded them; deaths are updated for up to 30 days after the crash.",
+  "Residents and walking to work are 2019 to 2023 American Community Survey estimates, with margins of error.",
+  "There are no citywide traffic counts on the same basis, so Chicago's map has population measures only."
+ ]
+}
