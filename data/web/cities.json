@@ -157,6 +157,35 @@
    "unit": "people"
   },
   {
+   "slug": "bogota",
+   "name": "Bogotá",
+   "country": "Colombia",
+   "country_code": "CO",
+   "centre": [
+    4.6486,
+    -74.108
+   ],
+   "population": 8034649,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 536.6,
+    "deaths_per_100k": 6.68
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "people"
+  },
+  {
    "slug": "brisbane",
    "name": "Brisbane",
    "country": "Australia",

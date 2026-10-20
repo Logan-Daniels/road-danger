@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "bogota",
+ "name": "Bogotá",
+ "country": "Colombia",
+ "country_code": "CO",
+ "nation": null,
+ "centre": [
+  4.6486,
+  -74.108
+ ],
+ "boundary": {
+  "description": "The Capital District of Bogotá, mapped by its 112 UPZs (urban planning zones) and 20 localidades",
+  "source": "IDECA's UPZ and localidad boundaries (as published on ArcGIS Online by the Secretaría de Cultura, Recreación y Deporte)",
+  "url": "https://www.arcgis.com/home/item.html?id=0578d646f3fa4b01ba184caab47a3c06"
+ },
+ "population": {
+  "value": 8034649,
+  "year": 2024,
+  "source": "DANE and the Secretaría Distrital de Planeación, population projections by localidad (2018 Census basis)",
+  "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-poblacion/proyecciones-de-poblacion-bogota",
+  "when": "mid-2024 projection"
+ },
+ "years": [
+  2010,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the crash",
+  "fatal_days": 30,
+  "serious": "Not available: Bogotá's crash records don't grade injuries",
+  "slight": "Injured (every injured person, including people who died more than 30 days after the crash)",
+  "reported": "Crashes reported by the traffic police (IPAT reports) and entered in the city's SIGAT database"
+ },
+ "severity_map": {
+  "fatal": "MUERTO (killed), within 30 days",
+  "serious": "none",
+  "slight": "LESIONADO (injured)"
+ },
+ "user_map": {
+  "Pedestrian": "CONDICION_A PEATON",
+  "Cyclist": "CICLISTA (riders and passengers) or a bicycle",
+  "Motorcyclist": "MOTOCICLISTA (riders and passengers) or a motorcycle",
+  "Car occupant": "drivers and passengers of cars, SUVs and pick-ups (AUTOMOVIL, CAMPERO, CAMIONETA), taxis included",
+  "Bus passenger": "drivers and passengers of buses, busetas and microbuses, TransMilenio included",
+  "Other": "goods vehicles, tricycles, carts, machinery and unidentified vehicles"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "upz",
+   "label": "Planning zones (UPZ)",
+   "count": 112,
+   "boundary": "Bogotá's 112 UPZs; the rural land outside them appears only by localidad"
+  },
+  {
+   "key": "localidades",
+   "label": "Localidades",
+   "count": 20,
+   "boundary": "Bogotá's 20 localidades"
+  }
+ ],
+ "match": "262,338 of 263,293 people placed in a UPZ and 263,293 in a localidad, by the crash's coordinates (or, for localidades, the localidad the police recorded)",
+ "sources": [
+  {
+   "name": "Secretaría Distrital de Movilidad, Siniestralidad_BD (SIGAT): people killed, people injured and vehicles, via ArcGIS Hub",
+   "url": "https://www.arcgis.com/home/item.html?id=ea243e7de8e846c8bd27e47c08771d66",
+   "licence": "Creative Commons Attribution (the Secretaría Distrital de Movilidad's open data licence)"
+  },
+  {
+   "name": "DANE and SDP, Proyecciones de población desagregadas por localidades 2018-2035 y UPZ 2018-2024",
+   "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-poblacion/proyecciones-de-poblacion-bogota",
+   "licence": "Open, with attribution"
+  },
+  {
+   "name": "IDECA, UPZ and localidad boundaries (Secretaría de Cultura, Recreación y Deporte's ArcGIS layers)",
+   "url": "https://www.arcgis.com/home/item.html?id=0578d646f3fa4b01ba184caab47a3c06",
+   "licence": "Open, with attribution"
+  }
+ ],
+ "attribution": "Secretaría Distrital de Movilidad de Bogotá (SIGAT), DANE and IDECA.",
+ "caveats": [
+  "Deaths count within 30 days of the crash: 280 people recorded as dying later than that, from 2010 to 2025, count as injured instead.",
+  "The city's records don't grade injuries, so every injured person counts as slightly hurt and Bogotá isn't compared on serious injuries.",
+  "Injuries are as the traffic police recorded them: 12,320 in 2010 and 22,691 in 2024, while deaths went from 398 to 576.",
+  "Residents are DANE's projections for mid-2024 from the 2018 Census, the latest by UPZ.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

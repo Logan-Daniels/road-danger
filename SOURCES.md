@@ -273,3 +273,11 @@ Sources not listed above, for the cities and measures added from run 24 onwards 
 | Federal Highway Administration, Highway Performance Monitoring System (HPMS) road sections with AADT, via geo.dot.gov (Austin) | https://geo.dot.gov/server/rest/services/Hosted | Public domain (U.S. government work) | 20 October 2026 |
 | U.S. Census Bureau: 2020 Census, ACS 2019 to 2023 5-year estimates (B01003, B08301) and cartographic boundary files (Chicago) | https://www.census.gov/data/developers.html | Public domain (U.S. government work) | 20 October 2026 |
 | District of Columbia, Crashes in DC (DDOT and MPD, Open Data DC) (Washington, DC) | https://opendata.dc.gov/datasets/crashes-in-dc | Creative Commons Attribution 4.0 (Open Data DC) | 20 October 2026 |
+
+### Colombia: Bogotá
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Secretaría Distrital de Movilidad, Siniestralidad_BD (SIGAT): people killed, people injured and vehicles, via ArcGIS Hub's download API | https://www.arcgis.com/home/item.html?id=ea243e7de8e846c8bd27e47c08771d66 | Creative Commons Attribution (the SDM's open data licence) | 20 October 2026 |
+| DANE and SDP, Proyecciones de población desagregadas por localidades 2018-2035 y UPZ 2018-2024 | https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-poblacion/proyecciones-de-poblacion-bogota | Open, with attribution | 20 October 2026 |
+| IDECA, UPZ and localidad boundaries (Secretaría de Cultura, Recreación y Deporte's ArcGIS layers) | https://www.arcgis.com/home/item.html?id=0578d646f3fa4b01ba184caab47a3c06 | Open, with attribution | 20 October 2026 |
