@@ -11,7 +11,7 @@ import shutil
 from .common.schema import ROOT, WEB
 
 SITE = ROOT.parent / "logan-daniels.com"
-QUOTED = ("summary.json", "meta.json", "links_summary.json")
+QUOTED = ("summary.json", "meta.json", "links_summary.json", "infra.json")
 
 
 def main() -> None:

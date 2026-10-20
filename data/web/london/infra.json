@@ -1,0 +1,263 @@
+{
+ "years": [
+  2010,
+  2025
+ ],
+ "before": [
+  2010,
+  2014
+ ],
+ "after": [
+  2021,
+  2025
+ ],
+ "trend": [
+  {
+   "year": 2010,
+   "road_km": 15238.0,
+   "share20": 0.008,
+   "track_km": 338.3,
+   "lane_km": 65.3,
+   "calming_n": 86.0,
+   "ksi": 4656.8,
+   "all": 28937.0
+  },
+  {
+   "year": 2011,
+   "road_km": 15513.0,
+   "share20": 0.017,
+   "track_km": 373.1,
+   "lane_km": 113.4,
+   "calming_n": 178.0,
+   "ksi": 4603.1,
+   "all": 29291.0
+  },
+  {
+   "year": 2012,
+   "road_km": 15581.0,
+   "share20": 0.032,
+   "track_km": 436.7,
+   "lane_km": 176.6,
+   "calming_n": 562.0,
+   "ksi": 4720.2,
+   "all": 28822.0
+  },
+  {
+   "year": 2013,
+   "road_km": 15635.0,
+   "share20": 0.085,
+   "track_km": 506.3,
+   "lane_km": 215.9,
+   "calming_n": 1107.0,
+   "ksi": 4013.1,
+   "all": 27238.0
+  },
+  {
+   "year": 2014,
+   "road_km": 15673.0,
+   "share20": 0.157,
+   "track_km": 550.6,
+   "lane_km": 230.8,
+   "calming_n": 1662.0,
+   "ksi": 4077.6,
+   "all": 30837.0
+  },
+  {
+   "year": 2015,
+   "road_km": 15700.0,
+   "share20": 0.194,
+   "track_km": 594.1,
+   "lane_km": 244.8,
+   "calming_n": 2073.0,
+   "ksi": 3928.8,
+   "all": 30230.0
+  },
+  {
+   "year": 2016,
+   "road_km": 15712.0,
+   "share20": 0.251,
+   "track_km": 639.9,
+   "lane_km": 251.9,
+   "calming_n": 2307.0,
+   "ksi": 3913.9,
+   "all": 30307.0
+  },
+  {
+   "year": 2017,
+   "road_km": 15723.0,
+   "share20": 0.327,
+   "track_km": 728.5,
+   "lane_km": 255.2,
+   "calming_n": 2536.0,
+   "ksi": 3882.3,
+   "all": 32546.0
+  },
+  {
+   "year": 2018,
+   "road_km": 15743.0,
+   "share20": 0.372,
+   "track_km": 926.1,
+   "lane_km": 261.4,
+   "calming_n": 2839.0,
+   "ksi": 4078.2,
+   "all": 30606.0
+  },
+  {
+   "year": 2019,
+   "road_km": 15768.0,
+   "share20": 0.407,
+   "track_km": 1093.0,
+   "lane_km": 270.6,
+   "calming_n": 3317.0,
+   "ksi": 3906.0,
+   "all": 30051.0
+  },
+  {
+   "year": 2020,
+   "road_km": 15792.0,
+   "share20": 0.446,
+   "track_km": 1168.4,
+   "lane_km": 304.5,
+   "calming_n": 6443.0,
+   "ksi": 3068.2,
+   "all": 24361.0
+  },
+  {
+   "year": 2021,
+   "road_km": 15798.0,
+   "share20": 0.476,
+   "track_km": 1240.9,
+   "lane_km": 343.8,
+   "calming_n": 11644.0,
+   "ksi": 3579.4,
+   "all": 26697.0
+  },
+  {
+   "year": 2022,
+   "road_km": 15793.0,
+   "share20": 0.493,
+   "track_km": 1291.2,
+   "lane_km": 418.7,
+   "calming_n": 29411.0,
+   "ksi": 3967.3,
+   "all": 27259.0
+  },
+  {
+   "year": 2023,
+   "road_km": 15801.0,
+   "share20": 0.506,
+   "track_km": 1330.6,
+   "lane_km": 471.7,
+   "calming_n": 46092.0,
+   "ksi": 3717.0,
+   "all": 26210.0
+  },
+  {
+   "year": 2024,
+   "road_km": 15819.0,
+   "share20": 0.515,
+   "track_km": 1367.7,
+   "lane_km": 458.3,
+   "calming_n": 48057.0,
+   "ksi": 3705.2,
+   "all": 24042.0
+  },
+  {
+   "year": 2025,
+   "road_km": 15837.0,
+   "share20": 0.527,
+   "track_km": 1413.9,
+   "lane_km": 452.2,
+   "calming_n": 49557.0,
+   "ksi": 4017.1,
+   "all": 23831.0
+  }
+ ],
+ "calming_mapping": {
+  "2010": 79.0,
+  "2020": 3592.0,
+  "2023": 44828.0,
+  "2026": 50356.0
+ },
+ "osm_road_km": {
+  "first": 14997.0,
+  "first_year": 2010,
+  "last": 15847.0,
+  "last_year": 2026
+ },
+ "groups": [
+  {
+   "group": "Neither",
+   "wards": 180,
+   "ksi_before": 953.6,
+   "ksi_after": 796.6,
+   "ksi_change_pct": -16.5,
+   "all_change_pct": -13.8
+  },
+  {
+   "group": "20 mph only",
+   "wards": 236,
+   "ksi_before": 1614.3,
+   "ksi_after": 1442.8,
+   "ksi_change_pct": -10.6,
+   "all_change_pct": -8.9
+  },
+  {
+   "group": "Cycle tracks only",
+   "wards": 86,
+   "ksi_before": 586.7,
+   "ksi_after": 498.8,
+   "ksi_change_pct": -15.0,
+   "all_change_pct": -7.7
+  },
+  {
+   "group": "Both",
+   "wards": 123,
+   "ksi_before": 1259.6,
+   "ksi_after": 1059.0,
+   "ksi_change_pct": -15.9,
+   "all_change_pct": -16.0
+  },
+  {
+   "group": "All of London",
+   "wards": 625,
+   "ksi_before": 4414.2,
+   "ksi_after": 3797.2,
+   "ksi_change_pct": -14.0,
+   "all_change_pct": -11.8
+  }
+ ],
+ "thresholds": {
+  "gain_20mph_points": 50.0,
+  "gain_track_km_per_10km": 0.579,
+  "gain_quantile": "top third of wards"
+ },
+ "regression": {
+  "n": 10000,
+  "wards": 625,
+  "clusters": 33,
+  "effects": {
+   "share20": {
+    "what": "all of a ward’s roads at 20 mph, against none",
+    "pct": 3.62,
+    "lo": -4.63,
+    "hi": 12.57,
+    "p": 0.4
+   },
+   "track10": {
+    "what": "one more km of cycle track per 10 km of road",
+    "pct": 0.24,
+    "lo": -3.57,
+    "hi": 4.21,
+    "p": 0.9
+   },
+   "lane10": {
+    "what": "one more km of painted cycle lane per 10 km of road",
+    "pct": -3.07,
+    "lo": -10.13,
+    "hi": 4.54,
+    "p": 0.42
+   }
+  }
+ }
+}
