@@ -23,7 +23,8 @@ SA2 = "https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/2023_C
 SEARCH = "https://www.arcgis.com/sharing/rest/search"
 USERS, START, CRS = ["Other"], 2010, 2193
 CITIES = {"auckland": {"name": "Auckland", "tla": "Auckland", "centre": [-36.8485, 174.7633], "council": "Auckland Council"},
-          "wellington": {"name": "Wellington", "tla": "Wellington City", "centre": [-41.2865, 174.7762], "council": "Wellington City Council"}}
+          "wellington": {"name": "Wellington", "tla": "Wellington City", "centre": [-41.2865, 174.7762], "council": "Wellington City Council"},
+          "christchurch": {"name": "Christchurch", "tla": "Christchurch City", "centre": [-43.5321, 172.6362], "council": "Christchurch City Council"}}
 
 
 def geojson(layer: str, where: str, page: int = 500) -> gpd.GeoDataFrame:

@@ -198,6 +198,34 @@
    }
   },
   {
+   "slug": "christchurch",
+   "name": "Christchurch",
+   "country": "New Zealand",
+   "country_code": "NZ",
+   "centre": [
+    -43.5321,
+    172.6362
+   ],
+   "population": 391359,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 9.8,
+    "deaths_per_100k": 2.5,
+    "ksi": 139.2,
+    "ksi_per_100k": 35.6
+   }
+  },
+  {
    "slug": "dc",
    "name": "Washington, DC",
    "country": "United States",
