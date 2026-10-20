@@ -21,7 +21,7 @@ import requests
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.fetch import UA
 from ..common.geo import points_in_areas
-from ..common.germany import ZENSUS_PAGE, census_population, districts
+from ..common.germany import ZENSUS_PAGE, census_population, districts, districts_pbf
 from ..common.schema import ROOT, SCHEMA_VERSION, SEVERITIES, USERS, dirs
 from ..common.summary import summarize
 from .berlin import ATLAS, frame
@@ -126,7 +126,10 @@ def numbered(x: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
 
 
 def levels_for(c: dict, raw) -> list[tuple[str, str, gpd.GeoDataFrame]]:
-    g = districts(c["ags"], ("9", "10"), raw / "osm_districts.json")
+    if c.get("pbf"):  # a Geofabrik extract instead of the Overpass API
+        g = districts_pbf(c["ags"], ("9", "10"), c["pbf"], raw / "osm_districts_pbf.geojson")
+    else:
+        g = districts(c["ags"], ("9", "10"), raw / "osm_districts.json")
     if g.empty:
         return []
     g = g.to_crs(CRS)

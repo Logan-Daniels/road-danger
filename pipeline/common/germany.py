@@ -99,3 +99,44 @@ def census_population(areas: gpd.GeoDataFrame, id_col: str = "id") -> pd.Series:
     hit = gpd.sjoin(pts, a[[id_col, "geometry"]], predicate="within", how="inner")
     hit = hit[~hit.index.duplicated()]
     return hit.groupby(id_col)["Einwohner"].sum().reindex(areas[id_col]).fillna(0).astype(int)
+
+
+GEOFABRIK = "https://download.geofabrik.de/europe/germany/{}-latest.osm.pbf"  # region such as "bayern/schwaben"
+
+
+def districts_pbf(ags: str, levels: tuple[str, ...], region: str, dest: Path) -> gpd.GeoDataFrame:
+    """The same as `districts()`, but from a Geofabrik extract, for when the Overpass servers are down (October 2026).
+
+    The municipality is the admin_level 6 or 8 area with this Amtlicher Gemeindeschlüssel (kreisfreie Städte are
+    level 6 in OSM); districts are the areas at `levels` whose representative point falls inside it. The result is
+    cached in `dest`, so the extract (often 100 MB or more) can be deleted afterwards."""
+    if dest.exists() and dest.stat().st_size > 0:
+        return gpd.read_file(dest)
+    import osmium
+    from osmium.filter import TagFilter
+    from shapely import wkb as swkb
+    pbf = fetch(GEOFABRIK.format(region), ROOT / "data" / "raw" / "osm" / f"{region.split('/')[-1]}-latest.osm.pbf")
+    fac, rows, city = osmium.geom.WKBFactory(), [], None
+    admin = TagFilter(("boundary", "administrative"))
+    for o in osmium.FileProcessor(str(pbf)).with_areas(admin).with_filter(admin):
+        if not isinstance(o, osmium.osm.Area) or o.from_way():
+            continue
+        lv = o.tags.get("admin_level")
+        if lv not in set(levels) | {"6", "8"}:
+            continue
+        try:
+            geom = swkb.loads(fac.create_multipolygon(o), hex=True)
+        except Exception:  # noqa: BLE001 (an area osmium can't build: skip it)
+            continue
+        if lv in ("6", "8") and o.tags.get("de:amtlicher_gemeindeschluessel") == ags:
+            city = geom
+        if lv in levels:
+            rows.append({"osm_id": int(o.orig_id()), "level": lv, "name": o.tags.get("name"), "ref": o.tags.get("ref"), "geometry": geom})
+    empty = gpd.GeoDataFrame({"osm_id": [], "level": [], "name": [], "ref": []}, geometry=[], crs=4326)
+    if city is None or not rows:
+        return empty
+    g = gpd.GeoDataFrame(rows, geometry="geometry", crs=4326)
+    g = g[g.representative_point().within(city)].reset_index(drop=True)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    g.to_file(dest, driver="GeoJSON")
+    return g

@@ -33,6 +33,37 @@
    "unit": "people"
   },
   {
+   "slug": "augsburg",
+   "name": "Augsburg",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    48.3705,
+    10.8978
+   ],
+   "population": 301105,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 4.4,
+    "deaths_per_100k": 1.46,
+    "ksi": 116.3,
+    "ksi_per_100k": 38.6
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "austin",
    "name": "Austin",
    "country": "United States",
@@ -955,6 +986,37 @@
    "fatal_days": 1,
    "serious": false,
    "unit": "people"
+  },
+  {
+   "slug": "ingolstadt",
+   "name": "Ingolstadt",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    48.7665,
+    11.4258
+   ],
+   "population": 141185,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 2.4,
+    "deaths_per_100k": 1.7,
+    "ksi": 93.3,
+    "ksi_per_100k": 66.1
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
   },
   {
    "slug": "kawasaki",
@@ -2045,6 +2107,37 @@
     "deaths_per_100k": 1.23,
     "ksi": 182.2,
     "ksi_per_100k": 51
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
+   "slug": "wurzburg",
+   "name": "Würzburg",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    49.7913,
+    9.9534
+   ],
+   "population": 133258,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 2.6,
+    "deaths_per_100k": 1.95,
+    "ksi": 77.1,
+    "ksi_per_100k": 57.9
    },
    "fatal_days": 30,
    "serious": true,

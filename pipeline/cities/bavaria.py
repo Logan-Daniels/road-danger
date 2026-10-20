@@ -32,6 +32,14 @@ SHARED = ROOT / "data" / "raw" / "munich"  # LfStat's statewide reports, already
 CITIES = {
     "nuremberg": {"name": "Nuremberg", "local": "Nürnberg", "ags": "09564000", "centre": [49.4521, 11.0767],
                   "col": r"N[üu]rn-?\s*berg\s*\(KFS\)", "row": r"Nürnberg(\s*$|\s*,|\s*\(KFS\))"},
+    "augsburg": {"pbf": "bayern/schwaben", "name": "Augsburg", "local": "Augsburg", "ags": "09761000", "centre": [48.3705, 10.8978],
+                 "col": r"Augs-?\s*burg\s*\(KFS\)", "row": r"Augsburg, Stadt$"},
+    "regensburg": {"pbf": "bayern/oberpfalz", "name": "Regensburg", "local": "Regensburg", "ags": "09362000", "centre": [49.0134, 12.1016],
+                   "col": r"Regens-?\s*burg\s*\(KFS\)", "row": r"Regensburg, Stadt$"},
+    "ingolstadt": {"pbf": "bayern/oberbayern", "name": "Ingolstadt", "local": "Ingolstadt", "ags": "09161000", "centre": [48.7665, 11.4258],
+                   "col": r"Ingol-?\s*stadt\s*\(KFS\)", "row": r"Ingolstadt, Stadt$"},
+    "wurzburg": {"pbf": "bayern/unterfranken", "name": "Würzburg", "local": "Würzburg", "ags": "09663000", "centre": [49.7913, 9.9534],
+                 "col": r"W[üu]rz-?\s*burg\s*\(KFS\)", "row": r"Würzburg, Stadt$"},
 }
 FILES = ["areas.geojson", "districts.geojson"]
 

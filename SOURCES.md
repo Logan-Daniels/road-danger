@@ -350,3 +350,7 @@ The same four sources as the nine NRW cities above (Unfallatlas; IT.NRW tables 4
 | Destatis, Gemeindeverzeichnis (GV-ISys), 31 December 2025 | https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
 | OpenStreetMap contributors, administrative boundaries, via the Overpass API | https://www.openstreetmap.org/copyright | Open Database Licence (ODbL) 1.0 | 20 October 2026 |
 | Statistische Ämter des Bundes und der Länder, Zensus 2022: population in 100 m grid cells | https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+
+### Germany: Augsburg, Würzburg and Ingolstadt
+
+The same sources as Nuremberg (Unfallatlas; LfStat's H1100D and H1101C reports; Destatis's Gemeindeverzeichnis; Zensus 2022 100 m grid), with districts from OpenStreetMap through Geofabrik's regional extracts (https://download.geofabrik.de/europe/germany/bayern.html, Open Database Licence 1.0), accessed 20 October 2026.

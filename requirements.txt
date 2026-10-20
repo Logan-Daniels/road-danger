@@ -10,3 +10,4 @@ openpyxl
 matplotlib
 statsmodels
 osm2geojson
+osmium
