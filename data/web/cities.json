@@ -1197,6 +1197,37 @@
    "unit": "people"
   },
   {
+   "slug": "goldcoast",
+   "name": "Gold Coast",
+   "country": "Australia",
+   "country_code": "AU",
+   "centre": [
+    -28.0167,
+    153.4
+   ],
+   "population": 691230,
+   "years": [
+    2010,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 18.2,
+    "deaths_per_100k": 2.63,
+    "ksi": 815.8,
+    "ksi_per_100k": 118
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
+  },
+  {
    "slug": "groningen",
    "name": "Groningen",
    "country": "Netherlands",

@@ -1,15 +1,16 @@
-"""Brisbane from Queensland's road crash data (Transport and Main Roads), by the ABS's 2021 statistical area 2 (SA2)
-units inside Brisbane City, with the ABS's estimated resident population. The data count the people killed, admitted
+"""Brisbane and the Gold Coast from Queensland's road crash data (Transport and Main Roads), by the ABS's 2021
+statistical area 2 (SA2) units inside each council's area, with the ABS's estimated resident population. The data count the people killed, admitted
 to hospital, medically treated and with minor injuries in each crash, but not who they were, so, as for New Zealand,
 the map isn't split by road user.
 
 The portal's file downloads sit behind a bot check, so crashes come through its CKAN datastore SQL API instead.
 
-    .venv/bin/python -m pipeline.cities.brisbane
+    .venv/bin/python -m pipeline.cities.brisbane brisbane goldcoast
 """
 from __future__ import annotations
 
 import io
+import sys
 
 import geopandas as gpd
 import pandas as pd
@@ -22,7 +23,13 @@ from ..common.geo import points_in_areas
 from ..common.schema import SCHEMA_VERSION, SEVERITIES, dirs
 from ..common.summary import summarize
 
-SLUG, START, LAST, CRS = "brisbane", 2010, 2024, 7856  # GDA2020 / MGA zone 56
+START, LAST, CRS = 2010, 2024, 7856  # GDA2020 / MGA zone 56
+CITIES = {
+    "brisbane": {"name": "Brisbane", "qld_lga": "Brisbane City", "abs_lga": "Brisbane", "council": "Brisbane City Council",
+                 "area": "Brisbane City", "centre": [-27.4698, 153.0251]},
+    "goldcoast": {"name": "Gold Coast", "qld_lga": "Gold Coast City", "abs_lga": "Gold Coast", "council": "the City of Gold Coast",
+                  "area": "the City of Gold Coast", "centre": [-28.0167, 153.4000]},
+}
 USERS = ["Other"]
 SQL = "https://www.data.qld.gov.au/api/3/action/datastore_search_sql"
 CRASHES = "e88943c0-5968-4972-a15f-38e120d72ec0"  # Road crash locations, Crash data from Queensland roads
@@ -31,11 +38,11 @@ ASGS = "https://geo.abs.gov.au/arcgis/rest/services/ASGS2021"
 ERP = "https://data.api.abs.gov.au/rest/data/ABS,ABS_ANNUAL_ERP_ASGS2021,1.2.0/all"
 
 
-def crashes(path) -> pd.DataFrame:
+def crashes(path, lga: str) -> pd.DataFrame:
     if not path.exists():
         cols = ('"Crash_Year", "Crash_Longitude", "Crash_Latitude", "Loc_ABS_Statistical_Area_2", "Count_Casualty_Fatality", '
                 '"Count_Casualty_Hospitalised", "Count_Casualty_MedicallyTreated", "Count_Casualty_MinorInjury"')
-        where = (f"\"Loc_Local_Government_Area\" = 'Brisbane City' AND \"Crash_Severity\" <> 'Property damage only' "
+        where = (f"\"Loc_Local_Government_Area\" = '{lga}' AND \"Crash_Severity\" <> 'Property damage only' "
                  f"AND \"Crash_Year\"::int BETWEEN {START} AND {LAST}")
         frames, offset = [], 0
         while True:
@@ -63,10 +70,10 @@ def layer(name: str, params: dict) -> gpd.GeoDataFrame:
     return gpd.GeoDataFrame.from_features(r.json()["features"], crs=4326)
 
 
-def areas(raw) -> gpd.GeoDataFrame:
+def areas(raw, abs_lga: str) -> gpd.GeoDataFrame:
     zf = raw / "sa2.geojson"
     if not zf.exists():
-        lga = layer("LGA", {"where": "LGA_NAME_2021 = 'Brisbane'"}).to_crs(CRS)
+        lga = layer("LGA", {"where": f"LGA_NAME_2021 = '{abs_lga}'"}).to_crs(CRS)
         x0, y0, x1, y1 = lga.to_crs(4326).total_bounds
         sa = layer("SA2", {"where": "1=1", "geometry": f"{x0},{y0},{x1},{y1}", "geometryType": "esriGeometryEnvelope", "inSR": 4326,
                            "spatialRel": "esriSpatialRelIntersects"}).to_crs(CRS)
@@ -97,19 +104,21 @@ def population(raw, codes: list[str]) -> tuple[pd.Series, int]:
     return s.reindex(codes).fillna(0), latest
 
 
-def build() -> None:
-    raw, _, web = dirs(SLUG)
-    z = areas(raw)
+def build(slug: str) -> None:
+    cfg = CITIES[slug]
+    raw, _, web = dirs(slug)
+    raw.mkdir(parents=True, exist_ok=True)
+    z = areas(raw, cfg["abs_lga"])
     codes = list(z["id"])
     res, pop_year = population(raw, codes)
-    c = crashes(raw / "crashes.csv")
+    c = crashes(raw / "crashes.csv", cfg["qld_lga"])
     years = list(range(START, LAST + 1))
     p, outside = points_in_areas(c.dropna(subset=["lat", "lon"]), "lon", "lat", 4326, z, ["id"], 100)
     counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
     wd = absau.workday_sa2(res)
-    print(f"{SLUG}: workday population {int(wd.sum()):,} against {int(res.sum()):,} residents")
+    print(f"{slug}: workday population {int(wd.sum()):,} against {int(res.sum()):,} residents")
     data = {
-        "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
+        "schema": SCHEMA_VERSION, "slug": slug, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": pop_year, "when": f"ABS estimated resident population, June {pop_year}"},
                        {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2021, "when": f"2021 Census place of work with June {pop_year} residents"}],
         "traffic": [],
@@ -120,22 +129,22 @@ def build() -> None:
     write_json(web / "map.json", data)
     write_areas(z, web / "areas.geojson", "id", "name", tolerance=10)
     people = int(res.sum())
-    write_json(web / "summary.json", summarize(SLUG, c, years, USERS, people, pop_year, ksi=True), pretty=True)
-    write_json(web / "meta.json", meta(years, len(codes), people, pop_year), pretty=True)
-    print(f"Brisbane: {len(c):,} injury crashes {years[0]} to {years[-1]}, {len(p):,} placed in {len(codes)} SA2s ({outside:,} outside); "
+    write_json(web / "summary.json", summarize(slug, c, years, USERS, people, pop_year, ksi=True), pretty=True)
+    write_json(web / "meta.json", meta(slug, cfg, years, len(codes), people, pop_year), pretty=True)
+    print(f"{cfg['name']}: {len(c):,} injury crashes {years[0]} to {years[-1]}, {len(p):,} placed in {len(codes)} SA2s ({outside:,} outside); "
           f"killed {int(c['fatal'].sum())}, hospitalised {int(c['serious'].sum())}, other injuries {int(c['slight'].sum())}; residents {people:,} ({pop_year})")
     report(web)
 
 
-def meta(years: list[int], n: int, pop: int, pop_year: int) -> dict:
+def meta(slug: str, cfg: dict, years: list[int], n: int, pop: int, pop_year: int) -> dict:
     return {
-        "schema": SCHEMA_VERSION, "slug": SLUG, "name": "Brisbane", "country": "Australia", "country_code": "AU", "nation": "Queensland",
-        "centre": [-27.4698, 153.0251],
-        "boundary": {"description": "The area governed by Brisbane City Council (the ABS's local government area 'Brisbane')",
+        "schema": SCHEMA_VERSION, "slug": slug, "name": cfg["name"], "country": "Australia", "country_code": "AU", "nation": "Queensland",
+        "centre": cfg["centre"],
+        "boundary": {"description": f"The area governed by {cfg['council']} (the ABS's local government area '{cfg['abs_lga']}')",
                      "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021): local government areas and statistical area 2 units",
                      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3"},
         "population": {"value": pop, "year": pop_year,
-                       "source": f"Australian Bureau of Statistics, estimated resident population at 30 June {pop_year}, summed over the {n} SA2s in Brisbane City",
+                       "source": f"Australian Bureau of Statistics, estimated resident population at 30 June {pop_year}, summed over the {n} SA2s in {cfg['area']}",
                        "url": "https://www.abs.gov.au/statistics/people/population/regional-population", "when": f"June {pop_year} estimate"},
         "years": [years[0], years[-1]],
         "definitions": {
@@ -147,8 +156,8 @@ def meta(years: list[int], n: int, pop: int, pop_year: int) -> dict:
                          "slight": "Count_Casualty_MedicallyTreated + Count_Casualty_MinorInjury"},
         "user_map": {"Other": "everyone: the data count the people hurt in each crash, but not who they were"},
         "comparable": {"ksi": None},
-        "levels": [{"key": "sa2", "label": "Neighbourhoods", "count": n, "boundary": "the ABS's 2021 statistical area 2 (SA2) units inside Brisbane City"}],
-        "match": "Crashes in Brisbane City placed in the SA2 their coordinates fall in (within 100 m of an edge)",
+        "levels": [{"key": "sa2", "label": "Neighbourhoods", "count": n, "boundary": f"the ABS's 2021 statistical area 2 (SA2) units inside {cfg['area']}"}],
+        "match": f"Crashes in {cfg['area']} placed in the SA2 their coordinates fall in (within 100 m of an edge)",
         "sources": [
             {"name": "Department of Transport and Main Roads, Crash data from Queensland roads (road crash locations)", "url": DATASET,
              "licence": "Creative Commons Attribution 4.0 International"},
@@ -167,4 +176,5 @@ def meta(years: list[int], n: int, pop: int, pop_year: int) -> dict:
 
 
 if __name__ == "__main__":
-    build()
+    for s in sys.argv[1:] or list(CITIES):
+        build(s)

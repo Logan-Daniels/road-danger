@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "goldcoast",
+ "name": "Gold Coast",
+ "country": "Australia",
+ "country_code": "AU",
+ "nation": "Queensland",
+ "centre": [
+  -28.0167,
+  153.4
+ ],
+ "boundary": {
+  "description": "The area governed by the City of Gold Coast (the ABS's local government area 'Gold Coast')",
+  "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021): local government areas and statistical area 2 units",
+  "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3"
+ },
+ "population": {
+  "value": 691230,
+  "year": 2025,
+  "source": "Australian Bureau of Statistics, estimated resident population at 30 June 2025, summed over the 53 SA2s in the City of Gold Coast",
+  "url": "https://www.abs.gov.au/statistics/people/population/regional-population",
+  "when": "June 2025 estimate"
+ },
+ "years": [
+  2010,
+  2024
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the crash",
+  "fatal_days": 30,
+  "serious": "Admitted to hospital",
+  "slight": "Medically treated or with a minor injury",
+  "reported": "Crashes on public roads reported to the Queensland Police Service, in the Queensland Road Crash Database"
+ },
+ "severity_map": {
+  "fatal": "Count_Casualty_Fatality",
+  "serious": "Count_Casualty_Hospitalised",
+  "slight": "Count_Casualty_MedicallyTreated + Count_Casualty_MinorInjury"
+ },
+ "user_map": {
+  "Other": "everyone: the data count the people hurt in each crash, but not who they were"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "sa2",
+   "label": "Neighbourhoods",
+   "count": 53,
+   "boundary": "the ABS's 2021 statistical area 2 (SA2) units inside the City of Gold Coast"
+  }
+ ],
+ "match": "Crashes in the City of Gold Coast placed in the SA2 their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Department of Transport and Main Roads, Crash data from Queensland roads (road crash locations)",
+   "url": "https://www.data.qld.gov.au/dataset/crash-data-from-queensland-roads",
+   "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "Australian Bureau of Statistics, ASGS Edition 3 boundaries and estimated resident population by SA2",
+   "url": "https://www.abs.gov.au/",
+   "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "Australian Bureau of Statistics, 2021 Census Working Population Profile DataPack (employed people by place of work, SA2)",
+   "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+   "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "Australian Bureau of Statistics, 2021 Census G46 labour force status by SA2 (employed people by place of usual residence)",
+   "url": "https://data.api.abs.gov.au/",
+   "licence": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "attribution": "Queensland Department of Transport and Main Roads and the Australian Bureau of Statistics, licensed under CC BY 4.0.",
+ "caveats": [
+  "Queensland's data count the people killed and injured in each crash but not who they were, so the map can't be split by road user.",
+  "Data for the latest year are preliminary: investigations can take up to a year.",
+  "Workday population is residents, minus employed residents, plus the people who work in each area, from the 2021 Census. Census night (10 August 2021) fell during a pandemic lockdown in Sydney and Melbourne and just after one in Brisbane, so commuting may differ from a normal year.",
+  "There are no citywide traffic counts on the same basis, so the map has residents and workday population only."
+ ]
+}
