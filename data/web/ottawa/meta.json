@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "slug": "ottawa",
+ "name": "Ottawa",
+ "country": "Canada",
+ "country_code": "CA",
+ "nation": "Ontario",
+ "centre": [
+  45.4215,
+  -75.6972
+ ],
+ "boundary": {
+  "description": "The City of Ottawa, including its rural wards",
+  "source": "Statistics Canada, 2021 census subdivision",
+  "url": "https://geo.statcan.gc.ca/"
+ },
+ "population": {
+  "value": 1017449,
+  "year": 2021,
+  "source": "Statistics Canada, 2021 Census, City of Ottawa census subdivision",
+  "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000201"
+ },
+ "years": [
+  2013,
+  2020
+ ],
+ "definitions": {
+  "fatal": "Killed, as the police collision report records it; the data don't say how long after a collision a death counts",
+  "fatal_days": null,
+  "serious": "Major injury, as the officer recorded it",
+  "slight": "Minor or minimal injury",
+  "reported": "Collisions reported to the police in Ottawa, published by the City of Ottawa"
+ },
+ "severity_map": {
+  "fatal": "No. of Fatal",
+  "serious": "No. of Major",
+  "slight": "No. of Minor plus No. of Minimal"
+ },
+ "user_map": {
+  "Other": "everyone: the data count people hurt in each collision, but not who they were"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "tracts",
+   "label": "Census tracts",
+   "count": 218,
+   "boundary": "2021 census tracts inside the city"
+  }
+ ],
+ "match": "Collisions placed in the census tract their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "City of Ottawa, Tabular Transportation Collision Data (yearly)",
+   "url": "https://open.ottawa.ca/",
+   "licence": "Open Government Licence – City of Ottawa"
+  },
+  {
+   "name": "Statistics Canada, 2021 Census population (tables 98-10-0002 and 98-10-0015) and cartographic boundary files",
+   "url": "https://www150.statcan.gc.ca/",
+   "licence": "Statistics Canada Open Licence"
+  }
+ ],
+ "attribution": "City of Ottawa (Open Government Licence – City of Ottawa); Statistics Canada (Statistics Canada Open Licence).",
+ "caveats": [
+  "Ottawa's data count the people killed and injured in each collision but not who they were, so the map can't be split by road user.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

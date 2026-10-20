@@ -128,3 +128,10 @@ Attribution: "Ajuntament de Barcelona, Open Data BCN (CC BY 4.0)."
 | Statistics Canada, 2021 cartographic boundary files (census tracts and subdivisions), ArcGIS service | https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer | Statistics Canada Open Licence | 20 October 2026 |
 
 Attribution: "Ville de Montréal (CC BY 4.0); Statistics Canada (Statistics Canada Open Licence)."
+
+## Canada: Ottawa
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| City of Ottawa, Tabular Transportation Collision Data, 2013 to 2020 (one ArcGIS layer a year, found through open.ottawa.ca) | https://open.ottawa.ca/ | Open Government Licence – City of Ottawa | 20 October 2026 |
+| Statistics Canada, 2021 Census populations and boundaries, as for Montréal | https://www150.statcan.gc.ca/ | Statistics Canada Open Licence | 20 October 2026 |

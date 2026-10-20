@@ -502,6 +502,34 @@
    }
   },
   {
+   "slug": "ottawa",
+   "name": "Ottawa",
+   "country": "Canada",
+   "country_code": "CA",
+   "centre": [
+    45.4215,
+    -75.6972
+   ],
+   "population": 1017449,
+   "years": [
+    2013,
+    2020
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2016,
+     2020
+    ],
+    "deaths": 26.2,
+    "deaths_per_100k": 2.58,
+    "ksi": 161.4,
+    "ksi_per_100k": 15.9
+   }
+  },
+  {
    "slug": "paris",
    "name": "Paris",
    "country": "France",

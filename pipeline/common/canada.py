@@ -63,7 +63,7 @@ def city_tracts(csduid: str, cmauid: str, crs: int) -> tuple[gpd.GeoDataFrame, g
     raw, _, _ = dirs("ca", web=False)
     f = raw / f"tracts_{cmauid}.geojson"
     if not f.exists():
-        layer(CT, f"CTUID LIKE '{cmauid}%'")  # a tract's ID starts with its CMA's.to_file(f, driver="GeoJSON")
+        layer(CT, f"CTUID LIKE '{cmauid}%'").to_file(f, driver="GeoJSON")  # a tract's ID starts with its CMA's
     cf = raw / f"csd_{csduid}.geojson"
     if not cf.exists():
         layer(CSD, f"CSDUID = '{csduid}'").to_file(cf, driver="GeoJSON")
