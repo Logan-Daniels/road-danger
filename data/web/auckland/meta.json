@@ -61,11 +61,17 @@
    "name": "Stats NZ, 2023 Census population change by SA2, and Territorial Authority 2023 boundaries",
    "url": "https://www.stats.govt.nz/",
    "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "Stats NZ, 2023 Census main means of travel to work by SA2",
+   "url": "https://www.arcgis.com/home/item.html?id=fedc12523d4f4da08f094cf13bb21807",
+   "licence": "Creative Commons Attribution 4.0 International"
   }
  ],
  "attribution": "Waka Kotahi NZ Transport Agency (CAS) and Stats NZ, licensed under CC BY 4.0.",
  "caveats": [
   "CAS counts the people killed and injured in each crash but not who they were, so the map can't be split by road user.",
-  "There are no citywide traffic counts on the same basis, so the map has residents only."
+  "Workday population is residents, minus those who travel to work in another area, plus those who travel in to work, from the 2023 Census. It counts people who stated how they got to work; Stats NZ suppresses small flows, and visitors and students aren't included.",
+  "There are no citywide traffic counts on the same basis, so the map has residents and workday population only."
  ]
 }

@@ -54,3 +54,41 @@ def erp_sa2(codes: list[str]) -> tuple[pd.Series, int]:
                        value=lambda d: pd.to_numeric(d[value], errors="coerce"))
     latest = int(e.year.max())
     return e[e.year == latest].set_index("code").value.reindex(codes).fillna(0), latest
+
+
+WPP = "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_WPP_SA2_for_AUS_short-header.zip"
+WPP_FILE = ROOT / "data" / "raw" / "au" / "wpp_sa2_2021.zip"
+G46 = "https://data.api.abs.gov.au/rest/data/ABS,C21_G46_SA2,1.0.0/3.5._T..SA2."
+G46_FILE = ROOT / "data" / "raw" / "au" / "g46_employed_sa2_2021.csv"
+BROWSER = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"}
+WORKDAY_SOURCES = [
+    {"name": "Australian Bureau of Statistics, 2021 Census Working Population Profile DataPack (employed people by place of work, SA2)",
+     "url": "https://www.abs.gov.au/census/find-census-data/datapacks", "licence": "Creative Commons Attribution 4.0 International"},
+    {"name": "Australian Bureau of Statistics, 2021 Census G46 labour force status by SA2 (employed people by place of usual residence)",
+     "url": "https://data.api.abs.gov.au/", "licence": "Creative Commons Attribution 4.0 International"},
+]
+WORKDAY_CAVEAT = ("Workday population is residents, minus employed residents, plus the people who work in each area, from the 2021 Census. "
+                  "Census night (10 August 2021) fell during a pandemic lockdown in Sydney and Melbourne and just after one in Brisbane, "
+                  "so commuting may differ from a normal year.")
+
+
+def workday_sa2(residents: pd.Series) -> pd.Series:
+    """Residents (indexed by SA2 code), minus employed residents, plus employed people by place of work, 2021 Census."""
+    import io
+    import zipfile
+    if not WPP_FILE.exists():
+        WPP_FILE.parent.mkdir(parents=True, exist_ok=True)
+        r = requests.get(WPP, headers=BROWSER, timeout=900)
+        r.raise_for_status()
+        WPP_FILE.write_bytes(r.content)
+    z = zipfile.ZipFile(WPP_FILE)
+    name = next(n for n in z.namelist() if n.endswith("W01B_AUST_POW_SA2.csv"))
+    w = pd.read_csv(z.open(name), dtype={"POW_SA2_CODE_2021": str}).set_index("POW_SA2_CODE_2021")["P_Tot_Tot"]
+    if not G46_FILE.exists():
+        r = requests.get(G46, params={"startPeriod": 2021}, headers={**UA, "Accept": "application/vnd.sdmx.data+csv"}, timeout=600)
+        r.raise_for_status()
+        G46_FILE.write_bytes(r.content)
+    e = pd.read_csv(G46_FILE, dtype=str)
+    e = pd.Series(pd.to_numeric(e["OBS_VALUE"], errors="coerce").values, index=e["REGION"].values)
+    idx = residents.index
+    return (residents - e.reindex(idx).fillna(0) + w.reindex(idx).fillna(0)).clip(lower=0)

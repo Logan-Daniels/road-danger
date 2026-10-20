@@ -1,5 +1,6 @@
 """New Zealand cities from Waka Kotahi's Crash Analysis System (CAS), by Stats NZ's 2023 statistical area 2 (SA2),
-with 2023 Census residents. CAS counts people killed and seriously and minorly injured in each crash, but not who
+with 2023 Census residents and a workday population (residents, minus those who work elsewhere, plus those who come
+in to work, from the 2023 Census's travel-to-work flows between SA2s). CAS counts people killed and seriously and minorly injured in each crash, but not who
 they were, so the maps aren't split by road user.
 
     .venv/bin/python -m pipeline.cities.nz auckland wellington
@@ -21,6 +22,8 @@ from ..common.summary import summarize
 CAS = "https://services.arcgis.com/CXBb7LAjgIIdcsPt/arcgis/rest/services/CAS_Data_Public/FeatureServer/0"
 SA2 = "https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/2023_Census_population_change_by_SA2/FeatureServer/1"
 SEARCH = "https://www.arcgis.com/sharing/rest/search"
+FLOWS = "https://www.arcgis.com/sharing/rest/content/items/fedc12523d4f4da08f094cf13bb21807/data"  # 2023 Census main means of travel to work by SA2
+FLOWS_PAGE = "https://www.arcgis.com/home/item.html?id=fedc12523d4f4da08f094cf13bb21807"
 USERS, START, CRS = ["Other"], 2010, 2193
 CITIES = {"auckland": {"name": "Auckland", "tla": "Auckland", "centre": [-36.8485, 174.7633], "council": "Auckland Council"},
           "wellington": {"name": "Wellington", "tla": "Wellington City", "centre": [-41.2865, 174.7762], "council": "Wellington City Council"},
@@ -46,6 +49,21 @@ def ta_boundary(name: str) -> gpd.GeoDataFrame:
     url = next(h["url"] for h in hits if h.get("type") == "Feature Service" and "clipped" not in h["title"].lower())
     lid = get_json(url, {"f": "json"})["layers"][0]["id"]
     return geojson(f"{url}/{lid}", f"TA2023_V1_00_NAME = '{name}'")
+
+
+def commuting() -> tuple[pd.Series, pd.Series]:
+    """People leaving each SA2 for work and people arriving to work in each SA2, 2023 Census (stated means of travel).
+    Stats NZ suppresses small flows (-999), which count as none; people who work at home stay where they are."""
+    f = dirs("nz")[0] / "travel_to_work_sa2_2023.csv"
+    if not f.exists():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        r = requests.get(FLOWS, headers=UA, timeout=600)
+        r.raise_for_status()
+        f.write_bytes(r.content)
+    d = pd.read_csv(f, usecols=["SA22023_V1_00_usual_residence_address", "SA22023_V1_00_workplace_address", "2023_Total_stated"],
+                    dtype={"SA22023_V1_00_usual_residence_address": str, "SA22023_V1_00_workplace_address": str})
+    d["n"] = pd.to_numeric(d["2023_Total_stated"], errors="coerce").where(lambda v: v >= 0, 0).fillna(0)
+    return d.groupby("SA22023_V1_00_usual_residence_address").n.sum(), d.groupby("SA22023_V1_00_workplace_address").n.sum()
 
 
 def build(slug: str) -> None:
@@ -78,12 +96,15 @@ def build(slug: str) -> None:
     codes = list(z["id"])
     counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
     res = z.set_index("id")["resident"]
+    out, inn = commuting()
+    wd = (res - out.reindex(res.index).fillna(0) + inn.reindex(res.index).fillna(0)).clip(lower=0)
     data = {
         "schema": SCHEMA_VERSION, "slug": slug, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
-        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2023}],
+        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2023},
+                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2023, "when": "2023 Census residents and travel to work"}],
         "traffic": [],
         "levels": [{"key": "sa2", "label": "Neighbourhoods", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(res.get(k, 0))], "c": counts[k]} for k in codes}}],
+                    "areas": {k: {"pop": [int(res.get(k, 0)), int(round(wd.get(k, 0)))], "c": counts[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
@@ -91,6 +112,7 @@ def build(slug: str) -> None:
     people = int(res.sum())
     write_json(web / "summary.json", summarize(slug, c, years, USERS, people, 2023, ksi=True), pretty=True)
     write_json(web / "meta.json", meta(slug, cfg, years, len(codes), people), pretty=True)
+    print(f"{cfg['name']}: workday population {int(wd.sum()):,} against {int(res.sum()):,} residents")
     print(f"{cfg['name']}: {len(c):,} injury crashes {years[0]} to {years[-1]}, {len(p):,} placed in {len(codes)} SA2s ({outside:,} outside); "
           f"killed {int(c['fatal'].sum())}, serious {int(c['serious'].sum())}, minor {int(c['slight'].sum())}; 2023 residents {people:,}")
     report(web)
@@ -120,11 +142,13 @@ def meta(slug: str, cfg: dict, years: list[int], n: int, pop: int) -> dict:
              "licence": "Creative Commons Attribution 4.0 International"},
             {"name": "Stats NZ, 2023 Census population change by SA2, and Territorial Authority 2023 boundaries", "url": "https://www.stats.govt.nz/",
              "licence": "Creative Commons Attribution 4.0 International"},
+            {"name": "Stats NZ, 2023 Census main means of travel to work by SA2", "url": FLOWS_PAGE, "licence": "Creative Commons Attribution 4.0 International"},
         ],
         "attribution": "Waka Kotahi NZ Transport Agency (CAS) and Stats NZ, licensed under CC BY 4.0.",
         "caveats": [
             "CAS counts the people killed and injured in each crash but not who they were, so the map can't be split by road user.",
-            "There are no citywide traffic counts on the same basis, so the map has residents only.",
+            "Workday population is residents, minus those who travel to work in another area, plus those who travel in to work, from the 2023 Census. It counts people who stated how they got to work; Stats NZ suppresses small flows, and visitors and students aren't included.",
+            "There are no citywide traffic counts on the same basis, so the map has residents and workday population only.",
         ],
     }
 

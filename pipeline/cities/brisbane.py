@@ -15,6 +15,7 @@ import geopandas as gpd
 import pandas as pd
 import requests
 
+from ..common import abs as absau
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.fetch import UA
 from ..common.geo import points_in_areas
@@ -105,12 +106,15 @@ def build() -> None:
     years = list(range(START, LAST + 1))
     p, outside = points_in_areas(c.dropna(subset=["lat", "lon"]), "lon", "lat", 4326, z, ["id"], 100)
     counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
+    wd = absau.workday_sa2(res)
+    print(f"{SLUG}: workday population {int(wd.sum()):,} against {int(res.sum()):,} residents")
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
-        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": pop_year, "when": f"ABS estimated resident population, June {pop_year}"}],
+        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": pop_year, "when": f"ABS estimated resident population, June {pop_year}"},
+                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2021, "when": f"2021 Census place of work with June {pop_year} residents"}],
         "traffic": [],
         "levels": [{"key": "sa2", "label": "Neighbourhoods", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(res.get(k, 0))], "c": counts[k]} for k in codes}}],
+                    "areas": {k: {"pop": [int(res.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
@@ -150,12 +154,14 @@ def meta(years: list[int], n: int, pop: int, pop_year: int) -> dict:
              "licence": "Creative Commons Attribution 4.0 International"},
             {"name": "Australian Bureau of Statistics, ASGS Edition 3 boundaries and estimated resident population by SA2", "url": "https://www.abs.gov.au/",
              "licence": "Creative Commons Attribution 4.0 International"},
+            *absau.WORKDAY_SOURCES,
         ],
         "attribution": "Queensland Department of Transport and Main Roads and the Australian Bureau of Statistics, licensed under CC BY 4.0.",
         "caveats": [
             "Queensland's data count the people killed and injured in each crash but not who they were, so the map can't be split by road user.",
             "Data for the latest year are preliminary: investigations can take up to a year.",
-            "There are no citywide traffic counts on the same basis, so the map has residents only.",
+            absau.WORKDAY_CAVEAT,
+            "There are no citywide traffic counts on the same basis, so the map has residents and workday population only.",
         ],
     }
 

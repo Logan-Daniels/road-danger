@@ -62,12 +62,23 @@
    "name": "Australian Bureau of Statistics, ASGS Edition 3 boundaries and estimated resident population by SA2",
    "url": "https://www.abs.gov.au/",
    "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "Australian Bureau of Statistics, 2021 Census Working Population Profile DataPack (employed people by place of work, SA2)",
+   "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+   "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "Australian Bureau of Statistics, 2021 Census G46 labour force status by SA2 (employed people by place of usual residence)",
+   "url": "https://data.api.abs.gov.au/",
+   "licence": "Creative Commons Attribution 4.0 International"
   }
  ],
  "attribution": "Transport for NSW and the Australian Bureau of Statistics, licensed under Creative Commons Attribution.",
  "caveats": [
   "The City of Sydney is the central council area: far more people work and visit there than live there, so rates per resident are high.",
   "The crash table counts the people killed and injured in each crash but not who they were, so the map can't be split by road user.",
-  "There are no citywide traffic counts on the same basis, so the map has residents only."
+  "Workday population is residents, minus employed residents, plus the people who work in each area, from the 2021 Census. Census night (10 August 2021) fell during a pandemic lockdown in Sydney and Melbourne and just after one in Brisbane, so commuting may differ from a normal year.",
+  "There are no citywide traffic counts on the same basis, so the map has residents and workday population only."
  ]
 }

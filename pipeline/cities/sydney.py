@@ -11,6 +11,7 @@ from __future__ import annotations
 import pandas as pd
 import requests
 
+from ..common import abs as absau
 from ..common.abs import erp_sa2, sa2_in_lga
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.fetch import UA
@@ -62,12 +63,15 @@ def build() -> None:
     years = sorted(c.year.unique().tolist())
     p, outside = points_in_areas(c.dropna(subset=["lat", "lon"]), "lon", "lat", 4326, z, ["id"], 100)
     counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
+    wd = absau.workday_sa2(res)
+    print(f"{SLUG}: workday population {int(wd.sum()):,} against {int(res.sum()):,} residents")
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
-        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": pop_year, "when": f"ABS estimated resident population, June {pop_year}"}],
+        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": pop_year, "when": f"ABS estimated resident population, June {pop_year}"},
+                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2021, "when": f"2021 Census place of work with June {pop_year} residents"}],
         "traffic": [],
         "levels": [{"key": "sa2", "label": "Neighbourhoods", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(res.get(k, 0))], "c": counts[k]} for k in codes}}],
+                    "areas": {k: {"pop": [int(res.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
@@ -107,12 +111,14 @@ def meta(years: list[int], n: int, pop: int, pop_year: int) -> dict:
              "licence": "Creative Commons Attribution"},
             {"name": "Australian Bureau of Statistics, ASGS Edition 3 boundaries and estimated resident population by SA2", "url": "https://www.abs.gov.au/",
              "licence": "Creative Commons Attribution 4.0 International"},
+            *absau.WORKDAY_SOURCES,
         ],
         "attribution": "Transport for NSW and the Australian Bureau of Statistics, licensed under Creative Commons Attribution.",
         "caveats": [
             "The City of Sydney is the central council area: far more people work and visit there than live there, so rates per resident are high.",
             "The crash table counts the people killed and injured in each crash but not who they were, so the map can't be split by road user.",
-            "There are no citywide traffic counts on the same basis, so the map has residents only.",
+            absau.WORKDAY_CAVEAT,
+            "There are no citywide traffic counts on the same basis, so the map has residents and workday population only.",
         ],
     }
 
