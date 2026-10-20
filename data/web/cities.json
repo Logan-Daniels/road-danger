@@ -126,6 +126,37 @@
    "unit": "collisions"
   },
   {
+   "slug": "bielefeld",
+   "name": "Bielefeld",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    52.0302,
+    8.5325
+   ],
+   "population": 331419,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 6.6,
+    "deaths_per_100k": 1.99,
+    "ksi": 219.2,
+    "ksi_per_100k": 66.1
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "birmingham",
    "name": "Birmingham",
    "country": "United Kingdom",
@@ -157,6 +188,37 @@
    "unit": "people"
   },
   {
+   "slug": "bochum",
+   "name": "Bochum",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.4818,
+    7.2162
+   ],
+   "population": 358880,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5,
+    "deaths_per_100k": 1.39,
+    "ksi": 137.4,
+    "ksi_per_100k": 38.3
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "bogota",
    "name": "Bogotá",
    "country": "Colombia",
@@ -184,6 +246,37 @@
    "fatal_days": 30,
    "serious": false,
    "unit": "people"
+  },
+  {
+   "slug": "bonn",
+   "name": "Bonn",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    50.7374,
+    7.0982
+   ],
+   "population": 323587,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 4.2,
+    "deaths_per_100k": 1.3,
+    "ksi": 171,
+    "ksi_per_100k": 52.8
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
   },
   {
    "slug": "brisbane",
@@ -434,6 +527,37 @@
    "unit": "people"
   },
   {
+   "slug": "dortmund",
+   "name": "Dortmund",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.5136,
+    7.4653
+   ],
+   "population": 600880,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 7,
+    "deaths_per_100k": 1.16,
+    "ksi": 254.4,
+    "ksi_per_100k": 42.3
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "dresden",
    "name": "Dresden",
    "country": "Germany",
@@ -459,6 +583,68 @@
     "deaths_per_100k": 1.03,
     "ksi": 362.2,
     "ksi_per_100k": 64.4
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
+   "slug": "duisburg",
+   "name": "Duisburg",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.4344,
+    6.7623
+   ],
+   "population": 500810,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 6,
+    "deaths_per_100k": 1.2,
+    "ksi": 245.6,
+    "ksi_per_100k": 49
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
+   "slug": "dusseldorf",
+   "name": "Düsseldorf",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.2277,
+    6.7735
+   ],
+   "population": 619444,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 11.4,
+    "deaths_per_100k": 1.84,
+    "ksi": 371.6,
+    "ksi_per_100k": 60
    },
    "fatal_days": 30,
    "serious": true,
@@ -494,6 +680,37 @@
    "fatal_days": 30,
    "serious": true,
    "unit": "people"
+  },
+  {
+   "slug": "essen",
+   "name": "Essen",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.4556,
+    7.0116
+   ],
+   "population": 573618,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5.6,
+    "deaths_per_100k": 0.98,
+    "ksi": 232.8,
+    "ksi_per_100k": 40.6
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
   },
   {
    "slug": "fukuoka",
@@ -1042,6 +1259,37 @@
    "unit": "collisions"
   },
   {
+   "slug": "munster",
+   "name": "Münster",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.9607,
+    7.6261
+   ],
+   "population": 306368,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5.4,
+    "deaths_per_100k": 1.76,
+    "ksi": 189,
+    "ksi_per_100k": 61.7
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "nagoya",
    "name": "Nagoya",
    "country": "Japan",
@@ -1491,6 +1739,37 @@
    "fatal_days": 30,
    "serious": true,
    "unit": "people"
+  },
+  {
+   "slug": "wuppertal",
+   "name": "Wuppertal",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.2562,
+    7.1508
+   ],
+   "population": 357243,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 4.4,
+    "deaths_per_100k": 1.23,
+    "ksi": 182.2,
+    "ksi_per_100k": 51
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
   },
   {
    "slug": "yokohama",
