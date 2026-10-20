@@ -642,6 +642,34 @@
    }
   },
   {
+   "slug": "saopaulo",
+   "name": "São Paulo",
+   "country": "Brazil",
+   "country_code": "BR",
+   "centre": [
+    -23.5505,
+    -46.6333
+   ],
+   "population": 11451999,
+   "years": [
+    2015,
+    2025
+   ],
+   "map": false,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 922.8,
+    "deaths_per_100k": 8.06,
+    "ksi": 3140,
+    "ksi_per_100k": 27.4
+   }
+  },
+  {
    "slug": "sf",
    "name": "San Francisco",
    "country": "United States",

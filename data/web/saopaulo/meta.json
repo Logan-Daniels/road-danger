@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "slug": "saopaulo",
+ "name": "São Paulo",
+ "country": "Brazil",
+ "country_code": "BR",
+ "nation": "São Paulo state",
+ "centre": [
+  -23.5505,
+  -46.6333
+ ],
+ "boundary": {
+  "description": "The municipality of São Paulo (IBGE code 3550308)",
+  "source": "IBGE municipal boundaries, as used by Infosiga SP",
+  "url": "https://www.ibge.gov.br/"
+ },
+ "population": {
+  "value": 11451999,
+  "year": 2022,
+  "source": "IBGE, 2022 Census (table 4714), municipality of São Paulo",
+  "url": "https://sidra.ibge.gov.br/tabela/4714"
+ },
+ "years": [
+  2015,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the crash, as Infosiga SP counts deaths",
+  "fatal_days": 30,
+  "serious": "Serious injury (grave), as recorded by the police or health services",
+  "slight": "Minor injury (leve)",
+  "reported": "Crashes with victims in the municipality of São Paulo recorded in Infosiga SP (police, health and traffic agency records)"
+ },
+ "severity_map": {
+  "fatal": "gravidade_lesao FATAL",
+  "serious": "GRAVE",
+  "slight": "LEVE"
+ },
+ "user_map": {
+  "Pedestrian": "PEDESTRE",
+  "Cyclist": "BICICLETA",
+  "Motorcyclist": "MOTOCICLETA",
+  "Car occupant": "AUTOMOVEL",
+  "Bus passenger": "ONIBUS",
+  "Other": "trucks, other vehicles and unknown"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "sources": [
+  {
+   "name": "Detran-SP, Infosiga SP: people, crashes and vehicles",
+   "url": "https://dadosabertos.sp.gov.br/dataset/sinistros-infosiga",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "IBGE, 2022 Census population, through the IBGE aggregates API",
+   "url": "https://servicodados.ibge.gov.br/api/docs/agregados",
+   "licence": "IBGE open data terms"
+  }
+ ],
+ "attribution": "Detran-SP, Infosiga SP (CC BY 4.0); IBGE.",
+ "caveats": [
+  "São Paulo appears in the comparison without a map for now: its crashes are located, but there's no open population by district to measure them against.",
+  "The longest time from crash to death in the records is 30 days."
+ ]
+}

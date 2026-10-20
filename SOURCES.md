@@ -151,3 +151,10 @@ Attribution: "Ville de Montréal (CC BY 4.0); Statistics Canada (Statistics Cana
 | Victoria Department of Transport and Planning, Victoria Road Crash Data (accident, person, vehicle and node tables, 2012 onwards) | https://discover.data.vic.gov.au/dataset/victoria-road-crash-data | Creative Commons Attribution 4.0 International | 20 October 2026 |
 | City of Melbourne, small areas for the Census of Land Use and Employment (CLUE) | https://data.melbourne.vic.gov.au/explore/dataset/small-areas-for-census-of-land-use-and-employment-clue/ | Creative Commons Attribution 4.0 International | 20 October 2026 |
 | City of Melbourne, population forecasts by small area, 2020 to 2040 (the year nearest 2021 that it includes: 2023) | https://data.melbourne.vic.gov.au/explore/dataset/city-of-melbourne-population-forecasts-by-small-area-2020-2040/ | Creative Commons Attribution 4.0 International | 20 October 2026 |
+
+## Brazil: São Paulo (headline figures only)
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Detran-SP, Infosiga SP: people, crashes and vehicles, 2015 onwards (dados_infosiga.zip, 141 MB) | https://dadosabertos.sp.gov.br/dataset/sinistros-infosiga | Creative Commons Attribution 4.0 | 20 October 2026 |
+| IBGE, 2022 Census population of the municipality (table 4714), aggregates API | https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93 | IBGE open data terms | 20 October 2026 |
