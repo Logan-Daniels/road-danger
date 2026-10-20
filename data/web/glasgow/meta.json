@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "slug": "glasgow",
+ "name": "Glasgow",
+ "country": "United Kingdom",
+ "country_code": "GB",
+ "nation": "Scotland",
+ "centre": [
+  55.8642,
+  -4.2518
+ ],
+ "boundary": {
+  "description": "The area governed by Glasgow City Council (council area S12000049)",
+  "source": "ONS Open Geography Portal (council areas, December 2011) and the Scottish Government's 2011 intermediate zones",
+  "url": "https://spatialdata.gov.scot/"
+ },
+ "population": {
+  "value": 654330,
+  "year": 2025,
+  "source": "National Records of Scotland, mid-2025 population estimate, via Nomis",
+  "url": "https://www.nomisweb.co.uk/datasets/pestsyoala"
+ },
+ "years": [
+  2010,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the collision",
+  "fatal_days": 30,
+  "serious": "Serious injury as defined in STATS19 (for example, a fracture or a hospital stay), using DfT's adjusted estimates, which correct for police forces moving to injury-based recording",
+  "slight": "Slight injury as defined in STATS19, adjusted in the same way",
+  "reported": "Collisions on public roads reported to the police, involving at least one vehicle and one casualty"
+ },
+ "severity_map": {
+  "fatal": "casualty_severity 1",
+  "serious": "casualty_adjusted_severity_serious",
+  "slight": "1 minus fatal and adjusted serious"
+ },
+ "user_map": {
+  "Pedestrian": "casualty_type 0",
+  "Cyclist": "1",
+  "Motorcyclist": "2, 3, 4, 5, 23, 97",
+  "Car occupant": "8 (taxi or private hire car), 9 (car)",
+  "Bus passenger": "10 (minibus), 11 (bus or coach)",
+  "Other": "every other casualty type, including goods vehicle occupants and e-scooter riders"
+ },
+ "comparable": {
+  "ksi": "stats19"
+ },
+ "levels": [
+  {
+   "key": "zones",
+   "label": "Neighbourhoods",
+   "count": 136,
+   "boundary": "2011 intermediate zones, the Scottish Government's statistical neighbourhoods"
+  }
+ ],
+ "match": "Collisions placed in the 2011 intermediate zone they happened in (strictly inside, or within 100 m of an edge)",
+ "links": "Stretches of motorway and A road around each DfT count point, rebuilt from OS Open Roads; collisions on a numbered major road are matched to the nearest link with that number within 50 m",
+ "sources": [
+  {
+   "name": "DfT road casualty statistics (STATS19)",
+   "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-1979-latest-published-year.csv",
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "DfT road traffic statistics (count points)",
+   "url": "https://roadtraffic.dft.gov.uk/downloads",
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "DfT RAS4001, average value of preventing a reported casualty",
+   "url": "https://www.gov.uk/government/statistical-data-sets/reported-road-accidents-vehicles-and-casualties-tables-for-great-britain",
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "OS Open Roads (road geometry for the road-by-road map)",
+   "url": "https://www.ordnancesurvey.co.uk/products/os-open-roads",
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "Scottish Government, Intermediate Zone Boundaries 2011 (with 2011 Census residents)",
+   "url": "https://maps.gov.scot/ATOM/shapefiles/SG_IntermediateZoneBdry_2011.zip",
+   "licence": "Open Government Licence v3.0"
+  },
+  {
+   "name": "National Records of Scotland, mid-year population estimates, via Nomis",
+   "url": "https://www.nomisweb.co.uk/",
+   "licence": "Open Government Licence v3.0"
+  }
+ ],
+ "attribution": "Contains public sector information licensed under the Open Government Licence v3.0: DfT, the Scottish Government and National Records of Scotland. Contains OS data, Crown copyright and database right.",
+ "caveats": [
+  "Only collisions reported to the police are included; many slight injuries are never reported.",
+  "Scotland's small-area census figures are for residents only, so this map has no workday population.",
+  "Traffic is counted only on major roads, so traffic rates compare casualties on major roads with the traffic on them.",
+  "2020 and 2021 include lockdowns, when traffic fell sharply.",
+  "The map uses the 2011 council boundary; the headline population uses the current one."
+ ]
+}

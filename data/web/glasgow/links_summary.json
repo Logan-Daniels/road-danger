@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "glasgow",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 1602,
+  "stretches": 197,
+  "count_points": 242,
+  "road_km": 175.1,
+  "dft_link_km": 209.1,
+  "major_collisions": 5866,
+  "matched_collisions": 5343,
+  "matched_share": 91.1,
+  "median_match_m": 5.3
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 3.57,
+  "mvkm_a_year": 2081,
+  "stretches": 165
+ },
+ "top_ksi": [
+  {
+   "id": "1011",
+   "road": "A8",
+   "km": 0.45,
+   "mvkm": 1.9,
+   "ksi": 1.75,
+   "rate": 90.2,
+   "rate_eb": 47.6
+  },
+  {
+   "id": "82095",
+   "road": "A8",
+   "km": 0.21,
+   "mvkm": 0.3,
+   "ksi": 0.75,
+   "rate": 280.4,
+   "rate_eb": 38
+  },
+  {
+   "id": "83060",
+   "road": "A730",
+   "km": 0.64,
+   "mvkm": 4.3,
+   "ksi": 1.5,
+   "rate": 34.5,
+   "rate_eb": 25.2
+  },
+  {
+   "id": "82074",
+   "road": "A89",
+   "km": 1.28,
+   "mvkm": 3.5,
+   "ksi": 1.25,
+   "rate": 36,
+   "rate_eb": 24.6
+  },
+  {
+   "id": "83053",
+   "road": "A8",
+   "km": 1.23,
+   "mvkm": 4.6,
+   "ksi": 1.5,
+   "rate": 32.9,
+   "rate_eb": 24.4
+  },
+  {
+   "id": "1090",
+   "road": "A730",
+   "km": 0.59,
+   "mvkm": 0.8,
+   "ksi": 0.5,
+   "rate": 60.8,
+   "rate_eb": 21
+  },
+  {
+   "id": "1106",
+   "road": "A804",
+   "km": 0.9,
+   "mvkm": 3.2,
+   "ksi": 1,
+   "rate": 31.1,
+   "rate_eb": 20.9
+  },
+  {
+   "id": "80368",
+   "road": "A814",
+   "km": 1.72,
+   "mvkm": 11,
+   "ksi": 2.5,
+   "rate": 22.7,
+   "rate_eb": 19.9
+  },
+  {
+   "id": "30843",
+   "road": "A81",
+   "km": 3,
+   "mvkm": 10.3,
+   "ksi": 2.25,
+   "rate": 21.8,
+   "rate_eb": 19
+  },
+  {
+   "id": "10821",
+   "road": "A8",
+   "km": 0.7,
+   "mvkm": 3.8,
+   "ksi": 1,
+   "rate": 26.7,
+   "rate_eb": 19
+  }
+ ]
+}

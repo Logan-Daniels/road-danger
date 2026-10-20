@@ -142,8 +142,20 @@ def build(slug: str) -> None:
     write_areas(w, web / "areas.geojson", "id", "name", tolerance=15)
     missing = [k for k in codes if not pop["workday"].get(k)]
 
-    # Road by road
-    geo, checks = gb_links.build(col, cas, a, w.union_all(), tiles(w.total_bounds), years)
+    checks = road_by_road(slug, col, cas, a, w, years, web)
+
+    resident = population_2021(cfg["lad"])
+    write_json(web / "summary.json", summarize(slug, cas, years, USERS, resident, 2021, ksi=True), pretty=True)
+    write_json(web / "meta.json", meta(slug, cfg, years, len(codes), resident), pretty=True)
+    print(f"{cfg['name']}: {len(col):,} collisions in {len(codes)} wards ({outside:,} in the box but outside); "
+          f"{len(cas):,} casualties, {years[0]} to {years[-1]}; wards without workday population: {missing}; "
+          f"2021 residents {resident:,}; links {checks}")
+    report(web)
+
+
+def road_by_road(slug: str, col, cas, a, areas, years: list[int], web) -> dict:
+    """Stretches around the city's DfT count points (gb_links), written as links.geojson and links_summary.json."""
+    geo, checks = gb_links.build(col, cas, a, areas.union_all(), tiles(areas.total_bounds), years)
     out = geo.rename(columns={"count_point_id": "id", "road": "n", "local_authority_name": "p"})
     out["id"], out["geometry"] = out["id"].astype(str), out.geometry.simplify(5)
     write_features(out.to_crs(4326), web / "links.geojson", ["id", "n", "p", "km", "t", "x", "f", "s", "l"])
@@ -159,13 +171,7 @@ def build(slug: str) -> None:
                      "ksi": round(r.ksi, 2), "rate": round(r.ksi_rate, 1), "rate_eb": round(r.ksi_rate_eb, 1)} for r in top.itertuples()],
     }, pretty=True)
 
-    resident = population_2021(cfg["lad"])
-    write_json(web / "summary.json", summarize(slug, cas, years, USERS, resident, 2021, ksi=True), pretty=True)
-    write_json(web / "meta.json", meta(slug, cfg, years, len(codes), resident), pretty=True)
-    print(f"{cfg['name']}: {len(col):,} collisions in {len(codes)} wards ({outside:,} in the box but outside); "
-          f"{len(cas):,} casualties, {years[0]} to {years[-1]}; wards without workday population: {missing}; "
-          f"2021 residents {resident:,}; links {checks}")
-    report(web)
+    return checks
 
 
 def meta(slug: str, cfg: dict, years: list[int], n: int, resident: int) -> dict:

@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "edinburgh",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 1409,
+  "stretches": 102,
+  "count_points": 109,
+  "road_km": 163.8,
+  "dft_link_km": 204.1,
+  "major_collisions": 5889,
+  "matched_collisions": 4999,
+  "matched_share": 84.9,
+  "median_match_m": 4.1
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 4.59,
+  "mvkm_a_year": 1397,
+  "stretches": 89
+ },
+ "top_ksi": [
+  {
+   "id": "10817",
+   "road": "A7",
+   "km": 1.6,
+   "mvkm": 4.8,
+   "ksi": 4,
+   "rate": 83.6,
+   "rate_eb": 61.5
+  },
+  {
+   "id": "10822",
+   "road": "A8",
+   "km": 2.44,
+   "mvkm": 1.9,
+   "ksi": 1.75,
+   "rate": 90.3,
+   "rate_eb": 48.4
+  },
+  {
+   "id": "50749",
+   "road": "A70",
+   "km": 1.15,
+   "mvkm": 2.7,
+   "ksi": 1.25,
+   "rate": 46.8,
+   "rate_eb": 29.5
+  },
+  {
+   "id": "30816",
+   "road": "A1",
+   "km": 2.22,
+   "mvkm": 9.4,
+   "ksi": 2.75,
+   "rate": 29.2,
+   "rate_eb": 25.1
+  },
+  {
+   "id": "50901",
+   "road": "A901",
+   "km": 0.49,
+   "mvkm": 2.8,
+   "ksi": 1,
+   "rate": 36.2,
+   "rate_eb": 23.5
+  },
+  {
+   "id": "1012",
+   "road": "A8",
+   "km": 1.66,
+   "mvkm": 14.2,
+   "ksi": 3,
+   "rate": 21.2,
+   "rate_eb": 19.3
+  },
+  {
+   "id": "40814",
+   "road": "A701",
+   "km": 2,
+   "mvkm": 9,
+   "ksi": 2,
+   "rate": 22.2,
+   "rate_eb": 19.2
+  },
+  {
+   "id": "78569",
+   "road": "A772",
+   "km": 1.35,
+   "mvkm": 4,
+   "ksi": 1,
+   "rate": 24.7,
+   "rate_eb": 18.4
+  },
+  {
+   "id": "95012",
+   "road": "A900",
+   "km": 1.1,
+   "mvkm": 3.7,
+   "ksi": 1,
+   "rate": 27.2,
+   "rate_eb": 18.1
+  },
+  {
+   "id": "50959",
+   "road": "A702",
+   "km": 3.68,
+   "mvkm": 15.4,
+   "ksi": 3,
+   "rate": 19.5,
+   "rate_eb": 17.9
+  }
+ ]
+}

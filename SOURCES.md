@@ -64,3 +64,12 @@ Birmingham, Bristol, Cardiff, Leeds, Liverpool, Manchester, Newcastle upon Tyne 
 | Census 2021 table TS001, usual residents by local authority, via Nomis (dataset NM_2021_1) | https://www.nomisweb.co.uk/datasets/c2021ts001 | Open Government Licence v3.0 | 20 October 2026 |
 
 Attribution: "Source: Office for National Statistics, licensed under the Open Government Licence v3.0. Contains OS data © Crown copyright and database right."
+
+## Scotland: Glasgow and Edinburgh
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Scottish Government, Intermediate Zone Boundaries 2011 (with 2011 Census residents, TotPop2011) | https://maps.gov.scot/ATOM/shapefiles/SG_IntermediateZoneBdry_2011.zip | Open Government Licence v3.0 | 20 October 2026 |
+| National Records of Scotland, mid-year population estimates by council area, via Nomis (dataset NM_2002_1, latest year) | https://www.nomisweb.co.uk/datasets/pestsyoala | Open Government Licence v3.0 | 20 October 2026 |
+
+Attribution: "Contains public sector information licensed under the Open Government Licence v3.0: the Scottish Government and National Records of Scotland."
