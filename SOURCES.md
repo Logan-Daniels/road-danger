@@ -107,3 +107,13 @@ Attribution: the City of Chicago's required disclaimer is in `pipeline/cities/ch
 
 Kept on disk: `data/interim/fr/baac_accidents.parquet` and `baac_people.parquet`, cut to departments 75, 69 and 13; the national CSVs are deleted after the cut.
 Attribution: "Source: Observatoire national interministériel de la sécurité routière (BAAC), data.gouv.fr; IGN and INSEE via geo.api.gouv.fr. Licence Ouverte."
+
+## Spain: Barcelona
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Ajuntament de Barcelona, People involved in accidents managed by the Guàrdia Urbana (2016 to 2025; earlier files lack each person's injury) | https://opendata-ajuntament.barcelona.cat/data/en/dataset/accidents-persones-gu-bcn | Creative Commons Attribution 4.0 | 20 October 2026 |
+| Ajuntament de Barcelona, districts and neighbourhoods (barris) | https://opendata-ajuntament.barcelona.cat/data/en/dataset/20170706-districtes-barris | Creative Commons Attribution 4.0 | 20 October 2026 |
+| Ajuntament de Barcelona, municipal register (Padró) by neighbourhood, latest year (1 January 2026) | https://opendata-ajuntament.barcelona.cat/data/en/dataset/pad_mdbas | Creative Commons Attribution 4.0 | 20 October 2026 |
+
+Attribution: "Ajuntament de Barcelona, Open Data BCN (CC BY 4.0)."

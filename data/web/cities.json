@@ -30,6 +30,34 @@
    }
   },
   {
+   "slug": "barcelona",
+   "name": "Barcelona",
+   "country": "Spain",
+   "country_code": "ES",
+   "centre": [
+    41.3874,
+    2.1686
+   ],
+   "population": 1729963,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 18.4,
+    "deaths_per_100k": 1.06,
+    "ksi": 230.8,
+    "ksi_per_100k": 13.3
+   }
+  },
+  {
    "slug": "birmingham",
    "name": "Birmingham",
    "country": "United Kingdom",

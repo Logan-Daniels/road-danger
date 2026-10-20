@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "slug": "barcelona",
+ "name": "Barcelona",
+ "country": "Spain",
+ "country_code": "ES",
+ "nation": "Catalonia",
+ "centre": [
+  41.3874,
+  2.1686
+ ],
+ "boundary": {
+  "description": "The municipality of Barcelona: its 10 districts and 73 neighbourhoods",
+  "source": "Ajuntament de Barcelona, Open Data BCN: districts and neighbourhoods",
+  "url": "https://opendata-ajuntament.barcelona.cat/"
+ },
+ "population": {
+  "value": 1729963,
+  "year": 2026,
+  "source": "Ajuntament de Barcelona, municipal register (Padró), 1 January 2026",
+  "url": "https://opendata-ajuntament.barcelona.cat/data/en/dataset/pad_mdbas"
+ },
+ "years": [
+  2016,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 24 hours of the accident, as the Guàrdia Urbana records it: later deaths aren't counted, so deaths are lower than under the 30-day standard",
+  "fatal_days": 1,
+  "serious": "Seriously injured: in hospital for more than 24 hours",
+  "slight": "Slightly injured, with or without treatment",
+  "reported": "Accidents in Barcelona handled by the Guàrdia Urbana (the city police)"
+ },
+ "severity_map": {
+  "fatal": "Mort (dins 24h)",
+  "serious": "Ferit greu",
+  "slight": "Ferit lleu"
+ },
+ "user_map": {
+  "Pedestrian": "Vianant",
+  "Cyclist": "riders of bicycles",
+  "Motorcyclist": "riders and passengers of motorcycles and mopeds",
+  "Car occupant": "occupants of cars, vans and taxis",
+  "Bus passenger": "occupants of buses and coaches",
+  "Other": "occupants of goods vehicles, e-scooters and everything else"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "barris",
+   "label": "Neighbourhoods",
+   "count": 73,
+   "boundary": "Barcelona's 73 neighbourhoods (barris)"
+  }
+ ],
+ "match": "People placed in the neighbourhood the Guàrdia Urbana recorded for the accident",
+ "sources": [
+  {
+   "name": "Ajuntament de Barcelona, People involved in accidents managed by the Guàrdia Urbana",
+   "url": "https://opendata-ajuntament.barcelona.cat/data/en/dataset/accidents-persones-gu-bcn",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Ajuntament de Barcelona, districts and neighbourhoods, and the municipal register (Padró)",
+   "url": "https://opendata-ajuntament.barcelona.cat/",
+   "licence": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "attribution": "Ajuntament de Barcelona, Open Data BCN (CC BY 4.0).",
+ "caveats": [
+  "The Guàrdia Urbana counts a death only within 24 hours of the accident, so Barcelona's deaths are lower than a 30-day count would be.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}
