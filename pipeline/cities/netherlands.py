@@ -5,7 +5,7 @@ CBS wijk (district), with the districts' residents and boundaries from CBS's Wij
 The public file says whether an accident was fatal, caused injuries or only damage, but not how many people were
 killed or hurt, or how badly, so the map counts accidents: fatal ones and injury ones.
 
-    .venv/bin/python -m pipeline.cities.netherlands amsterdam rotterdam thehague utrecht
+    .venv/bin/python -m pipeline.cities.netherlands amsterdam rotterdam thehague utrecht eindhoven groningen
 """
 from __future__ import annotations
 
@@ -29,11 +29,20 @@ WFS = "https://service.pdok.nl/cbs/wijkenbuurten/2024/wfs/v1_0"
 WFS_PAGE = "https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2024"
 RAW = ROOT / "data" / "raw" / "nl"
 CRS, SEVS = 28992, ["fatal", "slight"]
+# gme: the CBS municipality code. BRON files every year's accidents under today's municipalities (no accident carries
+# the codes of Weesp, Haren or Ten Boer, merged into Amsterdam and Groningen since 2016), so one code is enough; a list
+# lets a city take in others if a future file keeps old codes.
 CITIES = {
-    "amsterdam": {"name": "Amsterdam", "gme": 363, "centre": [52.3676, 4.9041]},
-    "rotterdam": {"name": "Rotterdam", "gme": 599, "centre": [51.9244, 4.4777]},
-    "thehague": {"name": "The Hague", "gme": 518, "centre": [52.0705, 4.3007]},
-    "utrecht": {"name": "Utrecht", "gme": 344, "centre": [52.0907, 5.1214]},
+    "amsterdam": {"name": "Amsterdam", "gme": [363], "centre": [52.3676, 4.9041]},
+    "rotterdam": {"name": "Rotterdam", "gme": [599], "centre": [51.9244, 4.4777]},
+    "thehague": {"name": "The Hague", "gme": [518], "centre": [52.0705, 4.3007]},
+    "utrecht": {"name": "Utrecht", "gme": [344], "centre": [52.0907, 5.1214]},
+    "eindhoven": {"name": "Eindhoven", "gme": [772], "centre": [51.4416, 5.4697]},
+    "groningen": {"name": "Groningen", "gme": [14], "centre": [53.2194, 6.5665]},
+    "tilburg": {"name": "Tilburg", "gme": [855], "centre": [51.5555, 5.0913]},
+    "almere": {"name": "Almere", "gme": [34], "centre": [52.3508, 5.2647]},
+    "breda": {"name": "Breda", "gme": [758], "centre": [51.5719, 4.7683]},
+    "nijmegen": {"name": "Nijmegen", "gme": [268], "centre": [51.8126, 5.8372]},
 }
 WALK, CYCLE, RIDE = {71}, {64, 65, 66}, {31, 61, 62}  # pedestrian; bicycle, mobility scooter, e-bike; motorcycle, moped
 MOTOR = {1, 11, 21, 22, 23, 24, 41, 51, 63}  # car, van, lorry, tractor units, bus, farm vehicle, train or tram, microcar
@@ -53,13 +62,13 @@ def road_user(parties: set) -> str:
 
 
 def accidents() -> pd.DataFrame:
-    """The four cities' fatal and injury accidents with coordinates and road users, cut once to Parquet (the 307 MB
+    """The cities' fatal and injury accidents with coordinates and road users, cut once to Parquet (the 307 MB
     national zip is deleted afterwards)."""
     out = RAW / "bron_cities.parquet"
     if not out.exists():
         RAW.mkdir(parents=True, exist_ok=True)
         z = fetch(BRON, RAW / "bron_2016_2025.zip")
-        gmes = {c["gme"] for c in CITIES.values()}
+        gmes = {g for c in CITIES.values() for g in c["gme"]}
         with zipfile.ZipFile(z) as f:
             base = next(n for n in f.namelist() if n.endswith("Ongevallengegevens/ongevallen.txt")).rsplit("Ongevallengegevens/", 1)[0]
             o = pd.read_csv(f.open(base + "Ongevallengegevens/ongevallen.txt"), low_memory=False,
@@ -95,9 +104,9 @@ def build(slug: str) -> None:
     cfg = CITIES[slug]
     _, _, web = dirs(slug)
     a = accidents()
-    a = a[a.GME_ID == cfg["gme"]]
+    a = a[a.GME_ID.isin(cfg["gme"])]
     years = sorted(int(y) for y in a.year.unique())
-    g = wijken(cfg["gme"])
+    g = wijken(cfg["gme"][0])
     placed = a.dropna(subset=["X_COORD", "Y_COORD"])
     pts, outside = points_in_areas(placed, "X_COORD", "Y_COORD", CRS, g[["id", "geometry"]], ["id"], 150)
     ids = sorted(g["id"])

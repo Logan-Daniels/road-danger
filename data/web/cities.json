@@ -2,6 +2,35 @@
  "schema": 1,
  "cities": [
   {
+   "slug": "almere",
+   "name": "Almere",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "centre": [
+    52.3508,
+    5.2647
+   ],
+   "population": 226505,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3,
+    "deaths_per_100k": 1.32
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "collisions"
+  },
+  {
    "slug": "amsterdam",
    "name": "Amsterdam",
    "country": "Netherlands",
@@ -398,6 +427,35 @@
    },
    "fatal_days": 30,
    "serious": true,
+   "unit": "collisions"
+  },
+  {
+   "slug": "breda",
+   "name": "Breda",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "centre": [
+    51.5719,
+    4.7683
+   ],
+   "population": 188075,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 7.4,
+    "deaths_per_100k": 3.93
+   },
+   "fatal_days": 30,
+   "serious": false,
    "unit": "collisions"
   },
   {
@@ -864,6 +922,35 @@
    "unit": "people"
   },
   {
+   "slug": "eindhoven",
+   "name": "Eindhoven",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "centre": [
+    51.4416,
+    5.4697
+   ],
+   "population": 246415,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 4,
+    "deaths_per_100k": 1.62
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "collisions"
+  },
+  {
    "slug": "essen",
    "name": "Essen",
    "country": "Germany",
@@ -1046,6 +1133,35 @@
    "fatal_days": 30,
    "serious": true,
    "unit": "people"
+  },
+  {
+   "slug": "groningen",
+   "name": "Groningen",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "centre": [
+    53.2194,
+    6.5665
+   ],
+   "population": 243750,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 4,
+    "deaths_per_100k": 1.64
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "collisions"
   },
   {
    "slug": "guadalajara",
@@ -2045,6 +2161,35 @@
    "unit": "people"
   },
   {
+   "slug": "nijmegen",
+   "name": "Nijmegen",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "centre": [
+    51.8126,
+    5.8372
+   ],
+   "population": 187040,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.6,
+    "deaths_per_100k": 1.92
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "collisions"
+  },
+  {
    "slug": "norfolk",
    "name": "Norfolk",
    "country": "United States",
@@ -2792,6 +2937,35 @@
     ],
     "deaths": 10.4,
     "deaths_per_100k": 1.84
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "collisions"
+  },
+  {
+   "slug": "tilburg",
+   "name": "Tilburg",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "centre": [
+    51.5555,
+    5.0913
+   ],
+   "population": 229845,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 8,
+    "deaths_per_100k": 3.48
    },
    "fatal_days": 30,
    "serious": false,

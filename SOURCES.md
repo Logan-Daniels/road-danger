@@ -490,7 +490,7 @@ INEGI's ATUS and OpenStreetMap as for Mexico City, plus:
 | SEDATU, CONAPO and INEGI, Metrópolis de México 2020, part 17 (the Zona Metropolitana de Monterrey's 16 municipalities) | https://www.gob.mx/cms/uploads/attachment/file/864734/METRO_POLIS_DE_ME_XICO_2020_18102023_Parte17.pdf | Free use citing the source | 20 October 2026 |
 | INEGI, Censo de Población y Vivienda 2020, ITER for Nuevo León (`iter_19_cpv2020_csv.zip`) | https://www.inegi.org.mx/programas/ccpv/2020/ | INEGI terms of free use | 20 October 2026 |
 
-### Netherlands: Amsterdam, Rotterdam, The Hague, Utrecht
+### Netherlands: Amsterdam, Rotterdam, The Hague, Utrecht, Eindhoven, Groningen, Tilburg, Almere, Breda, Nijmegen
 
 | Dataset | URL | Licence | Accessed |
 |---|---|---|---|
