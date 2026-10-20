@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "slug": "winterthur",
+ "years": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 116906,
+  "year": 2022
+ },
+ "deaths": [
+  3,
+  0,
+  1,
+  2,
+  2
+ ],
+ "deaths_per_100k": [
+  2.566,
+  0,
+  0.855,
+  1.711,
+  1.711
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "Cyclist": [
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "Motorcyclist": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Car occupant": [
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 1.6,
+  "deaths_per_100k": 1.37,
+  "ksi": 27,
+  "ksi_per_100k": 23.1
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 12.5,
+  "Cyclist": 37.5,
+  "Motorcyclist": 12.5,
+  "Car occupant": 37.5,
+  "Bus passenger": 0,
+  "Other": 0
+ },
+ "ksi": [
+  31,
+  27,
+  33,
+  26,
+  18
+ ],
+ "ksi_per_100k": [
+  26.52,
+  23.1,
+  28.23,
+  22.24,
+  15.4
+ ]
+}

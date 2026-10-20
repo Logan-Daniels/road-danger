@@ -56,9 +56,10 @@ def _rings(members: list[dict], role: str):
     return unary_union(list(polygonize(unary_union(lines)))) if lines else None
 
 
-def districts(ags: str, levels: tuple[str, ...], dest: Path) -> gpd.GeoDataFrame:
-    """Administrative relations at the given admin levels inside a municipality, as WGS84 polygons (inner rings cut out)."""
-    q = (f'[out:json][timeout:240];area["de:amtlicher_gemeindeschluessel"="{ags}"]["boundary"="administrative"]->.a;'
+def districts(ags: str, levels: tuple[str, ...], dest: Path, key: str = "de:amtlicher_gemeindeschluessel") -> gpd.GeoDataFrame:
+    """Administrative relations at the given admin levels inside a municipality, as WGS84 polygons (inner rings cut out).
+    The municipality is found by `key` (the Amtlicher Gemeindeschlüssel by default; Swiss cities use swisstopo:BFS_NUMMER)."""
+    q = (f'[out:json][timeout:240];area["{key}"="{ags}"]["boundary"="administrative"]->.a;'
          f'relation(area.a)["boundary"="administrative"]["admin_level"~"^({"|".join(levels)})$"];out geom;')
     rows = []
     for e in overpass(q, dest).get("elements", []):

@@ -132,7 +132,7 @@ def levels_for(c: dict, raw) -> list[tuple[str, str, gpd.GeoDataFrame]]:
     if c.get("pbf"):  # a Geofabrik extract instead of the Overpass API
         g = districts_pbf(c["ags"], ("9", "10"), c["pbf"], raw / "osm_districts_pbf.geojson")
     else:
-        g = districts(c["ags"], ("9", "10"), raw / "osm_districts.json")
+        g = districts(c["ags"], ("9", "10"), raw / "osm_districts.json", c.get("osm_key", "de:amtlicher_gemeindeschluessel"))
     if g.empty:
         return []
     g = g.to_crs(CRS)

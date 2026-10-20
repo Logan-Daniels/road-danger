@@ -49,3 +49,46 @@ def accidents(municipality: int) -> pd.DataFrame:
     a.loc[a["AccidentInvolvingBicycle"], "road_user"] = "Cyclist"
     a.loc[a["AccidentInvolvingPedestrian"], "road_user"] = "Pedestrian"
     return a.rename(columns={"AccidentLocation_CHLV95_E": "E", "AccidentLocation_CHLV95_N": "N"})
+
+
+STATPOP = "https://dam-api.bfs.admin.ch/hub/api/dam/assets/27965868/master"  # STATPOP 2022 geodata (hectare grid)
+STATPOP_PAGE = "https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/geostat/geodaten-bundesstatistik/gebaeude-wohnungen-haushalte-personen/bevoelkerung-haushalte-ab-2010.html"
+GRID = RAW / "statpop2022_ha.parquet"
+GMDE = RAW / "statpop2022_gmde.csv"
+
+
+def statpop_cells() -> pd.DataFrame:
+    """Residents (end of 2022) in each populated hectare: lower-left corners in LV95. Cells of 1 to 3 people are
+    published as 3, for confidentiality."""
+    if not GRID.exists():
+        z = fetch(STATPOP, RAW / "statpop2022.zip")
+        with zipfile.ZipFile(z) as f:
+            d = pd.read_csv(f.open("ag-b-00.03-vz2022statpop/STATPOP2022.csv"), sep=None, engine="python", usecols=["E_KOORD", "N_KOORD", "B22BTOT"])
+            g = pd.read_csv(f.open("ag-b-00.03-vz2022statpop/STATPOP2022_GMDE.csv"), sep=None, engine="python")
+        d.to_parquet(GRID, index=False)
+        g.to_csv(GMDE, index=False)
+        z.unlink()
+    return pd.read_parquet(GRID)
+
+
+def municipal_population(bfs: int) -> int:
+    """The municipality's residents at the end of 2022 (STATPOP), the same basis as the grid."""
+    statpop_cells()
+    g = pd.read_csv(GMDE)
+    num = next(c for c in g.columns if c.upper().startswith("GDENR") or c.upper() == "GMDE" or "GDE" in c.upper())
+    tot = next(c for c in g.columns if c.upper().endswith("BTOT"))
+    return int(g.loc[g[num] == bfs, tot].sum())
+
+
+def grid_population(areas, id_col: str = "id") -> pd.Series:
+    """STATPOP residents in each area, summing the hectares whose centres fall inside it."""
+    import geopandas as gpd
+    a = areas.to_crs(2056)
+    x0, y0, x1, y1 = a.total_bounds
+    c = statpop_cells()
+    c = c[c["E_KOORD"].between(x0 - 100, x1 + 100) & c["N_KOORD"].between(y0 - 100, y1 + 100)]
+    pts = gpd.GeoDataFrame(c, geometry=gpd.points_from_xy(c["E_KOORD"] + 50, c["N_KOORD"] + 50), crs=2056)
+    hit = gpd.sjoin(pts, a[[id_col, "geometry"]], predicate="within", how="inner")
+    hit = hit[~hit.index.duplicated()]
+    return hit.groupby(id_col)["B22BTOT"].sum().reindex(areas[id_col]).fillna(0).astype(int)
+

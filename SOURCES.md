@@ -408,3 +408,12 @@ The same sources as the other Japanese designated cities (National Police Agency
 | Kantonspolizei Zürich, Verkehrsunfallstatistik (VUSTA) 2021 to 2025 (`vusta<year>.pdf`) | https://www.zh.ch/de/sicherheit-justiz/sicher-unterwegs/verkehrsunfallstatistiken.html | Free use with attribution | 20 October 2026 |
 | Statistik Stadt Zürich, population by Stadtquartier (BEV324OD3240) | https://data.stadt-zuerich.ch/dataset/bev_bestand_jahr_quartier_od3240 | CC0 | 20 October 2026 |
 | City of Zurich, statistical Quartiere (WFS `adm_statistische_quartiere_map`) | https://data.stadt-zuerich.ch/dataset/geo_statistische_quartiere | CC0 | 20 October 2026 |
+
+### Switzerland: Winterthur
+
+The same accident and casualty sources as Zurich (ASTRA's accident locations; the Kantonspolizei Zürich's VUSTA tables by Gemeinde), plus:
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Federal Statistical Office (BFS), STATPOP 2022 geodata: residents by hectare and by municipality (`https://dam-api.bfs.admin.ch/hub/api/dam/assets/27965868/master`) | https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/geostat/geodaten-bundesstatistik/gebaeude-wohnungen-haushalte-personen/bevoelkerung-haushalte-ab-2010.html | Open use with attribution | 20 October 2026 |
+| OpenStreetMap contributors, administrative boundaries, via the Overpass API | https://www.openstreetmap.org/copyright | Open Database Licence (ODbL) 1.0 | 20 October 2026 |

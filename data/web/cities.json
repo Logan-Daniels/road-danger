@@ -2620,6 +2620,37 @@
    "unit": "people"
   },
   {
+   "slug": "winterthur",
+   "name": "Winterthur",
+   "country": "Switzerland",
+   "country_code": "CH",
+   "centre": [
+    47.4988,
+    8.7237
+   ],
+   "population": 116906,
+   "years": [
+    2021,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 1.6,
+    "deaths_per_100k": 1.37,
+    "ksi": 27,
+    "ksi_per_100k": 23.1
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "wuppertal",
    "name": "Wuppertal",
    "country": "Germany",
