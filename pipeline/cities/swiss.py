@@ -49,6 +49,16 @@ CITIES = {
                             "licence": "Free use with attribution (Stadt Bern)"},
         "canton": "Bern",
     },
+    "geneva": {
+        "name": "Geneva", "ags": "6621", "osm_key": "swisstopo:BFS_NUMMER", "centre": [46.2044, 6.1432], "big": "Sections",
+        "small": "Quartiers",
+        # people killed, seriously and slightly injured in the City of Geneva's four sections (Cité, Eaux-Vives, Plainpalais,
+        # Petit-Saconnex), summed from the canton's export of ASTRA's register (SITG OTC_ACCIDENTS, NB_TUES and so on)
+        "official": {2021: (3, 181, 414), 2022: (3, 158, 430), 2023: (4, 170, 443), 2024: (5, 167, 407), 2025: (1, 164, 408)},
+        "official_source": {"name": "Canton of Geneva (Office cantonal du génie civil), Accidents de la circulation depuis 2010 (SITG OTC_ACCIDENTS, from ASTRA's register)",
+                            "url": "https://ckan.opendata.swiss/perma/OTC_ACCIDENTS@canton-geneve", "licence": "Open use with attribution (SITG)"},
+        "canton": "Geneva",
+    },
 }
 FILES = ["areas.geojson", "districts.geojson"]
 

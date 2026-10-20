@@ -433,3 +433,11 @@ ASTRA's accident locations, STATPOP 2022 and OpenStreetMap as for Winterthur, pl
 | Dataset | URL | Licence | Accessed |
 |---|---|---|---|
 | City of Bern, Direktion für Tiefbau, Verkehr und Stadtgrün: casualties in the city from ASTRA's register, 2019 to 2024 and 2025 (media-release tables) | https://bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/weniger-verletzte-bei-verkehrsunfaellen/dokumente/verkehrsunfallstatistik-stadt-bern-zahlen-2019.pdf/download; https://www.bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/veloverkehr-in-der-stadt-bern-nimmt-weiter-zu/dokumente/grafiken-verkehrszahlen-2025.pdf | Free use with attribution | 20 October 2026 |
+
+### Switzerland: Geneva
+
+ASTRA's accident locations, STATPOP 2022 and OpenStreetMap as for Winterthur, plus:
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Canton of Geneva (Office cantonal du génie civil), Accidents de la circulation depuis 2010 (SITG `OTC_ACCIDENTS`, from ASTRA's register; FeatureServer `https://vector.sitg.ge.ch/arcgis/rest/services/OTC_ACCIDENTS/FeatureServer/0`) | https://ckan.opendata.swiss/perma/OTC_ACCIDENTS@canton-geneve | Open use with attribution (SITG) | 20 October 2026 |

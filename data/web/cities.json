@@ -926,6 +926,37 @@
    "unit": "collisions"
   },
   {
+   "slug": "geneva",
+   "name": "Geneva",
+   "country": "Switzerland",
+   "country_code": "CH",
+   "centre": [
+    46.2044,
+    6.1432
+   ],
+   "population": 203840,
+   "years": [
+    2021,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.2,
+    "deaths_per_100k": 1.57,
+    "ksi": 171.2,
+    "ksi_per_100k": 84
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "glasgow",
    "name": "Glasgow",
    "country": "United Kingdom",
