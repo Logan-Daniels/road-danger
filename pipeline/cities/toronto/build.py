@@ -17,7 +17,7 @@ from . import download
 SLUG = "toronto"
 SEVERITIES = ["fatal", "serious"]
 CRS = 2952  # NAD83(CSRS) / MTM zone 10, the City of Toronto's projection, in metres
-POPULATION = {"value": 2_794_356, "year": 2021, "source": "Statistics Canada, 2021 Census: City of Toronto (census subdivision)",
+POPULATION = {"value": 2_794_356, "year": 2021, "source": "Statistics Canada, 2021 Census, City of Toronto census subdivision",
               "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053520005"}
 PEDESTRIAN = {"Pedestrian", "Wheelchair"}
 CYCLIST = {"Cyclist", "Cyclist Passenger"}
