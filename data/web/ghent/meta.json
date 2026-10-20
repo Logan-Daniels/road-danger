@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "slug": "ghent",
+ "name": "Ghent",
+ "country": "Belgium",
+ "country_code": "BE",
+ "centre": [
+  51.0543,
+  3.7174
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The municipality of Ghent, mapped by its deelgemeenten, built from Statbel's statistical sectors",
+  "source": "Statbel, statistical sectors on 1 January 2024",
+  "url": "https://statbel.fgov.be/en/open-data/statistical-sectors-2024"
+ },
+ "population": {
+  "value": 269299,
+  "year": 2024,
+  "source": "Statbel, population by statistical sector, 1 January 2024",
+  "url": "https://statbel.fgov.be/en/open-data/population-statistical-sector-10",
+  "when": "1 January 2024"
+ },
+ "years": [
+  2017,
+  2024
+ ],
+ "definitions": {
+  "fatal": "Fatal accident: someone was killed at the scene or died within 30 days",
+  "fatal_days": 30,
+  "serious": "Accident with someone seriously injured (in hospital for more than 24 hours)",
+  "slight": "Accident with only slight injuries",
+  "reported": "Road accidents with casualties on public roads, recorded by the police and completed by Statbel",
+  "map": "The map and the totals count accidents, each by its worst injury, not people"
+ },
+ "severity_map": {
+  "fatal": "CD_CLASS_ACCIDENTS 1 and 2",
+  "serious": "CD_CLASS_ACCIDENTS 3",
+  "slight": "CD_CLASS_ACCIDENTS 4"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a bicycle (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle or moped",
+  "Other": "involving another light vehicle, such as an e-scooter",
+  "Car occupant": "every other accident: cars, vans, lorries and buses",
+  "Bus passenger": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "section",
+   "label": "Deelgemeenten",
+   "count": 12,
+   "boundary": "Statbel's statistical sectors, joined into the former municipalities they belong to"
+  }
+ ],
+ "match": "Accidents placed in the area their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statbel, geolocation of road traffic accidents 2017 to 2024",
+   "url": "https://statbel.fgov.be/en/open-data/geolocation-road-traffic-accidents-2017-2024",
+   "licence": "Statbel open data (Licence Ouverte)"
+  },
+  {
+   "name": "Statbel, statistical sectors 2024",
+   "url": "https://statbel.fgov.be/en/open-data/statistical-sectors-2024",
+   "licence": "Statbel open data"
+  },
+  {
+   "name": "Statbel, population by statistical sector, 1 January 2024",
+   "url": "https://statbel.fgov.be/en/open-data/population-statistical-sector-10",
+   "licence": "Statbel open data"
+  }
+ ],
+ "attribution": "Statbel (Directorate-General Statistics, Statistics Belgium).",
+ "caveats": [
+  "Statbel publishes the people killed and injured for Belgium's three regions only, so this map and its totals count accidents, each by its worst injury: the deaths here are fatal accidents, a little below the number of people killed.",
+  "Statbel's file names the two main parties in each accident, not who was hurt, so each accident goes to its most vulnerable party. 1,119 of the 10,183 accidents have no coordinates and are left off the map, but not out of the totals.",
+  "Areas and residents are Statbel's statistical sectors (residents on 1 January 2024), used for every year.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

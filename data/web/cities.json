@@ -91,6 +91,37 @@
    "unit": "collisions"
   },
   {
+   "slug": "antwerp",
+   "name": "Antwerp",
+   "country": "Belgium",
+   "country_code": "BE",
+   "centre": [
+    51.2194,
+    4.4025
+   ],
+   "population": 544027,
+   "years": [
+    2017,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 12.6,
+    "deaths_per_100k": 2.32,
+    "ksi": 162.8,
+    "ksi_per_100k": 29.9
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "auckland",
    "name": "Auckland",
    "country": "New Zealand",
@@ -645,6 +676,37 @@
    "unit": "people"
   },
   {
+   "slug": "charleroi",
+   "name": "Charleroi",
+   "country": "Belgium",
+   "country_code": "BE",
+   "centre": [
+    50.4108,
+    4.4446
+   ],
+   "population": 204205,
+   "years": [
+    2017,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 7.2,
+    "deaths_per_100k": 3.53,
+    "ksi": 47.4,
+    "ksi_per_100k": 23.2
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "chiba",
    "name": "Chiba",
    "country": "Japan",
@@ -1160,6 +1222,37 @@
     "deaths_per_100k": 1.57,
     "ksi": 171.2,
     "ksi_per_100k": 84
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
+   "slug": "ghent",
+   "name": "Ghent",
+   "country": "Belgium",
+   "country_code": "BE",
+   "centre": [
+    51.0543,
+    3.7174
+   ],
+   "population": 269299,
+   "years": [
+    2017,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 8.4,
+    "deaths_per_100k": 3.12,
+    "ksi": 101.8,
+    "ksi_per_100k": 37.8
    },
    "fatal_days": 30,
    "serious": true,
@@ -1762,6 +1855,37 @@
     "deaths_per_100k": 1.78,
     "ksi": 81.6,
     "ksi_per_100k": 48.5
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
+   "slug": "liege",
+   "name": "Liège",
+   "country": "Belgium",
+   "country_code": "BE",
+   "centre": [
+    50.6326,
+    5.5797
+   ],
+   "population": 195659,
+   "years": [
+    2017,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 6.8,
+    "deaths_per_100k": 3.48,
+    "ksi": 33,
+    "ksi_per_100k": 16.9
    },
    "fatal_days": 30,
    "serious": true,

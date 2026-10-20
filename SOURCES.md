@@ -533,3 +533,12 @@ INEGI's ATUS and OpenStreetMap as for Mexico City, plus:
 |---|---|---|---|
 | Department of Transport and Main Roads (Queensland), Crash data from Queensland roads (as for Brisbane), City of Gold Coast | https://www.data.qld.gov.au/dataset/crash-data-from-queensland-roads | CC BY 4.0 | 20 October 2026 |
 | Main Roads Western Australia, Crash Information (last 5 years) (`https://gisservices.mainroads.wa.gov.au/arcgis/rest/services/OpenData/RoadSafety_DataPortal/MapServer/2`) | https://portal-mainroads.opendata.arcgis.com/ | CC BY 4.0 | 20 October 2026 |
+
+### Belgium: Antwerp, Ghent, Charleroi, Liège
+
+Statbel's geolocated accidents as for Brussels, plus:
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Statbel, statistical sectors on 1 January 2024 (`sh_statbel_statistical_sectors_31370_20240101.geojson.zip`) | https://statbel.fgov.be/en/open-data/statistical-sectors-2024 | Statbel open data | 20 October 2026 |
+| Statbel, population by statistical sector, 1 January 2024 (`OPENDATA_SECTOREN_2024.zip`) | https://statbel.fgov.be/en/open-data/population-statistical-sector-10 | Statbel open data | 20 October 2026 |
