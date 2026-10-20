@@ -143,3 +143,11 @@ Attribution: "Ville de Montréal (CC BY 4.0); Statistics Canada (Statistics Cana
 | Waka Kotahi NZ Transport Agency, Crash Analysis System (CAS) data (injury crashes from 2010) | https://services.arcgis.com/CXBb7LAjgIIdcsPt/arcgis/rest/services/CAS_Data_Public/FeatureServer | Creative Commons Attribution 4.0 International | 20 October 2026 |
 | Stats NZ, 2023 Census population change by SA2 (clipped; VAR_1_3 is the 2023 usually resident population) | https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/2023_Census_population_change_by_SA2/FeatureServer | Creative Commons Attribution 4.0 International | 20 October 2026 |
 | Stats NZ, Territorial Authority 2023 boundaries (found through ArcGIS Online, owner StatsNZGeospatial) | https://www.stats.govt.nz/ | Creative Commons Attribution 4.0 International | 20 October 2026 |
+
+## Australia: Melbourne
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Victoria Department of Transport and Planning, Victoria Road Crash Data (accident, person, vehicle and node tables, 2012 onwards) | https://discover.data.vic.gov.au/dataset/victoria-road-crash-data | Creative Commons Attribution 4.0 International | 20 October 2026 |
+| City of Melbourne, small areas for the Census of Land Use and Employment (CLUE) | https://data.melbourne.vic.gov.au/explore/dataset/small-areas-for-census-of-land-use-and-employment-clue/ | Creative Commons Attribution 4.0 International | 20 October 2026 |
+| City of Melbourne, population forecasts by small area, 2020 to 2040 (the year nearest 2021 that it includes: 2023) | https://data.melbourne.vic.gov.au/explore/dataset/city-of-melbourne-population-forecasts-by-small-area-2020-2040/ | Creative Commons Attribution 4.0 International | 20 October 2026 |

@@ -450,6 +450,34 @@
    }
   },
   {
+   "slug": "melbourne",
+   "name": "Melbourne",
+   "country": "Australia",
+   "country_code": "AU",
+   "centre": [
+    -37.8136,
+    144.9631
+   ],
+   "population": 177402,
+   "years": [
+    2012,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 4.4,
+    "deaths_per_100k": 2.48,
+    "ksi": 239.4,
+    "ksi_per_100k": 134.9
+   }
+  },
+  {
    "slug": "montreal",
    "name": "Montréal",
    "country": "Canada",

@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "slug": "melbourne",
+ "name": "Melbourne",
+ "country": "Australia",
+ "country_code": "AU",
+ "nation": "Victoria",
+ "centre": [
+  -37.8136,
+  144.9631
+ ],
+ "boundary": {
+  "description": "The City of Melbourne: the central council area (the CBD and nearby suburbs), not Greater Melbourne",
+  "source": "City of Melbourne, small areas for the Census of Land Use and Employment (CLUE)",
+  "url": "https://data.melbourne.vic.gov.au/explore/dataset/small-areas-for-census-of-land-use-and-employment-clue/"
+ },
+ "population": {
+  "value": 177402,
+  "year": 2023,
+  "source": "City of Melbourne, population by small area for 2023 (from its 2020 to 2040 forecasts)",
+  "url": "https://data.melbourne.vic.gov.au/explore/dataset/city-of-melbourne-population-forecasts-by-small-area-2020-2040/"
+ },
+ "years": [
+  2012,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the crash",
+  "fatal_days": 30,
+  "serious": "Serious injury: taken to hospital and admitted",
+  "slight": "Other injury",
+  "reported": "Crashes reported to Victoria Police, in Victoria's road crash data"
+ },
+ "severity_map": {
+  "fatal": "INJ_LEVEL 1 (fatality)",
+  "serious": "INJ_LEVEL 2 (serious injury)",
+  "slight": "INJ_LEVEL 3 (other injury)"
+ },
+ "user_map": {
+  "Pedestrian": "pedestrians",
+  "Cyclist": "bicyclists",
+  "Motorcyclist": "motorcyclists and pillion passengers",
+  "Car occupant": "drivers and passengers of cars and every other light vehicle",
+  "Bus passenger": "drivers and passengers of buses",
+  "Other": "heavy vehicle and tram occupants, e-scooter riders and everyone else"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "areas",
+   "label": "Small areas",
+   "count": 13,
+   "boundary": "The City of Melbourne's 13 CLUE small areas"
+  }
+ ],
+ "match": "Crashes in the City of Melbourne placed in the small area their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Victoria Department of Transport and Planning, Victoria Road Crash Data (accident, person, vehicle and node tables)",
+   "url": "https://discover.data.vic.gov.au/dataset/victoria-road-crash-data",
+   "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "City of Melbourne Open Data: CLUE small areas and population forecasts by small area",
+   "url": "https://data.melbourne.vic.gov.au/",
+   "licence": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "attribution": "Victoria Department of Transport and Planning and City of Melbourne, licensed under CC BY 4.0.",
+ "caveats": [
+  "The City of Melbourne is the small central council area, not the whole metropolitan area, and many people hurt there live elsewhere.",
+  "Residents come from the city's own figures for 2021, part of its population forecasts.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}
