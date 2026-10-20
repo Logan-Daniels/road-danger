@@ -1567,6 +1567,37 @@
    "unit": "people"
   },
   {
+   "slug": "nuremberg",
+   "name": "Nuremberg",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    49.4521,
+    11.0767
+   ],
+   "population": 529508,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 7.4,
+    "deaths_per_100k": 1.4,
+    "ksi": 218.7,
+    "ksi_per_100k": 41.3
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "nyc",
    "name": "New York City",
    "country": "United States",

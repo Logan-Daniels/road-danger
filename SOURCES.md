@@ -340,3 +340,13 @@ The same four sources as the nine NRW cities above (Unfallatlas; IT.NRW tables 4
 | Destatis, Gemeindeverzeichnis (GV-ISys), municipalities by area and population, 31 December 2025 | https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
 | OpenStreetMap contributors, administrative boundaries, via the Overpass API | https://www.openstreetmap.org/copyright | Open Database Licence (ODbL) 1.0 | 20 October 2026 |
 | Statistische Ämter des Bundes und der Länder, Zensus 2022: population in 100 m grid cells | https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+
+### Germany: Nuremberg
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations, 2018 to 2025) | https://unfallatlas.statistikportal.de/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Bayerisches Landesamt für Statistik, Straßenverkehrsunfälle in Bayern (H1100D annual reports 2018 to 2025; H1101C monthly reports 2024) | https://www.statistik.bayern.de/statistik/wirtschaft_handel/verkehr/index.html | Creative Commons Attribution 4.0 | 20 October 2026 |
+| Destatis, Gemeindeverzeichnis (GV-ISys), 31 December 2025 | https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| OpenStreetMap contributors, administrative boundaries, via the Overpass API | https://www.openstreetmap.org/copyright | Open Database Licence (ODbL) 1.0 | 20 October 2026 |
+| Statistische Ämter des Bundes und der Länder, Zensus 2022: population in 100 m grid cells | https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |

@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "slug": "nuremberg",
+ "name": "Nuremberg",
+ "country": "Germany",
+ "country_code": "DE",
+ "nation": "Bavaria",
+ "centre": [
+  49.4521,
+  11.0767
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The City of Nürnberg, mapped by its 10 Stadtteile",
+  "source": "OpenStreetMap's administrative boundaries (admin levels 10 and 9)",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "population": {
+  "value": 529508,
+  "year": 2025,
+  "source": "Destatis, Gemeindeverzeichnis: official population at 31 December 2025 (Census 2022 basis); the map's areas use the 2022 Census's 100 m grid (522,429 residents in all)",
+  "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html",
+  "when": "31 December 2025"
+ },
+ "years": [
+  2018,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured: admitted to hospital for at least 24 hours",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury recorded by the police",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
+ },
+ "severity_map": {
+  "fatal": "UKATEGORIE 1 (map); Getötete (totals)",
+  "serious": "UKATEGORIE 2 (map); seriously injured, estimated (totals)",
+  "slight": "UKATEGORIE 3 (map); Verletzte minus seriously injured (totals)"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian; in the totals, pedestrians killed or hurt",
+  "Cyclist": "involving a cyclist (and no pedestrian); in the totals, people on bicycles and pedelecs",
+  "Motorcyclist": "involving a motorcycle or moped; in the totals, people on motorcycles and mopeds",
+  "Other": "other road users, such as e-scooters, buses and trams; in the totals, goods vehicles and others",
+  "Car occupant": "involving cars and goods vehicles only; in the totals, people in cars"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "small",
+   "label": "Stadtteile",
+   "count": 10,
+   "boundary": "Nürnberg's 10 Stadtteile (OpenStreetMap)"
+  }
+ ],
+ "match": "Accidents placed in the Stadtteil their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)",
+   "url": "https://unfallatlas.statistikportal.de/",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Bayerisches Landesamt für Statistik, Straßenverkehrsunfälle in Bayern (H1100D annual reports 2018 to 2025; H1101C monthly reports 2024)",
+   "url": "https://www.statistik.bayern.de/statistik/wirtschaft_handel/verkehr/index.html",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Destatis, Gemeindeverzeichnis (GV-ISys), municipalities by area and population",
+   "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "OpenStreetMap, administrative boundaries via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database License 1.0"
+  },
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Zensus 2022: population in 100 m grid cells",
+   "url": "https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  }
+ ],
+ "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas, Zensus 2022), Bayerisches Landesamt für Statistik, Destatis and © OpenStreetMap contributors.",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's deaths by road user are the statistical office's own counts by vehicle.",
+  "The statistical office's annual tables don't split off the seriously injured, so they're estimated: 8.1% of people hurt in the city's 2024 monthly reports were seriously injured, and other years scale the atlas's serious accidents to match.",
+  "The map's areas are OpenStreetMap's administrative boundaries, and their residents come from the 2022 Census's 100 m grid (each cell placed by its centre): 522,429 in all, against the official 529,508 at 31 December 2025.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}
