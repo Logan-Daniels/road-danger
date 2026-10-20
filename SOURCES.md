@@ -86,3 +86,14 @@ Attribution: "Contains public sector information licensed under the Open Governm
 | U.S. Census Bureau, ACS 2019 to 2023 5-year estimates B01003 and B08301 by tract, and 2020 Census P1 for the city (Census API) | https://api.census.gov/data/ | Public domain | 20 October 2026 |
 
 Attribution: the City of Chicago's required disclaimer is in `pipeline/cities/chicago.py` and in Chicago's `meta.json`, so the site shows it with the map.
+
+## United States: Austin, New York City, San Francisco and Washington, DC
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| City of Austin, Austin Crash Report Data: Crash Level Records (TxDOT CRIS; crashes with a death or serious injury) | https://data.austintexas.gov/d/y2wy-tgr5 | City of Austin open data terms of use | 20 October 2026 |
+| NYPD Motor Vehicle Collisions: Person (people killed), Crashes (fatal crashes, for locations) and Vehicles (for occupants' vehicles), NYC Open Data | https://data.cityofnewyork.us/d/f55k-p6yu | NYC Open Data terms of use | 20 October 2026 |
+| NYC Department of City Planning, 2020 Neighborhood Tabulation Areas | https://data.cityofnewyork.us/d/9nt8-h7nd | NYC Open Data terms of use | 20 October 2026 |
+| City and County of San Francisco, Traffic Crashes Resulting in Injury: Victims Involved (DataSF) | https://data.sfgov.org/d/nwes-mmgh | Open Data Commons PDDL | 20 October 2026 |
+| District of Columbia, Crashes in DC (crashes with an injury or death) | https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Safety_WebMercator/MapServer/24 | Creative Commons Attribution 4.0 | 20 October 2026 |
+| U.S. Census Bureau boundary files, ACS and 2020 Census, as for Chicago, for Texas, New York, California and DC | https://www2.census.gov/geo/tiger/GENZ2023/shp/ and https://api.census.gov/data/ | Public domain | 20 October 2026 |

@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "slug": "dc",
+ "name": "Washington, DC",
+ "country": "United States",
+ "country_code": "US",
+ "nation": "District of Columbia",
+ "centre": [
+  38.9072,
+  -77.0369
+ ],
+ "boundary": {
+  "description": "The District of Columbia, which is the whole city of Washington",
+  "source": "U.S. Census Bureau, 2023 cartographic boundary files (places)",
+  "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_11_place_500k.zip"
+ },
+ "population": {
+  "value": 689545,
+  "year": 2020,
+  "source": "U.S. Census Bureau, 2020 Census (P.L. 94-171), Washington city, District of Columbia",
+  "url": "https://data.census.gov/"
+ },
+ "years": [
+  2010,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Killed, as the Metropolitan Police Department recorded it; the data don't say how long after a crash a death counts",
+  "fatal_days": null,
+  "serious": "Major injury, as the officer recorded it",
+  "slight": "Minor injury, as the officer recorded it",
+  "reported": "Crashes reported to the Metropolitan Police Department"
+ },
+ "severity_map": {
+  "fatal": "FATAL_*",
+  "serious": "MAJORINJURIES_*",
+  "slight": "MINORINJURIES_* (unknown injuries left out)"
+ },
+ "user_map": {
+  "Pedestrian": "pedestrians",
+  "Cyclist": "bicyclists",
+  "Car occupant": "drivers and passengers of every motor vehicle, including motorcycles, which DC's data don't separate",
+  "Other": "everyone else"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "areas",
+   "label": "Census tracts",
+   "count": 206,
+   "boundary": "2020 census tracts inside the city limits"
+  }
+ ],
+ "match": "Records placed in the area where the crash happened (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "District of Columbia, Crashes in DC (DDOT and MPD, Open Data DC)",
+   "url": "https://opendata.dc.gov/datasets/crashes-in-dc",
+   "licence": "Creative Commons Attribution 4.0 (Open Data DC)"
+  },
+  {
+   "name": "U.S. Census Bureau: 2020 Census, ACS 2019 to 2023 American Community Survey 5-year estimates (B01003, B08301) and 2023 cartographic boundary files",
+   "url": "https://www.census.gov/data/developers.html",
+   "licence": "Public domain (U.S. government work)"
+  }
+ ],
+ "attribution": "District Department of Transportation and Metropolitan Police Department, Open Data DC (CC BY 4.0); U.S. Census Bureau.",
+ "caveats": [
+  "DC's crash data don't separate motorcyclists from other drivers and passengers, so they count as car occupants here.",
+  "Residents and walking to work are 2019 to 2023 American Community Survey estimates, with margins of error.",
+  "There are no citywide traffic counts on the same basis, so Washington, DC's map has population measures only."
+ ]
+}

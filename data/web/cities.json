@@ -2,6 +2,34 @@
  "schema": 1,
  "cities": [
   {
+   "slug": "austin",
+   "name": "Austin",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    30.2672,
+    -97.7431
+   ],
+   "population": 961855,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 100,
+    "deaths_per_100k": 10.4,
+    "ksi": 535.4,
+    "ksi_per_100k": 55.7
+   }
+  },
+  {
    "slug": "birmingham",
    "name": "Birmingham",
    "country": "United Kingdom",
@@ -111,6 +139,34 @@
     "deaths_per_100k": 4.94,
     "ksi": 2237.4,
     "ksi_per_100k": 81.5
+   }
+  },
+  {
+   "slug": "dc",
+   "name": "Washington, DC",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    38.9072,
+    -77.0369
+   ],
+   "population": 689545,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 39.6,
+    "deaths_per_100k": 5.74,
+    "ksi": 405.2,
+    "ksi_per_100k": 58.8
    }
   },
   {
@@ -307,6 +363,60 @@
     "deaths_per_100k": 1.67,
     "ksi": 104.4,
     "ksi_per_100k": 34.8
+   }
+  },
+  {
+   "slug": "nyc",
+   "name": "New York City",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    40.7128,
+    -74.006
+   ],
+   "population": 8804190,
+   "years": [
+    2013,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 272.8,
+    "deaths_per_100k": 3.1
+   }
+  },
+  {
+   "slug": "sf",
+   "name": "San Francisco",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    37.7749,
+    -122.4194
+   ],
+   "population": 873965,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 31.8,
+    "deaths_per_100k": 3.64,
+    "ksi": 298.4,
+    "ksi_per_100k": 34.1
    }
   },
   {

@@ -1,0 +1,213 @@
+"""More US cities, each mapped to our groups and built by us_build. 
+
+    .venv/bin/python -m pipeline.cities.usa austin nyc
+"""
+from __future__ import annotations
+
+import sys
+
+import geopandas as gpd
+import pandas as pd
+import requests
+
+from ..common.fetch import UA, fetch, keys, socrata
+from ..common.schema import dirs
+from . import us_build
+
+
+def austin() -> None:
+    raw, _, _ = dirs("austin")
+    modes = {"motor_vehicle": "Car occupant", "motorcycle": "Motorcyclist", "bicycle": "Cyclist", "pedestrian": "Pedestrian",
+             "micromobility": "Other", "other": "Other"}
+    cols = [f"{m}_{k}" for m in modes for k in ("death_count", "serious_injury_count")]
+    socrata("data.austintexas.gov", "y2wy-tgr5", raw / "crashes.csv", where="death_cnt > 0 OR sus_serious_injry_cnt > 0",
+            select=",".join(["crash_timestamp", "latitude", "longitude", "is_deleted", "is_temp_record", "death_cnt", "sus_serious_injry_cnt"] + cols))
+    c = pd.read_csv(raw / "crashes.csv", low_memory=False)
+    c = c[~c["is_deleted"].astype(str).str.lower().eq("true") & ~c["is_temp_record"].astype(str).str.lower().eq("true")].copy()
+    c["year"] = pd.to_datetime(c["crash_timestamp"], errors="coerce", utc=True).dt.tz_convert("America/Chicago").dt.year
+    c = c.rename(columns={"latitude": "lat", "longitude": "lon"}).dropna(subset=["year", "lat", "lon"])
+    for k in ("death_count", "serious_injury_count"):
+        c[f"others_{k}"] = c[f"micromobility_{k}"].fillna(0) + c[f"other_{k}"].fillna(0)
+    by_year = c.groupby("year")[["death_cnt", "sus_serious_injry_cnt"]].sum()
+    print("Austin deaths and serious injuries by year:", by_year.astype(int).to_dict("index"))
+    print("Mode deaths add up to death_cnt:", float(c[[f"{m}_death_count" for m in modes]].fillna(0).sum().sum()), float(c["death_cnt"].sum()))
+    last = int(c["year"].max()) - 1  # the latest year is still in progress
+    c = c[c["year"] <= last]
+    users = {"Car occupant": "motor_vehicle", "Motorcyclist": "motorcycle", "Cyclist": "bicycle", "Pedestrian": "pedestrian", "Other": "others"}
+    people = us_build.melt(c, {u: {"fatal": f"{m}_death_count", "serious": f"{m}_serious_injury_count"} for u, m in users.items()})
+    us_build.build({
+        "slug": "austin", "name": "Austin", "nation": "Texas", "state": "48", "place": "05000", "counties": ["453", "491", "209"],
+        "crs": 32614, "centre": [30.2672, -97.7431], "start": int(c["year"].min()), "census_name": "Austin city, Texas",
+        "boundary": "The City of Austin, within its city limits",
+        "definitions": {"fatal": "Died within 30 days of the crash: Texas counts a traffic death only within 30 days", "fatal_days": 30,
+                        "serious": "Suspected serious injury (KABCO A), as the officer recorded it on the Texas crash report",
+                        "reported": "Crashes on Texas Peace Officer's Crash Reports, from TxDOT's Crash Records Information System, in Austin"},
+        "severity_map": {"fatal": "*_death_count", "serious": "*_serious_injury_count"},
+        "user_map": {"Pedestrian": "pedestrian", "Cyclist": "bicycle", "Motorcyclist": "motorcycle",
+                     "Car occupant": "motor_vehicle (occupants of every motor vehicle except motorcycles)", "Other": "micromobility and other"},
+        "sources": [{"name": "City of Austin, Austin Crash Report Data: Crash Level Records (from TxDOT CRIS)",
+                     "url": "https://data.austintexas.gov/d/y2wy-tgr5", "licence": "City of Austin open data terms of use"}],
+        "attribution": "City of Austin Transportation and Public Works (TxDOT crash records); U.S. Census Bureau.",
+        "caveats": ["Austin publishes deaths and serious injuries by road user but not minor injuries, so the map shows deaths and serious injuries only."],
+    }, people, ["fatal", "serious"])
+
+
+def nyc_vehicle_group(v: pd.Series) -> pd.Series:
+    s = v.fillna("").str.lower()
+    out = pd.Series("Car occupant", index=v.index)
+    out[s.str.contains("truck|tractor|tow|garbage|dump|fire|ambul|cement|flat bed|box")] = "Other"
+    out[s.str.contains("bus")] = "Bus passenger"
+    out[s.str.contains("scooter|e-sco")] = "Other"
+    out[s.str.contains("bike|bicycle|e-bik|ebike") & ~s.str.contains("motor|minibike|dirt")] = "Cyclist"
+    out[s.str.contains("motorcycle|motorbike|moped|minibike|dirt bike|motor scooter")] = "Motorcyclist"
+    return out
+
+
+def nyc() -> None:
+    raw, _, _ = dirs("nyc")
+    portal = "data.cityofnewyork.us"
+    socrata(portal, "f55k-p6yu", raw / "persons_killed.csv", where="person_injury = 'Killed'",
+            select="collision_id,crash_date,person_type,person_injury,vehicle_id")
+    socrata(portal, "h9gi-nx95", raw / "crashes_fatal.csv", where="number_of_persons_killed > 0",
+            select="collision_id,crash_date,latitude,longitude,number_of_persons_killed")
+    p = pd.read_csv(raw / "persons_killed.csv")
+    vf = raw / "vehicles_killed.csv"
+    if not vf.exists():
+        ids = sorted(set(p.loc[p["person_type"] == "Occupant", "vehicle_id"].dropna().astype(int)))
+        tok = keys().get("SOCRATA_APP_TOKEN")
+        rows = []
+        for i in range(0, len(ids), 200):
+            q = ",".join(str(x) for x in ids[i:i + 200])
+            r = requests.get(f"https://{portal}/resource/bm4k-52h4.json", timeout=120, headers={**UA, **({"X-App-Token": tok} if tok else {})},
+                             params={"$select": "unique_id,vehicle_type", "$where": f"unique_id in ({q})", "$limit": 5000})  # persons.vehicle_id is vehicles.unique_id
+            r.raise_for_status()
+            rows += r.json()
+        pd.DataFrame(rows).to_csv(vf, index=False)
+    veh = pd.read_csv(vf).drop_duplicates("unique_id").set_index("unique_id")["vehicle_type"]
+    p["year"] = pd.to_datetime(p["crash_date"]).dt.year
+    print("NYC people killed by year:", p.groupby("year").size().to_dict())
+    pt = p["person_type"].fillna("")
+    group = nyc_vehicle_group(p["vehicle_id"].map(veh))
+    p["road_user"] = pt.map({"Pedestrian": "Pedestrian", "Bicyclist": "Cyclist"}).fillna(group.where(pt == "Occupant", "Other"))
+    p["fatal"] = 1.0
+    everyone = p.copy()  # the headline counts every death, located or not
+    c = pd.read_csv(raw / "crashes_fatal.csv")
+    c = c[(c["latitude"].abs() > 1) & (c["longitude"].abs() > 1)]
+    p = p.merge(c[["collision_id", "latitude", "longitude"]], on="collision_id", how="inner").rename(columns={"latitude": "lat", "longitude": "lon"})
+    p["fatal"] = 1.0
+    last = int(p["year"].max()) - 1
+    counts = p.groupby("year").size()
+    start = int(counts[counts >= counts.median() * 0.6].index.min())  # skip a partial first year
+    p = p[p["year"].between(start, last)]
+    everyone = everyone[everyone["year"].between(start, last)]
+    unlocated = (1 - len(p) / len(everyone)) * 100
+    z = fetch("https://data.cityofnewyork.us/api/geospatial/9nt8-h7nd?method=export&format=GeoJSON", raw / "nta_2020.geojson")
+    zones = gpd.read_file(z)
+    zones = zones.rename(columns={"nta2020": "zid", "ntaname": "name", "boroname": "p"})[["zid", "name", "p", "geometry"]]
+    us_build.build({
+        "slug": "nyc", "name": "New York City", "nation": "New York", "state": "36", "place": "51000",
+        "counties": ["005", "047", "061", "081", "085"], "crs": 32618, "centre": [40.7128, -74.0060], "start": start,
+        "census_name": "New York city, New York", "boundary": "New York City: the five boroughs, within the city limits",
+        "zone_label": "Neighbourhoods", "zone_boundary": "2020 Neighborhood Tabulation Areas (NYC Department of City Planning)",
+        "definitions": {"fatal": "Killed, as the New York City Police Department recorded it; the data don't say how long after a crash a death counts",
+                        "fatal_days": None, "reported": "Crashes reported to the New York City Police Department"},
+        "severity_map": {"fatal": "person_injury = Killed"},
+        "user_map": {"Pedestrian": "Pedestrian", "Cyclist": "Bicyclist, and occupants of bicycles and e-bikes",
+                     "Motorcyclist": "occupants of motorcycles and mopeds", "Car occupant": "occupants of every other motor vehicle",
+                     "Bus passenger": "occupants of buses", "Other": "occupants of goods vehicles and scooters, and everyone else"},
+        "sources": [{"name": "New York City Police Department, Motor Vehicle Collisions: Person, Crashes and Vehicles (NYC Open Data)",
+                     "url": "https://data.cityofnewyork.us/d/f55k-p6yu", "licence": "NYC Open Data terms of use"},
+                    {"name": "NYC Department of City Planning, 2020 Neighborhood Tabulation Areas", "url": "https://data.cityofnewyork.us/d/9nt8-h7nd",
+                     "licence": "NYC Open Data terms of use"}],
+        "attribution": "New York City Police Department and NYC Department of City Planning, through NYC Open Data; U.S. Census Bureau.",
+        "caveats": ["The police record people only as killed or injured, not how badly injured, so New York's map shows deaths only.",
+                    f"{unlocated:.0f}% of deaths have no location, so the map leaves them out; the headline figures count every death."],
+    }, p, ["fatal"], zones=zones, totals=everyone)
+
+
+def stable_start(years: pd.Series) -> int:
+    """The first year whose count is at least 60% of the median, so a partial first year is skipped."""
+    counts = years.value_counts().sort_index()
+    return int(counts[counts >= counts.median() * 0.6].index.min())
+
+
+def dc() -> None:
+    raw, _, _ = dirs("dc")
+    f = raw / "crashes_injury.csv"
+    roles = {"PEDESTRIAN": "_PEDESTRIAN", "BICYCLIST": "_BICYCLIST", "DRIVER": "_DRIVER"}
+    cols = [f"{k}{r}" for r in roles.values() for k in ("FATAL", "MAJORINJURIES", "MINORINJURIES")]
+    cols += [f"{k}{r}" for r in ("PASSENGER", "OTHER") for k in ("FATAL", "MAJORINJURIES", "MINORINJURIES")]
+    if not f.exists():
+        from ..common.fetch import arcgis
+        layer = "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Safety_WebMercator/MapServer/24"
+        pd.DataFrame(arcgis(layer, where=" OR ".join(f"{c} > 0" for c in cols), fields="FROMDATE,LATITUDE,LONGITUDE," + ",".join(cols), page=1000)).to_csv(f, index=False)
+    c = pd.read_csv(f)
+    c["year"] = pd.to_datetime(c["FROMDATE"], unit="ms", errors="coerce").dt.year
+    c = c.rename(columns={"LATITUDE": "lat", "LONGITUDE": "lon"}).dropna(subset=["year", "lat", "lon"])
+    for k in ("FATAL", "MAJORINJURIES", "MINORINJURIES"):
+        c[f"{k}_OCC"] = c[f"{k}_DRIVER"].fillna(0) + c[f"{k}PASSENGER"].fillna(0)
+    print("DC deaths by year:", c.groupby("year")[[f"FATAL{r}" for r in roles.values()] + ["FATALPASSENGER", "FATALOTHER"]].sum().sum(axis=1).astype(int).to_dict())
+    last, start = int(c["year"].max()) - 1, max(stable_start(c["year"]), 2010)
+    c = c[c["year"].between(start, last)]
+    tri = lambda suffix, sep="": {"fatal": f"FATAL{sep}{suffix}", "serious": f"MAJORINJURIES{sep}{suffix}", "slight": f"MINORINJURIES{sep}{suffix}"}
+    people = us_build.melt(c, {"Pedestrian": tri("PEDESTRIAN", "_"), "Cyclist": tri("BICYCLIST", "_"), "Car occupant": tri("OCC", "_"), "Other": tri("OTHER")})
+    us_build.build({
+        "slug": "dc", "name": "Washington, DC", "nation": "District of Columbia", "state": "11", "place": "50000", "counties": ["001"],
+        "crs": 32618, "centre": [38.9072, -77.0369], "start": start, "census_name": "Washington city, District of Columbia",
+        "boundary": "The District of Columbia, which is the whole city of Washington",
+        "definitions": {"fatal": "Killed, as the Metropolitan Police Department recorded it; the data don't say how long after a crash a death counts",
+                        "fatal_days": None, "serious": "Major injury, as the officer recorded it", "slight": "Minor injury, as the officer recorded it",
+                        "reported": "Crashes reported to the Metropolitan Police Department"},
+        "severity_map": {"fatal": "FATAL_*", "serious": "MAJORINJURIES_*", "slight": "MINORINJURIES_* (unknown injuries left out)"},
+        "user_map": {"Pedestrian": "pedestrians", "Cyclist": "bicyclists",
+                     "Car occupant": "drivers and passengers of every motor vehicle, including motorcycles, which DC's data don't separate",
+                     "Other": "everyone else"},
+        "sources": [{"name": "District of Columbia, Crashes in DC (DDOT and MPD, Open Data DC)", "url": "https://opendata.dc.gov/datasets/crashes-in-dc",
+                     "licence": "Creative Commons Attribution 4.0 (Open Data DC)"}],
+        "attribution": "District Department of Transportation and Metropolitan Police Department, Open Data DC (CC BY 4.0); U.S. Census Bureau.",
+        "caveats": ["DC's crash data don't separate motorcyclists from other drivers and passengers, so they count as car occupants here."],
+    }, people, ["fatal", "serious", "slight"])
+
+
+def sf() -> None:
+    raw, _, _ = dirs("sf")
+    socrata("data.sfgov.org", "nwes-mmgh", raw / "victims.csv",
+            where="victim_degree_of_injury in ('Fatal Injury','Severe Injury','Other Visible Injury','Complaint of Pain')",
+            select="collision_datetime,tb_latitude,tb_longitude,victim_role,victim_degree_of_injury,stwd_vehicle_type")
+    v = pd.read_csv(raw / "victims.csv", low_memory=False)
+    v["year"] = pd.to_datetime(v["collision_datetime"], errors="coerce").dt.year
+    v = v.rename(columns={"tb_latitude": "lat", "tb_longitude": "lon"}).dropna(subset=["year", "lat", "lon"])
+    d = v["victim_degree_of_injury"]
+    v["fatal"], v["serious"] = (d == "Fatal Injury").astype(float), (d == "Severe Injury").astype(float)
+    v["slight"] = d.isin(["Other Visible Injury", "Complaint of Pain"]).astype(float)
+    veh = v["stwd_vehicle_type"].fillna("").str.lower()
+    occ = pd.Series("Car occupant", index=v.index)
+    occ[veh.str.contains("truck|tractor")] = "Other"
+    occ[veh.str.contains("bus")] = "Bus passenger"
+    occ[veh.str.contains("motorcycle|scooter|moped")] = "Motorcyclist"
+    role = v["victim_role"].fillna("")
+    v["road_user"] = role.map({"Pedestrian": "Pedestrian", "Bicyclist": "Cyclist"}).fillna(occ.where(role.isin(["Driver", "Passenger"]), "Other"))
+    print("SF deaths by year:", v.groupby("year")["fatal"].sum().astype(int).to_dict())
+    last, start = int(v["year"].max()) - 1, max(stable_start(v["year"]), 2010)
+    v = v[v["year"].between(start, last)]
+    us_build.build({
+        "slug": "sf", "name": "San Francisco", "nation": "California", "state": "06", "place": "67000", "counties": ["075"],
+        "crs": 32610, "centre": [37.7749, -122.4194], "start": start, "census_name": "San Francisco city, California",
+        "boundary": "The City and County of San Francisco",
+        "definitions": {"fatal": "Died within 30 days of the crash, as California's crash records (SWITRS) count deaths", "fatal_days": 30,
+                        "serious": "Severe injury, as the officer recorded it on the crash report",
+                        "slight": "Other visible injury, or a complaint of pain", "reported": "Crashes resulting in injury reported to the police in San Francisco"},
+        "severity_map": {"fatal": "Fatal Injury", "serious": "Severe Injury", "slight": "Other Visible Injury, Complaint of Pain"},
+        "user_map": {"Pedestrian": "Pedestrian", "Cyclist": "Bicyclist", "Motorcyclist": "drivers and passengers of motorcycles and scooters",
+                     "Car occupant": "drivers and passengers of every other vehicle", "Bus passenger": "drivers and passengers of buses",
+                     "Other": "goods vehicle occupants and everyone else"},
+        "sources": [{"name": "City and County of San Francisco, Traffic Crashes Resulting in Injury: Victims Involved (DataSF)",
+                     "url": "https://data.sfgov.org/d/nwes-mmgh", "licence": "Open Data Commons PDDL (DataSF)"}],
+        "attribution": "City and County of San Francisco (DataSF), from California Highway Patrol crash reports; U.S. Census Bureau.",
+        "caveats": ["Injuries are as the officer recorded them on the crash report."],
+    }, v, ["fatal", "serious", "slight"])
+
+
+if __name__ == "__main__":
+    for name in sys.argv[1:]:
+        globals()[name]()

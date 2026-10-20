@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "slug": "austin",
+ "name": "Austin",
+ "country": "United States",
+ "country_code": "US",
+ "nation": "Texas",
+ "centre": [
+  30.2672,
+  -97.7431
+ ],
+ "boundary": {
+  "description": "The City of Austin, within its city limits",
+  "source": "U.S. Census Bureau, 2023 cartographic boundary files (places)",
+  "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_48_place_500k.zip"
+ },
+ "population": {
+  "value": 961855,
+  "year": 2020,
+  "source": "U.S. Census Bureau, 2020 Census (P.L. 94-171), Austin city, Texas",
+  "url": "https://data.census.gov/"
+ },
+ "years": [
+  2010,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the crash: Texas counts a traffic death only within 30 days",
+  "fatal_days": 30,
+  "serious": "Suspected serious injury (KABCO A), as the officer recorded it on the Texas crash report",
+  "reported": "Crashes on Texas Peace Officer's Crash Reports, from TxDOT's Crash Records Information System, in Austin"
+ },
+ "severity_map": {
+  "fatal": "*_death_count",
+  "serious": "*_serious_injury_count"
+ },
+ "user_map": {
+  "Pedestrian": "pedestrian",
+  "Cyclist": "bicycle",
+  "Motorcyclist": "motorcycle",
+  "Car occupant": "motor_vehicle (occupants of every motor vehicle except motorcycles)",
+  "Other": "micromobility and other"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "areas",
+   "label": "Census tracts",
+   "count": 220,
+   "boundary": "2020 census tracts inside the city limits"
+  }
+ ],
+ "match": "Records placed in the area where the crash happened (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "City of Austin, Austin Crash Report Data: Crash Level Records (from TxDOT CRIS)",
+   "url": "https://data.austintexas.gov/d/y2wy-tgr5",
+   "licence": "City of Austin open data terms of use"
+  },
+  {
+   "name": "U.S. Census Bureau: 2020 Census, ACS 2019 to 2023 American Community Survey 5-year estimates (B01003, B08301) and 2023 cartographic boundary files",
+   "url": "https://www.census.gov/data/developers.html",
+   "licence": "Public domain (U.S. government work)"
+  }
+ ],
+ "attribution": "City of Austin Transportation and Public Works (TxDOT crash records); U.S. Census Bureau.",
+ "caveats": [
+  "Austin publishes deaths and serious injuries by road user but not minor injuries, so the map shows deaths and serious injuries only.",
+  "Residents and walking to work are 2019 to 2023 American Community Survey estimates, with margins of error.",
+  "There are no citywide traffic counts on the same basis, so Austin's map has population measures only."
+ ]
+}
