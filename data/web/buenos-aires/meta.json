@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "buenos-aires",
+ "name": "Buenos Aires",
+ "country": "Argentina",
+ "country_code": "AR",
+ "nation": null,
+ "centre": [
+  -34.6118,
+  -58.4173
+ ],
+ "boundary": {
+  "description": "The Autonomous City of Buenos Aires (CABA), mapped by its 15 comunas",
+  "source": "Buenos Aires Data, Comunas",
+  "url": "https://data.buenosaires.gob.ar/dataset/comunas"
+ },
+ "population": {
+  "value": 3121707,
+  "year": 2022,
+  "source": "INDEC, 2022 Census, resident population by comuna (as published by IECBA)",
+  "url": "https://www.estadisticaciudad.gob.ar/eyc/publicaciones/crecimiento-de-la-poblacion-ciudad-de-buenos-aires-ano-2022/",
+  "when": "18 May 2022"
+ },
+ "years": [
+  2019,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the crash",
+  "fatal_days": 30,
+  "serious": "Admitted to hospital for at least 24 hours (from the observatory's survey of the city's acute hospitals)",
+  "slight": "Every other injured victim",
+  "reported": "Injury crashes from Policía de la Ciudad case files, with deaths checked against health, motorway and court records"
+ },
+ "severity_map": {
+  "fatal": "gravedad MORTAL",
+  "serious": "GRAVE",
+  "slight": "LEVE"
+ },
+ "user_map": {
+  "Pedestrian": "PEATON",
+  "Cyclist": "BICICLETA",
+  "Motorcyclist": "MOTO",
+  "Car occupant": "AUTO, TAXI, UTILITARIO",
+  "Bus passenger": "TRANSPORTE PUBLICO",
+  "Other": "trucks, police and other vehicles, e-scooters, and victims whose mode wasn't recorded (SD)"
+ },
+ "comparable": {
+  "ksi": true
+ },
+ "levels": [
+  {
+   "key": "comunas",
+   "label": "Comunas",
+   "count": 15,
+   "boundary": "Buenos Aires's 15 comunas"
+  }
+ ],
+ "match": "72,138 of 75,193 victims placed in a comuna (the comuna recorded for the crash, or its coordinates when that's missing)",
+ "sources": [
+  {
+   "name": "Observatorio de Movilidad y Seguridad Vial (GCBA), Siniestros viales 2019 to 2025: victims and crashes",
+   "url": "https://data.buenosaires.gob.ar/dataset/victimas-siniestros-viales",
+   "licence": "Creative Commons Attribution"
+  },
+  {
+   "name": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022, by comuna",
+   "url": "https://censo.gob.ar/",
+   "licence": "Open, with attribution"
+  },
+  {
+   "name": "Buenos Aires Data, Comunas (boundaries)",
+   "url": "https://data.buenosaires.gob.ar/dataset/comunas",
+   "licence": "Creative Commons Attribution"
+  }
+ ],
+ "attribution": "Gobierno de la Ciudad de Buenos Aires (Buenos Aires Data, CC BY) and INDEC.",
+ "caveats": [
+  "Serious injuries come from the observatory's hospital survey, so their number swings from year to year (170 in 2020, 711 in 2025) more than the roads can explain; fatal and slight counts are steadier.",
+  "About a third of victims have no recorded mode of travel and count as Other; nearly all of them were slightly hurt, so shares of deaths by road user are reliable but shares of all casualties aren't.",
+  "Residents are from the 2022 Census; the city's population has changed little since.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

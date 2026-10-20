@@ -198,6 +198,34 @@
    }
   },
   {
+   "slug": "buenos-aires",
+   "name": "Buenos Aires",
+   "country": "Argentina",
+   "country_code": "AR",
+   "centre": [
+    -34.6118,
+    -58.4173
+   ],
+   "population": 3121707,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": true,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 103.4,
+    "deaths_per_100k": 3.31,
+    "ksi": 615,
+    "ksi_per_100k": 19.7
+   }
+  },
+  {
    "slug": "cardiff",
    "name": "Cardiff",
    "country": "United Kingdom",
