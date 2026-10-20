@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "slug": "dresden",
+ "name": "Dresden",
+ "country": "Germany",
+ "country_code": "DE",
+ "nation": "Saxony",
+ "centre": [
+  51.0504,
+  13.7373
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The City of Dresden, mapped by its 10 Stadtbezirke and 9 Ortschaften",
+  "source": "OpenStreetMap contributors: administrative boundaries (admin_level 9), via the Overpass API",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "population": {
+  "value": 562764,
+  "year": 2025,
+  "source": "Statistisches Landesamt des Freistaates Sachsen, official population at 31 December 2025, as published on the city's open data portal; the map's areas use the city's register (571,510 with their main home in Dresden)",
+  "url": "https://opendata.dresden.de/dcat-ap/dataset/de-sn-dresden-amtliche_einwohnerzahl_des_statistischen_landesamtes_sachsen/content.csv",
+  "when": "31 December 2025"
+ },
+ "years": [
+  2016,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured: admitted to hospital for at least 24 hours",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury recorded by the police; the city's totals leave out the motorways",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
+ },
+ "severity_map": {
+  "fatal": "UKATEGORIE 1 (map); Getötete (police totals)",
+  "serious": "UKATEGORIE 2 (map); Schwerverletzte (police totals)",
+  "slight": "UKATEGORIE 3 (map); Leichtverletzte (police totals)"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a cyclist (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle or moped",
+  "Other": "other road users, such as e-scooters, buses and trams",
+  "Car occupant": "involving cars and goods vehicles only"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "stadtbezirke-ortschaften",
+   "label": "Stadtbezirke and Ortschaften",
+   "count": 19,
+   "boundary": "Dresden's 10 Stadtbezirke and 9 Ortschaften"
+  },
+  {
+   "key": "stadtbezirke",
+   "label": "Stadtbezirke",
+   "count": 10,
+   "boundary": "Dresden's 10 Stadtbezirke, each with the Ortschaften assigned to it"
+  }
+ ],
+ "match": "Accidents placed in the Stadtbezirk or Ortschaft their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)",
+   "url": "https://unfallatlas.statistikportal.de/",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Polizeidirektion Dresden, Polizeiliche Verkehrsunfallstatistik Landeshauptstadt Dresden (press releases 270/21, 244/22, 243/25 and 247/26)",
+   "url": "https://www.polizei.sachsen.de/de/dokumente/PDD/20220503X244XAnlageXDD.pdf",
+   "licence": "Published statistics (press releases)"
+  },
+  {
+   "name": "Landeshauptstadt Dresden, Kommunale Statistikstelle: residents by Stadtteil (31 December), and the official population",
+   "url": "https://opendata.dresden.de/dcat-ap/dataset/de-sn-dresden-einwohner___md_21e_2025_-_3112_od_bevoelkerung__ab_stadtteil_hauptwohner_13_altersklassen/content.csv",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "OpenStreetMap contributors, administrative boundaries",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database Licence (ODbL)"
+  },
+  {
+   "name": "Statistisches Landesamt des Freistaates Sachsen, table 46241-003Z (latest year, cross-check)",
+   "url": "https://www.statistik.sachsen.de/genonline/online?sequenz=tabelleDownload&selectionname=46241-003Z&regionalschluessel=14612000&format=csv",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  }
+ ],
+ "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas), Polizeidirektion Dresden, Landeshauptstadt Dresden and © OpenStreetMap contributors.",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's totals by road user share the police's yearly counts of people out in the atlas's proportions.",
+  "The totals are the Dresden police's yearly figures for the city, which leave out the motorways; the map's accidents include them.",
+  "For 2025, the police counted 7 deaths, 338 serious and 2,198 slight injuries; Saxony's statistics office, motorways included, 9, 356 and 2,261.",
+  "The map's areas use the city's register of people with their main home in Dresden (571,510 at 31 December 2025), 1.6% above the official population.",
+  "District boundaries are OpenStreetMap's (the city's open data portal has none), so their edges may differ slightly from the city's own.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

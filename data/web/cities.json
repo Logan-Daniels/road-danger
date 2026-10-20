@@ -434,6 +434,37 @@
    "unit": "people"
   },
   {
+   "slug": "dresden",
+   "name": "Dresden",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.0504,
+    13.7373
+   ],
+   "population": 562764,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5.8,
+    "deaths_per_100k": 1.03,
+    "ksi": 362.2,
+    "ksi_per_100k": 64.4
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "edinburgh",
    "name": "Edinburgh",
    "country": "United Kingdom",

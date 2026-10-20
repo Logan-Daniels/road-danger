@@ -9,3 +9,4 @@ odfpy
 openpyxl
 matplotlib
 statsmodels
+osm2geojson

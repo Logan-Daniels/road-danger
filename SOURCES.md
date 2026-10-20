@@ -299,3 +299,13 @@ Sources not listed above, for the cities and measures added from run 24 onwards 
 | Stadt Leipzig, Amt für Statistik und Wahlen: Einwohner by Ortsteil (yearly) | https://statistik.leipzig.de/opendata/api/kdvalues?kategorie_nr=2&rubrik_nr=1&periode=y&format=csv | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
 | Stadt Leipzig, Geodaten der Ortsteile and der Stadtbezirke (GeoJSON) | https://opendata.leipzig.de/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
 | Statistisches Landesamt des Freistaates Sachsen, table 46241-003Z (latest year, cross-check) | https://www.statistik.sachsen.de/genonline/online | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+
+### Germany: Dresden
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations, 2016 to 2025) | https://unfallatlas.statistikportal.de/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Polizeidirektion Dresden, Polizeiliche Verkehrsunfallstatistik Landeshauptstadt Dresden (press releases 270/21, 244/22, 243/25, 247/26) | https://www.polizei.sachsen.de/de/dokumente/PDD/20220503X244XAnlageXDD.pdf | Published statistics (press releases) | 20 October 2026 |
+| Landeshauptstadt Dresden, Kommunale Statistikstelle: residents by Stadtteil, 31 December 2025, and the official population | https://opendata.dresden.de/dcat-ap/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| OpenStreetMap contributors, administrative boundaries (admin_level 9), via the Overpass API | https://www.openstreetmap.org/copyright | Open Database Licence (ODbL) | 20 October 2026 |
+| Statistisches Landesamt des Freistaates Sachsen, table 46241-003Z (latest year, cross-check) | https://www.statistik.sachsen.de/genonline/online | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
