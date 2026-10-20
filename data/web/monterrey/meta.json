@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "slug": "monterrey",
+ "name": "Monterrey",
+ "country": "Mexico",
+ "country_code": "MX",
+ "centre": [
+  25.6866,
+  -100.3161
+ ],
+ "counts": "people",
+ "boundary": {
+  "description": "The Monterrey Metropolitan Area (Zona Metropolitana de Monterrey, as delimited in Metrópolis de México 2020), mapped by its 16 municipalities",
+  "source": "OpenStreetMap's administrative boundaries (admin level 6, with INEGI codes)",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "population": {
+  "value": 5322117,
+  "year": 2020,
+  "source": "INEGI, 2020 Census of Population and Housing (ITER): residents by municipality",
+  "url": "https://www.inegi.org.mx/programas/ccpv/2020/",
+  "when": "15 March 2020"
+ },
+ "years": [
+  2015,
+  2023
+ ],
+ "definitions": {
+  "fatal": "Killed at the scene of the accident (INEGI's urban accident statistics don't count later deaths in hospital)",
+  "fatal_days": null,
+  "slight": "Injured: everyone hurt but not killed at the scene (the statistics don't separate serious injuries)",
+  "reported": "Road accidents in urban and suburban areas recorded by the authorities and compiled by INEGI (ATUS)"
+ },
+ "severity_map": {
+  "fatal": "*MUERTO (drivers, passengers, pedestrians, cyclists, others)",
+  "slight": "*HERIDO"
+ },
+ "user_map": {
+  "Pedestrian": "PEATMUERTO, PEATHERIDO",
+  "Cyclist": "CICLMUERTO, CICLHERIDO",
+  "Motorcyclist": "drivers and passengers in accidents involving a motorcycle",
+  "Car occupant": "drivers and passengers in every other accident (cars, buses, trucks and the rest)",
+  "Other": "other and unspecified people (OTRO, NE)",
+  "Bus passenger": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "municipio",
+   "label": "Municipalities",
+   "count": 16,
+   "boundary": "The Monterrey Metropolitan Area (Zona Metropolitana de Monterrey, as delimited in Metrópolis de México 2020), mapped by its 16 municipalities (OpenStreetMap, INEGI codes)"
+  }
+ ],
+ "match": "INEGI's own municipality for each accident",
+ "sources": [
+  {
+   "name": "INEGI, Accidentes de tránsito terrestre en zonas urbanas y suburbanas (ATUS), open data",
+   "url": "https://www.inegi.org.mx/programas/accidentes/",
+   "licence": "INEGI terms of free use (Términos de libre uso)"
+  },
+  {
+   "name": "INEGI, Censo de Población y Vivienda 2020, ITER (state 19)",
+   "url": "https://www.inegi.org.mx/programas/ccpv/2020/",
+   "licence": "INEGI terms of free use"
+  },
+  {
+   "name": "OpenStreetMap, administrative boundaries via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database License 1.0"
+  }
+ ],
+ "attribution": "INEGI (ATUS; Censo de Población y Vivienda 2020) and © OpenStreetMap contributors.",
+ "caveats": [
+  "INEGI counts people killed at the scene, not those who die later in hospital, so Monterrey's deaths are fewer than they would be on the 30-day count most cities here use, and its rate isn't directly comparable.",
+  "The statistics count people killed and injured as drivers, passengers, pedestrians, cyclists and others, but not which vehicle each driver or passenger was in: those in accidents involving a motorcycle count as motorcyclists, and the rest as car occupants.",
+  "Municipal populations are the 2020 Census residents, used for every year.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

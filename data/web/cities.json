@@ -1776,6 +1776,35 @@
    "unit": "collisions"
   },
   {
+   "slug": "monterrey",
+   "name": "Monterrey",
+   "country": "Mexico",
+   "country_code": "MX",
+   "centre": [
+    25.6866,
+    -100.3161
+   ],
+   "population": 5322117,
+   "years": [
+    2015,
+    2023
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2019,
+     2023
+    ],
+    "deaths": 212.2,
+    "deaths_per_100k": 3.99
+   },
+   "fatal_days": null,
+   "serious": false,
+   "unit": "people"
+  },
+  {
    "slug": "montreal",
    "name": "Montréal",
    "country": "Canada",

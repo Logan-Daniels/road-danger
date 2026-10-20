@@ -38,6 +38,10 @@ CITIES = {
                     "centre": [20.6597, -103.3496], "level": "municipio", "label": "Municipalities", "unit": "municipality", "pop_label": "Municipal",
                     "osm": "osm_guadalajara_municipios.json", "start": 2018,
                     "boundary": "The Guadalajara Metropolitan Area (Área Metropolitana de Guadalajara), mapped by its ten municipalities"},
+    "monterrey": {"name": "Monterrey", "state": 19, "iso": "MX-NLE", "munis": [6, 9, 10, 12, 18, 19, 21, 25, 26, 31, 39, 41, 45, 46, 48, 49],
+                  "centre": [25.6866, -100.3161], "level": "municipio", "label": "Municipalities", "unit": "municipality", "pop_label": "Municipal",
+                  "osm": "osm_monterrey_municipios.json",
+                  "boundary": "The Monterrey Metropolitan Area (Zona Metropolitana de Monterrey, as delimited in Metrópolis de México 2020), mapped by its 16 municipalities"},
 }
 PARTS = {"COND": "driver", "PASA": "passenger", "PEAT": "Pedestrian", "CICL": "Cyclist", "OTRO": "Other", "NE": "Other"}
 
