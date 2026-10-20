@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "nashville",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 689447,
+  "year": 2020
+ },
+ "deaths": [
+  104,
+  114,
+  127,
+  133,
+  138,
+  111,
+  112
+ ],
+ "deaths_per_100k": [
+  15.085,
+  16.535,
+  18.421,
+  19.291,
+  20.016,
+  16.1,
+  16.245
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   28,
+   41,
+   35,
+   48,
+   43,
+   32,
+   27
+  ],
+  "Cyclist": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Motorcyclist": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Car occupant": [
+   76,
+   73,
+   92,
+   85,
+   95,
+   79,
+   85
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 124.2,
+  "deaths_per_100k": 18.01
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 29.8,
+  "Cyclist": 0,
+  "Motorcyclist": 0,
+  "Car occupant": 70.2,
+  "Bus passenger": 0,
+  "Other": 0
+ }
+}

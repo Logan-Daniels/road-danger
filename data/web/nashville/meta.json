@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "slug": "nashville",
+ "name": "Nashville",
+ "country": "United States",
+ "country_code": "US",
+ "nation": "Tennessee",
+ "centre": [
+  36.1627,
+  -86.7816
+ ],
+ "boundary": {
+  "description": "Nashville-Davidson (the Metropolitan Government's area outside its satellite cities, the Census Bureau's 'balance')",
+  "source": "U.S. Census Bureau, 2023 cartographic boundary files (places)",
+  "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_47_place_500k.zip"
+ },
+ "population": {
+  "value": 689447,
+  "year": 2020,
+  "source": "U.S. Census Bureau, 2020 Census (P.L. 94-171), Nashville-Davidson metropolitan government (balance), Tennessee",
+  "url": "https://data.census.gov/"
+ },
+ "years": [
+  2019,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Killed in the crash, as recorded on the police report",
+  "fatal_days": null,
+  "slight": "Injured: everyone hurt but not killed (the records don't separate serious injuries)",
+  "reported": "Traffic crashes reported to the Metro Nashville Police Department"
+ },
+ "severity_map": {
+  "fatal": "Number_of_Fatalities",
+  "slight": "Number_of_Injuries"
+ },
+ "user_map": {
+  "Pedestrian": "crashes with a pedestrian among the harmful events",
+  "Car occupant": "every other crash, cyclists and motorcyclists included",
+  "Cyclist": "not separated",
+  "Motorcyclist": "not separated",
+  "Bus passenger": "not separated",
+  "Other": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "areas",
+   "label": "Census tracts",
+   "count": 166,
+   "boundary": "2020 census tracts inside the city limits"
+  }
+ ],
+ "match": "Records placed in the area where the crash happened (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Metro Nashville Police Department, Traffic Accidents (Metro Nashville open data)",
+   "url": "https://datanashvillegov-nashville.hub.arcgis.com/",
+   "licence": "Metro Nashville open data terms"
+  },
+  {
+   "name": "U.S. Census Bureau: 2020 Census, ACS 2019 to 2023 American Community Survey 5-year estimates (B01003, B08301) and 2023 cartographic boundary files",
+   "url": "https://www.census.gov/data/developers.html",
+   "licence": "Public domain (U.S. government work)"
+  },
+  {
+   "name": "U.S. Census Bureau, LEHD Origin-Destination Employment Statistics (LODES 8), primary jobs by workplace and residence",
+   "url": "https://lehd.ces.census.gov/data/",
+   "licence": "Public domain (U.S. government work)"
+  },
+  {
+   "name": "Federal Highway Administration, Highway Performance Monitoring System (HPMS) road sections with AADT, via geo.dot.gov",
+   "url": "https://geo.dot.gov/server/rest/services/Hosted",
+   "licence": "Public domain (U.S. government work)"
+  }
+ ],
+ "attribution": "Metro Nashville Police Department (Metro Nashville open data); U.S. Census Bureau.",
+ "caveats": [
+  "The police records count the people killed and injured in each crash but not who they were. Crashes with a pedestrian go to pedestrians; the records' harmful events don't name cyclists or motorcycles, so everyone else, cyclists and motorcyclists included, counts as a car occupant.",
+  "Deaths are those on the police report; Tennessee's statewide count follows people who die within 30 days, so a few later deaths may be missing.",
+  "Residents and walking to work are 2019 to 2023 American Community Survey estimates, with margins of error.",
+  "Workday population is residents, minus those with a job, plus the jobs located in each area, from the Census Bureau's LODES 2023. It covers jobs insured against unemployment and federal jobs, not the self-employed, and leaves out students and visitors.",
+  "Motor traffic is annual average daily traffic on arterials and major collectors, with traffic counts in the federal Highway Performance Monitoring System, from the Federal Highway Administration's HPMS layers for 2022, 2023, 2024 (layers whose road network doesn't match the others', such as 2020's, are left out). No earlier layer is consistent with these, so years before 2022 use 2022's traffic and 2025 onward uses 2024's. The traffic view counts only casualties within 20 m of those roads."
+ ]
+}

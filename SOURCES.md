@@ -542,3 +542,9 @@ Statbel's geolocated accidents as for Brussels, plus:
 |---|---|---|---|
 | Statbel, statistical sectors on 1 January 2024 (`sh_statbel_statistical_sectors_31370_20240101.geojson.zip`) | https://statbel.fgov.be/en/open-data/statistical-sectors-2024 | Statbel open data | 20 October 2026 |
 | Statbel, population by statistical sector, 1 January 2024 (`OPENDATA_SECTOREN_2024.zip`) | https://statbel.fgov.be/en/open-data/population-statistical-sector-10 | Statbel open data | 20 October 2026 |
+
+### United States: Nashville
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Metro Nashville Police Department, Traffic Accidents (`https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Traffic_Accidents_2/FeatureServer/0`) | https://datanashvillegov-nashville.hub.arcgis.com/ | Metro Nashville open data terms | 20 October 2026 |

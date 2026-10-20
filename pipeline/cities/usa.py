@@ -518,6 +518,51 @@ def virginia(slug: str) -> None:
     }, c.dropna(subset=["lat", "lon"]), ["fatal", "serious", "slight"], totals=c)
 
 
+NASH = "https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Traffic_Accidents_2/FeatureServer/0"
+NASH_PAGE = "https://datanashvillegov-nashville.hub.arcgis.com/"
+
+
+def nashville() -> None:
+    """Metro Nashville Police Department's traffic accident records (Metro Nashville open data, 2019 onwards): each crash's
+    people killed and injured, given to its pedestrians when a pedestrian is among the harmful events recorded, and
+    otherwise to car occupants. The records don't separate serious injuries, and their harmful events don't name
+    cyclists or motorcycles."""
+    raw, _, _ = dirs("nashville")
+    path = raw / "crashes.csv"
+    if not path.exists():
+        raw.mkdir(parents=True, exist_ok=True)
+        pd.DataFrame(arcgis(NASH, "Number_of_Injuries > 0 OR Number_of_Fatalities > 0",
+                            "Accident_Number,Date_and_Time,Number_of_Injuries,Number_of_Fatalities,HarmfulDescriptions,Lat,Long")).to_csv(path, index=False)
+    c = pd.read_csv(path, low_memory=False).drop_duplicates("Accident_Number")
+    c["year"] = pd.to_datetime(c["Date_and_Time"], unit="ms", utc=True).dt.tz_convert("America/Chicago").dt.year
+    harm = c["HarmfulDescriptions"].fillna("").str.upper()
+    c["road_user"] = "Car occupant"
+    c.loc[harm.str.contains("PEDESTRIAN"), "road_user"] = "Pedestrian"
+    c["fatal"], c["slight"] = c["Number_of_Fatalities"].fillna(0), c["Number_of_Injuries"].fillna(0)
+    c["lat"], c["lon"] = pd.to_numeric(c["Lat"], errors="coerce"), pd.to_numeric(c["Long"], errors="coerce")
+    c.loc[~c["lat"].between(35.9, 36.5) | ~c["lon"].between(-87.1, -86.5), ["lat", "lon"]] = None  # a few records sit at 0,0
+    last = int(c["year"].max()) - 1  # the latest year is still in progress
+    c = c[c["year"].between(2019, last)]
+    print("Nashville by year:", c.groupby("year")[["fatal", "slight"]].sum().astype(int).to_dict("index"))
+    print("Deaths by road user:", c.groupby("road_user")["fatal"].sum().to_dict(), "| unlocated:", int(c["lat"].isna().sum()))
+    us_build.build({
+        "slug": "nashville", "name": "Nashville", "nation": "Tennessee", "state": "47", "place": "52006", "counties": ["037"],
+        "crs": 32616, "centre": [36.1627, -86.7816], "start": 2019, "census_name": "Nashville-Davidson metropolitan government (balance), Tennessee",
+        "boundary": "Nashville-Davidson (the Metropolitan Government's area outside its satellite cities, the Census Bureau's 'balance')",
+        "definitions": {"fatal": "Killed in the crash, as recorded on the police report", "fatal_days": None,
+                        "slight": "Injured: everyone hurt but not killed (the records don't separate serious injuries)",
+                        "reported": "Traffic crashes reported to the Metro Nashville Police Department"},
+        "severity_map": {"fatal": "Number_of_Fatalities", "slight": "Number_of_Injuries"},
+        "user_map": {"Pedestrian": "crashes with a pedestrian among the harmful events", "Car occupant": "every other crash, cyclists and motorcyclists included",
+                     "Cyclist": "not separated", "Motorcyclist": "not separated", "Bus passenger": "not separated", "Other": "not separated"},
+        "sources": [{"name": "Metro Nashville Police Department, Traffic Accidents (Metro Nashville open data)", "url": NASH_PAGE,
+                     "licence": "Metro Nashville open data terms"}],
+        "attribution": "Metro Nashville Police Department (Metro Nashville open data); U.S. Census Bureau.",
+        "caveats": ["The police records count the people killed and injured in each crash but not who they were. Crashes with a pedestrian go to pedestrians; the records' harmful events don't name cyclists or motorcycles, so everyone else, cyclists and motorcyclists included, counts as a car occupant.",
+                    "Deaths are those on the police report; Tennessee's statewide count follows people who die within 30 days, so a few later deaths may be missing."],
+    }, c.dropna(subset=["lat", "lon"]), ["fatal", "slight"], totals=c)
+
+
 def virginiabeach() -> None:
     virginia("virginiabeach")
 

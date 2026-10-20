@@ -2503,6 +2503,37 @@
    "fatal_rule": null
   },
   {
+   "slug": "nashville",
+   "name": "Nashville",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    36.1627,
+    -86.7816
+   ],
+   "population": 689447,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 124.2,
+    "deaths_per_100k": 18.01
+   },
+   "fatal_days": null,
+   "serious": false,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "newcastle",
    "name": "Newcastle upon Tyne",
    "country": "United Kingdom",
