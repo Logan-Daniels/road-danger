@@ -29,4 +29,5 @@ API keys, where a portal offers them, go in `~/.config/road-danger/keys.env` (`S
 | City | Areas | Years | Exposure |
 |---|---|---|---|
 | London | 625 wards (2011), 33 boroughs, 1,950 counted road stretches | 2010 to 2025 | Workday and resident population, walking to work (2011 Census); motor, cycle and bus traffic (DfT) |
+| Birmingham, Bristol, Cardiff, Leeds, Liverpool, Manchester, Newcastle upon Tyne, Sheffield | 2011 wards (26 to 40 each), counted road stretches | 2010 to 2025 | As London, without boroughs; residents from Census 2021 |
 | Toronto | 158 neighbourhoods | 2006 to 2023 (deaths to 2025) | Residents and walking to work (2021 Census) |

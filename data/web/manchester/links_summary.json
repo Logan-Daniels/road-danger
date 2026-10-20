@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "manchester",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 1953,
+  "stretches": 167,
+  "count_points": 172,
+  "road_km": 138.1,
+  "dft_link_km": 141.8,
+  "major_collisions": 7186,
+  "matched_collisions": 6883,
+  "matched_share": 95.8,
+  "median_match_m": 3.9
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 6.36,
+  "mvkm_a_year": 1578,
+  "stretches": 157
+ },
+ "top_ksi": [
+  {
+   "id": "38034",
+   "road": "A34",
+   "km": 0.29,
+   "mvkm": 0.3,
+   "ksi": 2.5,
+   "rate": 909.1,
+   "rate_eb": 292.8
+  },
+  {
+   "id": "28486",
+   "road": "A34",
+   "km": 0.48,
+   "mvkm": 0.5,
+   "ksi": 1.25,
+   "rate": 277.8,
+   "rate_eb": 123.6
+  },
+  {
+   "id": "18202",
+   "road": "A5103",
+   "km": 0.4,
+   "mvkm": 1.4,
+   "ksi": 1.75,
+   "rate": 126.6,
+   "rate_eb": 90.6
+  },
+  {
+   "id": "81152",
+   "road": "A5067",
+   "km": 0.64,
+   "mvkm": 1.4,
+   "ksi": 1.25,
+   "rate": 88.8,
+   "rate_eb": 64.4
+  },
+  {
+   "id": "70153",
+   "road": "A6",
+   "km": 0.29,
+   "mvkm": 0.3,
+   "ksi": 0.5,
+   "rate": 148.1,
+   "rate_eb": 57.9
+  },
+  {
+   "id": "6069",
+   "road": "A57(M)",
+   "km": 0.04,
+   "mvkm": 0.8,
+   "ksi": 0.75,
+   "rate": 93.2,
+   "rate_eb": 56.4
+  },
+  {
+   "id": "77003",
+   "road": "A6",
+   "km": 0.49,
+   "mvkm": 0.4,
+   "ksi": 0.5,
+   "rate": 115.6,
+   "rate_eb": 52.5
+  },
+  {
+   "id": "36577",
+   "road": "A56",
+   "km": 0.69,
+   "mvkm": 1.2,
+   "ksi": 0.75,
+   "rate": 61.7,
+   "rate_eb": 43.6
+  },
+  {
+   "id": "56136",
+   "road": "A6",
+   "km": 0.68,
+   "mvkm": 2.4,
+   "ksi": 1.25,
+   "rate": 51.7,
+   "rate_eb": 42.8
+  },
+  {
+   "id": "96067",
+   "road": "A34",
+   "km": 0.09,
+   "mvkm": 0.2,
+   "ksi": 0.5,
+   "rate": 263.2,
+   "rate_eb": 41.9
+  }
+ ]
+}

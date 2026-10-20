@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "birmingham",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 2780,
+  "stretches": 165,
+  "count_points": 175,
+  "road_km": 207.9,
+  "dft_link_km": 276.5,
+  "major_collisions": 15150,
+  "matched_collisions": 14192,
+  "matched_share": 93.7,
+  "median_match_m": 4.1
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 6.97,
+  "mvkm_a_year": 2185,
+  "stretches": 145
+ },
+ "top_ksi": [
+  {
+   "id": "7927",
+   "road": "A4540",
+   "km": 0.9,
+   "mvkm": 4.5,
+   "ksi": 3.25,
+   "rate": 71.4,
+   "rate_eb": 49.7
+  },
+  {
+   "id": "16423",
+   "road": "A41",
+   "km": 1.14,
+   "mvkm": 7.2,
+   "ksi": 3.75,
+   "rate": 52.4,
+   "rate_eb": 41.3
+  },
+  {
+   "id": "48068",
+   "road": "A41",
+   "km": 1.04,
+   "mvkm": 8.4,
+   "ksi": 4.25,
+   "rate": 50.6,
+   "rate_eb": 41.2
+  },
+  {
+   "id": "36456",
+   "road": "A41",
+   "km": 0.65,
+   "mvkm": 2.9,
+   "ksi": 1.75,
+   "rate": 60.3,
+   "rate_eb": 36.6
+  },
+  {
+   "id": "75000",
+   "road": "A4040",
+   "km": 0.67,
+   "mvkm": 3.6,
+   "ksi": 2,
+   "rate": 55,
+   "rate_eb": 36.3
+  },
+  {
+   "id": "56331",
+   "road": "A41",
+   "km": 0.96,
+   "mvkm": 5.9,
+   "ksi": 2.75,
+   "rate": 46.8,
+   "rate_eb": 35.5
+  },
+  {
+   "id": "47686",
+   "road": "A4040",
+   "km": 1.4,
+   "mvkm": 6.5,
+   "ksi": 2.25,
+   "rate": 34.9,
+   "rate_eb": 27.5
+  },
+  {
+   "id": "26361",
+   "road": "A34",
+   "km": 1.57,
+   "mvkm": 9,
+   "ksi": 2.75,
+   "rate": 30.4,
+   "rate_eb": 25.6
+  },
+  {
+   "id": "38010",
+   "road": "A4040",
+   "km": 1.67,
+   "mvkm": 5.5,
+   "ksi": 1.75,
+   "rate": 31.8,
+   "rate_eb": 24.5
+  },
+  {
+   "id": "81494",
+   "road": "A4400",
+   "km": 0.26,
+   "mvkm": 1.5,
+   "ksi": 0.75,
+   "rate": 49.8,
+   "rate_eb": 23.8
+  }
+ ]
+}

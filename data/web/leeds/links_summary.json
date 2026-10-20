@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "leeds",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 3283,
+  "stretches": 256,
+  "count_points": 285,
+  "road_km": 365.7,
+  "dft_link_km": 514.9,
+  "major_collisions": 11125,
+  "matched_collisions": 10137,
+  "matched_share": 91.1,
+  "median_match_m": 4.8
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 3.71,
+  "mvkm_a_year": 4302,
+  "stretches": 214
+ },
+ "top_ksi": [
+  {
+   "id": "91231",
+   "road": "A58",
+   "km": 2.46,
+   "mvkm": 7.4,
+   "ksi": 9,
+   "rate": 122.3,
+   "rate_eb": 57.8
+  },
+  {
+   "id": "57485",
+   "road": "A653",
+   "km": 1.74,
+   "mvkm": 8.1,
+   "ksi": 4.25,
+   "rate": 52.2,
+   "rate_eb": 41.9
+  },
+  {
+   "id": "97318",
+   "road": "A660",
+   "km": 1.65,
+   "mvkm": 9.5,
+   "ksi": 6,
+   "rate": 63.4,
+   "rate_eb": 34.7
+  },
+  {
+   "id": "26603",
+   "road": "A61",
+   "km": 0.54,
+   "mvkm": 5.4,
+   "ksi": 2.5,
+   "rate": 46.4,
+   "rate_eb": 34
+  },
+  {
+   "id": "48328",
+   "road": "A653",
+   "km": 1.48,
+   "mvkm": 5.5,
+   "ksi": 2.5,
+   "rate": 45.3,
+   "rate_eb": 33.5
+  },
+  {
+   "id": "93135",
+   "road": "A61",
+   "km": 0.48,
+   "mvkm": 1.9,
+   "ksi": 1.25,
+   "rate": 67.3,
+   "rate_eb": 32.8
+  },
+  {
+   "id": "7402",
+   "road": "A642",
+   "km": 1.38,
+   "mvkm": 8.5,
+   "ksi": 3,
+   "rate": 35.4,
+   "rate_eb": 28.9
+  },
+  {
+   "id": "8540",
+   "road": "A660",
+   "km": 1.24,
+   "mvkm": 4.6,
+   "ksi": 1.5,
+   "rate": 32.5,
+   "rate_eb": 23.2
+  },
+  {
+   "id": "48049",
+   "road": "A58",
+   "km": 0.18,
+   "mvkm": 5.6,
+   "ksi": 1.5,
+   "rate": 26.9,
+   "rate_eb": 20.3
+  },
+  {
+   "id": "26613",
+   "road": "A62",
+   "km": 2.72,
+   "mvkm": 8.4,
+   "ksi": 2,
+   "rate": 23.9,
+   "rate_eb": 19.7
+  }
+ ]
+}

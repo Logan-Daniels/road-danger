@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "sheffield",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 1573,
+  "stretches": 97,
+  "count_points": 97,
+  "road_km": 154.9,
+  "dft_link_km": 183.2,
+  "major_collisions": 6500,
+  "matched_collisions": 6023,
+  "matched_share": 92.7,
+  "median_match_m": 3.9
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 7.26,
+  "mvkm_a_year": 1439,
+  "stretches": 97
+ },
+ "top_ksi": [
+  {
+   "id": "81155",
+   "road": "A6135",
+   "km": 2.33,
+   "mvkm": 5.6,
+   "ksi": 5,
+   "rate": 89.6,
+   "rate_eb": 65.6
+  },
+  {
+   "id": "17728",
+   "road": "A6135",
+   "km": 2.63,
+   "mvkm": 11.5,
+   "ksi": 4,
+   "rate": 34.7,
+   "rate_eb": 30.2
+  },
+  {
+   "id": "99734",
+   "road": "A6187",
+   "km": 0.79,
+   "mvkm": 1.1,
+   "ksi": 0.75,
+   "rate": 67.6,
+   "rate_eb": 26.9
+  },
+  {
+   "id": "57861",
+   "road": "A61",
+   "km": 0.48,
+   "mvkm": 8.4,
+   "ksi": 2.5,
+   "rate": 29.9,
+   "rate_eb": 25
+  },
+  {
+   "id": "27381",
+   "road": "A621",
+   "km": 3.25,
+   "mvkm": 17.1,
+   "ksi": 4.5,
+   "rate": 26.3,
+   "rate_eb": 24.1
+  },
+  {
+   "id": "26576",
+   "road": "A57",
+   "km": 5.35,
+   "mvkm": 10.3,
+   "ksi": 2.5,
+   "rate": 24.2,
+   "rate_eb": 21.1
+  },
+  {
+   "id": "16581",
+   "road": "A61",
+   "km": 2.06,
+   "mvkm": 11.9,
+   "ksi": 2.75,
+   "rate": 23.1,
+   "rate_eb": 20.6
+  },
+  {
+   "id": "60030",
+   "road": "A61",
+   "km": 0.66,
+   "mvkm": 8.3,
+   "ksi": 2,
+   "rate": 24.1,
+   "rate_eb": 20.4
+  },
+  {
+   "id": "57320",
+   "road": "A625",
+   "km": 3.79,
+   "mvkm": 8.5,
+   "ksi": 2,
+   "rate": 23.7,
+   "rate_eb": 20.1
+  },
+  {
+   "id": "17332",
+   "road": "A631",
+   "km": 1.86,
+   "mvkm": 7.3,
+   "ksi": 1.75,
+   "rate": 24.1,
+   "rate_eb": 20.1
+  }
+ ]
+}

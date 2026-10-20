@@ -2,6 +2,146 @@
  "schema": 1,
  "cities": [
   {
+   "slug": "birmingham",
+   "name": "Birmingham",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    52.4796,
+    -1.9026
+   ],
+   "population": 1144919,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 24,
+    "deaths_per_100k": 2.1,
+    "ksi": 482.2,
+    "ksi_per_100k": 42.1
+   }
+  },
+  {
+   "slug": "bristol",
+   "name": "Bristol",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    51.4545,
+    -2.5879
+   ],
+   "population": 472465,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 6.4,
+    "deaths_per_100k": 1.35,
+    "ksi": 224.2,
+    "ksi_per_100k": 47.4
+   }
+  },
+  {
+   "slug": "cardiff",
+   "name": "Cardiff",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    51.4816,
+    -3.1791
+   ],
+   "population": 362308,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3,
+    "deaths_per_100k": 0.83,
+    "ksi": 57.6,
+    "ksi_per_100k": 15.9
+   }
+  },
+  {
+   "slug": "leeds",
+   "name": "Leeds",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    53.7997,
+    -1.5492
+   ],
+   "population": 811956,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 17.4,
+    "deaths_per_100k": 2.14,
+    "ksi": 484.7,
+    "ksi_per_100k": 59.7
+   }
+  },
+  {
+   "slug": "liverpool",
+   "name": "Liverpool",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    53.4084,
+    -2.9916
+   ],
+   "population": 486088,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 7.4,
+    "deaths_per_100k": 1.52,
+    "ksi": 268.9,
+    "ksi_per_100k": 55.3
+   }
+  },
+  {
    "slug": "london",
    "name": "London",
    "country": "United Kingdom",
@@ -27,6 +167,90 @@
     "deaths_per_100k": 1.1,
     "ksi": 3797.2,
     "ksi_per_100k": 43.2
+   }
+  },
+  {
+   "slug": "manchester",
+   "name": "Manchester",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    53.4794,
+    -2.2453
+   ],
+   "population": 551938,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 11.8,
+    "deaths_per_100k": 2.14,
+    "ksi": 233.4,
+    "ksi_per_100k": 42.3
+   }
+  },
+  {
+   "slug": "newcastle",
+   "name": "Newcastle upon Tyne",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    54.9783,
+    -1.6178
+   ],
+   "population": 300125,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5,
+    "deaths_per_100k": 1.67,
+    "ksi": 104.4,
+    "ksi_per_100k": 34.8
+   }
+  },
+  {
+   "slug": "sheffield",
+   "name": "Sheffield",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    53.3811,
+    -1.4701
+   ],
+   "population": 556521,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 11.4,
+    "deaths_per_100k": 2.05,
+    "ksi": 288.3,
+    "ksi_per_100k": 51.8
    }
   },
   {

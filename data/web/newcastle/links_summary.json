@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "newcastle",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 986,
+  "stretches": 84,
+  "count_points": 86,
+  "road_km": 87.2,
+  "dft_link_km": 101.5,
+  "major_collisions": 4404,
+  "matched_collisions": 3960,
+  "matched_share": 89.9,
+  "median_match_m": 5
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 4.55,
+  "mvkm_a_year": 889,
+  "stretches": 78
+ },
+ "top_ksi": [
+  {
+   "id": "94032",
+   "road": "A186",
+   "km": 0.26,
+   "mvkm": 0.7,
+   "ksi": 1,
+   "rate": 138.9,
+   "rate_eb": 53.5
+  },
+  {
+   "id": "70352",
+   "road": "A695",
+   "km": 0.15,
+   "mvkm": 0.6,
+   "ksi": 0.75,
+   "rate": 126.6,
+   "rate_eb": 43.6
+  },
+  {
+   "id": "94033",
+   "road": "A186",
+   "km": 0.15,
+   "mvkm": 0.3,
+   "ksi": 0.5,
+   "rate": 143.9,
+   "rate_eb": 34.7
+  },
+  {
+   "id": "94031",
+   "road": "A186",
+   "km": 0.18,
+   "mvkm": 0.4,
+   "ksi": 0.5,
+   "rate": 121.2,
+   "rate_eb": 33.4
+  },
+  {
+   "id": "37862",
+   "road": "A186",
+   "km": 1.84,
+   "mvkm": 3.4,
+   "ksi": 1.5,
+   "rate": 43.6,
+   "rate_eb": 33.1
+  },
+  {
+   "id": "47493",
+   "road": "A186",
+   "km": 0.28,
+   "mvkm": 0.5,
+   "ksi": 0.5,
+   "rate": 102.6,
+   "rate_eb": 31.9
+  },
+  {
+   "id": "27817",
+   "road": "A189",
+   "km": 0.91,
+   "mvkm": 2.2,
+   "ksi": 1,
+   "rate": 45.5,
+   "rate_eb": 30.6
+  },
+  {
+   "id": "16722",
+   "road": "A188",
+   "km": 1.81,
+   "mvkm": 9.9,
+   "ksi": 3.25,
+   "rate": 32.8,
+   "rate_eb": 29.7
+  },
+  {
+   "id": "74747",
+   "road": "A189",
+   "km": 0.79,
+   "mvkm": 1.9,
+   "ksi": 0.75,
+   "rate": 39.5,
+   "rate_eb": 25.6
+  },
+  {
+   "id": "16610",
+   "road": "A191",
+   "km": 0.73,
+   "mvkm": 2.4,
+   "ksi": 0.75,
+   "rate": 30.8,
+   "rate_eb": 21.9
+  }
+ ]
+}

@@ -51,3 +51,16 @@ Attribution: "Contains information licensed under the Open Government Licence â€
 | Dataset | URL | Licence | Accessed |
 |---|---|---|---|
 | Natural Earth 1:10m populated places (simple), for each country's population-weighted centre | https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places_simple.zip | Public domain | 20 October 2026 |
+
+## Other British cities
+
+Birmingham, Bristol, Cardiff, Leeds, Liverpool, Manchester, Newcastle upon Tyne and Sheffield use the shared British sources above, plus:
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| ONS Open Geography Portal: Local Authority Districts (December 2011) Boundaries GB BGC | https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_December_2011_GB_BGC_2022/FeatureServer/0 | Open Government Licence v3.0 | 20 October 2026 |
+| ONS Open Geography Portal: Wards (December 2011) Boundaries EW BGC | https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Wards_December_2011_GCB_EW_2022/FeatureServer/0 | Open Government Licence v3.0 | 20 October 2026 |
+| 2011 Census WD102EW, KS101EW and QS701EW (the same files as London's, covering every ward in England and Wales), via Nomis | https://www.nomisweb.co.uk/ | Open Government Licence v3.0 | 19 October 2026 |
+| Census 2021 table TS001, usual residents by local authority, via Nomis (dataset NM_2021_1) | https://www.nomisweb.co.uk/datasets/c2021ts001 | Open Government Licence v3.0 | 20 October 2026 |
+
+Attribution: "Source: Office for National Statistics, licensed under the Open Government Licence v3.0. Contains OS data Â© Crown copyright and database right."

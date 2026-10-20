@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "bristol",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 1360,
+  "stretches": 110,
+  "count_points": 113,
+  "road_km": 101.6,
+  "dft_link_km": 121.3,
+  "major_collisions": 6393,
+  "matched_collisions": 6083,
+  "matched_share": 95.2,
+  "median_match_m": 3.7
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 9.77,
+  "mvkm_a_year": 895,
+  "stretches": 100
+ },
+ "top_ksi": [
+  {
+   "id": "74771",
+   "road": "A38",
+   "km": 0.26,
+   "mvkm": 1.4,
+   "ksi": 1.53,
+   "rate": 109.5,
+   "rate_eb": 64.4
+  },
+  {
+   "id": "26403",
+   "road": "A38",
+   "km": 2.26,
+   "mvkm": 9.1,
+   "ksi": 6.08,
+   "rate": 66.4,
+   "rate_eb": 60.1
+  },
+  {
+   "id": "74760",
+   "road": "A4",
+   "km": 0.13,
+   "mvkm": 0.7,
+   "ksi": 0.88,
+   "rate": 128.5,
+   "rate_eb": 54
+  },
+  {
+   "id": "74780",
+   "road": "A3029",
+   "km": 0.17,
+   "mvkm": 0.1,
+   "ksi": 0.56,
+   "rate": 487,
+   "rate_eb": 53.1
+  },
+  {
+   "id": "92037",
+   "road": "A38",
+   "km": 0.41,
+   "mvkm": 2.6,
+   "ksi": 1.86,
+   "rate": 71.7,
+   "rate_eb": 52.7
+  },
+  {
+   "id": "74495",
+   "road": "A420",
+   "km": 0.26,
+   "mvkm": 1.6,
+   "ksi": 1.27,
+   "rate": 81.4,
+   "rate_eb": 51
+  },
+  {
+   "id": "74772",
+   "road": "A38",
+   "km": 0.85,
+   "mvkm": 5.9,
+   "ksi": 3.26,
+   "rate": 55.1,
+   "rate_eb": 47.7
+  },
+  {
+   "id": "28416",
+   "road": "A432",
+   "km": 1.06,
+   "mvkm": 2,
+   "ksi": 1.35,
+   "rate": 67,
+   "rate_eb": 46.2
+  },
+  {
+   "id": "93063",
+   "road": "A432",
+   "km": 0.99,
+   "mvkm": 3.1,
+   "ksi": 1.62,
+   "rate": 52.7,
+   "rate_eb": 41
+  },
+  {
+   "id": "7617",
+   "road": "A4018",
+   "km": 2.02,
+   "mvkm": 13,
+   "ksi": 5.52,
+   "rate": 42.5,
+   "rate_eb": 39.9
+  }
+ ]
+}

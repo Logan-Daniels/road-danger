@@ -97,3 +97,36 @@ def with_severity(cas: pd.DataFrame) -> pd.DataFrame:
     out["slight"] = 1.0 - out["fatal"] - out["serious"]
     out["road_user"] = cas["casualty_type"].map(ROAD_USER).fillna("Other")
     return out.rename(columns={"collision_year": "year"})
+
+
+# What every STATS19 city's meta.json says about definitions, sources and caveats (London's builder keeps its own copy).
+DEFINITIONS = {
+    "fatal": "Died within 30 days of the collision", "fatal_days": 30,
+    "serious": ("Serious injury as defined in STATS19 (for example, a fracture or a hospital stay), using DfT's adjusted "
+                "estimates, which correct for police forces moving to injury-based recording"),
+    "slight": "Slight injury as defined in STATS19, adjusted in the same way",
+    "reported": "Collisions on public roads reported to the police, involving at least one vehicle and one casualty",
+}
+SEVERITY_MAP = {"fatal": "casualty_severity 1", "serious": "casualty_adjusted_severity_serious",
+                "slight": "1 minus fatal and adjusted serious"}
+USER_MAP = {"Pedestrian": "casualty_type 0", "Cyclist": "1", "Motorcyclist": "2, 3, 4, 5, 23, 97",
+            "Car occupant": "8 (taxi or private hire car), 9 (car)", "Bus passenger": "10 (minibus), 11 (bus or coach)",
+            "Other": "every other casualty type, including goods vehicle occupants and e-scooter riders"}
+SOURCES = [
+    {"name": "DfT road casualty statistics (STATS19)", "url": URL.format("collision"), "licence": "Open Government Licence v3.0"},
+    {"name": "DfT road traffic statistics (count points)", "url": "https://roadtraffic.dft.gov.uk/downloads",
+     "licence": "Open Government Licence v3.0"},
+    {"name": "DfT RAS4001, average value of preventing a reported casualty",
+     "url": "https://www.gov.uk/government/statistical-data-sets/reported-road-accidents-vehicles-and-casualties-tables-for-great-britain",
+     "licence": "Open Government Licence v3.0"},
+    {"name": "2011 Census tables WD102EW, KS101EW and QS701EW, and Census 2021 table TS001, via Nomis",
+     "url": "https://www.nomisweb.co.uk/", "licence": "Open Government Licence v3.0"},
+    {"name": "OS Open Roads (road geometry for the road-by-road map)", "url": "https://www.ordnancesurvey.co.uk/products/os-open-roads",
+     "licence": "Open Government Licence v3.0"},
+]
+CAVEATS = [
+    "Only collisions reported to the police are included; many slight injuries are never reported.",
+    "Workday population comes from the 2011 Census because the 2021 Census took place during lockdown.",
+    "Traffic is counted only on major roads, so traffic rates compare casualties on major roads with the traffic on them.",
+    "2020 and 2021 include lockdowns, when traffic fell sharply.",
+]
