@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "kawasaki",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 1559571,
+  "year": 2026
+ },
+ "deaths": [
+  22,
+  22,
+  17,
+  18,
+  22,
+  12,
+  28
+ ],
+ "deaths_per_100k": [
+  1.411,
+  1.411,
+  1.09,
+  1.154,
+  1.411,
+  0.769,
+  1.795
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   11,
+   7,
+   5,
+   8,
+   13,
+   5,
+   9
+  ],
+  "Cyclist": [
+   3,
+   4,
+   1,
+   4,
+   4,
+   1,
+   3
+  ],
+  "Motorcyclist": [
+   7,
+   8,
+   8,
+   3,
+   3,
+   4,
+   12
+  ],
+  "Car occupant": [
+   0,
+   2,
+   3,
+   3,
+   1,
+   0,
+   2
+  ],
+  "Bus passenger": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   2,
+   2
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 19.4,
+  "deaths_per_100k": 1.24
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 41.2,
+  "Cyclist": 13.4,
+  "Motorcyclist": 30.9,
+  "Car occupant": 9.3,
+  "Bus passenger": 0,
+  "Other": 5.2
+ }
+}

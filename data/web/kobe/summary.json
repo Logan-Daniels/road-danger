@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "kobe",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 1494997,
+  "year": 2026
+ },
+ "deaths": [
+  33,
+  23,
+  31,
+  27,
+  22,
+  24,
+  27
+ ],
+ "deaths_per_100k": [
+  2.207,
+  1.538,
+  2.074,
+  1.806,
+  1.472,
+  1.605,
+  1.806
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   12,
+   10,
+   14,
+   11,
+   8,
+   9,
+   6
+  ],
+  "Cyclist": [
+   0,
+   0,
+   1,
+   4,
+   3,
+   1,
+   1
+  ],
+  "Motorcyclist": [
+   7,
+   4,
+   9,
+   7,
+   6,
+   7,
+   13
+  ],
+  "Car occupant": [
+   6,
+   5,
+   5,
+   3,
+   4,
+   3,
+   4
+  ],
+  "Bus passenger": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   7,
+   4,
+   2,
+   2,
+   1,
+   4,
+   3
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 26.2,
+  "deaths_per_100k": 1.75
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 36.6,
+  "Cyclist": 7.6,
+  "Motorcyclist": 32.1,
+  "Car occupant": 14.5,
+  "Bus passenger": 0,
+  "Other": 9.2
+ }
+}

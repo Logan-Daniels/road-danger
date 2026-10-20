@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "fukuoka",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 1662793,
+  "year": 2026
+ },
+ "deaths": [
+  18,
+  14,
+  16,
+  10,
+  26,
+  15,
+  21
+ ],
+ "deaths_per_100k": [
+  1.083,
+  0.842,
+  0.962,
+  0.601,
+  1.564,
+  0.902,
+  1.263
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   8,
+   8,
+   2,
+   5,
+   10,
+   6,
+   14
+  ],
+  "Cyclist": [
+   1,
+   2,
+   6,
+   0,
+   4,
+   2,
+   3
+  ],
+  "Motorcyclist": [
+   1,
+   2,
+   7,
+   1,
+   7,
+   1,
+   3
+  ],
+  "Car occupant": [
+   8,
+   1,
+   1,
+   3,
+   5,
+   3,
+   1
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  "Other": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 17.6,
+  "deaths_per_100k": 1.06
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 42,
+  "Cyclist": 17,
+  "Motorcyclist": 21.6,
+  "Car occupant": 14.8,
+  "Bus passenger": 2.3,
+  "Other": 2.3
+ }
+}

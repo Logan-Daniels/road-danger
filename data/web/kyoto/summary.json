@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "kyoto",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 1430062,
+  "year": 2026
+ },
+ "deaths": [
+  31,
+  26,
+  19,
+  16,
+  27,
+  21,
+  24
+ ],
+ "deaths_per_100k": [
+  2.168,
+  1.818,
+  1.329,
+  1.119,
+  1.888,
+  1.468,
+  1.678
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   8,
+   13,
+   5,
+   6,
+   10,
+   7,
+   8
+  ],
+  "Cyclist": [
+   8,
+   3,
+   1,
+   4,
+   4,
+   1,
+   2
+  ],
+  "Motorcyclist": [
+   10,
+   9,
+   7,
+   3,
+   8,
+   12,
+   11
+  ],
+  "Car occupant": [
+   3,
+   1,
+   4,
+   2,
+   4,
+   1,
+   2
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   2,
+   0,
+   2,
+   1,
+   1,
+   0,
+   1
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 21.4,
+  "deaths_per_100k": 1.5
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 33.6,
+  "Cyclist": 11.2,
+  "Motorcyclist": 38.3,
+  "Car occupant": 12.1,
+  "Bus passenger": 0,
+  "Other": 4.7
+ }
+}

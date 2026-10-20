@@ -338,6 +338,32 @@
    }
   },
   {
+   "slug": "fukuoka",
+   "name": "Fukuoka",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    33.5902,
+    130.4017
+   ],
+   "population": 1662793,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 17.6,
+    "deaths_per_100k": 1.06
+   }
+  },
+  {
    "slug": "glasgow",
    "name": "Glasgow",
    "country": "United Kingdom",
@@ -391,6 +417,110 @@
     "deaths_per_100k": 1.23,
     "ksi": 774.1,
     "ksi_per_100k": 41.6
+   }
+  },
+  {
+   "slug": "hiroshima",
+   "name": "Hiroshima",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    34.3853,
+    132.4553
+   ],
+   "population": 1171915,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 18.8,
+    "deaths_per_100k": 1.6
+   }
+  },
+  {
+   "slug": "kawasaki",
+   "name": "Kawasaki",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    35.5308,
+    139.703
+   ],
+   "population": 1559571,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 19.4,
+    "deaths_per_100k": 1.24
+   }
+  },
+  {
+   "slug": "kobe",
+   "name": "Kobe",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    34.6901,
+    135.1955
+   ],
+   "population": 1494997,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 26.2,
+    "deaths_per_100k": 1.75
+   }
+  },
+  {
+   "slug": "kyoto",
+   "name": "Kyoto",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    35.0116,
+    135.7681
+   ],
+   "population": 1430062,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 21.4,
+    "deaths_per_100k": 1.5
    }
   },
   {
@@ -859,6 +989,58 @@
     "deaths_per_100k": 8.06,
     "ksi": 3140,
     "ksi_per_100k": 27.4
+   }
+  },
+  {
+   "slug": "sapporo",
+   "name": "Sapporo",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    43.0618,
+    141.3545
+   ],
+   "population": 1961996,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 21.8,
+    "deaths_per_100k": 1.11
+   }
+  },
+  {
+   "slug": "sendai",
+   "name": "Sendai",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    38.2682,
+    140.8694
+   ],
+   "population": 1096146,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 11.4,
+    "deaths_per_100k": 1.04
    }
   },
   {

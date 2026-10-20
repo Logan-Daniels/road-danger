@@ -22,6 +22,7 @@ from ..common.summary import summarize
 from .tokyo import BROWSER, NPA, NPA_PAGE, kind
 
 START, LAST = 2019, 2025
+CENSUS = "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040506423&fileKind=0"  # 2025 Census, basic tabulation, table 1-1
 SHARED = ROOT / "data" / "raw" / "japan"
 POLICE = {"30", "62", "45", "54", "10", "90", "63", "61", "73", "22"}
 N03 = "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2024/N03-20240101_{pref}_GML.zip"
@@ -48,6 +49,28 @@ CITIES = {
                "pop_kind": "wide", "pop_when": "the latest month",
                "pop_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003706/1003707.html",
                "government": "the City of Nagoya", "names": NAGOYA_WARDS},
+    # the rest use the 2025 Census (basic tabulation, table 1-1, every municipality and ward), from e-Stat
+    "sapporo": {"name": "Sapporo", "police": "10", "pref": "01", "wards": (101, 110), "centre": [43.0618, 141.3545], "crs": 6680,
+               "pop_kind": "census", "city_code": "01100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Sapporo"},
+    "sendai": {"name": "Sendai", "police": "22", "pref": "04", "wards": (101, 105), "centre": [38.2682, 140.8694], "crs": 6678,
+               "pop_kind": "census", "city_code": "04100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Sendai"},
+    "kawasaki": {"name": "Kawasaki", "police": "45", "pref": "14", "wards": (131, 137), "centre": [35.5308, 139.703], "crs": 6677,
+               "pop_kind": "census", "city_code": "14130", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Kawasaki"},
+    "kyoto": {"name": "Kyoto", "police": "61", "pref": "26", "wards": (101, 111), "centre": [35.0116, 135.7681], "crs": 6674,
+               "pop_kind": "census", "city_code": "26100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Kyoto"},
+    "kobe": {"name": "Kobe", "police": "63", "pref": "28", "wards": (101, 111), "centre": [34.6901, 135.1955], "crs": 6673,
+               "pop_kind": "census", "city_code": "28100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Kobe"},
+    "hiroshima": {"name": "Hiroshima", "police": "73", "pref": "34", "wards": (101, 108), "centre": [34.3853, 132.4553], "crs": 6671,
+               "pop_kind": "census", "city_code": "34100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Hiroshima"},
+    "fukuoka": {"name": "Fukuoka", "police": "90", "pref": "40", "wards": (131, 137), "centre": [33.5902, 130.4017], "crs": 6670,
+               "pop_kind": "census", "city_code": "40130", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Fukuoka"},
 }
 
 
@@ -106,7 +129,7 @@ def wards(raw, cfg: dict) -> gpd.GeoDataFrame:
 
 
 def residents(raw, cfg: dict) -> tuple[pd.Series, int]:
-    f = raw / "population.xlsx"
+    f = SHARED / "census2025_t1-1.xlsx" if cfg.get("pop_kind") == "census" else raw / "population.xlsx"
     if not f.exists():
         r = requests.get(cfg["pop_url"], headers=BROWSER, timeout=300)
         r.raise_for_status()
@@ -115,6 +138,8 @@ def residents(raw, cfg: dict) -> tuple[pd.Series, int]:
         return monthly(f, cfg)
     if cfg.get("pop_kind") == "wide":
         return wide(f, cfg)
+    if cfg.get("pop_kind") == "census":
+        return census(f, cfg)
     d = pd.read_excel(f, header=None)
     out, total = {}, None
     for _, r in d.iterrows():
@@ -169,6 +194,19 @@ def wide(f, cfg: dict) -> tuple[pd.Series, int]:
         cfg["pop_when"] = f"1 {calendar.month_name[int(m.group(1))]} {2018 + int(y.group(1))}"
     out = {f"{cfg['pref']}{cfg['names'][n]:03d}": int(v) for n, v in vals.items() if n in cfg["names"]}
     return pd.Series(out), int(vals["全市"])
+
+
+def census(f, cfg: dict) -> tuple[pd.Series, int]:
+    """The 2025 Census population of each ward (and the city), from the national table of every municipality."""
+    d = pd.read_excel(f, sheet_name=0, header=None, dtype=str)
+    code = d[2].astype(str).str.strip()
+    d = d[code.str.fullmatch(r"\d{5}")].assign(code=code[code.str.fullmatch(r"\d{5}")])
+    d = d[~d.code.duplicated()]
+    pop = pd.to_numeric(d[7], errors="coerce")
+    pop.index = d.code
+    lo, hi = cfg["wards"]
+    wards = pop[[c for c in pop.index if c[:2] == cfg["pref"] and lo <= int(c[2:]) <= hi]]
+    return wards.astype(int), int(pop[cfg["city_code"]])
 
 
 def build(slug: str) -> None:
