@@ -117,3 +117,14 @@ Attribution: "Source: Observatoire national interministériel de la sécurité r
 | Ajuntament de Barcelona, municipal register (Padró) by neighbourhood, latest year (1 January 2026) | https://opendata-ajuntament.barcelona.cat/data/en/dataset/pad_mdbas | Creative Commons Attribution 4.0 | 20 October 2026 |
 
 Attribution: "Ajuntament de Barcelona, Open Data BCN (CC BY 4.0)."
+
+## Canada: Montréal
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Ville de Montréal, Collisions routières (2012 to 2021, the latest the city has published) | https://donnees.montreal.ca/dataset/collisions-routieres | Creative Commons Attribution 4.0 | 20 October 2026 |
+| Ville de Montréal, Limites administratives de l'agglomération (the 19 boroughs) | https://donnees.montreal.ca/dataset/limites-administratives-agglomeration | Creative Commons Attribution 4.0 | 20 October 2026 |
+| Statistics Canada, 2021 Census population and dwelling counts, tables 98-10-0002 (municipalities) and 98-10-0015 (census tracts), through the Web Data Service | https://www150.statcan.gc.ca/t1/wds/rest/getFullTableDownloadCSV/98100015/en | Statistics Canada Open Licence | 20 October 2026 |
+| Statistics Canada, 2021 cartographic boundary files (census tracts and subdivisions), ArcGIS service | https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer | Statistics Canada Open Licence | 20 October 2026 |
+
+Attribution: "Ville de Montréal (CC BY 4.0); Statistics Canada (Statistics Canada Open Licence)."

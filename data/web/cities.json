@@ -422,6 +422,32 @@
    }
   },
   {
+   "slug": "montreal",
+   "name": "Montréal",
+   "country": "Canada",
+   "country_code": "CA",
+   "centre": [
+    45.5019,
+    -73.5674
+   ],
+   "population": 1762949,
+   "years": [
+    2012,
+    2021
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2017,
+     2021
+    ],
+    "deaths": 24.4,
+    "deaths_per_100k": 1.38
+   }
+  },
+  {
    "slug": "newcastle",
    "name": "Newcastle upon Tyne",
    "country": "United Kingdom",
