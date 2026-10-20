@@ -86,6 +86,34 @@
    }
   },
   {
+   "slug": "berlin",
+   "name": "Berlin",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    52.52,
+    13.405
+   ],
+   "population": 3685265,
+   "years": [
+    2018,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 42.4,
+    "deaths_per_100k": 1.15,
+    "ksi": 2079.6,
+    "ksi_per_100k": 56.4
+   }
+  },
+  {
    "slug": "birmingham",
    "name": "Birmingham",
    "country": "United Kingdom",

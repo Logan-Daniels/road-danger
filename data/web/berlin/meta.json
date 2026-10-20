@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "slug": "berlin",
+ "name": "Berlin",
+ "country": "Germany",
+ "country_code": "DE",
+ "nation": null,
+ "centre": [
+  52.52,
+  13.405
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The city-state of Berlin, mapped by its 542 LOR planning areas (Planungsräume, 2021)",
+  "source": "Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin, Lebensweltlich orientierte Räume (LOR) 2021",
+  "url": "https://gdi.berlin.de/services/wfs/lor_2021"
+ },
+ "population": {
+  "value": 3685265,
+  "year": 2024,
+  "source": "Amt für Statistik Berlin-Brandenburg, official population at 31 December 2024 (Census 2022 basis); the map's areas use registered residents at 31 December 2025 (3,913,644 in all), the only count by planning area",
+  "url": "https://www.berlin.de/umweltatlas/nutzung/einwohnerdichte/2024/datengrundlage/",
+  "when": "31 December 2024"
+ },
+ "years": [
+  2018,
+  2024
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured: admitted to hospital for at least 24 hours",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury recorded by the police",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
+ },
+ "severity_map": {
+  "fatal": "UKATEGORIE 1 (map); Getötete (totals)",
+  "serious": "UKATEGORIE 2 (map); schwer Verletzte (totals)",
+  "slight": "UKATEGORIE 3 (map); Verletzte minus schwer Verletzte (totals)"
+ },
+ "user_map": {
+  "Other": "everyone: the atlas records which kinds of road user were involved, not who was hurt"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "plr",
+   "label": "Planning areas",
+   "count": 542,
+   "boundary": "Berlin's 542 LOR planning areas (Planungsräume), 2021"
+  }
+ ],
+ "match": "Accidents placed in the planning area their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)",
+   "url": "https://unfallatlas.statistikportal.de/",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Amt für Statistik Berlin-Brandenburg, Statistischer Bericht H I 1 - m 11/25 (people killed and injured each year)",
+   "url": "https://download.statistik-berlin-brandenburg.de/88c3fec9a5a34524/b8da07cf61ba/SB_H01-01-00_2025m11_BE.pdf",
+   "licence": "Creative Commons Attribution 3.0 Germany"
+  },
+  {
+   "name": "Amt für Statistik Berlin-Brandenburg, Einwohnerbestand Berlin – LOR-Planungsräume, 31 December 2025",
+   "url": "https://download.statistik-berlin-brandenburg.de/1df9da7ea6dbfa3a/f6ac408f14cd/SB_A01-16-00_2025h02_BE.xlsx",
+   "licence": "Creative Commons Attribution 3.0 Germany"
+  },
+  {
+   "name": "Geoportal Berlin, Lebensweltlich orientierte Räume (LOR) 2021",
+   "url": "https://gdi.berlin.de/services/wfs/lor_2021",
+   "licence": "Datenlizenz Deutschland – Zero – Version 2.0"
+  }
+ ],
+ "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas), Amt für Statistik Berlin-Brandenburg and Geoportal Berlin.",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The accident atlas holds about 90% of the injury accidents the police recorded; the rest have no usable location.",
+  "Registered residents (used for the map's areas) run about 5% above the official population, which uses the 2022 Census.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}
