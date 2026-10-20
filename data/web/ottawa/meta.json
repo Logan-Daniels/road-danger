@@ -22,7 +22,7 @@
  },
  "years": [
   2013,
-  2020
+  2022
  ],
  "definitions": {
   "fatal": "Killed, as the police collision report records it; the data don't say how long after a collision a death counts",
@@ -63,7 +63,12 @@
    "licence": "Statistics Canada Open Licence"
   },
   {
-   "name": "City of Ottawa, Tabular Transportation Collision Data (yearly)",
+   "name": "City of Ottawa, Tabular Transportation Collision Data (yearly, 2013 to 2020)",
+   "url": "https://open.ottawa.ca/",
+   "licence": "Open Government Licence – City of Ottawa"
+  },
+  {
+   "name": "City of Ottawa, Traffic Collisions by Location 2017-2024 (excluding 2023), for 2021 and 2022",
    "url": "https://open.ottawa.ca/",
    "licence": "Open Government Licence – City of Ottawa"
   },
@@ -76,6 +81,7 @@
  "attribution": "City of Ottawa (Open Government Licence – City of Ottawa); Statistics Canada (Statistics Canada Open Licence).",
  "caveats": [
   "Ottawa's data count the people killed and injured in each collision but not who they were, so the map can't be split by road user.",
+  "The City's yearly collision layers stop at 2020; 2021 and 2022 come from its later layer for 2017 to 2024, which matches the yearly layers for 2020 but leaves out 2023, so the map stops at 2022 rather than skip a year.",
   "Workday population is residents, minus employed residents who work at home or at a usual workplace, plus the people who work in each area (at home or at a usual workplace), from the 2021 Census, taken in May 2021 during the pandemic, when many people worked from home. People with no fixed workplace are counted at home.",
   "There are no citywide traffic counts on the same basis, so the map has residents and workday population only."
  ]

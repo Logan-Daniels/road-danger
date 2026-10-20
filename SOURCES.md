@@ -458,3 +458,9 @@ ASTRA's accident locations, STATPOP 2022 and OpenStreetMap as for Winterthur, pl
 | Stadt Wien (MA 23), Straßenverkehrsunfälle: Verunglückte Personen nach Geschlecht und Gemeindebezirken, 2011 to 2024 (`https://www.wien.gv.at/downloads/ma23/ogd/tab-3-3-2-verke.xlsx`), from Statistik Austria | https://www.wien.gv.at/statistik/verkehr-wohnen/strassen/ | CC BY 4.0 | 20 October 2026 |
 | Stadt Wien (MA 23), Bevölkerung nach Bezirken, 2002 to 2025 (`tab-5-1-2-bevoe.xlsx`) | https://www.wien.gv.at/statistik/bevoelkerung/bevoelkerungsstand/ | CC BY 4.0 | 20 October 2026 |
 | Stadt Wien, Bezirksgrenzen (WFS `ogdwien:BEZIRKSGRENZEOGD`) | https://www.data.gv.at/katalog/dataset/stadt-wien_bezirksgrenzenwien | CC BY 4.0 | 20 October 2026 |
+
+### Canada: Ottawa, 2021 and 2022 (added in run 80)
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| City of Ottawa, Traffic Collisions by Location 2017-2024 (excluding 2023) (`https://services.arcgis.com/G6F8XLCl5KtAlZ2G/arcgis/rest/services/Traffic_Collisions_by_Location_2017-2024_(excluding_2023)/FeatureServer/0`) | https://open.ottawa.ca/ | Open Government Licence – City of Ottawa | 20 October 2026 |

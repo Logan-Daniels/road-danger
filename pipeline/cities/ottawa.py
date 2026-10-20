@@ -19,6 +19,8 @@ from ..common.summary import summarize
 
 SLUG, CSDUID, CMAUID, CRS = "ottawa", "3506008", "505", 32189
 HUB = "https://open.ottawa.ca/api/search/v1/collections/dataset/items"
+NEWER = ("https://services.arcgis.com/G6F8XLCl5KtAlZ2G/arcgis/rest/services/"
+         "Traffic_Collisions_by_Location_2017-2024_(excluding_2023)/FeatureServer/0")
 USERS = ["Other"]
 
 
@@ -46,6 +48,19 @@ def main() -> None:
             print(f"  {y}: {len(df):,} collisions")
         pd.concat(frames, ignore_index=True).to_csv(f, index=False)
     c = pd.read_csv(f, low_memory=False)
+    newer = raw / "collisions_newer.csv"  # the City's 2017-2024 layer (without 2023), for the years after the yearly layers
+    if not newer.exists():
+        pd.DataFrame(arcgis(NEWER, "Accident_Year >= 2020")).to_csv(newer, index=False)
+    n = pd.read_csv(newer, low_memory=False)
+    n.columns = [re.sub(r"^num_of_", "no_of_", c2.lower()) for c2 in n.columns]
+    n = n.rename(columns={"accident_year": "year", "lat": "latitude", "long": "longitude"})
+    check = n[n.year == 2020]
+    print(f"  2020 in both layers: fatal {pd.to_numeric(check.no_of_fatal, errors='coerce').sum():.0f} against "
+          f"{pd.to_numeric(c.loc[c.year == 2020, [x for x in c.columns if x.startswith('no_of_fatal')][0]], errors='coerce').sum():.0f}")
+    last = int(c["year"].max())
+    run = [y for y in range(last + 1, int(n.year.max()) + 1)]
+    run = run[:next((i for i, y in enumerate(run) if y not in set(n.year)), len(run))]  # only years before the first gap (2023)
+    c = pd.concat([c, n.loc[n.year.isin(run), [x for x in n.columns if x in c.columns]]], ignore_index=True)
     pick = lambda *pats: next(col for p in pats for col in c.columns if re.fullmatch(p, col))
     cols = {"fatal": pick(r"no_of_fatal"), "major": pick(r"no_of_major"), "minor": pick(r"no_of_minor"), "minimal": pick(r"no_of_minimal"),
             "lat": pick(r"latitude", r"lat"), "lon": pick(r"longitude", r"long", r"lon")}
@@ -104,7 +119,9 @@ def meta(years: list[int], n: int, pop: int) -> dict:
         "match": "Collisions placed in the census tract their coordinates fall in (within 100 m of an edge)",
         "sources": [
             *canada.WORKDAY_SOURCES,
-            {"name": "City of Ottawa, Tabular Transportation Collision Data (yearly)", "url": "https://open.ottawa.ca/",
+            {"name": "City of Ottawa, Tabular Transportation Collision Data (yearly, 2013 to 2020)", "url": "https://open.ottawa.ca/",
+             "licence": "Open Government Licence – City of Ottawa"},
+            {"name": "City of Ottawa, Traffic Collisions by Location 2017-2024 (excluding 2023), for 2021 and 2022", "url": "https://open.ottawa.ca/",
              "licence": "Open Government Licence – City of Ottawa"},
             {"name": "Statistics Canada, 2021 Census population (tables 98-10-0002 and 98-10-0015) and cartographic boundary files",
              "url": "https://www150.statcan.gc.ca/", "licence": "Statistics Canada Open Licence"},
@@ -112,6 +129,7 @@ def meta(years: list[int], n: int, pop: int) -> dict:
         "attribution": "City of Ottawa (Open Government Licence – City of Ottawa); Statistics Canada (Statistics Canada Open Licence).",
         "caveats": [
             "Ottawa's data count the people killed and injured in each collision but not who they were, so the map can't be split by road user.",
+            "The City's yearly collision layers stop at 2020; 2021 and 2022 come from its later layer for 2017 to 2024, which matches the yearly layers for 2020 but leaves out 2023, so the map stops at 2022 rather than skip a year.",
             canada.WORKDAY_CAVEAT,
             "There are no citywide traffic counts on the same basis, so the map has residents and workday population only.",
         ],
