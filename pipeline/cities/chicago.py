@@ -9,7 +9,7 @@ import geopandas as gpd
 import numpy as np
 import pandas as pd
 
-from ..common import lodes, us
+from ..common import hpms, lodes, us
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.fetch import fetch, socrata
 from ..common.geo import points_in_areas
@@ -86,14 +86,20 @@ def main() -> None:
     wd = lodes.workday(acs["resident"], jobs)
     codes = list(tracts["id"])
     counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
+    tr, links, used = hpms.traffic(tracts[["id", "geometry"]], "IL", years, SLUG, CRS)
+    on = hpms.on_counted(p, "longitude", "latitude", links, CRS)
+    counted = flat_counts(p[on.values], "id", codes, years, USERS, SEVERITIES)
+    print(f"chicago: HPMS years {sorted(set(used.values()))}; {int(on.sum()):,} of {len(p):,} on counted roads")
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": us.ACS_YEAR, "when": ACS},
                        {"key": "walk", "label": "Walking to work", "per": 1_000, "year": us.ACS_YEAR, "when": ACS, "user": "Pedestrian"},
                        {"key": "wd", "label": "Workday population", "per": 10_000, "year": lyear, "when": f"LODES {lyear} jobs with {ACS} residents"}],
-        "traffic": [],
-        "levels": [{"key": "tracts", "label": "Census tracts", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(acs["resident"].get(k, 0)), int(acs["walk"].get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],
+        "traffic": [{"key": "t", "label": "Motor traffic", "unit": "vehicle-km", "per": 100}],
+        "counted_roads": hpms.COUNTED,
+        "levels": [{"key": "tracts", "label": "Census tracts", "file": "areas.geojson", "roads": {"t": "counted"},
+                    "areas": {k: {"pop": [int(acs["resident"].get(k, 0)), int(acs["walk"].get(k, 0)), int(wd.get(k, 0))], "c": counts[k],
+                                  "m": counted[k], "t": [round(float(tr.at[k, y]), 2) for y in years]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
@@ -101,8 +107,9 @@ def main() -> None:
     pop = us.census_2020(STATE, PLACE)
     write_json(web / "summary.json", summarize(SLUG, p, years, USERS, pop, 2020, ksi=True), pretty=True)
     m = meta(years, len(codes), pop)
-    m["sources"].append(lodes.SOURCE)
+    m["sources"] += [lodes.SOURCE, hpms.SOURCE]
     m["caveats"].insert(-1, lodes.caveat(lyear))
+    m["caveats"][-1] = hpms.caveat(used)
     write_json(web / "meta.json", m, pretty=True)
     print(f"Chicago workday population {int(wd.reindex(codes).sum()):,} against {int(acs['resident'].reindex(codes).sum()):,} residents (LODES {lyear})")
     report(web)

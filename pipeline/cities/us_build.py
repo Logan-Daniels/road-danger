@@ -6,7 +6,7 @@ from __future__ import annotations
 import geopandas as gpd
 import pandas as pd
 
-from ..common import lodes, us
+from ..common import hpms, lodes, us
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.geo import points_in_areas
 from ..common.schema import SCHEMA_VERSION, USERS, dirs
@@ -56,28 +56,34 @@ def build(cfg: dict, people: pd.DataFrame, severities: list[str], zones: gpd.Geo
     counts = flat_counts(p, "id", codes, years, USERS, severities)
     res, walk = areas.set_index("id")["resident"].fillna(0), areas.set_index("id")["walk"].fillna(0)
     wd = areas.set_index("id")["workday"].fillna(0)
+    tr, links, used = hpms.traffic(areas[["id", "geometry"]], lodes.FIPS_ABBR[cfg["state"]], years, slug, cfg["crs"])
+    on = hpms.on_counted(p, "lon", "lat", links, cfg["crs"])
+    counted = flat_counts(p[on.values], "id", codes, years, USERS, severities)
+    print(f"{slug}: HPMS years {sorted(set(used.values()))}; {tr.sum().round(0).to_dict()} million vehicle-km; {int(on.sum()):,} of {len(p):,} on counted roads")
     data = {
         "schema": SCHEMA_VERSION, "slug": slug, "years": years, "users": USERS, "severities": severities, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": us.ACS_YEAR, "when": ACS},
                        {"key": "walk", "label": "Walking to work", "per": 1_000, "year": us.ACS_YEAR, "when": ACS, "user": "Pedestrian"},
                        {"key": "wd", "label": "Workday population", "per": 10_000, "year": lyear, "when": f"LODES {lyear} jobs with {ACS} residents"}],
-        "traffic": [],
-        "levels": [{"key": "areas", "label": label, "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(res.get(k, 0)), int(walk.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],
+        "traffic": [{"key": "t", "label": "Motor traffic", "unit": "vehicle-km", "per": 100}],
+        "counted_roads": hpms.COUNTED,
+        "levels": [{"key": "areas", "label": label, "file": "areas.geojson", "roads": {"t": "counted"},
+                    "areas": {k: {"pop": [int(res.get(k, 0)), int(walk.get(k, 0)), int(wd.get(k, 0))], "c": counts[k], "m": counted[k],
+                                  "t": [round(float(tr.at[k, y]), 2) for y in years]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
     write_areas(areas, web / "areas.geojson", "id", "name", "p" if "p" in areas.columns else None, tolerance=10)
     pop2020 = us.census_2020(cfg["state"], cfg["place"])
     write_json(web / "summary.json", summarize(slug, p if totals is None else totals[totals['year'].isin(years)], years, USERS, pop2020, 2020, ksi="serious" in severities), pretty=True)
-    write_json(web / "meta.json", meta(cfg, years, len(codes), pop2020, label, lyear), pretty=True)
+    write_json(web / "meta.json", meta(cfg, years, len(codes), pop2020, label, lyear, hpms.caveat(used)), pretty=True)
     print(f"{cfg['name']}: {len(p):,} rows in {len(codes)} {label.lower()} ({outside:,} outside), {years[0]} to {years[-1]}; "
           f"{ {s: int(p[s].sum()) for s in severities} }; users {p.groupby('road_user')[severities[0]].sum().round().to_dict()}; 2020 population {pop2020:,}; "
           f"workday population {int(wd.sum()):,} against {int(res.sum()):,} residents (LODES {lyear})")
     report(web)
 
 
-def meta(cfg: dict, years: list[int], n: int, pop: int, label: str, lyear: int) -> dict:
+def meta(cfg: dict, years: list[int], n: int, pop: int, label: str, lyear: int, traffic_note: str) -> dict:
     return {
         "schema": SCHEMA_VERSION, "slug": cfg["slug"], "name": cfg["name"], "country": "United States", "country_code": "US",
         "nation": cfg["nation"], "centre": cfg["centre"],
@@ -90,8 +96,8 @@ def meta(cfg: dict, years: list[int], n: int, pop: int, label: str, lyear: int) 
         "comparable": {"ksi": None},
         "levels": [{"key": "areas", "label": label, "count": n, "boundary": cfg.get("zone_boundary", "2020 census tracts inside the city limits")}],
         "match": "Records placed in the area where the crash happened (within 100 m of an edge)",
-        "sources": cfg["sources"] + [CENSUS_SOURCE, lodes.SOURCE],
+        "sources": cfg["sources"] + [CENSUS_SOURCE, lodes.SOURCE, hpms.SOURCE],
         "attribution": cfg["attribution"],
         "caveats": cfg["caveats"] + [f"Residents and walking to work are {ACS} estimates, with margins of error.", lodes.caveat(lyear),
-                                     f"There are no citywide traffic counts on the same basis, so {cfg['name']}'s map has population measures only."],
+                                     traffic_note],
     }

@@ -69,6 +69,11 @@
    "name": "U.S. Census Bureau, LEHD Origin-Destination Employment Statistics (LODES 8), primary jobs by workplace and residence",
    "url": "https://lehd.ces.census.gov/data/",
    "licence": "Public domain (U.S. government work)"
+  },
+  {
+   "name": "Federal Highway Administration, Highway Performance Monitoring System (HPMS) road sections with AADT, via geo.dot.gov",
+   "url": "https://geo.dot.gov/server/rest/services/Hosted",
+   "licence": "Public domain (U.S. government work)"
   }
  ],
  "attribution": "District Department of Transportation and Metropolitan Police Department, Open Data DC (CC BY 4.0); U.S. Census Bureau.",
@@ -76,6 +81,6 @@
   "DC's crash data don't separate motorcyclists from other drivers and passengers, so they count as car occupants here.",
   "Residents and walking to work are 2019 to 2023 American Community Survey estimates, with margins of error.",
   "Workday population is residents, minus those with a job, plus the jobs located in each area, from the Census Bureau's LODES 2023. It covers jobs insured against unemployment and federal jobs, not the self-employed, and leaves out students and visitors.",
-  "There are no citywide traffic counts on the same basis, so Washington, DC's map has population measures only."
+  "Motor traffic is annual average daily traffic on arterials and major collectors, with traffic counts in the federal Highway Performance Monitoring System, from the Federal Highway Administration's HPMS layers for 2021, 2022, 2023, 2024 (layers whose road network doesn't match the others', such as 2020's, are left out). No earlier layer is consistent with these, so years before 2021 use 2021's traffic and 2025 onward uses 2024's. The traffic view counts only casualties within 20 m of those roads."
  ]
 }
