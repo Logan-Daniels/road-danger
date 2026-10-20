@@ -2,6 +2,37 @@
  "schema": 1,
  "cities": [
   {
+   "slug": "adelaide",
+   "name": "Adelaide",
+   "country": "Australia",
+   "country_code": "AU",
+   "centre": [
+    -34.9285,
+    138.6007
+   ],
+   "population": 1491015,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": "hospital admission",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 41.8,
+    "deaths_per_100k": 2.8,
+    "ksi": 545.8,
+    "ksi_per_100k": 36.6
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
+  },
+  {
    "slug": "almere",
    "name": "Almere",
    "country": "Netherlands",

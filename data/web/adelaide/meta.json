@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "slug": "adelaide",
+ "name": "Adelaide",
+ "country": "Australia",
+ "country_code": "AU",
+ "nation": "South Australia",
+ "centre": [
+  -34.9285,
+  138.6007
+ ],
+ "counts": "people",
+ "boundary": {
+  "description": "Greater Adelaide (the ABS's greater capital city statistical area)",
+  "source": "Australian Bureau of Statistics, ASGS 2021",
+  "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3"
+ },
+ "population": {
+  "value": 1491015,
+  "year": 2025,
+  "source": "Australian Bureau of Statistics, estimated resident population at 30 June 2025, summed over the 112 SA2s in Greater Adelaide",
+  "url": "https://www.abs.gov.au/statistics/people/population/regional-population",
+  "when": "30 June 2025"
+ },
+ "years": [
+  2016,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Killed: died within 30 days of the crash",
+  "fatal_days": 30,
+  "serious": "Admitted to hospital",
+  "slight": "Treated at hospital or by a doctor, not admitted",
+  "reported": "Crashes on South Australian roads reported to the police, compiled by the Department for Infrastructure and Transport"
+ },
+ "severity_map": {
+  "fatal": "Injury Extent: Fatal",
+  "serious": "Admitted to Hospital",
+  "slight": "Treated at Hospital; By Private (doctor)"
+ },
+ "user_map": {
+  "Pedestrian": "Casualty Type Pedestrian",
+  "Cyclist": "unit type Pedal Cycle",
+  "Motorcyclist": "Motor Cycle, Motor Scooter",
+  "Bus passenger": "Omnibus and other buses",
+  "Car occupant": "cars, utes, vans and lorries",
+  "Other": "e-scooters, wheelchairs and other small vehicles"
+ },
+ "comparable": {
+  "ksi": "hospital admission"
+ },
+ "levels": [
+  {
+   "key": "sa2",
+   "label": "Neighbourhoods",
+   "count": 112,
+   "boundary": "the ABS's 2021 statistical area 2 (SA2) units in Greater Adelaide"
+  }
+ ],
+ "match": "Each person placed at their crash's coordinates, in the SA2 they fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Department for Infrastructure and Transport (South Australia), Road Crash Data",
+   "url": "https://data.sa.gov.au/data/dataset/road-crash-data",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Australian Bureau of Statistics, ASGS 2021 boundaries and estimated resident population by SA2",
+   "url": "https://www.abs.gov.au/",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Australian Bureau of Statistics, 2021 Census Working Population Profile DataPack (employed people by place of work, SA2)",
+   "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+   "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "Australian Bureau of Statistics, 2021 Census G46 labour force status by SA2 (employed people by place of usual residence)",
+   "url": "https://data.api.abs.gov.au/",
+   "licence": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "attribution": "Government of South Australia, Department for Infrastructure and Transport (CC BY 4.0); Australian Bureau of Statistics (CC BY 4.0).",
+ "caveats": [
+  "Greater Adelaide is the ABS's capital city area, which takes in the Adelaide Hills and the edge of the Barossa as well as the metropolitan councils.",
+  "Only crashes reported to the police are counted; many injury crashes, especially cyclists falling alone, aren't reported.",
+  "Workday population is residents, minus employed residents, plus the people who work in each area, from the 2021 Census. Census night (10 August 2021) fell during a pandemic lockdown in Sydney and Melbourne and just after one in Brisbane, so commuting may differ from a normal year.",
+  "There are no metro-wide traffic counts on the same basis, so the map has residents and workday population only."
+ ]
+}

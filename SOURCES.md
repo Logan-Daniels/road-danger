@@ -519,3 +519,10 @@ INEGI's ATUS and OpenStreetMap as for Mexico City, plus:
 | Transpordiamet, Inimkannatanutega liiklusõnnetuste andmed, 2011 to 2026 (`https://pilv.transpordiamet.ee/s/Iiee4OAYFq4lT1v/download?path=%2F&files=lo_2011_2026.csv`) | https://andmed.eesti.ee/datasets/inimkannatanutega-liiklusonnetuste-andmed | CC BY 3.0 | 20 October 2026 |
 | Statistics Estonia, RV0240: population by sex, age and place of residence, 1 January 2025 (PxWeb API) | https://andmed.stat.ee/en/stat/rahvastik__rahvastikunaitajad-ja-koosseis__rahvaarv-ja-rahvastiku-koosseis/RV0240 | CC BY 4.0 | 20 October 2026 |
 | OpenStreetMap contributors, Tallinn's linnaosad (admin level 9), via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |
+
+### Australia: Adelaide
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Department for Infrastructure and Transport (South Australia), Road Crash Data, 2016 to 2025 (crash, units and casualty tables) | https://data.sa.gov.au/data/dataset/road-crash-data | CC BY 4.0 | 20 October 2026 |
+| Australian Bureau of Statistics, ASGS 2021 SA2 boundaries (Greater Adelaide) and estimated resident population by SA2 | https://www.abs.gov.au/ | CC BY 4.0 | 20 October 2026 |
