@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "slug": "tokyo",
+ "name": "Tokyo",
+ "country": "Japan",
+ "country_code": "JP",
+ "nation": null,
+ "centre": [
+  35.6895,
+  139.6917
+ ],
+ "boundary": {
+  "description": "Tokyo's 23 special wards (the ku-bu, the former City of Tokyo), part of the Tokyo Metropolis",
+  "source": "dataofjapan/land (from the Geospatial Information Authority of Japan's boundaries)",
+  "url": "https://github.com/dataofjapan/land"
+ },
+ "population": {
+  "value": 9991053,
+  "year": 2026,
+  "source": "Tokyo Metropolitan Government, population estimate for the 23 wards, 1 September 2026",
+  "url": "https://www.toukei.metro.tokyo.lg.jp/jsuikei/js-index.htm",
+  "when": "1 September 2026"
+ },
+ "years": [
+  2019,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 24 hours of the accident",
+  "fatal_days": 1,
+  "serious": "Not available: Japan's open accident data don't separate serious from slight injuries",
+  "slight": "Injured, needing treatment",
+  "reported": "Injury accidents recorded by the police (Tokyo Metropolitan Police Department)"
+ },
+ "severity_map": {
+  "fatal": "死者数 (deaths within 24 hours)",
+  "serious": "none",
+  "slight": "負傷者数 (injured)"
+ },
+ "user_map": {
+  "Pedestrian": "当事者種別 61",
+  "Cyclist": "51, 52 (bicycles, including power-assisted)",
+  "Motorcyclist": "31 to 36 (motorcycles and mopeds)",
+  "Bus passenger": "01 (large passenger vehicles)",
+  "Car occupant": "02 to 07 (other passenger cars)",
+  "Other": "goods vehicles, e-scooters, trams, trains and others"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "wards",
+   "label": "Wards",
+   "count": 23,
+   "boundary": "Tokyo's 23 special wards"
+  }
+ ],
+ "match": "Accidents counted in the ward the police recorded (市区町村コード)",
+ "sources": [
+  {
+   "name": "National Police Agency, 交通事故統計情報のオープンデータ (main table, honhyo), 2019 to 2025",
+   "url": "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/index_opendata.html",
+   "licence": "Public Data License (Japan), compatible with CC BY 4.0"
+  },
+  {
+   "name": "Tokyo Metropolitan Government, 東京都の人口（推計） and 東京都昼間人口の予測",
+   "url": "https://www.toukei.metro.tokyo.lg.jp/",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "dataofjapan/land, Tokyo municipal boundaries",
+   "url": "https://github.com/dataofjapan/land",
+   "licence": "CC BY 4.0 (GSI data)"
+  }
+ ],
+ "attribution": "National Police Agency and Tokyo Metropolitan Government, licensed under CC BY 4.0 or compatible terms.",
+ "caveats": [
+  "Deaths count only if they happen within 24 hours of the accident, so Tokyo's figures run below those of cities that count 30 days.",
+  "Japan's open data don't separate serious from slight injuries, so every injury is counted as slight and Tokyo isn't compared on serious injuries.",
+  "Each casualty goes to a road user from the accident's first two parties; further casualties, mostly passengers, go to the first party's vehicle.",
+  "Daytime population (12,501,467 in the 23 wards) is the Tokyo Metropolitan Government's figure for 2020: residents, minus those who work or study elsewhere, plus those who come in.",
+  "There are no citywide traffic counts on the same basis, so the map has residents and daytime population only."
+ ]
+}

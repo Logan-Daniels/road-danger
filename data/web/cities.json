@@ -894,6 +894,32 @@
    }
   },
   {
+   "slug": "tokyo",
+   "name": "Tokyo",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    35.6895,
+    139.6917
+   ],
+   "population": 9991053,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 98,
+    "deaths_per_100k": 0.98
+   }
+  },
+  {
    "slug": "toronto",
    "name": "Toronto",
    "country": "Canada",
