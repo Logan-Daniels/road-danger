@@ -126,6 +126,37 @@
    "unit": "people"
   },
   {
+   "slug": "basel",
+   "name": "Basel",
+   "country": "Switzerland",
+   "country_code": "CH",
+   "centre": [
+    47.5596,
+    7.5886
+   ],
+   "population": 173552,
+   "years": [
+    2021,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.6,
+    "deaths_per_100k": 2.07,
+    "ksi": 97.4,
+    "ksi_per_100k": 56.1
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "berlin",
    "name": "Berlin",
    "country": "Germany",

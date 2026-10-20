@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "basel",
+ "name": "Basel",
+ "country": "Switzerland",
+ "country_code": "CH",
+ "centre": [
+  47.5596,
+  7.5886
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The City of Basel, mapped by its 19 Wohnviertel",
+  "source": "OpenStreetMap's administrative boundaries (admin levels 10 and 9)",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "population": {
+  "value": 173552,
+  "year": 2022,
+  "source": "Federal Statistical Office (BFS), STATPOP 2022: permanent residents at the end of 2022",
+  "url": "https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/geostat/geodaten-bundesstatistik/gebaeude-wohnungen-haushalte-personen/bevoelkerung-haushalte-ab-2010.html",
+  "when": "31 December 2022"
+ },
+ "years": [
+  2021,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured, as the police recorded it (life-threatening and other serious injuries)",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury registered by the police",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
+ },
+ "severity_map": {
+  "fatal": "AccidentSeverityCategory as1 (map); Getötete (totals)",
+  "serious": "as2 (map); Schwerverletzte (totals)",
+  "slight": "as3 (map); Leichtverletzte (totals)"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a bicycle or e-bike (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle (and no pedestrian or bicycle)",
+  "Car occupant": "every other accident: cars, goods vehicles, buses and the rest",
+  "Bus passenger": "not separated",
+  "Other": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "big",
+   "label": "Wohnviertel",
+   "count": 19,
+   "boundary": "Basel's 19 Wohnviertel (OpenStreetMap)"
+  }
+ ],
+ "match": "Accidents placed in the area their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Federal Roads Office (ASTRA), road traffic accident locations with personal injury since 2011",
+   "url": "https://opendata.swiss/de/dataset/strassenverkehrsunfallorte",
+   "licence": "Open use with attribution (opendata.swiss)"
+  },
+  {
+   "name": "Kantonspolizei Basel-Stadt, Jahresstatistik Strassenverkehrsunfälle 2021 to 2025: accidents and casualties by Gemeinde",
+   "url": "https://media.bs.ch/original_file/0a2f9968f7253cd8c47b07967f16572660edc2b5/jahresunfallstatistik-2025-kanton-basel-stadt.pdf",
+   "licence": "Free use with attribution (Kanton Basel-Stadt)"
+  },
+  {
+   "name": "Federal Statistical Office (BFS), STATPOP 2022 geodata (residents by hectare and by municipality)",
+   "url": "https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/geostat/geodaten-bundesstatistik/gebaeude-wohnungen-haushalte-personen/bevoelkerung-haushalte-ab-2010.html",
+   "licence": "Open use with attribution"
+  },
+  {
+   "name": "OpenStreetMap, administrative boundaries via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database License 1.0"
+  }
+ ],
+ "attribution": "Federal Roads Office (ASTRA), Federal Statistical Office (BFS), the cantonal police of Basel-Stadt and © OpenStreetMap contributors.",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The accident records say whether a pedestrian, bicycle or motorcycle was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, then motorcyclist; all others count as car occupants.",
+  "The city's yearly totals are the cantonal police's figures for the municipality, shared out by road user in the proportions of the mapped accidents.",
+  "The areas' residents come from STATPOP's 2022 hectare grid (each hectare placed by its centre; hectares of 1 to 3 people are published as 3): 173,225 in all, against 173,552 for the municipality.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

@@ -30,6 +30,15 @@ CITIES = {
                             "url": VUSTA_PAGE, "licence": "Free use with attribution (Kanton Zürich)"},
         "canton": "Zurich",
     },
+    "basel": {
+        "name": "Basel", "ags": "2701", "osm_key": "swisstopo:BFS_NUMMER", "centre": [47.5596, 7.5886], "big": "Wohnviertel",
+        # the row "Basel" in the Kantonspolizei Basel-Stadt's yearly report, ASTRA's report 110 (accidents and casualties by Gemeinde)
+        "official": {2021: (4, 90, 248), 2022: (2, 87, 233), 2023: (3, 95, 279), 2024: (5, 105, 235), 2025: (4, 92, 213)},
+        "official_source": {"name": "Kantonspolizei Basel-Stadt, Jahresstatistik Strassenverkehrsunfälle 2021 to 2025: accidents and casualties by Gemeinde",
+                            "url": "https://media.bs.ch/original_file/0a2f9968f7253cd8c47b07967f16572660edc2b5/jahresunfallstatistik-2025-kanton-basel-stadt.pdf",
+                            "licence": "Free use with attribution (Kanton Basel-Stadt)"},
+        "canton": "Basel-Stadt",
+    },
 }
 FILES = ["areas.geojson", "districts.geojson"]
 

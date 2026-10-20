@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "slug": "basel",
+ "years": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 173552,
+  "year": 2022
+ },
+ "deaths": [
+  4,
+  2,
+  3,
+  5,
+  4
+ ],
+ "deaths_per_100k": [
+  2.305,
+  1.152,
+  1.729,
+  2.881,
+  2.305
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   2,
+   1,
+   2,
+   2,
+   3
+  ],
+  "Cyclist": [
+   2,
+   1,
+   1,
+   0,
+   1
+  ],
+  "Motorcyclist": [
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  "Car occupant": [
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 3.6,
+  "deaths_per_100k": 2.07,
+  "ksi": 97.4,
+  "ksi_per_100k": 56.1
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 55.6,
+  "Cyclist": 27.8,
+  "Motorcyclist": 11.1,
+  "Car occupant": 5.6,
+  "Bus passenger": 0,
+  "Other": 0
+ },
+ "ksi": [
+  94,
+  89,
+  98,
+  110,
+  96
+ ],
+ "ksi_per_100k": [
+  54.16,
+  51.28,
+  56.47,
+  63.38,
+  55.31
+ ]
+}
