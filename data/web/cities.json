@@ -27,7 +27,10 @@
     "deaths_per_100k": 2.77,
     "ksi": 621.2,
     "ksi_per_100k": 37.5
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "austin",
@@ -55,7 +58,10 @@
     "deaths_per_100k": 10.4,
     "ksi": 535.4,
     "ksi_per_100k": 55.7
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "barcelona",
@@ -83,7 +89,10 @@
     "deaths_per_100k": 1.06,
     "ksi": 230.8,
     "ksi_per_100k": 13.3
-   }
+   },
+   "fatal_days": 1,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "berlin",
@@ -111,7 +120,10 @@
     "deaths_per_100k": 1.15,
     "ksi": 2079.6,
     "ksi_per_100k": 56.4
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
   },
   {
    "slug": "birmingham",
@@ -139,7 +151,10 @@
     "deaths_per_100k": 2.1,
     "ksi": 482.2,
     "ksi_per_100k": 42.1
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "brisbane",
@@ -167,7 +182,10 @@
     "deaths_per_100k": 1.92,
     "ksi": 1521.8,
     "ksi_per_100k": 110.7
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "bristol",
@@ -195,7 +213,10 @@
     "deaths_per_100k": 1.35,
     "ksi": 224.2,
     "ksi_per_100k": 47.4
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "buenos-aires",
@@ -213,7 +234,7 @@
    ],
    "map": true,
    "links": false,
-   "ksi_group": true,
+   "ksi_group": null,
    "recent": {
     "years": [
      2021,
@@ -223,7 +244,10 @@
     "deaths_per_100k": 3.31,
     "ksi": 615,
     "ksi_per_100k": 19.7
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "cardiff",
@@ -251,7 +275,10 @@
     "deaths_per_100k": 0.83,
     "ksi": 57.6,
     "ksi_per_100k": 15.9
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "chicago",
@@ -279,7 +306,10 @@
     "deaths_per_100k": 4.94,
     "ksi": 2237.4,
     "ksi_per_100k": 81.5
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "christchurch",
@@ -307,7 +337,10 @@
     "deaths_per_100k": 2.5,
     "ksi": 139.2,
     "ksi_per_100k": 35.6
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "dc",
@@ -335,7 +368,10 @@
     "deaths_per_100k": 5.74,
     "ksi": 405.2,
     "ksi_per_100k": 58.8
-   }
+   },
+   "fatal_days": null,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "edinburgh",
@@ -363,7 +399,10 @@
     "deaths_per_100k": 1.05,
     "ksi": 158.8,
     "ksi_per_100k": 29.9
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "fukuoka",
@@ -389,7 +428,10 @@
     ],
     "deaths": 17.6,
     "deaths_per_100k": 1.06
-   }
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "glasgow",
@@ -417,7 +459,10 @@
     "deaths_per_100k": 1.47,
     "ksi": 240,
     "ksi_per_100k": 36.7
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "hamburg",
@@ -445,7 +490,10 @@
     "deaths_per_100k": 1.23,
     "ksi": 774.1,
     "ksi_per_100k": 41.6
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
   },
   {
    "slug": "hiroshima",
@@ -471,7 +519,10 @@
     ],
     "deaths": 18.8,
     "deaths_per_100k": 1.6
-   }
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "kawasaki",
@@ -497,7 +548,10 @@
     ],
     "deaths": 19.4,
     "deaths_per_100k": 1.24
-   }
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "kobe",
@@ -523,7 +577,10 @@
     ],
     "deaths": 26.2,
     "deaths_per_100k": 1.75
-   }
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "kyoto",
@@ -549,7 +606,10 @@
     ],
     "deaths": 21.4,
     "deaths_per_100k": 1.5
-   }
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "leeds",
@@ -577,7 +637,10 @@
     "deaths_per_100k": 2.14,
     "ksi": 484.7,
     "ksi_per_100k": 59.7
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "liverpool",
@@ -605,7 +668,10 @@
     "deaths_per_100k": 1.52,
     "ksi": 268.9,
     "ksi_per_100k": 55.3
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "london",
@@ -633,7 +699,10 @@
     "deaths_per_100k": 1.1,
     "ksi": 3797.2,
     "ksi_per_100k": 43.2
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "lyon",
@@ -661,7 +730,10 @@
     "deaths_per_100k": 1.85,
     "ksi": 134.8,
     "ksi_per_100k": 26
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "madrid",
@@ -689,7 +761,10 @@
     "deaths_per_100k": 0.79,
     "ksi": 556.2,
     "ksi_per_100k": 15.9
-   }
+   },
+   "fatal_days": 1,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "manchester",
@@ -717,7 +792,10 @@
     "deaths_per_100k": 2.14,
     "ksi": 233.4,
     "ksi_per_100k": 42.3
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "marseille",
@@ -745,7 +823,10 @@
     "deaths_per_100k": 3.07,
     "ksi": 305.8,
     "ksi_per_100k": 34.5
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "melbourne",
@@ -773,7 +854,10 @@
     "deaths_per_100k": 2.48,
     "ksi": 239.4,
     "ksi_per_100k": 134.9
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "montreal",
@@ -799,7 +883,10 @@
     ],
     "deaths": 24.4,
     "deaths_per_100k": 1.38
-   }
+   },
+   "fatal_days": null,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "munich",
@@ -827,7 +914,10 @@
     "deaths_per_100k": 0.92,
     "ksi": 450.4,
     "ksi_per_100k": 29.9
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
   },
   {
    "slug": "nagoya",
@@ -853,7 +943,10 @@
     ],
     "deaths": 31,
     "deaths_per_100k": 1.32
-   }
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "newcastle",
@@ -881,7 +974,10 @@
     "deaths_per_100k": 1.67,
     "ksi": 104.4,
     "ksi_per_100k": 34.8
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "nyc",
@@ -907,7 +1003,10 @@
     ],
     "deaths": 272.8,
     "deaths_per_100k": 3.1
-   }
+   },
+   "fatal_days": null,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "osaka",
@@ -933,7 +1032,10 @@
     ],
     "deaths": 43.6,
     "deaths_per_100k": 1.55
-   }
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "ottawa",
@@ -961,7 +1063,10 @@
     "deaths_per_100k": 2.58,
     "ksi": 161.4,
     "ksi_per_100k": 15.9
-   }
+   },
+   "fatal_days": null,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "paris",
@@ -989,7 +1094,10 @@
     "deaths_per_100k": 1.83,
     "ksi": 397.8,
     "ksi_per_100k": 18.9
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "saopaulo",
@@ -1017,7 +1125,10 @@
     "deaths_per_100k": 8.06,
     "ksi": 3140,
     "ksi_per_100k": 27.4
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "sapporo",
@@ -1043,7 +1154,10 @@
     ],
     "deaths": 21.8,
     "deaths_per_100k": 1.11
-   }
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "sendai",
@@ -1069,7 +1183,10 @@
     ],
     "deaths": 11.4,
     "deaths_per_100k": 1.04
-   }
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "sf",
@@ -1097,7 +1214,10 @@
     "deaths_per_100k": 3.64,
     "ksi": 298.4,
     "ksi_per_100k": 34.1
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "sheffield",
@@ -1125,7 +1245,10 @@
     "deaths_per_100k": 2.05,
     "ksi": 288.3,
     "ksi_per_100k": 51.8
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "sydney",
@@ -1153,7 +1276,10 @@
     "deaths_per_100k": 2.01,
     "ksi": 114.4,
     "ksi_per_100k": 46
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "tokyo",
@@ -1179,7 +1305,10 @@
     ],
     "deaths": 98,
     "deaths_per_100k": 0.98
-   }
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "toronto",
@@ -1205,7 +1334,10 @@
     ],
     "deaths": 49.2,
     "deaths_per_100k": 1.76
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "wellington",
@@ -1233,7 +1365,10 @@
     "deaths_per_100k": 1.87,
     "ksi": 61.2,
     "ksi_per_100k": 30.2
-   }
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
   },
   {
    "slug": "yokohama",
@@ -1259,7 +1394,10 @@
     ],
     "deaths": 42.8,
     "deaths_per_100k": 1.14
-   }
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   }
  ]
 }

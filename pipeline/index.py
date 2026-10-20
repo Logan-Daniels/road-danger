@@ -24,6 +24,11 @@ def main() -> None:
             "centre": meta["centre"], "population": meta["population"]["value"], "years": meta["years"],
             "map": (d / "map.json").exists(), "links": (d / "links.geojson").exists(),
             "ksi_group": meta.get("comparable", {}).get("ksi"), "recent": s["recent"],
+            # for the page's notes on definitions: days within which a death counts (null where it varies), whether the
+            # source separates serious injuries, and whether the map counts collisions rather than people
+            "fatal_days": meta["definitions"].get("fatal_days"),
+            "serious": str(meta.get("severity_map", {}).get("serious", "")).lower() not in ("", "none"),
+            "unit": json.loads((d / "map.json").read_text(encoding="utf-8")).get("unit", "people") if (d / "map.json").exists() else "people",
         })
     write_json(WEB / "cities.json", {"schema": SCHEMA_VERSION, "cities": cities}, pretty=True)
     print(f"cities.json: {len(cities)} cities: {', '.join(c['name'] for c in cities)}")

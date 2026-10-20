@@ -109,7 +109,7 @@ def meta(years: list[int], n: int, pop: int, victims_n: int, placed: int) -> dic
         "severity_map": {"fatal": "gravedad MORTAL", "serious": "GRAVE", "slight": "LEVE"},
         "user_map": {"Pedestrian": "PEATON", "Cyclist": "BICICLETA", "Motorcyclist": "MOTO", "Car occupant": "AUTO, TAXI, UTILITARIO",
                      "Bus passenger": "TRANSPORTE PUBLICO", "Other": "trucks, police and other vehicles, e-scooters, and victims whose mode wasn't recorded (SD)"},
-        "comparable": {"ksi": True},
+        "comparable": {"ksi": None},
         "levels": [{"key": "comunas", "label": "Comunas", "count": n, "boundary": "Buenos Aires's 15 comunas"}],
         "match": f"{placed:,} of {victims_n:,} victims placed in a comuna (the comuna recorded for the crash, or its coordinates when that's missing)",
         "sources": [
