@@ -330,3 +330,13 @@ Sources not listed above, for the cities and measures added from run 24 onwards 
 ### Germany: Mönchengladbach, Gelsenkirchen, Oberhausen, Hamm, Mülheim an der Ruhr, Leverkusen and Herne
 
 The same four sources as the nine NRW cities above (Unfallatlas; IT.NRW tables 46241-05i and 12411-01i; OpenStreetMap administrative boundaries; Zensus 2022 100 m grid), accessed 20 October 2026.
+
+### Germany: Frankfurt
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations, 2021 to 2025) | https://unfallatlas.statistikportal.de/ | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| Polizeipräsidium Frankfurt am Main, Verkehrsunfallstatistik 2025 (Stadtgebiet, table 2.1) | https://formulare.polizei.hessen.de/sites/polizei.hessen.de/files/2026-06/verkehrsunfallstaatistik_2025_pp_frankfurt_am_main.pdf | Published statistics (police annual report) | 20 October 2026 |
+| Destatis, Gemeindeverzeichnis (GV-ISys), municipalities by area and population, 31 December 2025 | https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |
+| OpenStreetMap contributors, administrative boundaries, via the Overpass API | https://www.openstreetmap.org/copyright | Open Database Licence (ODbL) 1.0 | 20 October 2026 |
+| Statistische Ämter des Bundes und der Länder, Zensus 2022: population in 100 m grid cells | https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html | Datenlizenz Deutschland – Namensnennung – Version 2.0 | 20 October 2026 |

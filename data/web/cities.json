@@ -713,6 +713,37 @@
    "unit": "collisions"
   },
   {
+   "slug": "frankfurt",
+   "name": "Frankfurt",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    50.1109,
+    8.6821
+   ],
+   "population": 756021,
+   "years": [
+    2021,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 10.6,
+    "deaths_per_100k": 1.4,
+    "ksi": 313.2,
+    "ksi_per_100k": 41.4
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "fukuoka",
    "name": "Fukuoka",
    "country": "Japan",

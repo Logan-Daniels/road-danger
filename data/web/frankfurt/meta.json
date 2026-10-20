@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "slug": "frankfurt",
+ "name": "Frankfurt",
+ "country": "Germany",
+ "country_code": "DE",
+ "nation": "Hesse",
+ "centre": [
+  50.1109,
+  8.6821
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The City of Frankfurt am Main, mapped by its 16 Ortsbezirke",
+  "source": "OpenStreetMap's administrative boundaries (admin levels 10 and 9)",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "population": {
+  "value": 756021,
+  "year": 2025,
+  "source": "Destatis, Gemeindeverzeichnis: official population at 31 December 2025 (Census 2022 basis); the map's areas use the 2022 Census's 100 m grid (743,448 residents in all)",
+  "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html",
+  "when": "31 December 2025"
+ },
+ "years": [
+  2021,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured: admitted to hospital for at least 24 hours",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury recorded by the police; the city's totals leave out the motorways",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
+ },
+ "severity_map": {
+  "fatal": "UKATEGORIE 1 (map); Getötete (police totals)",
+  "serious": "UKATEGORIE 2 (map); Schwerverletzte (police totals)",
+  "slight": "UKATEGORIE 3 (map); Leichtverletzte (police totals)"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a cyclist (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle or moped",
+  "Other": "other road users, such as e-scooters, buses and trams",
+  "Car occupant": "involving cars and goods vehicles only"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "big",
+   "label": "Ortsbezirke",
+   "count": 16,
+   "boundary": "Frankfurt's 16 Ortsbezirke (OpenStreetMap)"
+  }
+ ],
+ "match": "Accidents placed in the Ortsbezirk their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)",
+   "url": "https://unfallatlas.statistikportal.de/",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "Polizeipräsidium Frankfurt am Main, Verkehrsunfallstatistik 2025 (Stadtgebiet, table 2.1)",
+   "url": "https://formulare.polizei.hessen.de/sites/polizei.hessen.de/files/2026-06/verkehrsunfallstaatistik_2025_pp_frankfurt_am_main.pdf",
+   "licence": "Published statistics (police annual report)"
+  },
+  {
+   "name": "Destatis, Gemeindeverzeichnis (GV-ISys), municipalities by area and population",
+   "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "OpenStreetMap, administrative boundaries via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database License 1.0"
+  },
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Zensus 2022: population in 100 m grid cells",
+   "url": "https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  }
+ ],
+ "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas, Zensus 2022), Polizeipräsidium Frankfurt am Main, Destatis and © OpenStreetMap contributors.",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's totals by road user share the police's yearly counts of people out in the atlas's proportions.",
+  "The totals are the Frankfurt police's yearly figures for the city area, which count the motorways separately; the map's accidents include them. They start in 2021, the earliest year in the police's 2025 report.",
+  "The map's areas are OpenStreetMap's administrative boundaries, and their residents come from the 2022 Census's 100 m grid (each cell placed by its centre): 743,448 in all, against the official 756,021 at 31 December 2025.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

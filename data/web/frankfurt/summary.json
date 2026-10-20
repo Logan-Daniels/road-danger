@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "slug": "frankfurt",
+ "years": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 756021,
+  "year": 2025
+ },
+ "deaths": [
+  5,
+  11,
+  9,
+  14,
+  14
+ ],
+ "deaths_per_100k": [
+  0.661,
+  1.455,
+  1.19,
+  1.852,
+  1.852
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   1.43,
+   4.71,
+   3.27,
+   7,
+   1
+  ],
+  "Cyclist": [
+   0.71,
+   3.14,
+   1.64,
+   3,
+   1
+  ],
+  "Motorcyclist": [
+   1.43,
+   1.57,
+   0.82,
+   2,
+   2
+  ],
+  "Car occupant": [
+   1.43,
+   1.57,
+   2.45,
+   0,
+   4
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   0,
+   0.82,
+   2,
+   6
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 10.6,
+  "deaths_per_100k": 1.4,
+  "ksi": 313.2,
+  "ksi_per_100k": 41.4
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 32.9,
+  "Cyclist": 17.9,
+  "Motorcyclist": 14.8,
+  "Car occupant": 17.8,
+  "Bus passenger": 0,
+  "Other": 16.6
+ },
+ "ksi": [
+  274,
+  336,
+  312,
+  325,
+  319
+ ],
+ "ksi_per_100k": [
+  36.24,
+  44.44,
+  41.27,
+  42.99,
+  42.19
+ ]
+}
