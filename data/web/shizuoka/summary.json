@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "shizuoka",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 658781,
+  "year": 2026
+ },
+ "deaths": [
+  17,
+  19,
+  20,
+  13,
+  10,
+  20,
+  12
+ ],
+ "deaths_per_100k": [
+  2.581,
+  2.884,
+  3.036,
+  1.973,
+  1.518,
+  3.036,
+  1.822
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   5,
+   9,
+   7,
+   5,
+   3,
+   8,
+   5
+  ],
+  "Cyclist": [
+   5,
+   1,
+   9,
+   1,
+   0,
+   3,
+   2
+  ],
+  "Motorcyclist": [
+   4,
+   6,
+   2,
+   3,
+   2,
+   4,
+   2
+  ],
+  "Car occupant": [
+   3,
+   2,
+   2,
+   2,
+   3,
+   4,
+   3
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   1,
+   0,
+   2,
+   2,
+   1,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 15,
+  "deaths_per_100k": 2.28
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 37.3,
+  "Cyclist": 20,
+  "Motorcyclist": 17.3,
+  "Car occupant": 18.7,
+  "Bus passenger": 0,
+  "Other": 6.7
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "slug": "sagamihara",
+ "name": "Sagamihara",
+ "country": "Japan",
+ "country_code": "JP",
+ "nation": null,
+ "centre": [
+  35.5711,
+  139.3733
+ ],
+ "boundary": {
+  "description": "The City of Sagamihara, mapped by its 3 wards",
+  "source": "MLIT, National Land Numerical Information: administrative areas (N03), 2024",
+  "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2024.html"
+ },
+ "population": {
+  "value": 718908,
+  "year": 2026,
+  "source": "The City of Sagamihara, population estimate, 1 October 2025 (Census)",
+  "url": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
+  "when": "1 October 2025 (Census)"
+ },
+ "years": [
+  2019,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 24 hours of the accident",
+  "fatal_days": 1,
+  "serious": "Not available: Japan's open accident data don't separate serious from slight injuries",
+  "slight": "Injured, needing treatment",
+  "reported": "Injury accidents recorded by the prefectural police"
+ },
+ "severity_map": {
+  "fatal": "死者数 (deaths within 24 hours)",
+  "serious": "none",
+  "slight": "負傷者数 (injured)"
+ },
+ "user_map": {
+  "Pedestrian": "当事者種別 61",
+  "Cyclist": "51, 52 (bicycles, including power-assisted)",
+  "Motorcyclist": "31 to 36 (motorcycles and mopeds)",
+  "Bus passenger": "01 (large passenger vehicles)",
+  "Car occupant": "02 to 07 (other passenger cars)",
+  "Other": "goods vehicles, e-scooters, trams, trains and others"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "wards",
+   "label": "Wards",
+   "count": 3,
+   "boundary": "the 3 wards of the City of Sagamihara"
+  }
+ ],
+ "match": "Accidents counted in the ward the police recorded (市区町村コード)",
+ "sources": [
+  {
+   "name": "National Police Agency, 交通事故統計情報のオープンデータ (main table, honhyo), 2019 to 2025",
+   "url": "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/index_opendata.html",
+   "licence": "Public Data License (Japan), compatible with CC BY 4.0"
+  },
+  {
+   "name": "The City of Sagamihara, population estimate by ward",
+   "url": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "MLIT, National Land Numerical Information: administrative areas (N03)",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "licence": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "attribution": "National Police Agency, MLIT and the city government, licensed under CC BY 4.0 or compatible terms.",
+ "caveats": [
+  "Deaths count only if they happen within 24 hours of the accident, so Sagamihara's figures run below those of cities that count 30 days.",
+  "Japan's open data don't separate serious from slight injuries, so every injury is counted as slight and Sagamihara isn't compared on serious injuries.",
+  "Each casualty goes to a road user from the accident's first two parties; further casualties, mostly passengers, go to the first party's vehicle.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

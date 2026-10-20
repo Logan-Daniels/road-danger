@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "okayama",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 707387,
+  "year": 2026
+ },
+ "deaths": [
+  28,
+  20,
+  14,
+  28,
+  14,
+  20,
+  9
+ ],
+ "deaths_per_100k": [
+  3.958,
+  2.827,
+  1.979,
+  3.958,
+  1.979,
+  2.827,
+  1.272
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   11,
+   4,
+   8,
+   4,
+   5,
+   7,
+   1
+  ],
+  "Cyclist": [
+   5,
+   4,
+   3,
+   9,
+   3,
+   3,
+   2
+  ],
+  "Motorcyclist": [
+   4,
+   1,
+   0,
+   2,
+   2,
+   4,
+   2
+  ],
+  "Car occupant": [
+   4,
+   8,
+   2,
+   9,
+   4,
+   4,
+   3
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   4,
+   3,
+   1,
+   4,
+   0,
+   2,
+   1
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 17,
+  "deaths_per_100k": 2.4
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 29.4,
+  "Cyclist": 23.5,
+  "Motorcyclist": 11.8,
+  "Car occupant": 25.9,
+  "Bus passenger": 0,
+  "Other": 9.4
+ }
+}

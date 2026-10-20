@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "niigata",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 759139,
+  "year": 2026
+ },
+ "deaths": [
+  12,
+  11,
+  10,
+  17,
+  12,
+  12,
+  9
+ ],
+ "deaths_per_100k": [
+  1.581,
+  1.449,
+  1.317,
+  2.239,
+  1.581,
+  1.581,
+  1.186
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   5,
+   6,
+   5,
+   9,
+   7,
+   6,
+   2
+  ],
+  "Cyclist": [
+   1,
+   0,
+   1,
+   4,
+   2,
+   0,
+   0
+  ],
+  "Motorcyclist": [
+   1,
+   3,
+   1,
+   0,
+   0,
+   4,
+   1
+  ],
+  "Car occupant": [
+   3,
+   2,
+   2,
+   3,
+   1,
+   2,
+   4
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   2,
+   0,
+   1,
+   1,
+   2,
+   0,
+   2
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 12,
+  "deaths_per_100k": 1.58
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 48.3,
+  "Cyclist": 11.7,
+  "Motorcyclist": 10,
+  "Car occupant": 20,
+  "Bus passenger": 0,
+  "Other": 10
+ }
+}

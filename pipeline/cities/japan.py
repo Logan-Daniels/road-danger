@@ -26,7 +26,7 @@ SEVS = ["fatal", "slight"]  # the open data don't separate serious injuries, so 
 START, LAST = 2019, 2025
 CENSUS = "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040506423&fileKind=0"  # 2025 Census, basic tabulation, table 1-1
 SHARED = ROOT / "data" / "raw" / "japan"
-POLICE = {"30", "62", "45", "54", "10", "90", "63", "61", "73", "22"}
+POLICE = {"30", "62", "45", "54", "10", "90", "63", "61", "73", "22", "43", "44", "46", "49", "72", "93"}
 N03 = "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2024/N03-20240101_{pref}_GML.zip"
 OSAKA_WARDS = {"都島区": 102, "福島区": 103, "此花区": 104, "西区": 106, "港区": 107, "大正区": 108, "天王寺区": 109, "浪速区": 111,
                "西淀川区": 113, "東淀川区": 114, "東成区": 115, "生野区": 116, "旭区": 117, "城東区": 118, "阿倍野区": 119, "住吉区": 120,
@@ -73,6 +73,33 @@ CITIES = {
     "fukuoka": {"name": "Fukuoka", "police": "90", "pref": "40", "wards": (131, 137), "centre": [33.5902, 130.4017], "crs": 6670,
                "pop_kind": "census", "city_code": "40130", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
                "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Fukuoka"},
+    "saitama": {"name": "Saitama", "police": "43", "pref": "11", "wards": (101, 110), "centre": [35.8617, 139.6455], "crs": 6677,
+               "pop_kind": "census", "city_code": "11100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Saitama"},
+    "chiba": {"name": "Chiba", "police": "44", "pref": "12", "wards": (101, 106), "centre": [35.6073, 140.1063], "crs": 6677,
+               "pop_kind": "census", "city_code": "12100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Chiba"},
+    "sagamihara": {"name": "Sagamihara", "police": "45", "pref": "14", "wards": (151, 153), "centre": [35.5711, 139.3733], "crs": 6677,
+               "pop_kind": "census", "city_code": "14150", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Sagamihara"},
+    "niigata": {"name": "Niigata", "police": "46", "pref": "15", "wards": (101, 108), "centre": [37.9161, 139.0364], "crs": 6676,
+               "pop_kind": "census", "city_code": "15100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Niigata"},
+    "shizuoka": {"name": "Shizuoka", "police": "49", "pref": "22", "wards": (101, 103), "centre": [34.9756, 138.3828], "crs": 6676,
+               "pop_kind": "census", "city_code": "22100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Shizuoka"},
+    "okayama": {"name": "Okayama", "police": "72", "pref": "33", "wards": (101, 104), "centre": [34.6551, 133.9195], "crs": 6673,
+               "pop_kind": "census", "city_code": "33100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Okayama"},
+    "kitakyushu": {"name": "Kitakyushu", "police": "90", "pref": "40", "wards": (101, 109), "centre": [33.8834, 130.8752], "crs": 6670,
+               "pop_kind": "census", "city_code": "40100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Kitakyushu"},
+    "kumamoto": {"name": "Kumamoto", "police": "93", "pref": "43", "wards": (101, 105), "centre": [32.8031, 130.7079], "crs": 6670,
+               "pop_kind": "census", "city_code": "43100", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Kumamoto"},
+    "sakai": {"name": "Sakai", "police": "62", "pref": "27", "wards": (141, 147), "centre": [34.5733, 135.483], "crs": 6674,
+               "pop_kind": "census", "city_code": "27140", "pop_url": CENSUS, "pop_when": "1 October 2025 (Census)",
+               "pop_page": "https://www.stat.go.jp/data/kokusei/2025/kekka.html", "government": "the City of Sakai"},
 }
 
 
@@ -208,7 +235,9 @@ def census(f, cfg: dict) -> tuple[pd.Series, int]:
     pop.index = d.code
     lo, hi = cfg["wards"]
     wards = pop[[c for c in pop.index if c[:2] == cfg["pref"] and lo <= int(c[2:]) <= hi]]
-    return wards.astype(int), int(pop[cfg["city_code"]])
+    # some cities keep an older code in the table (Sagamihara is 14209), so fall back to the sum of the wards
+    total = int(pop[cfg["city_code"]]) if cfg["city_code"] in pop.index else int(wards.sum())
+    return wards.astype(int), total
 
 
 def build(slug: str) -> None:

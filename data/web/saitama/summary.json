@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "saitama",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 1344865,
+  "year": 2026
+ },
+ "deaths": [
+  22,
+  14,
+  12,
+  12,
+  8,
+  16,
+  14
+ ],
+ "deaths_per_100k": [
+  1.636,
+  1.041,
+  0.892,
+  0.892,
+  0.595,
+  1.19,
+  1.041
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   8,
+   4,
+   9,
+   3,
+   3,
+   3,
+   7
+  ],
+  "Cyclist": [
+   7,
+   2,
+   1,
+   2,
+   2,
+   5,
+   2
+  ],
+  "Motorcyclist": [
+   5,
+   5,
+   1,
+   6,
+   3,
+   4,
+   3
+  ],
+  "Car occupant": [
+   0,
+   2,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   2,
+   1,
+   1,
+   1,
+   0,
+   2,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 12.4,
+  "deaths_per_100k": 0.92
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 40.3,
+  "Cyclist": 19.4,
+  "Motorcyclist": 27.4,
+  "Car occupant": 6.5,
+  "Bus passenger": 0,
+  "Other": 6.5
+ }
+}

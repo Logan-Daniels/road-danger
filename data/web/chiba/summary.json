@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "chiba",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 994846,
+  "year": 2026
+ },
+ "deaths": [
+  14,
+  10,
+  18,
+  23,
+  18,
+  14,
+  19
+ ],
+ "deaths_per_100k": [
+  1.407,
+  1.005,
+  1.809,
+  2.312,
+  1.809,
+  1.407,
+  1.91
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   7,
+   4,
+   5,
+   11,
+   10,
+   5,
+   11
+  ],
+  "Cyclist": [
+   4,
+   4,
+   0,
+   2,
+   0,
+   3,
+   1
+  ],
+  "Motorcyclist": [
+   2,
+   1,
+   5,
+   5,
+   6,
+   3,
+   4
+  ],
+  "Car occupant": [
+   0,
+   1,
+   5,
+   2,
+   2,
+   3,
+   3
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   1,
+   0,
+   3,
+   3,
+   0,
+   0,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 18.4,
+  "deaths_per_100k": 1.85
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 45.7,
+  "Cyclist": 6.5,
+  "Motorcyclist": 25,
+  "Car occupant": 16.3,
+  "Bus passenger": 0,
+  "Other": 6.5
+ }
+}

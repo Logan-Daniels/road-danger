@@ -434,6 +434,35 @@
    "unit": "people"
   },
   {
+   "slug": "chiba",
+   "name": "Chiba",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    35.6073,
+    140.1063
+   ],
+   "population": 994846,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 18.4,
+    "deaths_per_100k": 1.85
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
+  },
+  {
    "slug": "chicago",
    "name": "Chicago",
    "country": "United States",
@@ -1048,6 +1077,35 @@
    "unit": "people"
   },
   {
+   "slug": "kitakyushu",
+   "name": "Kitakyushu",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    33.8834,
+    130.8752
+   ],
+   "population": 903592,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 15.8,
+    "deaths_per_100k": 1.75
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
+  },
+  {
    "slug": "kobe",
    "name": "Kobe",
    "country": "Japan",
@@ -1106,6 +1164,35 @@
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions"
+  },
+  {
+   "slug": "kumamoto",
+   "name": "Kumamoto",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    32.8031,
+    130.7079
+   ],
+   "population": 730882,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 12.4,
+    "deaths_per_100k": 1.7
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
   },
   {
    "slug": "kyoto",
@@ -1660,6 +1747,35 @@
    "unit": "people"
   },
   {
+   "slug": "niigata",
+   "name": "Niigata",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    37.9161,
+    139.0364
+   ],
+   "population": 759139,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 12,
+    "deaths_per_100k": 1.58
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
+  },
+  {
    "slug": "nuremberg",
    "name": "Nuremberg",
    "country": "Germany",
@@ -1751,6 +1867,35 @@
    "unit": "collisions"
   },
   {
+   "slug": "okayama",
+   "name": "Okayama",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    34.6551,
+    133.9195
+   ],
+   "population": 707387,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 17,
+    "deaths_per_100k": 2.4
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
+  },
+  {
    "slug": "osaka",
    "name": "Osaka",
    "country": "Japan",
@@ -1839,6 +1984,93 @@
    },
    "fatal_days": 30,
    "serious": true,
+   "unit": "people"
+  },
+  {
+   "slug": "sagamihara",
+   "name": "Sagamihara",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    35.5711,
+    139.3733
+   ],
+   "population": 718908,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 10.8,
+    "deaths_per_100k": 1.5
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
+  },
+  {
+   "slug": "saitama",
+   "name": "Saitama",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    35.8617,
+    139.6455
+   ],
+   "population": 1344865,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 12.4,
+    "deaths_per_100k": 0.92
+   },
+   "fatal_days": 1,
+   "serious": false,
+   "unit": "people"
+  },
+  {
+   "slug": "sakai",
+   "name": "Sakai",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    34.5733,
+    135.483
+   ],
+   "population": 802648,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 14.6,
+    "deaths_per_100k": 1.82
+   },
+   "fatal_days": 1,
+   "serious": false,
    "unit": "people"
   },
   {
@@ -1990,6 +2222,35 @@
    },
    "fatal_days": 30,
    "serious": true,
+   "unit": "people"
+  },
+  {
+   "slug": "shizuoka",
+   "name": "Shizuoka",
+   "country": "Japan",
+   "country_code": "JP",
+   "centre": [
+    34.9756,
+    138.3828
+   ],
+   "population": 658781,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 15,
+    "deaths_per_100k": 2.28
+   },
+   "fatal_days": 1,
+   "serious": false,
    "unit": "people"
   },
   {
