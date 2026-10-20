@@ -2163,6 +2163,37 @@
    "unit": "people"
   },
   {
+   "slug": "seattle",
+   "name": "Seattle",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    47.6062,
+    -122.3321
+   ],
+   "population": 737015,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 29.6,
+    "deaths_per_100k": 4.02,
+    "ksi": 268.6,
+    "ksi_per_100k": 36.4
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people"
+  },
+  {
    "slug": "sendai",
    "name": "Sendai",
    "country": "Japan",

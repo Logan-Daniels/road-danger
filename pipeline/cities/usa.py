@@ -10,7 +10,7 @@ import geopandas as gpd
 import pandas as pd
 import requests
 
-from ..common.fetch import UA, fetch, keys, socrata
+from ..common.fetch import UA, arcgis, fetch, keys, socrata
 from ..common.schema import dirs
 from . import us_build
 
@@ -207,6 +207,67 @@ def sf() -> None:
         "caveats": ["Injuries are as the officer recorded them on the crash report."],
     }, v, ["fatal", "serious", "slight"])
 
+
+
+SEA = "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/{}/FeatureServer/0"
+SEA_MOTO = ["Motorcycle", "Moped", "Scooter Bike"]
+
+
+def seattle() -> None:
+    """SDOT's collision records: each collision's deaths, serious and other injuries (the counts SDOT reports match its
+    yearly Vision Zero totals), given to its most vulnerable party: pedestrian, cyclist, motorcyclist, then car occupant.
+    SDOT's person-level layer has injury classes too, but its deaths disagree with SDOT's own totals (39 against 27 in
+    2023, 8 against 14 in 2018), so it isn't used."""
+    raw, _, _ = dirs("seattle")
+
+    def cached(name: str, layer: str, where: str, fields: str, geometry: bool = False) -> pd.DataFrame:
+        path = raw / f"{name}.csv"
+        if not path.exists():
+            raw.mkdir(parents=True, exist_ok=True)
+            pd.DataFrame(arcgis(SEA.format(layer), where, fields, geometry)).to_csv(path, index=False)
+        return pd.read_csv(path, low_memory=False)
+
+    since = "INCDATE >= DATE '2016-01-01'"
+    col = cached("collisions", "SDOT_Collisions_All_Years_1", f"{since} AND (INJURIES > 0 OR SERIOUSINJURIES > 0 OR FATALITIES > 0)",
+                 "COLDETKEY,INCDATE,FATALITIES,SERIOUSINJURIES,INJURIES,PEDCOUNT,PEDCYLCOUNT", geometry=True)
+    veh = cached("vehicles", "SDOT_Collisions_Vehicles", f"{since} AND ST_VEH_TYPE_DESC IN ({','.join(repr(v) for v in SEA_MOTO)})",
+                 "COLDETKEY,ST_UNIT,ST_VEH_TYPE_DESC")
+    c = col.drop_duplicates("COLDETKEY").copy()
+    c["year"] = pd.to_datetime(c["INCDATE"], unit="ms", utc=True).dt.tz_convert("America/Los_Angeles").dt.year
+    moto = c["COLDETKEY"].isin(veh["COLDETKEY"])
+    c["road_user"] = "Car occupant"
+    c.loc[moto, "road_user"] = "Motorcyclist"
+    c.loc[c["PEDCYLCOUNT"].fillna(0) > 0, "road_user"] = "Cyclist"
+    c.loc[c["PEDCOUNT"].fillna(0) > 0, "road_user"] = "Pedestrian"
+    over = (c["SERIOUSINJURIES"].fillna(0) > c["INJURIES"].fillna(0)).sum()
+    c["fatal"] = c["FATALITIES"].fillna(0)
+    c["serious"] = c["SERIOUSINJURIES"].fillna(0)
+    c["slight"] = (c["INJURIES"].fillna(0) - c["SERIOUSINJURIES"].fillna(0)).clip(lower=0)  # INJURIES includes the serious ones
+    c = c.rename(columns={"_lon": "lon", "_lat": "lat"})
+    last = int(c["year"].max()) - 1  # the latest year is still in progress
+    c = c[c["year"].between(2016, last)]
+    print("Seattle by year:", c.groupby("year")[["fatal", "serious", "slight"]].sum().astype(int).to_dict("index"))
+    print("Deaths by road user:", c.groupby("road_user")["fatal"].sum().to_dict(), f"| collisions with serious > injuries: {over}",
+          "| unlocated:", int(c["lat"].isna().sum()))
+    us_build.build({
+        "slug": "seattle", "name": "Seattle", "nation": "Washington", "state": "53", "place": "63000", "counties": ["033"],
+        "crs": 32610, "centre": [47.6062, -122.3321], "start": 2016, "census_name": "Seattle city, Washington",
+        "boundary": "The City of Seattle, within its city limits",
+        "definitions": {"fatal": "Killed in the collision (Washington counts traffic deaths within 30 days)", "fatal_days": 30,
+                        "serious": "Serious injuries, as recorded on the Washington collision report",
+                        "slight": "Other injuries: SDOT's injuries minus its serious injuries",
+                        "reported": "Collisions reported by the Seattle Police Department and recorded by SDOT's Traffic Records group"},
+        "severity_map": {"fatal": "FATALITIES", "serious": "SERIOUSINJURIES", "slight": "INJURIES minus SERIOUSINJURIES"},
+        "user_map": {"Pedestrian": "collisions involving a pedestrian (PEDCOUNT)", "Cyclist": "involving a cyclist (PEDCYLCOUNT) and no pedestrian",
+                     "Motorcyclist": "involving a motorcycle, moped or scooter bike (SDOT's vehicle records)",
+                     "Car occupant": "every other collision", "Bus passenger": "not separated", "Other": "not separated"},
+        "sources": [{"name": "Seattle Department of Transportation, SDOT Collisions All Years and SDOT Collisions Vehicles",
+                     "url": "https://data-seattlecitygis.opendata.arcgis.com/datasets/SeattleCityGIS::sdot-collisions-all-years",
+                     "licence": "City of Seattle open data terms of use"}],
+        "attribution": "Seattle Department of Transportation (Seattle Police Department collision reports); U.S. Census Bureau.",
+        "caveats": ["SDOT's collision records count the people killed and injured in each collision but not who they were, so everyone in a collision goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, then car occupant.",
+                    "Deaths match SDOT's own yearly totals (27 in 2023, 30 in 2025); its serious injuries run a little higher than the figures SDOT presents (298 against more than 250 in 2023)."],
+    }, c.dropna(subset=["lat", "lon"]), ["fatal", "serious", "slight"], totals=c)
 
 if __name__ == "__main__":
     for name in sys.argv[1:]:

@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "slug": "seattle",
+ "name": "Seattle",
+ "country": "United States",
+ "country_code": "US",
+ "nation": "Washington",
+ "centre": [
+  47.6062,
+  -122.3321
+ ],
+ "boundary": {
+  "description": "The City of Seattle, within its city limits",
+  "source": "U.S. Census Bureau, 2023 cartographic boundary files (places)",
+  "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_53_place_500k.zip"
+ },
+ "population": {
+  "value": 737015,
+  "year": 2020,
+  "source": "U.S. Census Bureau, 2020 Census (P.L. 94-171), Seattle city, Washington",
+  "url": "https://data.census.gov/"
+ },
+ "years": [
+  2016,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Killed in the collision (Washington counts traffic deaths within 30 days)",
+  "fatal_days": 30,
+  "serious": "Serious injuries, as recorded on the Washington collision report",
+  "slight": "Other injuries: SDOT's injuries minus its serious injuries",
+  "reported": "Collisions reported by the Seattle Police Department and recorded by SDOT's Traffic Records group"
+ },
+ "severity_map": {
+  "fatal": "FATALITIES",
+  "serious": "SERIOUSINJURIES",
+  "slight": "INJURIES minus SERIOUSINJURIES"
+ },
+ "user_map": {
+  "Pedestrian": "collisions involving a pedestrian (PEDCOUNT)",
+  "Cyclist": "involving a cyclist (PEDCYLCOUNT) and no pedestrian",
+  "Motorcyclist": "involving a motorcycle, moped or scooter bike (SDOT's vehicle records)",
+  "Car occupant": "every other collision",
+  "Bus passenger": "not separated",
+  "Other": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "areas",
+   "label": "Census tracts",
+   "count": 177,
+   "boundary": "2020 census tracts inside the city limits"
+  }
+ ],
+ "match": "Records placed in the area where the crash happened (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Seattle Department of Transportation, SDOT Collisions All Years and SDOT Collisions Vehicles",
+   "url": "https://data-seattlecitygis.opendata.arcgis.com/datasets/SeattleCityGIS::sdot-collisions-all-years",
+   "licence": "City of Seattle open data terms of use"
+  },
+  {
+   "name": "U.S. Census Bureau: 2020 Census, ACS 2019 to 2023 American Community Survey 5-year estimates (B01003, B08301) and 2023 cartographic boundary files",
+   "url": "https://www.census.gov/data/developers.html",
+   "licence": "Public domain (U.S. government work)"
+  },
+  {
+   "name": "U.S. Census Bureau, LEHD Origin-Destination Employment Statistics (LODES 8), primary jobs by workplace and residence",
+   "url": "https://lehd.ces.census.gov/data/",
+   "licence": "Public domain (U.S. government work)"
+  },
+  {
+   "name": "Federal Highway Administration, Highway Performance Monitoring System (HPMS) road sections with AADT, via geo.dot.gov",
+   "url": "https://geo.dot.gov/server/rest/services/Hosted",
+   "licence": "Public domain (U.S. government work)"
+  }
+ ],
+ "attribution": "Seattle Department of Transportation (Seattle Police Department collision reports); U.S. Census Bureau.",
+ "caveats": [
+  "SDOT's collision records count the people killed and injured in each collision but not who they were, so everyone in a collision goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, then car occupant.",
+  "Deaths match SDOT's own yearly totals (27 in 2023, 30 in 2025); its serious injuries run a little higher than the figures SDOT presents (298 against more than 250 in 2023).",
+  "Residents and walking to work are 2019 to 2023 American Community Survey estimates, with margins of error.",
+  "Workday population is residents, minus those with a job, plus the jobs located in each area, from the Census Bureau's LODES 2023. It covers jobs insured against unemployment and federal jobs, not the self-employed, and leaves out students and visitors.",
+  "Motor traffic is annual average daily traffic on arterials and major collectors, with traffic counts in the federal Highway Performance Monitoring System, from the Federal Highway Administration's HPMS layers for 2022, 2023, 2024 (layers whose road network doesn't match the others', such as 2020's, are left out). No earlier layer is consistent with these, so years before 2022 use 2022's traffic and 2025 onward uses 2024's. The traffic view counts only casualties within 20 m of those roads."
+ ]
+}

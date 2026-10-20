@@ -370,3 +370,11 @@ The same sources as the other Japanese designated cities (National Police Agency
 | Transport Department, Road Traffic Accident Statistics 2018 to 2025 (Figures 1.6 and 2.6, Excel; `https://www.td.gov.hk/filemanager/en/content_<id>/f2_6.xls`, ids in `CONTENT`) | https://www.td.gov.hk/en/road_safety/road_traffic_accident_statistics/2025/index.html | DATA.GOV.HK terms of use | 20 October 2026 |
 | Census and Statistics Department, table 110-02001: land area, mid-year population and population density by District Council district (API: `https://www.censtatd.gov.hk/api/get.php?id=110-02001&lang=en&full_series=1`) | https://www.censtatd.gov.hk/en/web_table.html?id=110-02001 | DATA.GOV.HK terms of use | 20 October 2026 |
 | Home Affairs Department, District boundary (JSON) | https://data.gov.hk/en-data/dataset/hk-had-json1-hong-kong-administrative-boundaries | DATA.GOV.HK terms of use | 20 October 2026 |
+
+### United States: Seattle
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Seattle Department of Transportation, SDOT Collisions All Years (`https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/SDOT_Collisions_All_Years_1/FeatureServer/0`) | https://data-seattlecitygis.opendata.arcgis.com/datasets/SeattleCityGIS::sdot-collisions-all-years | City of Seattle open data terms of use | 20 October 2026 |
+| Seattle Department of Transportation, SDOT Collisions Vehicles (`SDOT_Collisions_Vehicles/FeatureServer/0`) | https://data-seattlecitygis.opendata.arcgis.com/ | City of Seattle open data terms of use | 20 October 2026 |
+| U.S. Census Bureau (2020 Census, ACS 5-year, cartographic boundaries), LEHD LODES 8 and FHWA HPMS, as for the other US cities | https://www.census.gov/data/developers.html | Public domain | 20 October 2026 |

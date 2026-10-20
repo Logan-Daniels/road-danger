@@ -10,7 +10,7 @@ import requests
 from .fetch import UA
 from .schema import ROOT
 
-FIPS_ABBR = {"06": "ca", "11": "dc", "17": "il", "36": "ny", "48": "tx"}
+FIPS_ABBR = {"06": "ca", "11": "dc", "17": "il", "36": "ny", "48": "tx", "53": "wa"}
 BASE = "https://lehd.ces.census.gov/data/lodes/LODES8/{st}/{kind}/{st}_{kind}_S000_JT01_{year}.csv.gz"
 CACHE = ROOT / "data" / "raw" / "us" / "lodes"
 YEARS = (2023, 2022, 2021)
