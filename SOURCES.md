@@ -503,3 +503,11 @@ INEGI's ATUS and OpenStreetMap as for Mexico City, plus:
 |---|---|---|---|
 | IBGE, 2022 Census, table 9923 (residents by district, level N10), through the aggregates API | https://sidra.ibge.gov.br/tabela/9923 | IBGE open data terms | 20 October 2026 |
 | OpenStreetMap contributors, São Paulo's 96 districts (admin level 9, `IBGE:GEOCODIGO`), via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |
+
+### Finland: Helsinki, Espoo, Vantaa, Tampere, Turku, Oulu
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Statistics Finland, road traffic accidents with personal injuries, located (WFS `https://geo.stat.fi/geoserver/tieliikenne/wfs`, layers `tieliikenne_2015` to `tieliikenne_2024`) | https://www.stat.fi/en/statistics/ton | CC BY 4.0 | 20 October 2026 |
+| Statistics Finland, StatFin table 12z7: personal injuries in road traffic accidents by area, road class, place of accident and road user (PxWeb API) | https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ton/statfin_ton_pxt_12z7.px/ | CC BY 4.0 | 20 October 2026 |
+| Statistics Finland, Paavo: open data by postal code area, 2024 (WFS `postialue:pno_tilasto_2024`) | https://www.stat.fi/en/services/statistical-data-services/paavo | CC BY 4.0 | 20 October 2026 |

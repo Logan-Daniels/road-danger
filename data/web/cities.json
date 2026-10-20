@@ -951,6 +951,37 @@
    "unit": "collisions"
   },
   {
+   "slug": "espoo",
+   "name": "Espoo",
+   "country": "Finland",
+   "country_code": "FI",
+   "centre": [
+    60.2055,
+    24.6559
+   ],
+   "population": 300175,
+   "years": [
+    2015,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 2.8,
+    "deaths_per_100k": 0.93,
+    "ksi": 9.8,
+    "ksi_per_100k": 3.3
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "essen",
    "name": "Essen",
    "country": "Germany",
@@ -1249,6 +1280,37 @@
     "deaths_per_100k": 2.79,
     "ksi": 129.6,
     "ksi_per_100k": 72.4
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
+   "slug": "helsinki",
+   "name": "Helsinki",
+   "country": "Finland",
+   "country_code": "FI",
+   "centre": [
+    60.1699,
+    24.9384
+   ],
+   "population": 652681,
+   "years": [
+    2015,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 6,
+    "deaths_per_100k": 0.92,
+    "ksi": 21,
+    "ksi_per_100k": 3.2
    },
    "fatal_days": 30,
    "serious": true,
@@ -2401,6 +2463,37 @@
    "unit": "people"
   },
   {
+   "slug": "oulu",
+   "name": "Oulu",
+   "country": "Finland",
+   "country_code": "FI",
+   "centre": [
+    65.0121,
+    25.4651
+   ],
+   "population": 210459,
+   "years": [
+    2015,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 3.8,
+    "deaths_per_100k": 1.81,
+    "ksi": 12.8,
+    "ksi_per_100k": 6.1
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "paris",
    "name": "Paris",
    "country": "France",
@@ -2914,6 +3007,37 @@
    "unit": "people"
   },
   {
+   "slug": "tampere",
+   "name": "Tampere",
+   "country": "Finland",
+   "country_code": "FI",
+   "centre": [
+    61.4978,
+    23.761
+   ],
+   "population": 247564,
+   "years": [
+    2015,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 3.4,
+    "deaths_per_100k": 1.37,
+    "ksi": 14.6,
+    "ksi_per_100k": 5.9
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "thehague",
    "name": "The Hague",
    "country": "Netherlands",
@@ -3030,6 +3154,37 @@
    "unit": "people"
   },
   {
+   "slug": "turku",
+   "name": "Turku",
+   "country": "Finland",
+   "country_code": "FI",
+   "centre": [
+    60.4518,
+    22.2666
+   ],
+   "population": 197801,
+   "years": [
+    2015,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 3,
+    "deaths_per_100k": 1.52,
+    "ksi": 9.2,
+    "ksi_per_100k": 4.7
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "utrecht",
    "name": "Utrecht",
    "country": "Netherlands",
@@ -3056,6 +3211,37 @@
    },
    "fatal_days": 30,
    "serious": false,
+   "unit": "collisions"
+  },
+  {
+   "slug": "vantaa",
+   "name": "Vantaa",
+   "country": "Finland",
+   "country_code": "FI",
+   "centre": [
+    60.2934,
+    25.0378
+   ],
+   "population": 237836,
+   "years": [
+    2015,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 4.2,
+    "deaths_per_100k": 1.77,
+    "ksi": 12.4,
+    "ksi_per_100k": 5.2
+   },
+   "fatal_days": 30,
+   "serious": true,
    "unit": "collisions"
   },
   {
