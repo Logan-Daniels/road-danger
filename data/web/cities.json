@@ -2587,6 +2587,37 @@
    "unit": "people"
   },
   {
+   "slug": "perth",
+   "name": "Perth",
+   "country": "Australia",
+   "country_code": "AU",
+   "centre": [
+    -31.9523,
+    115.8613
+   ],
+   "population": 2452765,
+   "years": [
+    2021,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 67.4,
+    "deaths_per_100k": 2.75,
+    "ksi": 1051,
+    "ksi_per_100k": 42.8
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions"
+  },
+  {
    "slug": "philadelphia",
    "name": "Philadelphia",
    "country": "United States",

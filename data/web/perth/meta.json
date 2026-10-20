@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "slug": "perth",
+ "name": "Perth",
+ "country": "Australia",
+ "country_code": "AU",
+ "nation": "Western Australia",
+ "centre": [
+  -31.9523,
+  115.8613
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "Greater Perth (the ABS's greater capital city statistical area)",
+  "source": "Australian Bureau of Statistics, ASGS 2021",
+  "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3"
+ },
+ "population": {
+  "value": 2452765,
+  "year": 2025,
+  "source": "Australian Bureau of Statistics, estimated resident population at 30 June 2025, summed over the 185 SA2s in Greater Perth",
+  "url": "https://www.abs.gov.au/statistics/people/population/regional-population",
+  "when": "30 June 2025"
+ },
+ "years": [
+  2021,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Fatal crash: someone died within 30 days",
+  "fatal_days": 30,
+  "serious": "Hospital crash: someone was admitted to hospital",
+  "slight": "Medical crash: someone needed medical treatment",
+  "reported": "Crashes reported to the police and Main Roads Western Australia",
+  "map": "The map and the totals count crashes, each by its worst outcome, not people"
+ },
+ "severity_map": {
+  "fatal": "SEVERITY Fatal",
+  "serious": "Hospital",
+  "slight": "Medical"
+ },
+ "user_map": {
+  "Pedestrian": "crashes with a pedestrian",
+  "Cyclist": "with a bicycle (and no pedestrian)",
+  "Motorcyclist": "with a motorcycle",
+  "Car occupant": "every other crash",
+  "Bus passenger": "not separated",
+  "Other": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "sa2",
+   "label": "Neighbourhoods",
+   "count": 185,
+   "boundary": "the ABS's 2021 statistical area 2 (SA2) units in Greater Perth"
+  }
+ ],
+ "match": "Crashes placed in the SA2 their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Main Roads Western Australia, Crash Information (last 5 years)",
+   "url": "https://portal-mainroads.opendata.arcgis.com/",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Australian Bureau of Statistics, ASGS 2021 boundaries and estimated resident population by SA2",
+   "url": "https://www.abs.gov.au/",
+   "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Australian Bureau of Statistics, 2021 Census Working Population Profile DataPack (employed people by place of work, SA2)",
+   "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+   "licence": "Creative Commons Attribution 4.0 International"
+  },
+  {
+   "name": "Australian Bureau of Statistics, 2021 Census G46 labour force status by SA2 (employed people by place of usual residence)",
+   "url": "https://data.api.abs.gov.au/",
+   "licence": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "attribution": "Main Roads Western Australia (CC BY 4.0); Australian Bureau of Statistics (CC BY 4.0).",
+ "caveats": [
+  "Main Roads' open layer counts crashes, not people: a crash that killed one person and injured two counts once, as fatal, so the deaths here are fatal crashes, a little below the number of people killed.",
+  "Each crash goes to its most vulnerable party: pedestrian, then cyclist, then motorcyclist, then car occupant. The layer doesn't say who was hurt.",
+  "The open layer holds only the last five years, so Perth's series is short.",
+  "Workday population is residents, minus employed residents, plus the people who work in each area, from the 2021 Census. Census night (10 August 2021) fell during a pandemic lockdown in Sydney and Melbourne and just after one in Brisbane, so commuting may differ from a normal year.",
+  "There are no metro-wide traffic counts on the same basis, so the map has residents and workday population only."
+ ]
+}

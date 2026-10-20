@@ -526,3 +526,10 @@ INEGI's ATUS and OpenStreetMap as for Mexico City, plus:
 |---|---|---|---|
 | Department for Infrastructure and Transport (South Australia), Road Crash Data, 2016 to 2025 (crash, units and casualty tables) | https://data.sa.gov.au/data/dataset/road-crash-data | CC BY 4.0 | 20 October 2026 |
 | Australian Bureau of Statistics, ASGS 2021 SA2 boundaries (Greater Adelaide) and estimated resident population by SA2 | https://www.abs.gov.au/ | CC BY 4.0 | 20 October 2026 |
+
+### Australia: Gold Coast and Perth
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Department of Transport and Main Roads (Queensland), Crash data from Queensland roads (as for Brisbane), City of Gold Coast | https://www.data.qld.gov.au/dataset/crash-data-from-queensland-roads | CC BY 4.0 | 20 October 2026 |
+| Main Roads Western Australia, Crash Information (last 5 years) (`https://gisservices.mainroads.wa.gov.au/arcgis/rest/services/OpenData/RoadSafety_DataPortal/MapServer/2`) | https://portal-mainroads.opendata.arcgis.com/ | CC BY 4.0 | 20 October 2026 |

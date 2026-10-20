@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "slug": "perth",
+ "years": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 2452765,
+  "year": 2025
+ },
+ "deaths": [
+  59,
+  59,
+  70,
+  73,
+  76
+ ],
+ "deaths_per_100k": [
+  2.405,
+  2.405,
+  2.854,
+  2.976,
+  3.099
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   14,
+   7,
+   9,
+   17,
+   25
+  ],
+  "Cyclist": [
+   0,
+   2,
+   2,
+   0,
+   1
+  ],
+  "Motorcyclist": [
+   24,
+   21,
+   21,
+   24,
+   14
+  ],
+  "Car occupant": [
+   21,
+   29,
+   38,
+   32,
+   36
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 67.4,
+  "deaths_per_100k": 2.75,
+  "ksi": 1051,
+  "ksi_per_100k": 42.8
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 21.4,
+  "Cyclist": 1.5,
+  "Motorcyclist": 30.9,
+  "Car occupant": 46.3,
+  "Bus passenger": 0,
+  "Other": 0
+ },
+ "ksi": [
+  1005,
+  1030,
+  1094,
+  1108,
+  1018
+ ],
+ "ksi_per_100k": [
+  40.97,
+  41.99,
+  44.6,
+  45.17,
+  41.5
+ ]
+}
