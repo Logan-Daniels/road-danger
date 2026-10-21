@@ -555,6 +555,37 @@
    "fatal_rule": null
   },
   {
+   "slug": "boston",
+   "name": "Boston",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    42.3601,
+    -71.0589
+   ],
+   "population": 675647,
+   "years": [
+    2016,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 13.2,
+    "deaths_per_100k": 1.95
+   },
+   "fatal_days": null,
+   "serious": false,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "braunschweig",
    "name": "Braunschweig",
    "country": "Germany",

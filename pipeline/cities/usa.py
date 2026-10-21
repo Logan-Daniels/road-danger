@@ -563,6 +563,60 @@ def nashville() -> None:
     }, c.dropna(subset=["lat", "lon"]), ["fatal", "slight"], totals=c)
 
 
+BOS = "https://data.boston.gov/api/3/action/datastore_search"
+BOS_CRASHES, BOS_DEATHS = "e4bfe397-6bfc-49c5-9367-c879fac7401d", "92f18923-d4ec-4c17-9405-4e0da63e1d6c"
+BOS_PAGE = "https://data.boston.gov/dataset/vision-zero-crash-records"
+BOS_MODES = {"ped": "Pedestrian", "bike": "Cyclist", "mv": "Car occupant"}
+
+
+def boston() -> None:
+    """Boston's Vision Zero records: every crash Boston EMS attended (2015 onwards), and everyone killed, each with the
+    mode (pedestrian, bicycle or motor vehicle) and coordinates. The deaths count people; the other column counts
+    crashes EMS attended, which the City treats as its injury crashes but doesn't grade by severity."""
+    raw, _, _ = dirs("boston")
+    raw.mkdir(parents=True, exist_ok=True)
+
+    def table(rid: str, name: str) -> pd.DataFrame:
+        path = raw / name
+        if not path.exists():
+            rows, off = [], 0
+            while True:
+                r = get_json(BOS, {"resource_id": rid, "limit": 32000, "offset": off})["result"]["records"]
+                rows += r
+                off += len(r)
+                if len(r) < 32000:
+                    break
+            pd.DataFrame(rows).to_csv(path, index=False)
+        return pd.read_csv(path, low_memory=False)
+
+    crashes, deaths = table(BOS_CRASHES, "crashes.csv"), table(BOS_DEATHS, "fatalities.csv")
+    crashes["year"] = pd.to_datetime(crashes["dispatch_ts"], utc=True, errors="coerce").dt.tz_convert("America/New_York").dt.year
+    deaths["year"] = pd.to_datetime(deaths["date_time"], utc=True, errors="coerce").dt.tz_convert("America/New_York").dt.year
+    c = pd.concat([crashes.assign(fatal=0, slight=1), deaths.assign(fatal=1, slight=0)], ignore_index=True)
+    c["road_user"] = c["mode_type"].map(BOS_MODES).fillna("Other")
+    c["lat"], c["lon"] = pd.to_numeric(c["lat"], errors="coerce"), pd.to_numeric(c["long"], errors="coerce")
+    first = int(max(crashes["year"].min(), deaths["year"].min())) + 1  # the first year of each table is partial
+    last = int(c["year"].max()) - 1  # the latest year is still in progress
+    c = c[c["year"].between(first, last)]
+    print("Boston by year:", c.groupby("year")[["fatal", "slight"]].sum().astype(int).to_dict("index"))
+    us_build.build({
+        "slug": "boston", "name": "Boston", "nation": "Massachusetts", "state": "25", "place": "07000", "counties": ["025"],
+        "crs": 32619, "centre": [42.3601, -71.0589], "start": first, "census_name": "Boston city, Massachusetts",
+        "boundary": "The City of Boston (the Census Bureau's place)",
+        "definitions": {"fatal": "Killed in a traffic crash, from the City's Vision Zero fatality records", "fatal_days": None,
+                        "slight": "Crashes Boston EMS attended (a count of crashes, not people, and not graded by severity)",
+                        "reported": "Traffic crashes Boston Emergency Medical Services responded to, and the people killed"},
+        "severity_map": {"fatal": "Vision Zero Fatality Records (one row per person)", "slight": "Vision Zero Crash Records (one row per crash EMS attended)"},
+        "user_map": {"Pedestrian": "mode_type ped", "Cyclist": "mode_type bike", "Car occupant": "mode_type mv, motorcyclists included",
+                     "Motorcyclist": "not separated", "Bus passenger": "not separated", "Other": "not separated"},
+        "sources": [{"name": "City of Boston, Vision Zero Crash Records and Vision Zero Fatality Records (Analyze Boston)", "url": BOS_PAGE,
+                     "licence": "Open Data Commons Public Domain Dedication and License"}],
+        "attribution": "City of Boston (Analyze Boston); U.S. Census Bureau.",
+        "caveats": ["Deaths are people killed, from the City's fatality records. The other figure counts crashes Boston EMS attended, not people hurt, and isn't graded by severity, so it isn't comparable with other cities' injuries.",
+                    "Each record has one mode: pedestrian, bicycle or motor vehicle, so motorcyclists count with car occupants."],
+    }, c.dropna(subset=["lat", "lon"]), ["fatal", "slight"], totals=c)
+
+
 def virginiabeach() -> None:
     virginia("virginiabeach")
 

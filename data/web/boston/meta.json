@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "slug": "boston",
+ "name": "Boston",
+ "country": "United States",
+ "country_code": "US",
+ "nation": "Massachusetts",
+ "centre": [
+  42.3601,
+  -71.0589
+ ],
+ "boundary": {
+  "description": "The City of Boston (the Census Bureau's place)",
+  "source": "U.S. Census Bureau, 2023 cartographic boundary files (places)",
+  "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_25_place_500k.zip"
+ },
+ "population": {
+  "value": 675647,
+  "year": 2020,
+  "source": "U.S. Census Bureau, 2020 Census (P.L. 94-171), Boston city, Massachusetts",
+  "url": "https://data.census.gov/"
+ },
+ "years": [
+  2016,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Killed in a traffic crash, from the City's Vision Zero fatality records",
+  "fatal_days": null,
+  "slight": "Crashes Boston EMS attended (a count of crashes, not people, and not graded by severity)",
+  "reported": "Traffic crashes Boston Emergency Medical Services responded to, and the people killed"
+ },
+ "severity_map": {
+  "fatal": "Vision Zero Fatality Records (one row per person)",
+  "slight": "Vision Zero Crash Records (one row per crash EMS attended)"
+ },
+ "user_map": {
+  "Pedestrian": "mode_type ped",
+  "Cyclist": "mode_type bike",
+  "Car occupant": "mode_type mv, motorcyclists included",
+  "Motorcyclist": "not separated",
+  "Bus passenger": "not separated",
+  "Other": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "areas",
+   "label": "Census tracts",
+   "count": 206,
+   "boundary": "2020 census tracts inside the city limits"
+  }
+ ],
+ "match": "Records placed in the area where the crash happened (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "City of Boston, Vision Zero Crash Records and Vision Zero Fatality Records (Analyze Boston)",
+   "url": "https://data.boston.gov/dataset/vision-zero-crash-records",
+   "licence": "Open Data Commons Public Domain Dedication and License"
+  },
+  {
+   "name": "U.S. Census Bureau: 2020 Census, ACS 2019 to 2023 American Community Survey 5-year estimates (B01003, B08301) and 2023 cartographic boundary files",
+   "url": "https://www.census.gov/data/developers.html",
+   "licence": "Public domain (U.S. government work)"
+  },
+  {
+   "name": "U.S. Census Bureau, LEHD Origin-Destination Employment Statistics (LODES 8), primary jobs by workplace and residence",
+   "url": "https://lehd.ces.census.gov/data/",
+   "licence": "Public domain (U.S. government work)"
+  },
+  {
+   "name": "Federal Highway Administration, Highway Performance Monitoring System (HPMS) road sections with AADT, via geo.dot.gov",
+   "url": "https://geo.dot.gov/server/rest/services/Hosted",
+   "licence": "Public domain (U.S. government work)"
+  }
+ ],
+ "attribution": "City of Boston (Analyze Boston); U.S. Census Bureau.",
+ "caveats": [
+  "Deaths are people killed, from the City's fatality records. The other figure counts crashes Boston EMS attended, not people hurt, and isn't graded by severity, so it isn't comparable with other cities' injuries.",
+  "Each record has one mode: pedestrian, bicycle or motor vehicle, so motorcyclists count with car occupants.",
+  "Residents and walking to work are 2019 to 2023 American Community Survey estimates, with margins of error.",
+  "Workday population is residents, minus those with a job, plus the jobs located in each area, from the Census Bureau's LODES 2023. It covers jobs insured against unemployment and federal jobs, not the self-employed, and leaves out students and visitors.",
+  "Motor traffic is annual average daily traffic on arterials and major collectors, with traffic counts in the federal Highway Performance Monitoring System, from the Federal Highway Administration's HPMS layers for 2022, 2023, 2024 (layers whose road network doesn't match the others', such as 2020's, are left out). No earlier layer is consistent with these, so years before 2022 use 2022's traffic and 2025 onward uses 2024's. The traffic view counts only casualties within 20 m of those roads."
+ ]
+}

@@ -589,3 +589,9 @@ The accident atlas (`https://www.opengeodata.nrw.de/produkte/transport_verkehr/u
 | Dataset | URL | Licence | Accessed |
 |---|---|---|---|
 | Transport for NSW, NSW Road Crash Data 2021-2025 (crash file) | https://opendata.transport.nsw.gov.au/dataset/nsw-crash-data | CC BY 4.0 | 21 October 2026 |
+
+### United States: Boston
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| City of Boston, Vision Zero Crash Records (CKAN resource `e4bfe397-6bfc-49c5-9367-c879fac7401d`) and Vision Zero Fatality Records (`92f18923-d4ec-4c17-9405-4e0da63e1d6c`) | https://data.boston.gov/dataset/vision-zero-crash-records | ODC Public Domain Dedication and License | 21 October 2026 |
