@@ -565,3 +565,11 @@ Statbel's geolocated accidents as for Brussels, plus:
 | Comune di Milano, incidenti stradali e persone infortunate per mese (ds175), 2001 to 2025 | https://dati.comune.milano.it/dataset/ds175-trafficotrasporti-incidenti-stradali-persone-infortunate-mese | CC BY 4.0 | 20 October 2026 |
 | Comune di Milano, popolazione residente per cittadinanza e municipio (ds29) | https://dati.comune.milano.it/dataset/ds29-popolazione-residenti-cittadinanza-municipio | CC BY 4.0 | 20 October 2026 |
 | OpenStreetMap contributors, Milan's nine Municipi (admin level 10), via the Overpass API | https://www.openstreetmap.org/copyright | ODbL 1.0 | 20 October 2026 |
+
+### Italy: Bologna
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Comune di Bologna, Incidenti stradali (`incidenti_new`), 2018 to 2024, by zone with boundaries | https://opendata.comune.bologna.it/explore/dataset/incidenti_new/ | CC BY 4.0 | 20 October 2026 |
+| Comune di Bologna, popolazione per quartiere zona sesso età cittadinanza luogo di nascita, serie storica | https://opendata.comune.bologna.it/explore/dataset/popolazione-per-quartiere-zona-sesso-eta-cittadinanza-provincia-di-nascita-serie/ | CC BY 4.0 | 20 October 2026 |
+| Eurostat, Census 2021 population grid (1 km), version 3 | https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids | Free reuse with attribution | 20 October 2026 |

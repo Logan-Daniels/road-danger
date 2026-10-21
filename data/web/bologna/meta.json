@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "slug": "bologna",
+ "name": "Bologna",
+ "country": "Italy",
+ "country_code": "IT",
+ "centre": [
+  44.4949,
+  11.3426
+ ],
+ "counts": "people",
+ "boundary": {
+  "description": "The Comune di Bologna, mapped by 25 zones and its six quartieri",
+  "source": "Comune di Bologna, the zones published with the accident data",
+  "url": "https://opendata.comune.bologna.it/explore/dataset/incidenti_new/"
+ },
+ "population": {
+  "value": 392791,
+  "year": 2024,
+  "source": "Comune di Bologna, residents by quartiere from the population register, 2024",
+  "url": "https://opendata.comune.bologna.it/explore/dataset/popolazione-per-quartiere-zona-sesso-eta-cittadinanza-provincia-di-nascita-serie/",
+  "when": "2024"
+ },
+ "years": [
+  2018,
+  2024
+ ],
+ "definitions": {
+  "fatal": "Killed in a road accident, as the City's statistics record it",
+  "fatal_days": null,
+  "slight": "Injured: everyone hurt but not killed (the tables don't separate serious injuries)",
+  "reported": "Road accidents with injuries recorded by the City of Bologna"
+ },
+ "severity_map": {
+  "fatal": "totale_mor and the *_m columns",
+  "slight": "totale_fer and the *_f columns"
+ },
+ "user_map": {
+  "Pedestrian": "pedoni",
+  "Cyclist": "ciclisti",
+  "Motorcyclist": "motociclisti",
+  "Other": "monopattini (e-scooter riders)",
+  "Car occupant": "autisti (drivers) and the rest of the totals (passengers)",
+  "Bus passenger": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "zona",
+   "label": "Zones",
+   "count": 25,
+   "boundary": "the City's 25 zones, as published with the accident data"
+  },
+  {
+   "key": "quartiere",
+   "label": "Quartieri",
+   "count": 6,
+   "boundary": "the six quartieri, joined from the zones"
+  }
+ ],
+ "match": "The City's own zone for each accident",
+ "sources": [
+  {
+   "name": "Comune di Bologna, Incidenti stradali (incidenti_new), 2018 to 2024",
+   "url": "https://opendata.comune.bologna.it/explore/dataset/incidenti_new/",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "Comune di Bologna, popolazione per quartiere e zona, serie storica",
+   "url": "https://opendata.comune.bologna.it/explore/dataset/popolazione-per-quartiere-zona-sesso-eta-cittadinanza-provincia-di-nascita-serie/",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "Eurostat, Census 2021 population grid (1 km), version 3, for the zones' shares",
+   "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids",
+   "licence": "Free reuse with attribution"
+  }
+ ],
+ "attribution": "Comune di Bologna (CC BY 4.0); Eurostat (Census 2021 grid).",
+ "caveats": [
+  "The City's tables count people killed and injured by road user: pedestrians, cyclists, motorcyclists, e-scooter riders and drivers. Passengers are what's left of each zone's totals and count as car occupants.",
+  "The quartieri's residents are the City's own (2024); the zones' are shared out from Eurostat's 1 km Census grid by area and scaled to add up to their quartiere, so they're estimates.",
+  "The tables don't separate serious injuries, so the map has deaths and all injuries.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

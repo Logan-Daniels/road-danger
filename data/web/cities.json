@@ -491,6 +491,37 @@
    "fatal_rule": null
   },
   {
+   "slug": "bologna",
+   "name": "Bologna",
+   "country": "Italy",
+   "country_code": "IT",
+   "centre": [
+    44.4949,
+    11.3426
+   ],
+   "population": 392791,
+   "years": [
+    2018,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 16.2,
+    "deaths_per_100k": 4.12
+   },
+   "fatal_days": null,
+   "serious": false,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "bonn",
    "name": "Bonn",
    "country": "Germany",

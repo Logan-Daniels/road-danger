@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "slug": "bologna",
+ "years": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "population": {
+  "value": 392791,
+  "year": 2024
+ },
+ "deaths": [
+  24,
+  18,
+  14,
+  12,
+  23,
+  21,
+  11
+ ],
+ "deaths_per_100k": [
+  6.11,
+  4.583,
+  3.564,
+  3.055,
+  5.856,
+  5.346,
+  2.8
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   8,
+   4,
+   4,
+   2,
+   2,
+   6,
+   0
+  ],
+  "Cyclist": [
+   4,
+   2,
+   3,
+   1,
+   2,
+   2,
+   2
+  ],
+  "Motorcyclist": [
+   5,
+   5,
+   4,
+   2,
+   11,
+   6,
+   5
+  ],
+  "Car occupant": [
+   7,
+   7,
+   3,
+   7,
+   8,
+   7,
+   3
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ "recent": {
+  "years": [
+   2020,
+   2024
+  ],
+  "deaths": 16.2,
+  "deaths_per_100k": 4.12
+ },
+ "death_shares": {
+  "years": [
+   2020,
+   2024
+  ],
+  "Pedestrian": 17.3,
+  "Cyclist": 12.3,
+  "Motorcyclist": 34.6,
+  "Car occupant": 34.6,
+  "Bus passenger": 0,
+  "Other": 1.2
+ }
+}
