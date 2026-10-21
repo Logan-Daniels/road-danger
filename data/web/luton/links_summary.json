@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "luton",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 395,
+  "stretches": 37,
+  "count_points": 43,
+  "road_km": 33.2,
+  "dft_link_km": 48.9,
+  "major_collisions": 2426,
+  "matched_collisions": 1968,
+  "matched_share": 81.1,
+  "median_match_m": 4.3
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 4.82,
+  "mvkm_a_year": 332,
+  "stretches": 26
+ },
+ "top_ksi": [
+  {
+   "id": "90214",
+   "road": "A5228",
+   "km": 0.41,
+   "mvkm": 1.9,
+   "ksi": 1,
+   "rate": 53.1,
+   "rate_eb": 27.2
+  },
+  {
+   "id": "81456",
+   "road": "A505",
+   "km": 1.56,
+   "mvkm": 2.1,
+   "ksi": 1,
+   "rate": 48.1,
+   "rate_eb": 25.9
+  },
+  {
+   "id": "94278",
+   "road": "A505",
+   "km": 0.94,
+   "mvkm": 2.2,
+   "ksi": 1,
+   "rate": 45.4,
+   "rate_eb": 25.2
+  },
+  {
+   "id": "48057",
+   "road": "A505",
+   "km": 1.2,
+   "mvkm": 14.5,
+   "ksi": 2.5,
+   "rate": 17.2,
+   "rate_eb": 15.6
+  },
+  {
+   "id": "81315",
+   "road": "A505",
+   "km": 0.8,
+   "mvkm": 5.5,
+   "ksi": 1,
+   "rate": 18.3,
+   "rate_eb": 14.4
+  },
+  {
+   "id": "81080",
+   "road": "A505",
+   "km": 1.12,
+   "mvkm": 10.5,
+   "ksi": 1.5,
+   "rate": 14.3,
+   "rate_eb": 12.7
+  },
+  {
+   "id": "86041",
+   "road": "A1081",
+   "km": 0.34,
+   "mvkm": 0.6,
+   "ksi": 0.25,
+   "rate": 39.2,
+   "rate_eb": 12.6
+  },
+  {
+   "id": "73040",
+   "road": "A505",
+   "km": 1.02,
+   "mvkm": 8.6,
+   "ksi": 1.25,
+   "rate": 14.5,
+   "rate_eb": 12.5
+  },
+  {
+   "id": "38079",
+   "road": "A6",
+   "km": 1.52,
+   "mvkm": 8.5,
+   "ksi": 1,
+   "rate": 11.8,
+   "rate_eb": 10.4
+  },
+  {
+   "id": "86040",
+   "road": "A1081",
+   "km": 0.31,
+   "mvkm": 1.9,
+   "ksi": 0.25,
+   "rate": 12.9,
+   "rate_eb": 8.6
+  }
+ ]
+}

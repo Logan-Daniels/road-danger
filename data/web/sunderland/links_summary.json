@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "sunderland",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 1082,
+  "stretches": 93,
+  "count_points": 95,
+  "road_km": 102.6,
+  "dft_link_km": 153.8,
+  "major_collisions": 2995,
+  "matched_collisions": 2664,
+  "matched_share": 88.9,
+  "median_match_m": 4.8
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 2.8,
+  "mvkm_a_year": 876,
+  "stretches": 77
+ },
+ "top_ksi": [
+  {
+   "id": "28285",
+   "road": "A1231",
+   "km": 0.3,
+   "mvkm": 1.1,
+   "ksi": 0.75,
+   "rate": 68,
+   "rate_eb": 16.6
+  },
+  {
+   "id": "74631",
+   "road": "A690",
+   "km": 0.6,
+   "mvkm": 3.4,
+   "ksi": 0.75,
+   "rate": 22.1,
+   "rate_eb": 11.5
+  },
+  {
+   "id": "77731",
+   "road": "A183",
+   "km": 1.61,
+   "mvkm": 6.6,
+   "ksi": 1,
+   "rate": 15.1,
+   "rate_eb": 10.4
+  },
+  {
+   "id": "36772",
+   "road": "A182",
+   "km": 4.03,
+   "mvkm": 16.6,
+   "ksi": 2,
+   "rate": 12.1,
+   "rate_eb": 10.2
+  },
+  {
+   "id": "99161",
+   "road": "A1231",
+   "km": 0.87,
+   "mvkm": 2,
+   "ksi": 0.5,
+   "rate": 25.4,
+   "rate_eb": 10.1
+  },
+  {
+   "id": "74205",
+   "road": "A182",
+   "km": 0.65,
+   "mvkm": 4.7,
+   "ksi": 0.75,
+   "rate": 16.1,
+   "rate_eb": 9.9
+  },
+  {
+   "id": "27502",
+   "road": "A1018",
+   "km": 0.91,
+   "mvkm": 7.4,
+   "ksi": 1,
+   "rate": 13.5,
+   "rate_eb": 9.7
+  },
+  {
+   "id": "28754",
+   "road": "A1231",
+   "km": 0.24,
+   "mvkm": 2.3,
+   "ksi": 0.5,
+   "rate": 21.8,
+   "rate_eb": 9.6
+  },
+  {
+   "id": "27481",
+   "road": "A690",
+   "km": 1.59,
+   "mvkm": 10.9,
+   "ksi": 1.33,
+   "rate": 12.2,
+   "rate_eb": 9.1
+  },
+  {
+   "id": "6732",
+   "road": "A182",
+   "km": 1.26,
+   "mvkm": 3.6,
+   "ksi": 0.67,
+   "rate": 18.3,
+   "rate_eb": 9
+  }
+ ]
+}

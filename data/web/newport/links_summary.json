@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "newport",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 464,
+  "stretches": 38,
+  "count_points": 39,
+  "road_km": 78.8,
+  "dft_link_km": 116.2,
+  "major_collisions": 1335,
+  "matched_collisions": 1191,
+  "matched_share": 89.2,
+  "median_match_m": 6.3
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 1.49,
+  "mvkm_a_year": 1271,
+  "stretches": 32
+ },
+ "top_ksi": [
+  {
+   "id": "90329",
+   "road": "A4810",
+   "km": 2.72,
+   "mvkm": 8.9,
+   "ksi": 0.82,
+   "rate": 9.1,
+   "rate_eb": 4.2
+  },
+  {
+   "id": "84008",
+   "road": "A48",
+   "km": 2.55,
+   "mvkm": 8.1,
+   "ksi": 0.75,
+   "rate": 9.3,
+   "rate_eb": 4
+  },
+  {
+   "id": "84011",
+   "road": "A48",
+   "km": 1.73,
+   "mvkm": 24.9,
+   "ksi": 1.33,
+   "rate": 5.4,
+   "rate_eb": 3.8
+  },
+  {
+   "id": "99826",
+   "road": "A48",
+   "km": 1.4,
+   "mvkm": 16.5,
+   "ksi": 0.95,
+   "rate": 5.8,
+   "rate_eb": 3.6
+  },
+  {
+   "id": "99725",
+   "road": "A4042",
+   "km": 1.93,
+   "mvkm": 29.6,
+   "ksi": 1.34,
+   "rate": 4.5,
+   "rate_eb": 3.4
+  },
+  {
+   "id": "560",
+   "road": "A4051",
+   "km": 2.42,
+   "mvkm": 31.8,
+   "ksi": 1.26,
+   "rate": 4,
+   "rate_eb": 3.1
+  },
+  {
+   "id": "84012",
+   "road": "A48",
+   "km": 1.4,
+   "mvkm": 14.2,
+   "ksi": 0.7,
+   "rate": 5,
+   "rate_eb": 3.1
+  },
+  {
+   "id": "664",
+   "road": "A48",
+   "km": 1.16,
+   "mvkm": 12.3,
+   "ksi": 0.73,
+   "rate": 6,
+   "rate_eb": 3.1
+  },
+  {
+   "id": "80351",
+   "road": "A4042",
+   "km": 0.9,
+   "mvkm": 6.1,
+   "ksi": 0.38,
+   "rate": 6.3,
+   "rate_eb": 2.8
+  },
+  {
+   "id": "80891",
+   "road": "A48",
+   "km": 4.52,
+   "mvkm": 30.4,
+   "ksi": 1,
+   "rate": 3.3,
+   "rate_eb": 2.6
+  }
+ ]
+}

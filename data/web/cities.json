@@ -2992,6 +2992,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "luton",
+   "name": "Luton",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    51.8787,
+    -0.42
+   ],
+   "population": 225262,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 2.8,
+    "deaths_per_100k": 1.24,
+    "ksi": 75.8,
+    "ksi_per_100k": 33.6
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "lyon",
    "name": "Lyon",
    "country": "France",
@@ -3318,6 +3351,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "miltonkeynes",
+   "name": "Milton Keynes",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    52.0406,
+    -0.7594
+   ],
+   "population": 287060,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5.6,
+    "deaths_per_100k": 1.95,
+    "ksi": 66.2,
+    "ksi_per_100k": 23.1
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "monchengladbach",
    "name": "Mönchengladbach",
    "country": "Germany",
@@ -3599,6 +3665,39 @@
     "deaths_per_100k": 1.67,
     "ksi": 104.4,
     "ksi_per_100k": 34.8
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
+   "slug": "newport",
+   "name": "Newport",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    51.5842,
+    -2.9977
+   ],
+   "population": 159592,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.6,
+    "deaths_per_100k": 2.26,
+    "ksi": 70.7,
+    "ksi_per_100k": 44.3
    },
    "fatal_days": 30,
    "serious": true,
@@ -4125,6 +4224,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "reading",
+   "name": "Reading",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    51.4543,
+    -0.9781
+   ],
+   "population": 174224,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 2.2,
+    "deaths_per_100k": 1.26,
+    "ksi": 46.4,
+    "ksi_per_100k": 26.6
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "richmond",
    "name": "Richmond",
    "country": "United States",
@@ -4310,6 +4442,39 @@
    },
    "fatal_days": 1,
    "serious": false,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
+   "slug": "salford",
+   "name": "Salford",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    53.4875,
+    -2.2901
+   ],
+   "population": 269923,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 6,
+    "deaths_per_100k": 2.22,
+    "ksi": 101,
+    "ksi_per_100k": 37.4
+   },
+   "fatal_days": 30,
+   "serious": true,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null
@@ -4669,6 +4834,39 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
+   "fatal_rule": null
+  },
+  {
+   "slug": "sunderland",
+   "name": "Sunderland",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    54.9069,
+    -1.3838
+   ],
+   "population": 274172,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 6,
+    "deaths_per_100k": 2.19,
+    "ksi": 79.6,
+    "ksi_per_100k": 29
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
    "fatal_rule": null
   },
   {
@@ -5311,6 +5509,39 @@
    },
    "fatal_days": 1,
    "serious": false,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
+   "slug": "york",
+   "name": "York",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    53.96,
+    -1.0873
+   ],
+   "population": 202821,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.2,
+    "deaths_per_100k": 1.58,
+    "ksi": 69.5,
+    "ksi_per_100k": 34.3
+   },
+   "fatal_days": 30,
+   "serious": true,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null

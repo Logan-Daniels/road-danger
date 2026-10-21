@@ -141,7 +141,7 @@ def period_rates(geo: gpd.GeoDataFrame, years: list[int], y0: int, y1: int) -> p
         rows.append({"count_point_id": r["count_point_id"], "years": len(ok), "mvkm": tt / max(len(ok), 1),
                      "ksi": ksi / max(len(ok), 1), "collisions": sum(r["x"][i] for i in ok) / max(len(ok), 1),
                      "_t": tt, "_k": ksi, "_x": sum(r["x"][i] for i in ok)})
-    p = pd.DataFrame(rows)
+    p = pd.DataFrame(rows, columns=["count_point_id", "years", "mvkm", "ksi", "collisions", "_t", "_k", "_x"])  # may be empty
     p["ksi_rate"] = np.where(p["_t"] > 0, p["_k"] / p["_t"] * 100, np.nan)
     p["collision_rate"] = np.where(p["_t"] > 0, p["_x"] / p["_t"] * 100, np.nan)
     p["ksi_rate_eb"] = eb_rates(p["_k"], p["_t"], 100)

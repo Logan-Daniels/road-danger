@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "york",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 781,
+  "stretches": 57,
+  "count_points": 58,
+  "road_km": 95.5,
+  "dft_link_km": 106.4,
+  "major_collisions": 2709,
+  "matched_collisions": 2571,
+  "matched_share": 94.9,
+  "median_match_m": 3.4
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 2.83,
+  "mvkm_a_year": 776,
+  "stretches": 53
+ },
+ "top_ksi": [
+  {
+   "id": "38510",
+   "road": "A19",
+   "km": 0.95,
+   "mvkm": 2.8,
+   "ksi": 1.02,
+   "rate": 36.5,
+   "rate_eb": 14.9
+  },
+  {
+   "id": "75392",
+   "road": "A59",
+   "km": 0.52,
+   "mvkm": 1.7,
+   "ksi": 0.55,
+   "rate": 32.6,
+   "rate_eb": 10.3
+  },
+  {
+   "id": "60058",
+   "road": "A1036",
+   "km": 0.8,
+   "mvkm": 3.8,
+   "ksi": 0.71,
+   "rate": 18.8,
+   "rate_eb": 9.7
+  },
+  {
+   "id": "8424",
+   "road": "A1036",
+   "km": 0.16,
+   "mvkm": 0.4,
+   "ksi": 0.33,
+   "rate": 81.6,
+   "rate_eb": 8.8
+  },
+  {
+   "id": "76081",
+   "road": "A59",
+   "km": 0.9,
+   "mvkm": 4.4,
+   "ksi": 0.67,
+   "rate": 15.2,
+   "rate_eb": 8.6
+  },
+  {
+   "id": "8264",
+   "road": "A1036",
+   "km": 0.82,
+   "mvkm": 1.9,
+   "ksi": 0.42,
+   "rate": 22,
+   "rate_eb": 8.1
+  },
+  {
+   "id": "75394",
+   "road": "A1036",
+   "km": 0.58,
+   "mvkm": 2.6,
+   "ksi": 0.4,
+   "rate": 15.5,
+   "rate_eb": 7.2
+  },
+  {
+   "id": "28292",
+   "road": "A1036",
+   "km": 0.32,
+   "mvkm": 1.4,
+   "ksi": 0.3,
+   "rate": 21.9,
+   "rate_eb": 6.9
+  },
+  {
+   "id": "47541",
+   "road": "A1036",
+   "km": 0.7,
+   "mvkm": 2.5,
+   "ksi": 0.37,
+   "rate": 14.7,
+   "rate_eb": 6.8
+  },
+  {
+   "id": "27511",
+   "road": "A1036",
+   "km": 1.41,
+   "mvkm": 7.3,
+   "ksi": 0.68,
+   "rate": 9.3,
+   "rate_eb": 6.7
+  }
+ ]
+}

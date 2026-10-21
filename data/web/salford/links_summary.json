@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "salford",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 1334,
+  "stretches": 97,
+  "count_points": 100,
+  "road_km": 106.8,
+  "dft_link_km": 125,
+  "major_collisions": 3891,
+  "matched_collisions": 3408,
+  "matched_share": 87.6,
+  "median_match_m": 4.5
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 3.16,
+  "mvkm_a_year": 1609,
+  "stretches": 94
+ },
+ "top_ksi": [
+  {
+   "id": "74611",
+   "road": "A665",
+   "km": 0.24,
+   "mvkm": 1.2,
+   "ksi": 1.5,
+   "rate": 122.7,
+   "rate_eb": 47.4
+  },
+  {
+   "id": "6562",
+   "road": "A57",
+   "km": 1.61,
+   "mvkm": 5.6,
+   "ksi": 1.75,
+   "rate": 31.4,
+   "rate_eb": 23.7
+  },
+  {
+   "id": "18558",
+   "road": "A6042",
+   "km": 0.45,
+   "mvkm": 4.6,
+   "ksi": 1.5,
+   "rate": 32.8,
+   "rate_eb": 23.5
+  },
+  {
+   "id": "74497",
+   "road": "A6",
+   "km": 0.28,
+   "mvkm": 0.5,
+   "ksi": 0.5,
+   "rate": 104.7,
+   "rate_eb": 22.1
+  },
+  {
+   "id": "17926",
+   "road": "A6",
+   "km": 0.5,
+   "mvkm": 2.9,
+   "ksi": 1,
+   "rate": 33.9,
+   "rate_eb": 21.2
+  },
+  {
+   "id": "17932",
+   "road": "A572",
+   "km": 1.23,
+   "mvkm": 5.5,
+   "ksi": 1.5,
+   "rate": 27.3,
+   "rate_eb": 20.7
+  },
+  {
+   "id": "27751",
+   "road": "A5063",
+   "km": 0.76,
+   "mvkm": 7.3,
+   "ksi": 1.75,
+   "rate": 24.1,
+   "rate_eb": 19.4
+  },
+  {
+   "id": "46581",
+   "road": "A57",
+   "km": 1.82,
+   "mvkm": 5.3,
+   "ksi": 1.25,
+   "rate": 23.7,
+   "rate_eb": 17.9
+  },
+  {
+   "id": "56511",
+   "road": "A576",
+   "km": 0.85,
+   "mvkm": 6,
+   "ksi": 1.25,
+   "rate": 20.8,
+   "rate_eb": 16.3
+  },
+  {
+   "id": "77863",
+   "road": "A572",
+   "km": 0.96,
+   "mvkm": 4.7,
+   "ksi": 1,
+   "rate": 21.3,
+   "rate_eb": 15.7
+  }
+ ]
+}

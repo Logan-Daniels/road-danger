@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "reading",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 583,
+  "stretches": 42,
+  "count_points": 48,
+  "road_km": 37.3,
+  "dft_link_km": 38.1,
+  "major_collisions": 2547,
+  "matched_collisions": 2364,
+  "matched_share": 92.8,
+  "median_match_m": 3.8
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 8.28,
+  "mvkm_a_year": 312,
+  "stretches": 39
+ },
+ "top_ksi": [
+  {
+   "id": "46955",
+   "road": "A329",
+   "km": 1.65,
+   "mvkm": 9.7,
+   "ksi": 4.73,
+   "rate": 48.6,
+   "rate_eb": 40.8
+  },
+  {
+   "id": "6924",
+   "road": "A329",
+   "km": 1.62,
+   "mvkm": 7.4,
+   "ksi": 2.57,
+   "rate": 34.7,
+   "rate_eb": 28.4
+  },
+  {
+   "id": "6127",
+   "road": "A4",
+   "km": 1.07,
+   "mvkm": 9.9,
+   "ksi": 2.19,
+   "rate": 22.2,
+   "rate_eb": 19.6
+  },
+  {
+   "id": "56881",
+   "road": "A329",
+   "km": 1.37,
+   "mvkm": 5.1,
+   "ksi": 1.21,
+   "rate": 23.8,
+   "rate_eb": 18.9
+  },
+  {
+   "id": "88063",
+   "road": "A329",
+   "km": 0.04,
+   "mvkm": 0.3,
+   "ksi": 0.25,
+   "rate": 86.2,
+   "rate_eb": 16.9
+  },
+  {
+   "id": "18632",
+   "road": "A329",
+   "km": 0.75,
+   "mvkm": 8.2,
+   "ksi": 1.56,
+   "rate": 19.1,
+   "rate_eb": 16.7
+  },
+  {
+   "id": "16878",
+   "road": "A327",
+   "km": 0.41,
+   "mvkm": 2.3,
+   "ksi": 0.54,
+   "rate": 23.1,
+   "rate_eb": 15.7
+  },
+  {
+   "id": "6921",
+   "road": "A327",
+   "km": 1.14,
+   "mvkm": 5.3,
+   "ksi": 0.89,
+   "rate": 16.6,
+   "rate_eb": 14.1
+  },
+  {
+   "id": "74216",
+   "road": "A4",
+   "km": 0.45,
+   "mvkm": 1.1,
+   "ksi": 0.28,
+   "rate": 25.1,
+   "rate_eb": 13.7
+  },
+  {
+   "id": "56974",
+   "road": "A327",
+   "km": 0.56,
+   "mvkm": 3.4,
+   "ksi": 0.55,
+   "rate": 16.1,
+   "rate_eb": 12.9
+  }
+ ]
+}

@@ -42,6 +42,15 @@ CITIES = {
     "derby": {"name": "Derby", "lad": "E06000015", "nation": "England", "centre": [52.9225, -1.4746], "council": "Derby City Council"},
     "southampton": {"name": "Southampton", "lad": "E06000045", "nation": "England", "centre": [50.9097, -1.4044], "council": "Southampton City Council"},
     "swansea": {"name": "Swansea", "lad": "W06000011", "nation": "Wales", "centre": [51.6214, -3.9436], "council": "City and County of Swansea Council"},
+    "sunderland": {"name": "Sunderland", "lad": "E08000024", "nation": "England", "centre": [54.9069, -1.3838], "council": "Sunderland City Council"},
+    "salford": {"name": "Salford", "lad": "E08000006", "nation": "England", "centre": [53.4875, -2.2901], "council": "Salford City Council"},
+    "york": {"name": "York", "lad": "E06000014", "nation": "England", "centre": [53.9600, -1.0873], "council": "City of York Council"},
+    "miltonkeynes": {"name": "Milton Keynes", "lad": "E06000042", "nation": "England", "centre": [52.0406, -0.7594], "council": "Milton Keynes City Council"},
+    "reading": {"name": "Reading", "lad": "E06000038", "nation": "England", "centre": [51.4543, -0.9781], "council": "Reading Borough Council"},
+    "luton": {"name": "Luton", "lad": "E06000032", "nation": "England", "centre": [51.8787, -0.4200], "council": "Luton Borough Council"},
+    # two-tier districts (Oxford, Cambridge, Norwich, Exeter) are left out: DfT's traffic counts are filed under their
+    # county, so the builder finds no counted roads inside them
+    "newport": {"name": "Newport", "lad": "W06000022", "nation": "Wales", "centre": [51.5842, -2.9977], "council": "Newport City Council"},
 }
 ONS = "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services"
 WARDS = f"{ONS}/Wards_December_2011_GCB_EW_2022/FeatureServer/0"
