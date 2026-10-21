@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "swansea",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 757,
+  "stretches": 42,
+  "count_points": 43,
+  "road_km": 104.4,
+  "dft_link_km": 130.2,
+  "major_collisions": 2094,
+  "matched_collisions": 1899,
+  "matched_share": 90.7,
+  "median_match_m": 5
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 1.27,
+  "mvkm_a_year": 941,
+  "stretches": 40
+ },
+ "top_ksi": [
+  {
+   "id": "73234",
+   "road": "A484",
+   "km": 1.97,
+   "mvkm": 8.9,
+   "ksi": 1.3,
+   "rate": 14.6,
+   "rate_eb": 8.3
+  },
+  {
+   "id": "40522",
+   "road": "A48",
+   "km": 2.49,
+   "mvkm": 6.9,
+   "ksi": 0.81,
+   "rate": 11.7,
+   "rate_eb": 6.1
+  },
+  {
+   "id": "10522",
+   "road": "A48",
+   "km": 1.95,
+   "mvkm": 5,
+   "ksi": 0.55,
+   "rate": 11,
+   "rate_eb": 5
+  },
+  {
+   "id": "99822",
+   "road": "A483",
+   "km": 2.11,
+   "mvkm": 12.2,
+   "ksi": 0.84,
+   "rate": 6.9,
+   "rate_eb": 4.7
+  },
+  {
+   "id": "97396",
+   "road": "A4067",
+   "km": 1.21,
+   "mvkm": 16,
+   "ksi": 1.63,
+   "rate": 10.2,
+   "rate_eb": 4.2
+  },
+  {
+   "id": "50584",
+   "road": "A4067",
+   "km": 3.67,
+   "mvkm": 43.4,
+   "ksi": 1.54,
+   "rate": 3.5,
+   "rate_eb": 3.2
+  },
+  {
+   "id": "10653",
+   "road": "A4118",
+   "km": 7.03,
+   "mvkm": 6,
+   "ksi": 0.32,
+   "rate": 5.3,
+   "rate_eb": 3
+  },
+  {
+   "id": "80626",
+   "road": "A4240",
+   "km": 1.89,
+   "mvkm": 4.8,
+   "ksi": 0.28,
+   "rate": 5.7,
+   "rate_eb": 2.9
+  },
+  {
+   "id": "93059",
+   "road": "A4118",
+   "km": 2.38,
+   "mvkm": 12.1,
+   "ksi": 0.45,
+   "rate": 3.8,
+   "rate_eb": 2.8
+  },
+  {
+   "id": "50596",
+   "road": "A483",
+   "km": 2.07,
+   "mvkm": 18.5,
+   "ksi": 0.61,
+   "rate": 3.3,
+   "rate_eb": 2.7
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "hull",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 609,
+  "stretches": 46,
+  "count_points": 52,
+  "road_km": 45.2,
+  "dft_link_km": 64,
+  "major_collisions": 3987,
+  "matched_collisions": 3878,
+  "matched_share": 97.3,
+  "median_match_m": 4.5
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 12.76,
+  "mvkm_a_year": 373,
+  "stretches": 41
+ },
+ "top_ksi": [
+  {
+   "id": "6713",
+   "road": "A165",
+   "km": 1.99,
+   "mvkm": 10.2,
+   "ksi": 6.75,
+   "rate": 65.9,
+   "rate_eb": 58.6
+  },
+  {
+   "id": "28714",
+   "road": "A165",
+   "km": 0.54,
+   "mvkm": 3,
+   "ksi": 1.5,
+   "rate": 50,
+   "rate_eb": 36.9
+  },
+  {
+   "id": "56339",
+   "road": "A165",
+   "km": 0.75,
+   "mvkm": 2.8,
+   "ksi": 1.25,
+   "rate": 44.9,
+   "rate_eb": 33
+  },
+  {
+   "id": "94168",
+   "road": "A1105",
+   "km": 0.86,
+   "mvkm": 5.1,
+   "ksi": 2,
+   "rate": 38.9,
+   "rate_eb": 32.6
+  },
+  {
+   "id": "89147",
+   "road": "A1033",
+   "km": 0.44,
+   "mvkm": 1.4,
+   "ksi": 0.75,
+   "rate": 54.2,
+   "rate_eb": 31.8
+  },
+  {
+   "id": "28417",
+   "road": "A1079",
+   "km": 0.8,
+   "mvkm": 4.1,
+   "ksi": 1.25,
+   "rate": 30.3,
+   "rate_eb": 25.3
+  },
+  {
+   "id": "37579",
+   "road": "A1079",
+   "km": 3.28,
+   "mvkm": 18,
+   "ksi": 4.75,
+   "rate": 26.3,
+   "rate_eb": 25.2
+  },
+  {
+   "id": "57095",
+   "road": "A1165",
+   "km": 0.7,
+   "mvkm": 3.6,
+   "ksi": 1,
+   "rate": 28,
+   "rate_eb": 23.2
+  },
+  {
+   "id": "26732",
+   "road": "A165",
+   "km": 1.81,
+   "mvkm": 12.3,
+   "ksi": 3,
+   "rate": 24.4,
+   "rate_eb": 23.1
+  },
+  {
+   "id": "70047",
+   "road": "A1033",
+   "km": 0.83,
+   "mvkm": 5.3,
+   "ksi": 1.33,
+   "rate": 24.9,
+   "rate_eb": 21.4
+  }
+ ]
+}

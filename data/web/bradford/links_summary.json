@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "bradford",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 1944,
+  "stretches": 118,
+  "count_points": 119,
+  "road_km": 153.1,
+  "dft_link_km": 173.7,
+  "major_collisions": 6676,
+  "matched_collisions": 6378,
+  "matched_share": 95.5,
+  "median_match_m": 3.2
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 10.85,
+  "mvkm_a_year": 1030,
+  "stretches": 110
+ },
+ "top_ksi": [
+  {
+   "id": "89260",
+   "road": "A650",
+   "km": 0.35,
+   "mvkm": 0.4,
+   "ksi": 1,
+   "rate": 233.9,
+   "rate_eb": 45.3
+  },
+  {
+   "id": "37883",
+   "road": "A629",
+   "km": 1.07,
+   "mvkm": 8.5,
+   "ksi": 4.25,
+   "rate": 49.9,
+   "rate_eb": 41.5
+  },
+  {
+   "id": "27427",
+   "road": "A647",
+   "km": 1.77,
+   "mvkm": 5.1,
+   "ksi": 3,
+   "rate": 58.4,
+   "rate_eb": 40.5
+  },
+  {
+   "id": "57437",
+   "road": "A6177",
+   "km": 2.25,
+   "mvkm": 10.2,
+   "ksi": 4.75,
+   "rate": 46.4,
+   "rate_eb": 39.8
+  },
+  {
+   "id": "73122",
+   "road": "A6033",
+   "km": 7.05,
+   "mvkm": 5,
+   "ksi": 2.25,
+   "rate": 45.2,
+   "rate_eb": 34.2
+  },
+  {
+   "id": "37480",
+   "road": "A650",
+   "km": 2.25,
+   "mvkm": 13.1,
+   "ksi": 5,
+   "rate": 38.2,
+   "rate_eb": 34.1
+  },
+  {
+   "id": "17365",
+   "road": "A650",
+   "km": 1.32,
+   "mvkm": 7,
+   "ksi": 2.75,
+   "rate": 39.2,
+   "rate_eb": 32.1
+  },
+  {
+   "id": "70042",
+   "road": "A6181",
+   "km": 0.27,
+   "mvkm": 2.4,
+   "ksi": 1.25,
+   "rate": 51.2,
+   "rate_eb": 31.5
+  },
+  {
+   "id": "56848",
+   "road": "A647",
+   "km": 1.53,
+   "mvkm": 9.4,
+   "ksi": 3.25,
+   "rate": 34.5,
+   "rate_eb": 29.8
+  },
+  {
+   "id": "47842",
+   "road": "A6176",
+   "km": 1.88,
+   "mvkm": 6.3,
+   "ksi": 2.25,
+   "rate": 35.9,
+   "rate_eb": 29.1
+  }
+ ]
+}

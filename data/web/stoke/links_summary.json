@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "stoke",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 1308,
+  "stretches": 97,
+  "count_points": 102,
+  "road_km": 99.9,
+  "dft_link_km": 107.3,
+  "major_collisions": 4121,
+  "matched_collisions": 3716,
+  "matched_share": 90.2,
+  "median_match_m": 4.4
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 3.48,
+  "mvkm_a_year": 777,
+  "stretches": 93
+ },
+ "top_ksi": [
+  {
+   "id": "26531",
+   "road": "A50",
+   "km": 0.76,
+   "mvkm": 4.1,
+   "ksi": 1.25,
+   "rate": 30.3,
+   "rate_eb": 14.2
+  },
+  {
+   "id": "99215",
+   "road": "A50",
+   "km": 1.23,
+   "mvkm": 5.3,
+   "ksi": 1,
+   "rate": 19,
+   "rate_eb": 10.6
+  },
+  {
+   "id": "38231",
+   "road": "A52",
+   "km": 1.26,
+   "mvkm": 16.1,
+   "ksi": 2,
+   "rate": 12.4,
+   "rate_eb": 9.9
+  },
+  {
+   "id": "99214",
+   "road": "A520",
+   "km": 2.12,
+   "mvkm": 8.6,
+   "ksi": 1.25,
+   "rate": 14.5,
+   "rate_eb": 9.9
+  },
+  {
+   "id": "74895",
+   "road": "A5272",
+   "km": 4.66,
+   "mvkm": 23.1,
+   "ksi": 2.5,
+   "rate": 10.8,
+   "rate_eb": 9.3
+  },
+  {
+   "id": "70277",
+   "road": "A5007",
+   "km": 1.07,
+   "mvkm": 5.9,
+   "ksi": 0.75,
+   "rate": 12.7,
+   "rate_eb": 8
+  },
+  {
+   "id": "74585",
+   "road": "A50",
+   "km": 1.44,
+   "mvkm": 6.4,
+   "ksi": 0.75,
+   "rate": 11.8,
+   "rate_eb": 7.7
+  },
+  {
+   "id": "48214",
+   "road": "A5006",
+   "km": 1.29,
+   "mvkm": 3.6,
+   "ksi": 0.5,
+   "rate": 13.7,
+   "rate_eb": 7.3
+  },
+  {
+   "id": "82001",
+   "road": "A5006",
+   "km": 0.16,
+   "mvkm": 0.3,
+   "ksi": 0.25,
+   "rate": 74.1,
+   "rate_eb": 7.1
+  },
+  {
+   "id": "74894",
+   "road": "A520",
+   "km": 0.85,
+   "mvkm": 3.9,
+   "ksi": 0.5,
+   "rate": 12.9,
+   "rate_eb": 7.1
+  }
+ ]
+}

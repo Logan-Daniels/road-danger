@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "coventry",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 632,
+  "stretches": 49,
+  "count_points": 49,
+  "road_km": 52.8,
+  "dft_link_km": 81.3,
+  "major_collisions": 2382,
+  "matched_collisions": 2126,
+  "matched_share": 89.3,
+  "median_match_m": 4.1
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 2.6,
+  "mvkm_a_year": 677,
+  "stretches": 45
+ },
+ "top_ksi": [
+  {
+   "id": "58401",
+   "road": "A4600",
+   "km": 1.38,
+   "mvkm": 7.6,
+   "ksi": 2.5,
+   "rate": 33,
+   "rate_eb": 20
+  },
+  {
+   "id": "27693",
+   "road": "A4053",
+   "km": 0.52,
+   "mvkm": 7.2,
+   "ksi": 0.75,
+   "rate": 10.5,
+   "rate_eb": 7
+  },
+  {
+   "id": "97369",
+   "road": "A45",
+   "km": 1.9,
+   "mvkm": 17.8,
+   "ksi": 2,
+   "rate": 11.2,
+   "rate_eb": 6.4
+  },
+  {
+   "id": "36482",
+   "road": "A45",
+   "km": 1.3,
+   "mvkm": 12.1,
+   "ksi": 1,
+   "rate": 8.3,
+   "rate_eb": 6.1
+  },
+  {
+   "id": "26497",
+   "road": "A4600",
+   "km": 1.05,
+   "mvkm": 13.2,
+   "ksi": 1,
+   "rate": 7.6,
+   "rate_eb": 6.1
+  },
+  {
+   "id": "47156",
+   "road": "A429",
+   "km": 0.93,
+   "mvkm": 6.7,
+   "ksi": 0.5,
+   "rate": 7.4,
+   "rate_eb": 5.2
+  },
+  {
+   "id": "16446",
+   "road": "A45",
+   "km": 1.32,
+   "mvkm": 19.5,
+   "ksi": 1,
+   "rate": 5.1,
+   "rate_eb": 4.4
+  },
+  {
+   "id": "37169",
+   "road": "A428",
+   "km": 1.24,
+   "mvkm": 9.4,
+   "ksi": 0.5,
+   "rate": 5.3,
+   "rate_eb": 4.3
+  },
+  {
+   "id": "16467",
+   "road": "A4600",
+   "km": 1.84,
+   "mvkm": 17,
+   "ksi": 0.75,
+   "rate": 4.4,
+   "rate_eb": 4
+  },
+  {
+   "id": "27708",
+   "road": "A4114",
+   "km": 1.7,
+   "mvkm": 17.9,
+   "ksi": 0.75,
+   "rate": 4.2,
+   "rate_eb": 3.8
+  }
+ ]
+}

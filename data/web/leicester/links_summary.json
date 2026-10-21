@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "leicester",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 1034,
+  "stretches": 68,
+  "count_points": 70,
+  "road_km": 70.1,
+  "dft_link_km": 101,
+  "major_collisions": 4839,
+  "matched_collisions": 4670,
+  "matched_share": 96.5,
+  "median_match_m": 4.5
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 7.41,
+  "mvkm_a_year": 601,
+  "stretches": 59
+ },
+ "top_ksi": [
+  {
+   "id": "56161",
+   "road": "A6",
+   "km": 0.63,
+   "mvkm": 5.6,
+   "ksi": 2.36,
+   "rate": 41.9,
+   "rate_eb": 27.3
+  },
+  {
+   "id": "91144",
+   "road": "A607",
+   "km": 0.69,
+   "mvkm": 4.9,
+   "ksi": 1.99,
+   "rate": 41,
+   "rate_eb": 25.5
+  },
+  {
+   "id": "26515",
+   "road": "A47",
+   "km": 0.83,
+   "mvkm": 4.8,
+   "ksi": 1.56,
+   "rate": 32.8,
+   "rate_eb": 21
+  },
+  {
+   "id": "6505",
+   "road": "A47",
+   "km": 0.91,
+   "mvkm": 7.7,
+   "ksi": 1.83,
+   "rate": 23.8,
+   "rate_eb": 18.1
+  },
+  {
+   "id": "48777",
+   "road": "A5460",
+   "km": 2.04,
+   "mvkm": 18.6,
+   "ksi": 3.74,
+   "rate": 20.1,
+   "rate_eb": 17.8
+  },
+  {
+   "id": "37166",
+   "road": "A426",
+   "km": 1.52,
+   "mvkm": 8.1,
+   "ksi": 2.13,
+   "rate": 26.3,
+   "rate_eb": 16.7
+  },
+  {
+   "id": "56456",
+   "road": "A47",
+   "km": 1.07,
+   "mvkm": 7.1,
+   "ksi": 1.55,
+   "rate": 21.8,
+   "rate_eb": 16.5
+  },
+  {
+   "id": "46522",
+   "road": "A47",
+   "km": 1.11,
+   "mvkm": 7.3,
+   "ksi": 1.28,
+   "rate": 17.4,
+   "rate_eb": 13.8
+  },
+  {
+   "id": "18320",
+   "road": "A594",
+   "km": 0.69,
+   "mvkm": 4.8,
+   "ksi": 0.77,
+   "rate": 16.2,
+   "rate_eb": 12.1
+  },
+  {
+   "id": "57072",
+   "road": "A426",
+   "km": 1.37,
+   "mvkm": 7.3,
+   "ksi": 1.03,
+   "rate": 14.2,
+   "rate_eb": 11.7
+  }
+ ]
+}

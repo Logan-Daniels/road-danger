@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "southampton",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 666,
+  "stretches": 55,
+  "count_points": 57,
+  "road_km": 56.1,
+  "dft_link_km": 64.3,
+  "major_collisions": 3813,
+  "matched_collisions": 3509,
+  "matched_share": 92,
+  "median_match_m": 3.9
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 7.62,
+  "mvkm_a_year": 440,
+  "stretches": 50
+ },
+ "top_ksi": [
+  {
+   "id": "46963",
+   "road": "A3024",
+   "km": 1.74,
+   "mvkm": 14.2,
+   "ksi": 3.26,
+   "rate": 23,
+   "rate_eb": 19.4
+  },
+  {
+   "id": "99871",
+   "road": "A3024",
+   "km": 1.42,
+   "mvkm": 7.5,
+   "ksi": 1.84,
+   "rate": 24.5,
+   "rate_eb": 18.3
+  },
+  {
+   "id": "7580",
+   "road": "A3057",
+   "km": 3.02,
+   "mvkm": 11.4,
+   "ksi": 2.53,
+   "rate": 22.2,
+   "rate_eb": 18.1
+  },
+  {
+   "id": "99872",
+   "road": "A335",
+   "km": 2.52,
+   "mvkm": 13.2,
+   "ksi": 2.79,
+   "rate": 21.1,
+   "rate_eb": 17.8
+  },
+  {
+   "id": "16340",
+   "road": "A35",
+   "km": 0.86,
+   "mvkm": 4.6,
+   "ksi": 1.19,
+   "rate": 25.7,
+   "rate_eb": 16.9
+  },
+  {
+   "id": "17532",
+   "road": "A33",
+   "km": 0.44,
+   "mvkm": 2.3,
+   "ksi": 0.7,
+   "rate": 30.6,
+   "rate_eb": 15.5
+  },
+  {
+   "id": "90216",
+   "road": "A33",
+   "km": 1.01,
+   "mvkm": 5.9,
+   "ksi": 1.18,
+   "rate": 20.1,
+   "rate_eb": 14.8
+  },
+  {
+   "id": "18113",
+   "road": "A3035",
+   "km": 1.39,
+   "mvkm": 4.2,
+   "ksi": 0.92,
+   "rate": 21.9,
+   "rate_eb": 14.6
+  },
+  {
+   "id": "37658",
+   "road": "A3025",
+   "km": 2.75,
+   "mvkm": 18.1,
+   "ksi": 2.77,
+   "rate": 15.3,
+   "rate_eb": 13.8
+  },
+  {
+   "id": "27635",
+   "road": "A3057",
+   "km": 1.34,
+   "mvkm": 5.5,
+   "ksi": 0.93,
+   "rate": 16.8,
+   "rate_eb": 12.7
+  }
+ ]
+}

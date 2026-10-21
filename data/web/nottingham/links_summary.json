@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "nottingham",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 1019,
+  "stretches": 89,
+  "count_points": 93,
+  "road_km": 73.3,
+  "dft_link_km": 79.6,
+  "major_collisions": 6608,
+  "matched_collisions": 6150,
+  "matched_share": 93.1,
+  "median_match_m": 3.6
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 10.01,
+  "mvkm_a_year": 724,
+  "stretches": 88
+ },
+ "top_ksi": [
+  {
+   "id": "38358",
+   "road": "A6008",
+   "km": 0.24,
+   "mvkm": 0.3,
+   "ksi": 1.5,
+   "rate": 483.9,
+   "rate_eb": 184.1
+  },
+  {
+   "id": "48497",
+   "road": "A60",
+   "km": 0.25,
+   "mvkm": 0.1,
+   "ksi": 1,
+   "rate": 909.1,
+   "rate_eb": 163.7
+  },
+  {
+   "id": "75223",
+   "road": "A6008",
+   "km": 0.3,
+   "mvkm": 0.3,
+   "ksi": 1,
+   "rate": 388.3,
+   "rate_eb": 133.2
+  },
+  {
+   "id": "48221",
+   "road": "A60",
+   "km": 0.82,
+   "mvkm": 2.4,
+   "ksi": 3.5,
+   "rate": 147.8,
+   "rate_eb": 122.5
+  },
+  {
+   "id": "75220",
+   "road": "A60",
+   "km": 0.26,
+   "mvkm": 0.4,
+   "ksi": 0.75,
+   "rate": 191.1,
+   "rate_eb": 86.8
+  },
+  {
+   "id": "75218",
+   "road": "A610",
+   "km": 0.3,
+   "mvkm": 1,
+   "ksi": 1,
+   "rate": 95.7,
+   "rate_eb": 66.7
+  },
+  {
+   "id": "90176",
+   "road": "A60",
+   "km": 0.23,
+   "mvkm": 1.5,
+   "ksi": 1.25,
+   "rate": 86.1,
+   "rate_eb": 65.6
+  },
+  {
+   "id": "28415",
+   "road": "A6008",
+   "km": 0.33,
+   "mvkm": 0.3,
+   "ksi": 0.5,
+   "rate": 157.5,
+   "rate_eb": 65
+  },
+  {
+   "id": "18325",
+   "road": "A6008",
+   "km": 0.69,
+   "mvkm": 1.5,
+   "ksi": 1.25,
+   "rate": 82.2,
+   "rate_eb": 63.5
+  },
+  {
+   "id": "46610",
+   "road": "A6008",
+   "km": 0.11,
+   "mvkm": 0.8,
+   "ksi": 0.75,
+   "rate": 93.8,
+   "rate_eb": 60.2
+  }
+ ]
+}

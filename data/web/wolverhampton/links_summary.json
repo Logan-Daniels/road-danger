@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "wolverhampton",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 813,
+  "stretches": 54,
+  "count_points": 54,
+  "road_km": 60,
+  "dft_link_km": 82.2,
+  "major_collisions": 3273,
+  "matched_collisions": 3171,
+  "matched_share": 96.9,
+  "median_match_m": 3.1
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 8.13,
+  "mvkm_a_year": 411,
+  "stretches": 47
+ },
+ "top_ksi": [
+  {
+   "id": "48346",
+   "road": "A4150",
+   "km": 0.41,
+   "mvkm": 5.3,
+   "ksi": 1.5,
+   "rate": 28.4,
+   "rate_eb": 14.3
+  },
+  {
+   "id": "47902",
+   "road": "A4039",
+   "km": 1.18,
+   "mvkm": 8.8,
+   "ksi": 2,
+   "rate": 22.7,
+   "rate_eb": 14.3
+  },
+  {
+   "id": "37727",
+   "road": "A4039",
+   "km": 1.01,
+   "mvkm": 7.2,
+   "ksi": 1.75,
+   "rate": 24.3,
+   "rate_eb": 14.2
+  },
+  {
+   "id": "88060",
+   "road": "A4123",
+   "km": 0.79,
+   "mvkm": 4,
+   "ksi": 1,
+   "rate": 24.7,
+   "rate_eb": 12.3
+  },
+  {
+   "id": "99405",
+   "road": "A463",
+   "km": 2.06,
+   "mvkm": 17.6,
+   "ksi": 2.25,
+   "rate": 12.8,
+   "rate_eb": 10.9
+  },
+  {
+   "id": "88057",
+   "road": "A4150",
+   "km": 0.13,
+   "mvkm": 1.5,
+   "ksi": 0.5,
+   "rate": 32.6,
+   "rate_eb": 10.9
+  },
+  {
+   "id": "47704",
+   "road": "A4126",
+   "km": 0.99,
+   "mvkm": 2.6,
+   "ksi": 0.5,
+   "rate": 19.4,
+   "rate_eb": 10.1
+  },
+  {
+   "id": "74020",
+   "road": "A4098",
+   "km": 0.05,
+   "mvkm": 0.2,
+   "ksi": 0.25,
+   "rate": 120.5,
+   "rate_eb": 10
+  },
+  {
+   "id": "46453",
+   "road": "A41",
+   "km": 2.55,
+   "mvkm": 11.1,
+   "ksi": 1.25,
+   "rate": 11.2,
+   "rate_eb": 9.6
+  },
+  {
+   "id": "99404",
+   "road": "A463",
+   "km": 1.13,
+   "mvkm": 14,
+   "ksi": 1.5,
+   "rate": 10.7,
+   "rate_eb": 9.5
+  }
+ ]
+}

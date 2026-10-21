@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "plymouth",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 569,
+  "stretches": 48,
+  "count_points": 49,
+  "road_km": 47,
+  "dft_link_km": 80.1,
+  "major_collisions": 2153,
+  "matched_collisions": 2033,
+  "matched_share": 94.4,
+  "median_match_m": 6.1
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 2.6,
+  "mvkm_a_year": 507,
+  "stretches": 34
+ },
+ "top_ksi": [
+  {
+   "id": "8077",
+   "road": "A374",
+   "km": 0.32,
+   "mvkm": 3.1,
+   "ksi": 0.75,
+   "rate": 24.5,
+   "rate_eb": 8.7
+  },
+  {
+   "id": "47065",
+   "road": "A3064",
+   "km": 2.29,
+   "mvkm": 9.7,
+   "ksi": 1.25,
+   "rate": 12.9,
+   "rate_eb": 8.3
+  },
+  {
+   "id": "94195",
+   "road": "A374",
+   "km": 1.02,
+   "mvkm": 5.2,
+   "ksi": 0.75,
+   "rate": 14.5,
+   "rate_eb": 7.3
+  },
+  {
+   "id": "16994",
+   "road": "A386",
+   "km": 0.86,
+   "mvkm": 10.8,
+   "ksi": 1,
+   "rate": 9.2,
+   "rate_eb": 6.4
+  },
+  {
+   "id": "8323",
+   "road": "A374",
+   "km": 0.39,
+   "mvkm": 4.5,
+   "ksi": 0.5,
+   "rate": 11.2,
+   "rate_eb": 5.7
+  },
+  {
+   "id": "74522",
+   "road": "A374",
+   "km": 0.5,
+   "mvkm": 6,
+   "ksi": 0.5,
+   "rate": 8.4,
+   "rate_eb": 5.1
+  },
+  {
+   "id": "38470",
+   "road": "A379",
+   "km": 0.31,
+   "mvkm": 1.3,
+   "ksi": 0.25,
+   "rate": 18.9,
+   "rate_eb": 4.9
+  },
+  {
+   "id": "90147",
+   "road": "A386",
+   "km": 0.67,
+   "mvkm": 6.9,
+   "ksi": 0.5,
+   "rate": 7.2,
+   "rate_eb": 4.8
+  },
+  {
+   "id": "38488",
+   "road": "A374",
+   "km": 0.61,
+   "mvkm": 7.2,
+   "ksi": 0.5,
+   "rate": 7,
+   "rate_eb": 4.7
+  },
+  {
+   "id": "28105",
+   "road": "A374",
+   "km": 0.39,
+   "mvkm": 3,
+   "ksi": 0.25,
+   "rate": 8.3,
+   "rate_eb": 4.2
+  }
+ ]
+}

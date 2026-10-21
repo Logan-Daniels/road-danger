@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "derby",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 757,
+  "stretches": 75,
+  "count_points": 89,
+  "road_km": 67.4,
+  "dft_link_km": 86.1,
+  "major_collisions": 3936,
+  "matched_collisions": 3700,
+  "matched_share": 94,
+  "median_match_m": 5
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 6.5,
+  "mvkm_a_year": 638,
+  "stretches": 65
+ },
+ "top_ksi": [
+  {
+   "id": "37405",
+   "road": "A608",
+   "km": 2.99,
+   "mvkm": 10.4,
+   "ksi": 2.62,
+   "rate": 25.3,
+   "rate_eb": 19.4
+  },
+  {
+   "id": "81247",
+   "road": "A601",
+   "km": 0.42,
+   "mvkm": 8.3,
+   "ksi": 2.01,
+   "rate": 24.2,
+   "rate_eb": 17.8
+  },
+  {
+   "id": "27256",
+   "road": "A514",
+   "km": 1.64,
+   "mvkm": 10.2,
+   "ksi": 2.15,
+   "rate": 21.1,
+   "rate_eb": 16.5
+  },
+  {
+   "id": "47986",
+   "road": "A601",
+   "km": 0.34,
+   "mvkm": 3.5,
+   "ksi": 1.01,
+   "rate": 28.8,
+   "rate_eb": 16
+  },
+  {
+   "id": "37288",
+   "road": "A516",
+   "km": 1.18,
+   "mvkm": 7.5,
+   "ksi": 1.58,
+   "rate": 21.1,
+   "rate_eb": 15.5
+  },
+  {
+   "id": "90172",
+   "road": "A52",
+   "km": 0.22,
+   "mvkm": 1.1,
+   "ksi": 0.57,
+   "rate": 51.3,
+   "rate_eb": 15.1
+  },
+  {
+   "id": "75410",
+   "road": "A52",
+   "km": 0.69,
+   "mvkm": 2.9,
+   "ksi": 0.8,
+   "rate": 27.4,
+   "rate_eb": 14.5
+  },
+  {
+   "id": "27766",
+   "road": "A5111",
+   "km": 0.73,
+   "mvkm": 4.7,
+   "ksi": 1.01,
+   "rate": 21.5,
+   "rate_eb": 14
+  },
+  {
+   "id": "81246",
+   "road": "A6",
+   "km": 2.53,
+   "mvkm": 11,
+   "ksi": 1.85,
+   "rate": 16.8,
+   "rate_eb": 13.7
+  },
+  {
+   "id": "93188",
+   "road": "A601",
+   "km": 0.33,
+   "mvkm": 1.5,
+   "ksi": 0.54,
+   "rate": 35.1,
+   "rate_eb": 13.5
+  }
+ ]
+}

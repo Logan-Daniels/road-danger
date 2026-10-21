@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "brighton",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 693,
+  "stretches": 52,
+  "count_points": 54,
+  "road_km": 60,
+  "dft_link_km": 62.4,
+  "major_collisions": 4790,
+  "matched_collisions": 4742,
+  "matched_share": 99,
+  "median_match_m": 4.6
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 11.22,
+  "mvkm_a_year": 599,
+  "stretches": 44
+ },
+ "top_ksi": [
+  {
+   "id": "94234",
+   "road": "A23",
+   "km": 0.22,
+   "mvkm": 0.7,
+   "ksi": 1.5,
+   "rate": 203.4,
+   "rate_eb": 104.5
+  },
+  {
+   "id": "93054",
+   "road": "A23",
+   "km": 0.11,
+   "mvkm": 0.1,
+   "ksi": 0.75,
+   "rate": 625,
+   "rate_eb": 92.9
+  },
+  {
+   "id": "56277",
+   "road": "A23",
+   "km": 0.24,
+   "mvkm": 0.7,
+   "ksi": 1.25,
+   "rate": 180.5,
+   "rate_eb": 90.7
+  },
+  {
+   "id": "93057",
+   "road": "A23",
+   "km": 0.17,
+   "mvkm": 0.5,
+   "ksi": 1,
+   "rate": 218.6,
+   "rate_eb": 87.8
+  },
+  {
+   "id": "18236",
+   "road": "A270",
+   "km": 0.63,
+   "mvkm": 0.9,
+   "ksi": 1.25,
+   "rate": 137,
+   "rate_eb": 79
+  },
+  {
+   "id": "93056",
+   "road": "A23",
+   "km": 0.27,
+   "mvkm": 0.7,
+   "ksi": 0.75,
+   "rate": 105.3,
+   "rate_eb": 56.1
+  },
+  {
+   "id": "6299",
+   "road": "A2010",
+   "km": 2.23,
+   "mvkm": 5.9,
+   "ksi": 3.5,
+   "rate": 58.9,
+   "rate_eb": 53.4
+  },
+  {
+   "id": "80486",
+   "road": "A270",
+   "km": 0.09,
+   "mvkm": 0.5,
+   "ksi": 0.5,
+   "rate": 101.5,
+   "rate_eb": 46.1
+  },
+  {
+   "id": "80485",
+   "road": "A23",
+   "km": 0.68,
+   "mvkm": 3.3,
+   "ksi": 1.75,
+   "rate": 53.6,
+   "rate_eb": 45.4
+  },
+  {
+   "id": "57674",
+   "road": "A270",
+   "km": 1.07,
+   "mvkm": 4.4,
+   "ksi": 2.25,
+   "rate": 51.1,
+   "rate_eb": 45.1
+  }
+ ]
+}
