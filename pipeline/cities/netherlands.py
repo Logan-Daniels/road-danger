@@ -43,6 +43,11 @@ CITIES = {
     "almere": {"name": "Almere", "gme": [34], "centre": [52.3508, 5.2647]},
     "breda": {"name": "Breda", "gme": [758], "centre": [51.5719, 4.7683]},
     "nijmegen": {"name": "Nijmegen", "gme": [268], "centre": [51.8126, 5.8372]},
+    "apeldoorn": {"name": "Apeldoorn", "gme": [200], "centre": [52.2112, 5.9699]},
+    "haarlem": {"name": "Haarlem", "gme": [392], "centre": [52.3874, 4.6462]},
+    "arnhem": {"name": "Arnhem", "gme": [202], "centre": [51.9851, 5.8987]},
+    "enschede": {"name": "Enschede", "gme": [153], "centre": [52.2215, 6.8937]},
+    "amersfoort": {"name": "Amersfoort", "gme": [307], "centre": [52.1561, 5.3878]},
 }
 WALK, CYCLE, RIDE = {71}, {64, 65, 66}, {31, 61, 62}  # pedestrian; bicycle, mobility scooter, e-bike; motorcycle, moped
 MOTOR = {1, 11, 21, 22, 23, 24, 41, 51, 63}  # car, van, lorry, tractor units, bus, farm vehicle, train or tram, microcar

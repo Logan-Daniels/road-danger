@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "slug": "haarlem",
+ "name": "Haarlem",
+ "country": "Netherlands",
+ "country_code": "NL",
+ "centre": [
+  52.3874,
+  4.6462
+ ],
+ "counts": "collisions",
+ "totals": "collisions",
+ "boundary": {
+  "description": "The municipality of Haarlem, mapped by its CBS wijken (districts)",
+  "source": "CBS, Wijk- en buurtkaart 2024, via PDOK",
+  "url": "https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2024"
+ },
+ "population": {
+  "value": 167635,
+  "year": 2024,
+  "source": "CBS, Kerncijfers wijken en buurten 2024 (residents on 1 January 2024)",
+  "url": "https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2024",
+  "when": "1 January 2024"
+ },
+ "years": [
+  2016,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Fatal accident: someone died within 30 days (BRON's 'dodelijk')",
+  "fatal_days": 30,
+  "slight": "Injury accident: someone was hurt and nobody died (the public file doesn't separate serious injuries)",
+  "reported": "Road accidents registered by the police in BRON, published by Rijkswaterstaat",
+  "map": "The map and the totals count accidents, each by its worst outcome, not people"
+ },
+ "severity_map": {
+  "fatal": "AP3_CODE DOD",
+  "slight": "AP3_CODE LET (damage-only accidents, UMS, are left out)"
+ },
+ "user_map": {
+  "Pedestrian": "accidents with a pedestrian among the parties",
+  "Cyclist": "with a bicycle, e-bike or mobility scooter (and no pedestrian)",
+  "Motorcyclist": "with a motorcycle or moped",
+  "Car occupant": "every other accident between motor vehicles, buses and trams included",
+  "Other": "no vehicle or person recorded",
+  "Bus passenger": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "wijk",
+   "label": "Wijken",
+   "count": 21,
+   "boundary": "CBS wijken 2024 (PDOK)"
+  }
+ ],
+ "match": "Accidents placed in the wijk their coordinates fall in (within 150 m of an edge), from BRON's location keys",
+ "sources": [
+  {
+   "name": "Rijkswaterstaat, Verkeersongevallen: Bestand geRegistreerde Ongevallen in Nederland (BRON), 2016 to 2025",
+   "url": "https://data.overheid.nl/dataset/9841-verkeersongevallen---bestand-geregistreerde-ongevallen-nederland",
+   "licence": "CC0 1.0"
+  },
+  {
+   "name": "CBS, Wijk- en buurtkaart 2024 with Kerncijfers wijken en buurten, via PDOK",
+   "url": "https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2024",
+   "licence": "CC BY 4.0"
+  }
+ ],
+ "attribution": "Rijkswaterstaat (BRON) and CBS (Wijk- en buurtkaart 2024).",
+ "caveats": [
+  "The map and the totals count accidents, not people: an accident that killed one person and injured two counts once, as fatal. The deaths here are fatal accidents registered by the police; Statistics Netherlands' fuller count of people killed, which adds deaths from other sources, isn't published by municipality.",
+  "The police register injury accidents far less completely than fatal ones, and their registration has changed over time: Haarlem's injury accidents went from 176 in 2016 to 391 in 2025.",
+  "BRON names each accident's parties, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, then motorcyclist or moped rider, then car occupant. 0 of the 3,069 accidents have no location and are left off the map, but not out of the totals.",
+  "District populations are the residents on 1 January 2024, used for every year.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

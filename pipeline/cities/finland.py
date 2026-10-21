@@ -34,6 +34,9 @@ CITIES = {
     "tampere": {"name": "Tampere", "kunta": "837", "centre": [61.4978, 23.7610]},
     "turku": {"name": "Turku", "kunta": "853", "centre": [60.4518, 22.2666]},
     "oulu": {"name": "Oulu", "kunta": "564", "centre": [65.0121, 25.4651]},
+    "jyvaskyla": {"name": "Jyväskylä", "kunta": "179", "centre": [62.2426, 25.7473]},
+    "kuopio": {"name": "Kuopio", "kunta": "297", "centre": [62.8924, 27.6770]},
+    "lahti": {"name": "Lahti", "kunta": "398", "centre": [60.9827, 25.6612]},
 }
 # StatFin's road users, grouped like everywhere else on the page
 PX_USERS = {"JK_SS": "Pedestrian", "PP_SS": "Cyclist", "SP_SS": "Cyclist", "PL_SS": "Other", "MO_SS": "Motorcyclist", "MP_SS": "Motorcyclist",
