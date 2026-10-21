@@ -11,6 +11,7 @@ import io
 import sys
 import zipfile
 
+import geopandas as gpd
 import pandas as pd
 import requests
 
@@ -22,7 +23,8 @@ from ..common.schema import ROOT, SCHEMA_VERSION, SEVERITIES, USERS, dirs
 from ..common.summary import summarize
 from .berlin import ATLAS, frame
 from .frankfurt import GV_PAGE, official_population
-from .nrw import levels_for
+from ..common.germany import districts
+from .nrw import levels_for, numbered
 
 START, LAST, CRS = 2018, 2025, 25832
 CUT = ROOT / "data" / "raw" / "de" / "atlas_more.parquet"
@@ -32,18 +34,20 @@ CITIES = {
     "hanover": {"name": "Hanover", "local": "Hannover", "ags": "03241001", "centre": [52.3759, 9.7320]},
     "bremen": {"name": "Bremen", "ags": "04011000", "centre": [53.0793, 8.8017]},
     "mannheim": {"name": "Mannheim", "ags": "08222000", "centre": [49.4875, 8.4660]},
-    "karlsruhe": {"name": "Karlsruhe", "ags": "08212000", "centre": [49.0069, 8.4037]},
+    # flat: OSM maps the inner Stadtteile at level 10 and the incorporated villages at level 9, so the two together, without
+    # overlap, are the city's districts
+    "karlsruhe": {"name": "Karlsruhe", "ags": "08212000", "centre": [49.0069, 8.4037], "flat": True},
     "wiesbaden": {"name": "Wiesbaden", "ags": "06414000", "centre": [50.0782, 8.2398]},
     "kassel": {"name": "Kassel", "ags": "06611000", "centre": [51.3127, 9.4797]},
     "mainz": {"name": "Mainz", "ags": "07315000", "centre": [49.9929, 8.2473]},
     "kiel": {"name": "Kiel", "ags": "01002000", "centre": [54.3233, 10.1228]},
-    "chemnitz": {"name": "Chemnitz", "ags": "14511000", "centre": [50.8278, 12.9214]},
+    "chemnitz": {"name": "Chemnitz", "ags": "14511000", "centre": [50.8278, 12.9214], "flat": True},
     "magdeburg": {"name": "Magdeburg", "ags": "15003000", "centre": [52.1205, 11.6276], "big": None},  # OSM's level 9 is three slivers
     "halle": {"name": "Halle (Saale)", "ags": "15002000", "centre": [51.4969, 11.9688]},
     "erfurt": {"name": "Erfurt", "ags": "16051000", "centre": [50.9848, 11.0299]},
     "rostock": {"name": "Rostock", "ags": "13003000", "centre": [54.0924, 12.0991]},
     "braunschweig": {"name": "Braunschweig", "ags": "03101000", "centre": [52.2689, 10.5268]},
-    "freiburg": {"name": "Freiburg im Breisgau", "ags": "08311000", "centre": [47.9990, 7.8421]},
+    "freiburg": {"name": "Freiburg im Breisgau", "ags": "08311000", "centre": [47.9990, 7.8421], "flat": True},
     "lubeck": {"name": "Lübeck", "ags": "01003000", "centre": [53.8655, 10.6866]},
 }
 
@@ -77,6 +81,17 @@ def cut() -> pd.DataFrame:
     return pd.read_parquet(CUT)
 
 
+def flat_level(c: dict, raw) -> list:
+    """Level 10 districts plus what's left of the level 9 ones outside them, as one level of Stadtteile."""
+    g = districts(c["ags"], ("9", "10"), raw / "osm_districts.json").to_crs(CRS)
+    g["geometry"] = g.geometry.buffer(0)
+    small, big = g[g.level == "10"], g[g.level == "9"].copy()
+    big["geometry"] = big.geometry.difference(small.union_all())
+    big = big[big.area > 10_000]
+    both = numbered(gpd.GeoDataFrame(pd.concat([small, big]), crs=CRS).reset_index(drop=True))
+    return [("small", "Stadtteile", both)]
+
+
 def build(slug: str, all_rows: pd.DataFrame) -> None:
     c = CITIES[slug]
     raw, _, web = dirs(slug)
@@ -89,7 +104,7 @@ def build(slug: str, all_rows: pd.DataFrame) -> None:
     years = [y for y in range(START, LAST + 1) if (a.year == y).sum() > 0]
     years = years[next(i for i in range(len(years)) if years[i:] == list(range(years[i], years[-1] + 1))):]  # no gaps
     a = a[a.year.isin(years)]
-    lv = levels_for(c, raw)
+    lv = flat_level(c, raw) if c.get("flat") else levels_for(c, raw)
     if not lv:
         print(f"{c['name']}: no usable OpenStreetMap district level, skipped")
         return

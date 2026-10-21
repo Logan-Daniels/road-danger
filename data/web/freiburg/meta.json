@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "freiburg",
+ "name": "Freiburg im Breisgau",
+ "country": "Germany",
+ "country_code": "DE",
+ "centre": [
+  47.999,
+  7.8421
+ ],
+ "counts": "collisions",
+ "totals": "collisions",
+ "boundary": {
+  "description": "The city of Freiburg im Breisgau (municipality 08311000)",
+  "source": "OpenStreetMap's administrative boundaries",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "population": {
+  "value": 237460,
+  "year": 2025,
+  "source": "Destatis, Gemeindeverzeichnis: official population at 31 December 2025 (Census 2022 basis)",
+  "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html",
+  "when": "31 December 2025"
+ },
+ "years": [
+  2018,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Fatal accident: someone died within 30 days",
+  "fatal_days": 30,
+  "serious": "Accident with someone seriously injured (in hospital for at least 24 hours)",
+  "slight": "Accident with only slight injuries",
+  "reported": "Road accidents with personal injury recorded by the police, in the statistical offices' accident atlas",
+  "map": "The map and the totals count accidents, each by its worst injury, not people"
+ },
+ "severity_map": {
+  "fatal": "UKATEGORIE 1",
+  "serious": "UKATEGORIE 2",
+  "slight": "UKATEGORIE 3"
+ },
+ "user_map": {
+  "Pedestrian": "IstFuss",
+  "Cyclist": "IstRad (and no pedestrian)",
+  "Motorcyclist": "IstKrad",
+  "Other": "IstSonstig",
+  "Car occupant": "IstPKW",
+  "Bus passenger": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "small",
+   "label": "Stadtteile",
+   "count": 28,
+   "boundary": "OpenStreetMap's administrative boundaries"
+  }
+ ],
+ "match": "Accidents placed in the district their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)",
+   "url": "https://unfallatlas.statistikportal.de/",
+   "licence": "Data licence Germany – attribution – 2.0"
+  },
+  {
+   "name": "Destatis, Gemeindeverzeichnis (official population)",
+   "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html",
+   "licence": "Data licence Germany – attribution – 2.0"
+  },
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Zensus 2022, 100 m grid",
+   "url": "https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html",
+   "licence": "Data licence Germany – attribution – 2.0"
+  },
+  {
+   "name": "OpenStreetMap, administrative boundaries via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database License 1.0"
+  }
+ ],
+ "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas, Zensus 2022), Destatis, © OpenStreetMap contributors.",
+ "caveats": [
+  "The state statistics office publishes no open yearly count of people killed and injured in the city, so this map and its totals count accidents, each by its worst injury: the deaths here are fatal accidents, a little below the number of people killed.",
+  "The atlas says who was involved in each accident, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other, then car occupant.",
+  "The map's areas are OpenStreetMap's administrative boundaries, and their residents come from the 2022 Census's 100 m grid: 232,924 in all, against the official 237,460 at 31 December 2025.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

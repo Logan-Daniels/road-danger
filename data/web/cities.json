@@ -850,6 +850,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "chemnitz",
+   "name": "Chemnitz",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    50.8278,
+    12.9214
+   ],
+   "population": 245618,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5.6,
+    "deaths_per_100k": 2.28,
+    "ksi": 147.6,
+    "ksi_per_100k": 60.1
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
+   "fatal_rule": null
+  },
+  {
    "slug": "chiba",
    "name": "Chiba",
    "country": "Japan",
@@ -1338,6 +1371,39 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
+   "slug": "freiburg",
+   "name": "Freiburg im Breisgau",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    47.999,
+    7.8421
+   ],
+   "population": 237460,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 4,
+    "deaths_per_100k": 1.68,
+    "ksi": 128.8,
+    "ksi_per_100k": 54.2
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
    "fatal_rule": null
   },
   {
@@ -1856,6 +1922,39 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
+   "slug": "karlsruhe",
+   "name": "Karlsruhe",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    49.0069,
+    8.4037
+   ],
+   "population": 309050,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5.2,
+    "deaths_per_100k": 1.68,
+    "ksi": 132.2,
+    "ksi_per_100k": 42.8
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
    "fatal_rule": null
   },
   {
