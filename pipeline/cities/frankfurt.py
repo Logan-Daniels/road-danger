@@ -44,12 +44,17 @@ def official_population(raw, ags: str) -> tuple[int, str]:
     wb = openpyxl.load_workbook(fetch(GV, raw / "gv_aktuell.xlsx", {"User-Agent": "Mozilla/5.0"}), read_only=True, data_only=True)
     ws = wb[next(n for n in wb.sheetnames if n.startswith("Onlineprodukt"))]
     key, when = (ags[:2], ags[2], ags[3:5], "0000", ags[5:]), None
+    loose = None  # a municipality inside a Gemeindeverband (such as the Region Hannover's) has a VB code other than 0000
     for row in ws.iter_rows(values_only=True):
         first = next((c for c in row if c is not None), None)
         if when is None and isinstance(first, str) and (m := re.search(r"am (\d{2})\.(\d{2})\.(\d{4})", first)):
             when = f"{int(m.group(1))} {pd.Timestamp(int(m.group(3)), int(m.group(2)), 1).strftime('%B')} {m.group(3)}"
         if row[0] == "60" and tuple(row[2:7]) == key:
             return int(row[9]), when
+        if row[0] == "60" and tuple(row[2:5]) == key[:3] and row[6] == key[4] and loose is None:
+            loose = int(row[9])
+    if loose is not None:
+        return loose, when
     raise RuntimeError(f"{ags} not found in the Gemeindeverzeichnis")
 
 

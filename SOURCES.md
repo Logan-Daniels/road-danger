@@ -573,3 +573,7 @@ Statbel's geolocated accidents as for Brussels, plus:
 | Comune di Bologna, Incidenti stradali (`incidenti_new`), 2018 to 2024, by zone with boundaries | https://opendata.comune.bologna.it/explore/dataset/incidenti_new/ | CC BY 4.0 | 20 October 2026 |
 | Comune di Bologna, popolazione per quartiere zona sesso età cittadinanza luogo di nascita, serie storica | https://opendata.comune.bologna.it/explore/dataset/popolazione-per-quartiere-zona-sesso-eta-cittadinanza-provincia-di-nascita-serie/ | CC BY 4.0 | 20 October 2026 |
 | Eurostat, Census 2021 population grid (1 km), version 3 | https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids | Free reuse with attribution | 20 October 2026 |
+
+### Germany: the atlas-only cities (Stuttgart, Hanover, Bremen, Mannheim, Wiesbaden, Kassel, Mainz, Kiel, Magdeburg, Erfurt, Rostock, Braunschweig, Lübeck)
+
+The accident atlas (`https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/Unfallorte<year>_EPSG25832_CSV.zip`), the 2022 Census 100 m grid, Destatis's Gemeindeverzeichnis and OpenStreetMap, as for the other German cities (accessed 21 October 2026).

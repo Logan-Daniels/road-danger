@@ -555,6 +555,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "braunschweig",
+   "name": "Braunschweig",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    52.2689,
+    10.5268
+   ],
+   "population": 252962,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.4,
+    "deaths_per_100k": 1.34,
+    "ksi": 78.4,
+    "ksi_per_100k": 31
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
+   "fatal_rule": null
+  },
+  {
    "slug": "breda",
    "name": "Breda",
    "country": "Netherlands",
@@ -581,6 +614,39 @@
    },
    "fatal_days": 30,
    "serious": false,
+   "unit": "collisions",
+   "totals_unit": "collisions",
+   "fatal_rule": null
+  },
+  {
+   "slug": "bremen",
+   "name": "Bremen",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    53.0793,
+    8.8017
+   ],
+   "population": 586271,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 7.4,
+    "deaths_per_100k": 1.26,
+    "ksi": 224.6,
+    "ksi_per_100k": 38.3
+   },
+   "fatal_days": 30,
+   "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null
@@ -1143,6 +1209,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "erfurt",
+   "name": "Erfurt",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    50.9848,
+    11.0299
+   ],
+   "population": 218793,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.6,
+    "deaths_per_100k": 1.65,
+    "ksi": 82,
+    "ksi_per_100k": 37.5
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
+   "fatal_rule": null
+  },
+  {
    "slug": "espoo",
    "name": "Espoo",
    "country": "Finland",
@@ -1566,6 +1665,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "hanover",
+   "name": "Hanover",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    52.3759,
+    9.732
+   ],
+   "population": 522131,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 9.6,
+    "deaths_per_100k": 1.84,
+    "ksi": 192.2,
+    "ksi_per_100k": 36.8
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
+   "fatal_rule": null
+  },
+  {
    "slug": "helsinki",
    "name": "Helsinki",
    "country": "Finland",
@@ -1727,6 +1859,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "kassel",
+   "name": "Kassel",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.3127,
+    9.4797
+   ],
+   "population": 197230,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.2,
+    "deaths_per_100k": 1.62,
+    "ksi": 80,
+    "ksi_per_100k": 40.6
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
+   "fatal_rule": null
+  },
+  {
    "slug": "kawasaki",
    "name": "Kawasaki",
    "country": "Japan",
@@ -1755,6 +1920,39 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
+   "slug": "kiel",
+   "name": "Kiel",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    54.3233,
+    10.1228
+   ],
+   "population": 252668,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.4,
+    "deaths_per_100k": 1.35,
+    "ksi": 86.4,
+    "ksi_per_100k": 34.2
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
    "fatal_rule": null
   },
   {
@@ -2146,6 +2344,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "lubeck",
+   "name": "Lübeck",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    53.8655,
+    10.6866
+   ],
+   "population": 216889,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 1.8,
+    "deaths_per_100k": 0.83,
+    "ksi": 105.2,
+    "ksi_per_100k": 48.5
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
+   "fatal_rule": null
+  },
+  {
    "slug": "lyon",
    "name": "Lyon",
    "country": "France",
@@ -2212,6 +2443,72 @@
    "fatal_rule": null
   },
   {
+   "slug": "magdeburg",
+   "name": "Magdeburg",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    52.1205,
+    11.6276
+   ],
+   "population": 244329,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 4,
+    "deaths_per_100k": 1.64,
+    "ksi": 120.2,
+    "ksi_per_100k": 49.2
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
+   "fatal_rule": null
+  },
+  {
+   "slug": "mainz",
+   "name": "Mainz",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    49.9929,
+    8.2473
+   ],
+   "population": 224684,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.2,
+    "deaths_per_100k": 1.42,
+    "ksi": 69.2,
+    "ksi_per_100k": 30.8
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
+   "fatal_rule": null
+  },
+  {
    "slug": "manchester",
    "name": "Manchester",
    "country": "United Kingdom",
@@ -2242,6 +2539,39 @@
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
+   "slug": "mannheim",
+   "name": "Mannheim",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    49.4875,
+    8.466
+   ],
+   "population": 318035,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5.8,
+    "deaths_per_100k": 1.82,
+    "ksi": 98,
+    "ksi_per_100k": 30.8
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
    "fatal_rule": null
   },
   {
@@ -3147,6 +3477,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "rostock",
+   "name": "Rostock",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    54.0924,
+    12.0991
+   ],
+   "population": 205307,
+   "years": [
+    2020,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 2.6,
+    "deaths_per_100k": 1.27,
+    "ksi": 55.4,
+    "ksi_per_100k": 27
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
+   "fatal_rule": null
+  },
+  {
    "slug": "rotterdam",
    "name": "Rotterdam",
    "country": "Netherlands",
@@ -3526,6 +3889,39 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
+   "slug": "stuttgart",
+   "name": "Stuttgart",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    48.7758,
+    9.1829
+   ],
+   "population": 612663,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 5.2,
+    "deaths_per_100k": 0.85,
+    "ksi": 173.8,
+    "ksi_per_100k": 28.4
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
    "fatal_rule": null
   },
   {
@@ -3941,6 +4337,39 @@
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
+   "slug": "wiesbaden",
+   "name": "Wiesbaden",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    50.0782,
+    8.2398
+   ],
+   "population": 288850,
+   "years": [
+    2018,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 3.6,
+    "deaths_per_100k": 1.25,
+    "ksi": 117.6,
+    "ksi_per_100k": 40.7
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "collisions",
    "fatal_rule": null
   },
   {

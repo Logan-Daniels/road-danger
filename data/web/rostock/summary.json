@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "slug": "rostock",
+ "years": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "population": {
+  "value": 205307,
+  "year": 2025
+ },
+ "deaths": [
+  3,
+  1,
+  4,
+  0,
+  4,
+  4
+ ],
+ "deaths_per_100k": [
+  1.461,
+  0.487,
+  1.948,
+  0,
+  1.948,
+  1.948
+ ],
+ "deaths_by_user": {
+  "Pedestrian": [
+   0,
+   0,
+   2,
+   0,
+   1,
+   3
+  ],
+  "Cyclist": [
+   1,
+   0,
+   2,
+   0,
+   1,
+   0
+  ],
+  "Motorcyclist": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "Car occupant": [
+   2,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "Bus passenger": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Other": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "recent": {
+  "years": [
+   2021,
+   2025
+  ],
+  "deaths": 2.6,
+  "deaths_per_100k": 1.27,
+  "ksi": 55.4,
+  "ksi_per_100k": 27
+ },
+ "death_shares": {
+  "years": [
+   2021,
+   2025
+  ],
+  "Pedestrian": 46.2,
+  "Cyclist": 23.1,
+  "Motorcyclist": 7.7,
+  "Car occupant": 23.1,
+  "Bus passenger": 0,
+  "Other": 0
+ },
+ "ksi": [
+  56,
+  48,
+  74,
+  60,
+  47,
+  48
+ ],
+ "ksi_per_100k": [
+  27.28,
+  23.38,
+  36.04,
+  29.22,
+  22.89,
+  23.38
+ ]
+}
