@@ -30,6 +30,18 @@ CITIES = {
     "sheffield": {"name": "Sheffield", "lad": "E08000019", "nation": "England", "centre": [53.3811, -1.4701], "council": "Sheffield City Council"},
     "bristol": {"name": "Bristol", "lad": "E06000023", "nation": "England", "centre": [51.4545, -2.5879], "council": "Bristol City Council"},
     "newcastle": {"name": "Newcastle upon Tyne", "lad": "E08000021", "nation": "England", "centre": [54.9783, -1.6178], "council": "Newcastle City Council"},
+    "bradford": {"name": "Bradford", "lad": "E08000032", "nation": "England", "centre": [53.7960, -1.7594], "council": "City of Bradford Metropolitan District Council"},
+    "leicester": {"name": "Leicester", "lad": "E06000016", "nation": "England", "centre": [52.6369, -1.1398], "council": "Leicester City Council"},
+    "coventry": {"name": "Coventry", "lad": "E08000026", "nation": "England", "centre": [52.4068, -1.5197], "council": "Coventry City Council"},
+    "nottingham": {"name": "Nottingham", "lad": "E06000018", "nation": "England", "centre": [52.9548, -1.1581], "council": "Nottingham City Council"},
+    "brighton": {"name": "Brighton and Hove", "lad": "E06000043", "nation": "England", "centre": [50.8225, -0.1372], "council": "Brighton & Hove City Council"},
+    "hull": {"name": "Hull", "lad": "E06000010", "nation": "England", "centre": [53.7676, -0.3274], "council": "Hull City Council"},
+    "plymouth": {"name": "Plymouth", "lad": "E06000026", "nation": "England", "centre": [50.3755, -4.1427], "council": "Plymouth City Council"},
+    "stoke": {"name": "Stoke-on-Trent", "lad": "E06000021", "nation": "England", "centre": [53.0027, -2.1794], "council": "Stoke-on-Trent City Council"},
+    "wolverhampton": {"name": "Wolverhampton", "lad": "E08000031", "nation": "England", "centre": [52.5862, -2.1288], "council": "City of Wolverhampton Council"},
+    "derby": {"name": "Derby", "lad": "E06000015", "nation": "England", "centre": [52.9225, -1.4746], "council": "Derby City Council"},
+    "southampton": {"name": "Southampton", "lad": "E06000045", "nation": "England", "centre": [50.9097, -1.4044], "council": "Southampton City Council"},
+    "swansea": {"name": "Swansea", "lad": "W06000011", "nation": "Wales", "centre": [51.6214, -3.9436], "council": "City and County of Swansea Council"},
 }
 ONS = "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services"
 WARDS = f"{ONS}/Wards_December_2011_GCB_EW_2022/FeatureServer/0"
