@@ -23,7 +23,7 @@ from ..common.geo import points_in_areas
 from ..common.schema import SCHEMA_VERSION, SEVERITIES, dirs
 from ..common.summary import summarize
 
-START, LAST, CRS = 2010, 2024, 7856  # GDA2020 / MGA zone 56
+START, LAST, CRS = 2010, 2025, 7856  # GDA2020 / MGA zone 56
 CITIES = {
     "brisbane": {"name": "Brisbane", "qld_lga": "Brisbane City", "abs_lga": "Brisbane", "council": "Brisbane City Council",
                  "area": "Brisbane City", "centre": [-27.4698, 153.0251]},
@@ -113,6 +113,11 @@ def build(slug: str) -> None:
     res, pop_year = population(raw, codes)
     c = crashes(raw / "crashes.csv", cfg["qld_lga"])
     years = list(range(START, LAST + 1))
+    per = c.groupby("year").size()
+    if len(years) > 1 and per.get(years[-1], 0) < 0.75 * per.get(years[-2], 1):  # Queensland publishes a part year first
+        print(f"  {years[-1]} has {per.get(years[-1], 0):,} crashes against {per.get(years[-2], 0):,} in {years[-2]}: a part year, left out")
+        years = years[:-1]
+        c = c[c.year.isin(years)]
     p, outside = points_in_areas(c.dropna(subset=["lat", "lon"]), "lon", "lat", 4326, z, ["id"], 100)
     counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
     wd = absau.workday_sa2(res)

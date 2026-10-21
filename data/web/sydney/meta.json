@@ -23,7 +23,7 @@
  },
  "years": [
   2018,
-  2024
+  2025
  ],
  "definitions": {
   "fatal": "Died within 30 days of the crash",
@@ -54,7 +54,7 @@
  "match": "Crashes in the City of Sydney placed in the SA2 their coordinates fall in (within 100 m of an edge)",
  "sources": [
   {
-   "name": "Transport for NSW, NSW Crash Data (2018-2022 and 2020-2024 releases)",
+   "name": "Transport for NSW, NSW Crash Data (2018-2022 and 2021-2025 releases)",
    "url": "https://opendata.transport.nsw.gov.au/dataset/nsw-crash-data",
    "licence": "Creative Commons Attribution"
   },

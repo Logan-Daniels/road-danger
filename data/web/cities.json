@@ -4068,20 +4068,20 @@
    "population": 248706,
    "years": [
     2018,
-    2024
+    2025
    ],
    "map": true,
    "links": false,
    "ksi_group": null,
    "recent": {
     "years": [
-     2020,
-     2024
+     2021,
+     2025
     ],
-    "deaths": 5,
-    "deaths_per_100k": 2.01,
-    "ksi": 114.4,
-    "ksi_per_100k": 46
+    "deaths": 4.4,
+    "deaths_per_100k": 1.77,
+    "ksi": 119,
+    "ksi_per_100k": 47.8
    },
    "fatal_days": 30,
    "serious": true,

@@ -1,6 +1,6 @@
 """Sydney (the City of Sydney) from Transport for NSW's crash data, by the ABS's 2021 SA2 units inside it, with the
-ABS's estimated resident population. Transport for NSW publishes five years at a time: 2018 and 2019 come from its
-2018-2022 release, 2020 to 2024 from its 2020-2024 release. Each crash counts the people killed and seriously,
+ABS's estimated resident population. Transport for NSW publishes five years at a time: 2018 to 2020 come from its
+2018-2022 release, 2021 to 2025 from its 2021-2025 release. Each crash counts the people killed and seriously,
 moderately and minor-otherwise injured, but not who they were, so the map has one road-user group. Only the City of
 Sydney's rows are kept from the state-wide workbooks, which are then deleted (their URLs are below).
 
@@ -23,8 +23,8 @@ SLUG, LGA, CRS = "sydney", "Sydney", 7856
 USERS = ["Other"]
 HUB = "https://opendata.transport.nsw.gov.au/data/dataset/06f9cf3d-0a9d-4098-b0f0-fa9efbdd3921/resource/"
 RELEASES = {  # release: (file, years taken from it)
-    "2020-2024": ("c6351d27-b1b0-48e9-93a6-a612cba88f99/download/nsw_road_crash_data_2020-2024_crash.xlsx", range(2020, 2025)),
-    "2018-2022": ("1eba48dd-fa46-4de7-93f7-c33fb18e293b/download/nsw_road_crash_data_2018-2022_crash.xlsx", range(2018, 2020)),
+    "2021-2025": ("5accfb16-ef51-4b07-b2de-e46761fac721/download/nsw_road_crash_data_2021-2025_crash.xlsx", range(2021, 2026)),
+    "2018-2022": ("1eba48dd-fa46-4de7-93f7-c33fb18e293b/download/nsw_road_crash_data_2018-2022_crash.xlsx", range(2018, 2021)),
 }
 DATASET = "https://opendata.transport.nsw.gov.au/dataset/nsw-crash-data"
 
@@ -107,7 +107,7 @@ def meta(years: list[int], n: int, pop: int, pop_year: int) -> dict:
         "levels": [{"key": "sa2", "label": "Neighbourhoods", "count": n, "boundary": "the ABS's 2021 statistical area 2 (SA2) units inside the City of Sydney"}],
         "match": "Crashes in the City of Sydney placed in the SA2 their coordinates fall in (within 100 m of an edge)",
         "sources": [
-            {"name": "Transport for NSW, NSW Crash Data (2018-2022 and 2020-2024 releases)", "url": DATASET,
+            {"name": "Transport for NSW, NSW Crash Data (2018-2022 and 2021-2025 releases)", "url": DATASET,
              "licence": "Creative Commons Attribution"},
             {"name": "Australian Bureau of Statistics, ASGS Edition 3 boundaries and estimated resident population by SA2", "url": "https://www.abs.gov.au/",
              "licence": "Creative Commons Attribution 4.0 International"},

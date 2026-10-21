@@ -583,3 +583,9 @@ The accident atlas (`https://www.opengeodata.nrw.de/produkte/transport_verkehr/u
 | Dataset | URL | Licence | Accessed |
 |---|---|---|---|
 | City of Edmonton, Annual Collision Report: Collision Severity (`77sf-j5rj`), 2010 to 2023 | https://data.edmonton.ca/Transportation/Annual-Collision-Report-Collision-Severity/77sf-j5rj | Open Government Licence – City of Edmonton | 21 October 2026 |
+
+### Australia: Sydney, 2021 to 2025 (updated in run 104)
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| Transport for NSW, NSW Road Crash Data 2021-2025 (crash file) | https://opendata.transport.nsw.gov.au/dataset/nsw-crash-data | CC BY 4.0 | 21 October 2026 |
