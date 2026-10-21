@@ -43,7 +43,7 @@ CITIES = {
     "kiel": {"name": "Kiel", "ags": "01002000", "centre": [54.3233, 10.1228]},
     "chemnitz": {"name": "Chemnitz", "ags": "14511000", "centre": [50.8278, 12.9214], "flat": True},
     "magdeburg": {"name": "Magdeburg", "ags": "15003000", "centre": [52.1205, 11.6276], "big": None},  # OSM's level 9 is three slivers
-    "halle": {"name": "Halle (Saale)", "ags": "15002000", "centre": [51.4969, 11.9688]},
+    "halle": {"name": "Halle (Saale)", "ags": "15002000", "centre": [51.4969, 11.9688], "flat": True},  # some Stadtteile overlap
     "erfurt": {"name": "Erfurt", "ags": "16051000", "centre": [50.9848, 11.0299]},
     "rostock": {"name": "Rostock", "ags": "13003000", "centre": [54.0924, 12.0991]},
     "braunschweig": {"name": "Braunschweig", "ags": "03101000", "centre": [52.2689, 10.5268]},
@@ -85,11 +85,18 @@ def flat_level(c: dict, raw) -> list:
     """Level 10 districts plus what's left of the level 9 ones outside them, as one level of Stadtteile."""
     g = districts(c["ags"], ("9", "10"), raw / "osm_districts.json").to_crs(CRS)
     g["geometry"] = g.geometry.buffer(0)
-    small, big = g[g.level == "10"], g[g.level == "9"].copy()
-    big["geometry"] = big.geometry.difference(small.union_all())
-    big = big[big.area > 10_000]
-    both = numbered(gpd.GeoDataFrame(pd.concat([small, big]), crs=CRS).reset_index(drop=True))
-    return [("small", "Stadtteile", both)]
+    # smallest first, each keeping only what no smaller area already covers, so nested or overlapping areas don't
+    # count the same ground twice (level 9 villages around level 10 Stadtteile, or Stadtteile drawn over each other)
+    g = g.assign(size=g.area).sort_values("size").reset_index(drop=True)
+    taken = None
+    for i in g.index:
+        geom = g.at[i, "geometry"]
+        if taken is not None:
+            geom = geom.difference(taken)
+        g.at[i, "geometry"] = geom
+        taken = geom if taken is None else taken.union(geom)
+    g = g[g.area > 10_000]
+    return [("small", "Stadtteile", numbered(gpd.GeoDataFrame(g.drop(columns="size"), crs=CRS).reset_index(drop=True)))]
 
 
 def build(slug: str, all_rows: pd.DataFrame) -> None:
