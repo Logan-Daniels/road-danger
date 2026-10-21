@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "slug": "edmonton",
+ "name": "Edmonton",
+ "country": "Canada",
+ "country_code": "CA",
+ "nation": "Alberta",
+ "centre": [
+  53.5461,
+  -113.4938
+ ],
+ "counts": "people",
+ "boundary": {
+  "description": "The City of Edmonton",
+  "source": "City of Edmonton",
+  "url": "https://data.edmonton.ca/Transportation/Annual-Collision-Report-Collision-Severity/77sf-j5rj"
+ },
+ "population": {
+  "value": 1128811,
+  "year": 2023,
+  "source": "City of Edmonton, population used in its Annual Collision Report, 2023",
+  "url": "https://data.edmonton.ca/Transportation/Annual-Collision-Report-Collision-Severity/77sf-j5rj",
+  "when": "2023"
+ },
+ "years": [
+  2015,
+  2023
+ ],
+ "definitions": {
+  "fatal": "Killed in a traffic collision reported to the Edmonton Police Service",
+  "fatal_days": null,
+  "serious": "Seriously injured, as the City's Annual Collision Report counts them",
+  "slight": "Minor injuries",
+  "reported": "Traffic collisions on City of Edmonton roads reported to the Edmonton Police Service"
+ },
+ "severity_map": {
+  "fatal": "total_fatalities",
+  "serious": "total_serious_injuries",
+  "slight": "total_minor_injuries"
+ },
+ "user_map": {
+  "Pedestrian": "fatality_pedestrian and the pedestrian injuries",
+  "Cyclist": "bicyclist",
+  "Motorcyclist": "motorcyclist",
+  "Car occupant": "vehicle drivers and passengers, and the injuries not listed by mode",
+  "Other": "any deaths not listed by mode",
+  "Bus passenger": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [],
+ "match": "No map: the City publishes citywide figures only",
+ "sources": [
+  {
+   "name": "City of Edmonton, Annual Collision Report: Collision Severity (open data)",
+   "url": "https://data.edmonton.ca/Transportation/Annual-Collision-Report-Collision-Severity/77sf-j5rj",
+   "licence": "Open Government Licence – City of Edmonton"
+  }
+ ],
+ "attribution": "City of Edmonton (Open Government Licence – City of Edmonton).",
+ "caveats": [
+  "The City of Edmonton publishes its collision figures for the whole city only, with no locations or neighbourhoods, so there's no map, only the headline figures.",
+  "Injuries to vehicle drivers and passengers aren't listed separately; they're what's left of the totals after pedestrians, cyclists and motorcyclists.",
+  "The population is the City's own figure for the latest year, used for every year."
+ ]
+}

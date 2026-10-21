@@ -1211,6 +1211,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "edmonton",
+   "name": "Edmonton",
+   "country": "Canada",
+   "country_code": "CA",
+   "centre": [
+    53.5461,
+    -113.4938
+   ],
+   "population": 1128811,
+   "years": [
+    2015,
+    2023
+   ],
+   "map": false,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2019,
+     2023
+    ],
+    "deaths": 16,
+    "deaths_per_100k": 1.42,
+    "ksi": 304,
+    "ksi_per_100k": 26.9
+   },
+   "fatal_days": null,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "eindhoven",
    "name": "Eindhoven",
    "country": "Netherlands",

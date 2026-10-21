@@ -577,3 +577,9 @@ Statbel's geolocated accidents as for Brussels, plus:
 ### Germany: the atlas-only cities (Stuttgart, Hanover, Bremen, Mannheim, Karlsruhe, Wiesbaden, Kassel, Mainz, Kiel, Chemnitz, Magdeburg, Erfurt, Rostock, Braunschweig, Freiburg, Lübeck)
 
 The accident atlas (`https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/Unfallorte<year>_EPSG25832_CSV.zip`), the 2022 Census 100 m grid, Destatis's Gemeindeverzeichnis and OpenStreetMap, as for the other German cities (accessed 21 October 2026).
+
+### Canada: Edmonton
+
+| Dataset | URL | Licence | Accessed |
+|---|---|---|---|
+| City of Edmonton, Annual Collision Report: Collision Severity (`77sf-j5rj`), 2010 to 2023 | https://data.edmonton.ca/Transportation/Annual-Collision-Report-Collision-Severity/77sf-j5rj | Open Government Licence – City of Edmonton | 21 October 2026 |
