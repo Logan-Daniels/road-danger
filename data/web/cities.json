@@ -2,6 +2,39 @@
  "schema": 1,
  "cities": [
   {
+   "slug": "aberdeen",
+   "name": "Aberdeen",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    57.1497,
+    -2.0943
+   ],
+   "population": 230180,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 2.2,
+    "deaths_per_100k": 0.96,
+    "ksi": 40,
+    "ksi_per_100k": 17.4
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "adelaide",
    "name": "Adelaide",
    "country": "Australia",
@@ -1397,6 +1430,39 @@
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
+   "slug": "dundee",
+   "name": "Dundee",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    56.462,
+    -2.9707
+   ],
+   "population": 148390,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 1,
+    "deaths_per_100k": 0.67,
+    "ksi": 48.8,
+    "ksi_per_100k": 32.9
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null
   },

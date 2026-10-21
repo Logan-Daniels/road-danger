@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "aberdeen",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 847,
+  "stretches": 62,
+  "count_points": 91,
+  "road_km": 97.6,
+  "dft_link_km": 128.6,
+  "major_collisions": 1180,
+  "matched_collisions": 646,
+  "matched_share": 54.7,
+  "median_match_m": 5.4
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 2.3,
+  "mvkm_a_year": 656,
+  "stretches": 55
+ },
+ "top_ksi": [
+  {
+   "id": "40854",
+   "road": "A956",
+   "km": 1.35,
+   "mvkm": 7.6,
+   "ksi": 1.5,
+   "rate": 19.6,
+   "rate_eb": 13.4
+  },
+  {
+   "id": "80040",
+   "road": "A96",
+   "km": 0.61,
+   "mvkm": 2.4,
+   "ksi": 0.75,
+   "rate": 30.6,
+   "rate_eb": 12.6
+  },
+  {
+   "id": "80031",
+   "road": "A944",
+   "km": 1.45,
+   "mvkm": 7.6,
+   "ksi": 1.25,
+   "rate": 16.4,
+   "rate_eb": 11.3
+  },
+  {
+   "id": "74310",
+   "road": "A96",
+   "km": 0.3,
+   "mvkm": 2.5,
+   "ksi": 0.5,
+   "rate": 19.8,
+   "rate_eb": 8.8
+  },
+  {
+   "id": "95017",
+   "road": "A96",
+   "km": 0.47,
+   "mvkm": 3.6,
+   "ksi": 0.67,
+   "rate": 18.5,
+   "rate_eb": 8.6
+  },
+  {
+   "id": "91164",
+   "road": "A96",
+   "km": 0.67,
+   "mvkm": 6.6,
+   "ksi": 0.75,
+   "rate": 11.3,
+   "rate_eb": 7.8
+  },
+  {
+   "id": "80028",
+   "road": "A944",
+   "km": 1.85,
+   "mvkm": 8.8,
+   "ksi": 0.75,
+   "rate": 8.5,
+   "rate_eb": 6.5
+  },
+  {
+   "id": "80030",
+   "road": "A944",
+   "km": 1.46,
+   "mvkm": 5.3,
+   "ksi": 0.5,
+   "rate": 9.4,
+   "rate_eb": 6.2
+  },
+  {
+   "id": "95016",
+   "road": "A96",
+   "km": 1.14,
+   "mvkm": 13,
+   "ksi": 1,
+   "rate": 7.7,
+   "rate_eb": 6
+  },
+  {
+   "id": "78513",
+   "road": "A956",
+   "km": 2.61,
+   "mvkm": 14.6,
+   "ksi": 1,
+   "rate": 6.8,
+   "rate_eb": 5.8
+  }
+ ]
+}

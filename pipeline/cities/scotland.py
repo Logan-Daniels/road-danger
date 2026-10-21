@@ -80,6 +80,10 @@ CITIES = {
                 "council": "Glasgow City Council", "dft": "Glasgow City"},
     "edinburgh": {"name": "Edinburgh", "lad2011": "S12000036", "code": "S12000036", "centre": [55.9533, -3.1883],
                   "council": "the City of Edinburgh Council", "dft": "City of Edinburgh"},
+    "aberdeen": {"name": "Aberdeen", "lad2011": "S12000033", "code": "S12000033", "centre": [57.1497, -2.0943],
+                 "council": "Aberdeen City Council", "dft": "Aberdeen City"},
+    "dundee": {"name": "Dundee", "lad2011": "S12000042", "code": "S12000042", "centre": [56.4620, -2.9707],
+               "council": "Dundee City Council", "dft": "Dundee City"},
 }
 
 
