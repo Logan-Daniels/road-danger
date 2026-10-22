@@ -617,6 +617,80 @@ def boston() -> None:
     }, c.dropna(subset=["lat", "lon"]), ["fatal", "slight"], totals=c)
 
 
+DEN = "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_CRIME_TRAFFICACCIDENTS5YR_P/FeatureServer/325"
+DEN_PAGE = "https://opendata-geospatialdenver.hub.arcgis.com/datasets/geospatialdenver::traffic-accidents-offenses"
+
+
+def denver_mode(mode, ped, bike) -> str:
+    m = str(mode or "").strip().upper()
+    if "PEDESTRIAN" in m:
+        return "Pedestrian"
+    if "BICYCLE" in m:
+        return "Cyclist"
+    if "MOTORCYCLE" in m or "AUTOCYCLE" in m:
+        return "Motorcyclist"
+    if "BUS" in m:
+        return "Bus passenger"
+    if m in ("", "OTHER"):
+        return "Pedestrian" if str(ped) == "1" else "Cyclist" if str(bike) == "1" else "Car occupant"
+    return "Car occupant"
+
+
+def denver() -> None:
+    """The Denver Police Department's traffic accident offenses (Denver open data, 2013 onwards): each crash's people
+    killed and seriously injured, with the vehicle or road user of the first one killed and the first one seriously
+    hurt, and pedestrian and bicycle flags. Everyone killed in a crash counts as the first killed's mode, and likewise
+    for serious injuries; a second mode, where recorded, takes one of them."""
+    raw, _, _ = dirs("denver")
+    path = raw / "crashes.csv"
+    if not path.exists():
+        raw.mkdir(parents=True, exist_ok=True)
+        pd.DataFrame(arcgis(DEN, "SERIOUSLY_INJURED > 0 OR FATALITIES > 0",
+                            "incident_id,offense_id,first_occurrence_date,SERIOUSLY_INJURED,FATALITIES,FATALITY_MODE_1,FATALITY_MODE_2,"
+                            "SERIOUSLY_INJURED_MODE_1,SERIOUSLY_INJURED_MODE_2,bicycle_ind,pedestrian_ind,geo_lat,geo_lon,"
+                            "top_traffic_accident_offense")).to_csv(path, index=False)
+    c = pd.read_csv(path, low_memory=False).drop_duplicates("incident_id")
+    c["year"] = pd.to_datetime(c["first_occurrence_date"], unit="ms", utc=True).dt.tz_convert("America/Denver").dt.year
+    rows = []
+    for sev, n_col, m1, m2 in (("fatal", "FATALITIES", "FATALITY_MODE_1", "FATALITY_MODE_2"),
+                               ("serious", "SERIOUSLY_INJURED", "SERIOUSLY_INJURED_MODE_1", "SERIOUSLY_INJURED_MODE_2")):
+        n = pd.to_numeric(c[n_col], errors="coerce").fillna(0).astype(int)
+        first = [denver_mode(a, p, b) for a, p, b in zip(c[m1], c["pedestrian_ind"], c["bicycle_ind"])]
+        second = [denver_mode(a, p, b) if str(a or "").strip() not in ("", "OTHER") else None for a, p, b in zip(c[m2], c["pedestrian_ind"], c["bicycle_ind"])]
+        for i, k in enumerate(n):
+            if k <= 0:
+                continue
+            take2 = 1 if (k >= 2 and second[i]) else 0
+            rows.append({"idx": i, "road_user": first[i], sev: k - take2})
+            if take2:
+                rows.append({"idx": i, "road_user": second[i], sev: take2})
+    people = pd.DataFrame(rows).fillna({"fatal": 0, "serious": 0})
+    people = people.join(c[["year", "geo_lat", "geo_lon"]].reset_index(drop=True), on="idx")
+    people["lat"], people["lon"] = pd.to_numeric(people["geo_lat"], errors="coerce"), pd.to_numeric(people["geo_lon"], errors="coerce")
+    people.loc[~people["lat"].between(39.5, 40.0) | ~people["lon"].between(-105.2, -104.5), ["lat", "lon"]] = None
+    last = int(c["year"].max()) - 1  # the latest year is still in progress
+    people = people[people["year"].between(2013, last)]
+    print("Denver by year:", people.groupby("year")[["fatal", "serious"]].sum().astype(int).to_dict("index"))
+    print("Deaths by road user:", people.groupby("road_user")["fatal"].sum().to_dict(), "| unlocated:", int(people["lat"].isna().sum()))
+    us_build.build({
+        "slug": "denver", "name": "Denver", "nation": "Colorado", "state": "08", "place": "20000", "counties": ["031"],
+        "crs": 32613, "centre": [39.7392, -104.9903], "start": 2013, "census_name": "Denver city, Colorado",
+        "boundary": "The City and County of Denver (the Census Bureau's place)",
+        "definitions": {"fatal": "Killed in the crash, as recorded on the police report", "fatal_days": None,
+                        "serious": "Seriously injured, as the officer recorded it", "slight": None,
+                        "reported": "Traffic crashes reported to the Denver Police Department with someone killed or seriously injured"},
+        "severity_map": {"fatal": "FATALITIES", "serious": "SERIOUSLY_INJURED"},
+        "user_map": {"Pedestrian": "mode PEDESTRIAN, or the pedestrian flag where the mode is blank", "Cyclist": "mode BICYCLE or MOTORIZED BICYCLE, or the bicycle flag",
+                     "Motorcyclist": "mode MOTORCYCLE or AUTOCYCLE", "Car occupant": "cars, SUVs, vans, pickups and trucks", "Bus passenger": "mode SCHOOL BUS",
+                     "Other": "not separated"},
+        "sources": [{"name": "Denver Police Department, Traffic Accidents (Offenses) (Denver open data)", "url": DEN_PAGE,
+                     "licence": "Creative Commons Attribution 3.0"}],
+        "attribution": "Denver Police Department (Denver open data); U.S. Census Bureau.",
+        "caveats": ["The records give the mode of the first person killed and the first seriously injured in each crash, and a second where there was one; everyone else killed or hurt in the same crash counts with the first.",
+                    "They're the Denver Police Department's crash reports; crashes on the interstates that the Colorado State Patrol handles may be missing, and minor injuries aren't in this dataset."],
+    }, people.dropna(subset=["lat", "lon"]), ["fatal", "serious"], totals=people)
+
+
 def virginiabeach() -> None:
     virginia("virginiabeach")
 
