@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "slug": "jyvaskyla",
+ "name": "Jyväskylä",
+ "country": "Finland",
+ "country_code": "FI",
+ "centre": [
+  62.2426,
+  25.7473
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The municipality of Jyväskylä, mapped by its postal code areas",
+  "source": "Statistics Finland, Paavo postal code areas 2024",
+  "url": "https://www.stat.fi/en/services/statistical-data-services/paavo"
+ },
+ "population": {
+  "value": 145765,
+  "year": 2024,
+  "source": "Statistics Finland, Paavo postal code area statistics, 2024 edition",
+  "url": "https://www.stat.fi/en/services/statistical-data-services/paavo",
+  "when": "Paavo 2024"
+ },
+ "years": [
+  2015,
+  2024
+ ],
+ "definitions": {
+  "fatal": "Killed: died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured, as Statistics Finland counts them",
+  "slight": "Other injuries",
+  "reported": "Road traffic accidents with personal injuries known to the police (Statistics Finland's road traffic accident statistics)",
+  "map": "The map counts injury accidents, each by its worst outcome; the totals count people"
+ },
+ "severity_map": {
+  "fatal": "vakav 1 (map); ton-kuol (totals)",
+  "serious": "ton-loukv (totals only)",
+  "slight": "vakav 2 (map); ton-louk minus ton-loukv (totals)"
+ },
+ "user_map": {
+  "Pedestrian": "pedestrians",
+  "Cyclist": "bicycles and e-bikes",
+  "Motorcyclist": "mopeds and motorcycles",
+  "Car occupant": "cars, vans and lorries",
+  "Bus passenger": "buses",
+  "Other": "light electric vehicles, such as e-scooters, and others"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "postal",
+   "label": "Postal code areas",
+   "count": 36,
+   "boundary": "Paavo postal code areas 2024 (Statistics Finland)"
+  }
+ ],
+ "match": "Accidents placed in the postal code area their coordinates fall in (within 50 m of an edge)",
+ "sources": [
+  {
+   "name": "Statistics Finland, road traffic accidents with personal injuries, located (WFS tieliikenne, 2015 to 2024)",
+   "url": "https://www.stat.fi/en/statistics/ton",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "Statistics Finland, StatFin table 12z7: personal injuries in road traffic accidents by area and road user",
+   "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ton/statfin_ton_pxt_12z7.px/",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "Statistics Finland, Paavo: open data by postal code area, 2024",
+   "url": "https://www.stat.fi/en/services/statistical-data-services/paavo",
+   "licence": "CC BY 4.0"
+  }
+ ],
+ "attribution": "Statistics Finland (CC BY 4.0).",
+ "caveats": [
+  "The map counts accidents, each by its worst outcome, and gives each to the most vulnerable party named in it: pedestrian, then cyclist, then moped or motorcycle rider, then car occupant. The totals and the road-user shares count people, from Statistics Finland's own table.",
+  "Statistics Finland's located accidents leave out property-damage accidents, and the police learn of only some injury accidents, so injuries are undercounted; deaths are counted fully.",
+  "Postal code area populations come from Paavo's 2024 edition, used for every year.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only."
+ ]
+}

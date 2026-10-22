@@ -2441,6 +2441,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "jyvaskyla",
+   "name": "Jyväskylä",
+   "country": "Finland",
+   "country_code": "FI",
+   "centre": [
+    62.2426,
+    25.7473
+   ],
+   "population": 145765,
+   "years": [
+    2015,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 3.6,
+    "deaths_per_100k": 2.47,
+    "ksi": 9.4,
+    "ksi_per_100k": 6.4
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "karlsruhe",
    "name": "Karlsruhe",
    "country": "Germany",
@@ -2697,6 +2730,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "kuopio",
+   "name": "Kuopio",
+   "country": "Finland",
+   "country_code": "FI",
+   "centre": [
+    62.8924,
+    27.677
+   ],
+   "population": 121430,
+   "years": [
+    2015,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 2.6,
+    "deaths_per_100k": 2.14,
+    "ksi": 6.6,
+    "ksi_per_100k": 5.4
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "kyoto",
    "name": "Kyoto",
    "country": "Japan",
@@ -2724,6 +2790,39 @@
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
+   "slug": "lahti",
+   "name": "Lahti",
+   "country": "Finland",
+   "country_code": "FI",
+   "centre": [
+    60.9827,
+    25.6612
+   ],
+   "population": 120086,
+   "years": [
+    2015,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 2.8,
+    "deaths_per_100k": 2.33,
+    "ksi": 10.4,
+    "ksi_per_100k": 8.7
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null
   },
