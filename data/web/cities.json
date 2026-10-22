@@ -1302,6 +1302,39 @@
    "fatal_rule": null
   },
   {
+   "slug": "denver",
+   "name": "Denver",
+   "country": "United States",
+   "country_code": "US",
+   "centre": [
+    39.7392,
+    -104.9903
+   ],
+   "population": 715522,
+   "years": [
+    2013,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 50.6,
+    "deaths_per_100k": 7.07,
+    "ksi": 502.8,
+    "ksi_per_100k": 70.3
+   },
+   "fatal_days": null,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null
+  },
+  {
    "slug": "derby",
    "name": "Derby",
    "country": "United Kingdom",

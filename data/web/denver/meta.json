@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "slug": "denver",
+ "name": "Denver",
+ "country": "United States",
+ "country_code": "US",
+ "nation": "Colorado",
+ "centre": [
+  39.7392,
+  -104.9903
+ ],
+ "boundary": {
+  "description": "The City and County of Denver (the Census Bureau's place)",
+  "source": "U.S. Census Bureau, 2023 cartographic boundary files (places)",
+  "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_08_place_500k.zip"
+ },
+ "population": {
+  "value": 715522,
+  "year": 2020,
+  "source": "U.S. Census Bureau, 2020 Census (P.L. 94-171), Denver city, Colorado",
+  "url": "https://data.census.gov/"
+ },
+ "years": [
+  2013,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Killed in the crash, as recorded on the police report",
+  "fatal_days": null,
+  "serious": "Seriously injured, as the officer recorded it",
+  "slight": null,
+  "reported": "Traffic crashes reported to the Denver Police Department with someone killed or seriously injured"
+ },
+ "severity_map": {
+  "fatal": "FATALITIES",
+  "serious": "SERIOUSLY_INJURED"
+ },
+ "user_map": {
+  "Pedestrian": "mode PEDESTRIAN, or the pedestrian flag where the mode is blank",
+  "Cyclist": "mode BICYCLE or MOTORIZED BICYCLE, or the bicycle flag",
+  "Motorcyclist": "mode MOTORCYCLE or AUTOCYCLE",
+  "Car occupant": "cars, SUVs, vans, pickups and trucks",
+  "Bus passenger": "mode SCHOOL BUS",
+  "Other": "not separated"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "areas",
+   "label": "Census tracts",
+   "count": 178,
+   "boundary": "2020 census tracts inside the city limits"
+  }
+ ],
+ "match": "Records placed in the area where the crash happened (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Denver Police Department, Traffic Accidents (Offenses) (Denver open data)",
+   "url": "https://opendata-geospatialdenver.hub.arcgis.com/datasets/geospatialdenver::traffic-accidents-offenses",
+   "licence": "Creative Commons Attribution 3.0"
+  },
+  {
+   "name": "U.S. Census Bureau: 2020 Census, ACS 2019 to 2023 American Community Survey 5-year estimates (B01003, B08301) and 2023 cartographic boundary files",
+   "url": "https://www.census.gov/data/developers.html",
+   "licence": "Public domain (U.S. government work)"
+  },
+  {
+   "name": "U.S. Census Bureau, LEHD Origin-Destination Employment Statistics (LODES 8), primary jobs by workplace and residence",
+   "url": "https://lehd.ces.census.gov/data/",
+   "licence": "Public domain (U.S. government work)"
+  },
+  {
+   "name": "Federal Highway Administration, Highway Performance Monitoring System (HPMS) road sections with AADT, via geo.dot.gov",
+   "url": "https://geo.dot.gov/server/rest/services/Hosted",
+   "licence": "Public domain (U.S. government work)"
+  }
+ ],
+ "attribution": "Denver Police Department (Denver open data); U.S. Census Bureau.",
+ "caveats": [
+  "The records give the mode of the first person killed and the first seriously injured in each crash, and a second where there was one; everyone else killed or hurt in the same crash counts with the first.",
+  "They're the Denver Police Department's crash reports; crashes on the interstates that the Colorado State Patrol handles may be missing, and minor injuries aren't in this dataset.",
+  "Residents and walking to work are 2019 to 2023 American Community Survey estimates, with margins of error.",
+  "Workday population is residents, minus those with a job, plus the jobs located in each area, from the Census Bureau's LODES 2023. It covers jobs insured against unemployment and federal jobs, not the self-employed, and leaves out students and visitors.",
+  "Motor traffic is annual average daily traffic on arterials and major collectors, with traffic counts in the federal Highway Performance Monitoring System, from the Federal Highway Administration's HPMS layers for 2022, 2023, 2024, 2025 (layers whose road network doesn't match the others', such as 2020's, are left out). No earlier layer is consistent with these, so years before 2022 use 2022's traffic. The traffic view counts only casualties within 20 m of those roads."
+ ]
+}
