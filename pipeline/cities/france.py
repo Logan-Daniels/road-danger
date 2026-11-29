@@ -23,7 +23,7 @@ from ..common.summary import summarize
 
 DATASET = "https://www.data.gouv.fr/api/1/datasets/53698f4ca3a729239d2036df/"
 GEO = "https://geo.api.gouv.fr/communes"
-YEARS = list(range(2019, 2025))
+YEARS = list(range(2019, 2026))  # 2025's files published 30 October 2026
 CITIES = {
     "paris": {"name": "Paris", "dep": "75", "commune": "75056", "prefix": "751", "centre": [48.8566, 2.3522], "n": 20},
     "lyon": {"name": "Lyon", "dep": "69", "commune": "69123", "prefix": "6938", "centre": [45.7640, 4.8357], "n": 9},
@@ -46,7 +46,7 @@ def national() -> tuple[pd.DataFrame, pd.DataFrame]:
             for kind, pat in KINDS.items():
                 r = next(x for x in res if re.search(pat, x["title"], re.I) and str(y) in x["title"] and "immatricul" not in x["title"].lower())
                 f[kind] = fetch(r["url"], raw / f"{kind}-{y}.csv")
-            read = lambda p: pd.read_csv(p, sep=";", dtype=str, encoding="utf-8", encoding_errors="replace").rename(columns={"Accident_Id": "Num_Acc"})
+            read = lambda p: pd.read_csv(p, sep=";", dtype=str, encoding="utf-8", encoding_errors="replace").rename(columns=lambda c: c.strip()).rename(columns={"Accident_Id": "Num_Acc"})  # 2025's vehicle file has a line break inside its header
             a = read(f["car"])
             a = a[a["dep"].isin(deps)][["Num_Acc", "dep", "com", "lat", "long"]].assign(year=y)
             u = read(f["usagers"])[["Num_Acc", "id_vehicule", "catu", "grav"]]
@@ -222,7 +222,7 @@ def meta(slug: str, cfg: dict, pop: int, n: int) -> dict:
         "levels": [{"key": "arrondissements", "label": "Arrondissements", "count": n, "boundary": "Municipal arrondissements"}],
         "match": "Accidents placed in the arrondissement their coordinates fall in (within 100 m of an edge)",
         "sources": [
-            {"name": "ONISR, Bases de données annuelles des accidents corporels de la circulation routière (BAAC), 2019 to 2024",
+            {"name": f"ONISR, Bases de données annuelles des accidents corporels de la circulation routière (BAAC), {YEARS[0]} to {YEARS[-1]}",
              "url": "https://www.data.gouv.fr/datasets/53698f4ca3a729239d2036df/", "licence": "Licence Ouverte / Open Licence (Etalab)"},
             {"name": "geo.api.gouv.fr: commune and arrondissement boundaries and populations", "url": "https://geo.api.gouv.fr/",
              "licence": "Licence Ouverte / Open Licence (Etalab)"},
