@@ -1,0 +1,265 @@
+{
+ "factor": 1.3,
+ "factor_source": {
+  "source": "European Conference of Ministers of Transport (ECMT), as cited by the US Bureau of Transportation Statistics",
+  "url": "https://www.bts.gov/archive/publications/africa_road_safety_review/appendixA"
+ },
+ "japan_2010": {
+  "ratio": 1.18,
+  "source": "Cabinet Office of Japan, Ninth Fundamental Traffic Safety Program",
+  "url": "https://www8.cao.go.jp/koutu/kihon/keikaku9/english/pdf/part1chapter1_section2.pdf"
+ },
+ "denominator": {
+  "cities": 61,
+  "spearman": 0.93,
+  "moved_10": 3,
+  "safer": [
+   [
+    "Melbourne",
+    38
+   ],
+   [
+    "Sydney",
+    23
+   ],
+   [
+    "Boston",
+    13
+   ]
+  ],
+  "worse": [
+   [
+    "Swansea",
+    6
+   ],
+   [
+    "York",
+    6
+   ],
+   [
+    "Wolverhampton",
+    6
+   ]
+  ]
+ },
+ "windows": {
+  "cities": 53,
+  "spearman": 0.8,
+  "top10_same": 8
+ },
+ "definitions": {
+  "cities": 25,
+  "in_japan": 20,
+  "median_up": 30,
+  "spearman": 0.97,
+  "lowest_before": "Bern",
+  "lowest_after": "Bern"
+ },
+ "traffic_gb": {
+  "cities": 32,
+  "years": [
+   2021,
+   2025
+  ],
+  "spearman_resident": 0.71,
+  "spearman_workday": 0.71,
+  "lowest": "Milton Keynes",
+  "highest": "London",
+  "london_rank": 1
+ },
+ "traffic_us": {
+  "cities": 14,
+  "spearman_resident": 0.35,
+  "spearman_workday": 0.4,
+  "lowest": "Boston",
+  "highest": "Nashville"
+ },
+ "london_roads": {
+  "years": [
+   2022,
+   2025
+  ],
+  "before": [
+   2018,
+   2021
+  ],
+  "stretches": 1857,
+  "spearman_raw_eb": 0.96,
+  "raw_top20_quiet": 15,
+  "top20_overlap_raw_eb": 17,
+  "inner_share_eb": 95,
+  "inner_share_raw": 95,
+  "inner_share_before": 90,
+  "top20_overlap_before": 9
+ },
+ "findings": [
+  {
+   "key": "range",
+   "finding": "Big cities’ death rates differ many times over",
+   "holds": 4,
+   "of": 4,
+   "tests": [
+    {
+     "test": "Per resident, 2021 to 2025 (as on the page)",
+     "result": "16.7-fold, Berlin to Nashville",
+     "holds": true
+    },
+    {
+     "test": "Per workday population",
+     "result": "13.1-fold, London to Nashville",
+     "holds": true
+    },
+    {
+     "test": "Per resident, 2016 to 2020",
+     "result": "6.1-fold, London to Denver",
+     "holds": true
+    },
+    {
+     "test": "With deaths within 24 hours or at the scene scaled by 1.3",
+     "result": "17.5-fold, Madrid to Nashville",
+     "holds": true
+    }
+   ]
+  },
+  {
+   "key": "country",
+   "finding": "Cities in the United States have the highest rates",
+   "holds": 4,
+   "of": 4,
+   "tests": [
+    {
+     "test": "Per resident, 2021 to 2025 (as on the page)",
+     "result": "United States: median 6.82, 1.9 times Mexico",
+     "holds": true,
+     "say": "Per resident, 2021 to 2025 (as on the page), cities in the United States have the highest rates."
+    },
+    {
+     "test": "Per workday population, among countries with it",
+     "result": "United States: median 5.17, 2.2 times New Zealand",
+     "holds": true,
+     "say": "Per workday population, among countries with it, cities in the United States have the highest rates."
+    },
+    {
+     "test": "Per resident, 2016 to 2020",
+     "result": "United States: median 4.05, 1.4 times New Zealand",
+     "holds": true,
+     "say": "Per resident, 2016 to 2020, cities in the United States have the highest rates."
+    },
+    {
+     "test": "With deaths within 24 hours or at the scene scaled by 1.3",
+     "result": "United States: median 6.82, 1.5 times Mexico",
+     "holds": true,
+     "say": "With deaths within 24 hours or at the scene scaled by 1.3, cities in the United States have the highest rates."
+    }
+   ]
+  },
+  {
+   "key": "trend",
+   "finding": "In the typical city, road deaths have barely moved",
+   "holds": 1,
+   "of": 2,
+   "tests": [
+    {
+     "test": "Latest five years against the five before (as on the page)",
+     "result": "median −1.5%, fewer deaths in 41 of 82",
+     "holds": true,
+     "say": "Comparing latest five years against the five before (as on the page), the median city’s road deaths fell 1.5% and 41 of 82 cities had fewer."
+    },
+    {
+     "test": "2023 to 2025 against 2017 to 2019, leaving out the lockdown years",
+     "result": "median +5.0%, fewer deaths in 25 of 56",
+     "holds": false,
+     "say": "Comparing 2023 to 2025 against 2017 to 2019, leaving out the lockdown years, the median city’s road deaths rose 5.0% and 25 of 56 cities had fewer."
+    }
+   ]
+  },
+  {
+   "key": "pedestrians",
+   "finding": "Pedestrians are the largest group killed in about half the cities that record road users",
+   "holds": 2,
+   "of": 2,
+   "tests": [
+    {
+     "test": "Latest five years (as on the page)",
+     "result": "83 of 168 cities",
+     "holds": true
+    },
+    {
+     "test": "2016 to 2020",
+     "result": "38 of 78 cities",
+     "holds": true
+    }
+   ]
+  },
+  {
+   "key": "london_roads",
+   "finding": "London’s most dangerous main roads per vehicle-km are central",
+   "holds": 3,
+   "of": 3,
+   "tests": [
+    {
+     "test": "Adjusted for chance, 2022 to 2025 (as on the page)",
+     "result": "95% of the top 20 stretches in Inner London",
+     "holds": true
+    },
+    {
+     "test": "Raw rates, stretches carrying a million vehicle-km a year or more",
+     "result": "95% in Inner London",
+     "holds": true
+    },
+    {
+     "test": "Adjusted for chance, 2018 to 2021",
+     "result": "90% in Inner London",
+     "holds": true
+    }
+   ]
+  },
+  {
+   "key": "british",
+   "finding": "Among British cities, Cardiff has the fewest people killed or seriously injured and Brighton and Hove the most",
+   "holds": 2,
+   "of": 3,
+   "tests": [
+    {
+     "test": "Per workday population (as on the page)",
+     "result": "Cardiff the lowest, Brighton and Hove the highest of 32",
+     "holds": true
+    },
+    {
+     "test": "Per resident",
+     "result": "Cardiff 2nd lowest, Brighton and Hove the highest of 32",
+     "holds": true
+    },
+    {
+     "test": "Per 100 million vehicle-km on counted main roads",
+     "result": "Cardiff 3rd lowest, Brighton and Hove 5th highest of 32",
+     "holds": false,
+     "say": "Per vehicle-km on counted main roads, London has the most and Milton Keynes the fewest, with Cardiff 3rd lowest and Brighton and Hove 5th highest."
+    }
+   ]
+  },
+  {
+   "key": "toronto",
+   "finding": "Toronto’s roads are deadlier than London’s",
+   "holds": 3,
+   "of": 3,
+   "tests": [
+    {
+     "test": "Per workday population (as on the page)",
+     "result": "1.70 against 1.04",
+     "holds": true
+    },
+    {
+     "test": "Per resident",
+     "result": "1.76 against 1.10",
+     "holds": true
+    },
+    {
+     "test": "Per resident, 2016 to 2020",
+     "result": "2.23 against 1.32",
+     "holds": true
+    }
+   ]
+  }
+ ]
+}
