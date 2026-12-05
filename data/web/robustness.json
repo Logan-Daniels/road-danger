@@ -10,35 +10,36 @@
   "url": "https://www8.cao.go.jp/koutu/kihon/keikaku9/english/pdf/part1chapter1_section2.pdf"
  },
  "denominator": {
-  "cities": 85,
-  "spearman": 0.93,
-  "moved_10": 8,
+  "cities": 131,
+  "spearman": 0.92,
+  "moved": 25,
+  "moved_threshold": 13,
   "safer": [
    [
     "Melbourne",
-    58
+    102
    ],
    [
     "Sydney",
-    31
+    68
    ],
    [
     "Boston",
-    23
+    45
    ]
   ],
   "worse": [
    [
     "Almere",
-    21
+    47
    ],
    [
-    "Haarlem",
-    12
+    "Solingen",
+    33
    ],
    [
-    "Kuopio",
-    10
+    "Oberhausen",
+    24
    ]
   ]
  },
@@ -106,7 +107,7 @@
     },
     {
      "test": "Per workday population",
-     "result": "13.1-fold, London to Nashville",
+     "result": "13.2-fold, Berlin to Nashville",
      "holds": true
     },
     {

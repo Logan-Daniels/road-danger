@@ -12,6 +12,11 @@ The Netherlands (city-wide only, with no figure by area): Statistics Netherlands
 residence and of work (StatLine 85481NED, December): residents, minus the jobs held by residents (anywhere), plus all
 the jobs located in the city. It counts employee jobs, not the self-employed, and jobs rather than people, so it is a
 partial source, which Logan allowed with a note (DECISIONS.md, 2026-12-05).
+
+Germany (city-wide only): the Federal Employment Agency's municipal data on employees paying social insurance, by place
+of residence and of work (Gemeindedaten, 30 June): residents, minus out-commuters, plus in-commuters. It leaves out civil
+servants, the self-employed and marginal jobs (about one worker in four), so the net flow of workers is understated: a
+partial source, allowed with a note.
 """
 from __future__ import annotations
 
@@ -83,6 +88,45 @@ def _nl(gm: str) -> tuple[float, int]:
     return (located[per] - held[per]) * 1000, int(per[:4])  # the table counts thousands of jobs
 
 
+DE_PERIOD = "202506"
+DE_URL = "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/{p}/iiia6/beschaeftigung-sozbe-gemband/gemband-dlk-0-{p}-xlsx.xlsx"
+DE = {"augsburg": "Augsburg", "berlin": "Berlin", "bielefeld": "Bielefeld", "bochum": "Bochum", "bonn": "Bonn", "braunschweig": "Braunschweig",
+      "bremen": "Bremen", "chemnitz": "Chemnitz", "cologne": "Köln", "dortmund": "Dortmund", "dresden": "Dresden", "duisburg": "Duisburg",
+      "dusseldorf": "Düsseldorf", "erfurt": "Erfurt", "essen": "Essen", "frankfurt": "Frankfurt am Main", "freiburg": "Freiburg im Breisgau",
+      "gelsenkirchen": "Gelsenkirchen", "halle": "Halle (Saale)", "hamburg": "Hamburg", "hamm": "Hamm", "hanover": "Hannover", "herne": "Herne",
+      "ingolstadt": "Ingolstadt", "karlsruhe": "Karlsruhe", "kassel": "Kassel", "kiel": "Kiel", "krefeld": "Krefeld", "leipzig": "Leipzig",
+      "leverkusen": "Leverkusen", "lubeck": "Lübeck", "magdeburg": "Magdeburg", "mainz": "Mainz", "mannheim": "Mannheim",
+      "monchengladbach": "Mönchengladbach", "mulheim": "Mülheim an der Ruhr", "munich": "München", "munster": "Münster", "nuremberg": "Nürnberg",
+      "oberhausen": "Oberhausen", "rostock": "Rostock", "solingen": "Solingen", "stuttgart": "Stuttgart", "wiesbaden": "Wiesbaden",
+      "wuppertal": "Wuppertal", "wurzburg": "Würzburg"}
+DE_SOURCE = {"name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+             "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+             "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"}
+
+
+@functools.cache
+def _de_table() -> "pd.DataFrame":
+    f = ROOT / "data" / "raw" / "de_ba" / f"gemband-{DE_PERIOD}.xlsx"
+    if not f.exists():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        r = requests.get(DE_URL.format(p=DE_PERIOD), headers=BROWSER, timeout=300)
+        r.raise_for_status()
+        f.write_bytes(r.content)
+    d = pd.read_excel(f, sheet_name="Gemeindedaten", header=None, dtype={0: str})
+    d = d[d[0].astype(str).str.fullmatch(r"\d{8}")]  # municipalities (eight-digit keys), not districts
+    return pd.DataFrame({"name": d[1].astype(str).str.strip().str.split(",").str[0].str.strip(), "ein": pd.to_numeric(d[12], errors="coerce"),
+                         "aus": pd.to_numeric(d[13], errors="coerce"), "key": d[0].values})
+
+
+def _de(name: str) -> float:
+    t = _de_table()
+    row = t[t.name == name]
+    if len(row) > 1:  # a village with the same name (Hamm in the Eifel): take the independent city, whose key ends in 000
+        row = row[row.key.str.endswith("000")]
+    assert len(row) == 1, f"{name}: {len(row)} municipalities with that name in the Federal Employment Agency's table"
+    return float(row.ein.iloc[0] - row.aus.iloc[0])
+
+
 def override(slug: str, population: int) -> dict | None:
     """The city's ratio of workday population to residents from a source other than its map areas, or None."""
     if slug in AU:
@@ -91,4 +135,7 @@ def override(slug: str, population: int) -> dict | None:
         net, year = _nl(NL[slug])
         return {"ratio": round(1 + net / population, 3), "year": year, "source": NL_SOURCE,
                 "when": f"Statistics Netherlands' employee jobs, December {year} (the self-employed aren't counted)"}
+    if slug in DE:
+        return {"ratio": round(1 + _de(DE[slug]) / population, 3), "year": int(DE_PERIOD[:4]), "source": DE_SOURCE,
+                "when": f"the Federal Employment Agency's commuters, June {DE_PERIOD[:4]} (employees paying social insurance only, about three workers in four)"}
     return None

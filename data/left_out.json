@@ -15,11 +15,6 @@
   "why": "No level of OpenStreetMap’s boundaries covers the city with districts."
  },
  {
-  "place": "Bremen",
-  "country": "Germany",
-  "why": "Germany’s statistics office has no figures for Bremen for November and December 2025, so its latest year is incomplete."
- },
- {
   "place": "Bottrop and Remscheid",
   "country": "Germany",
   "why": "Not tried yet: they are among the smallest cities in North Rhine-Westphalia, where a handful of deaths a year would make their rates swing."

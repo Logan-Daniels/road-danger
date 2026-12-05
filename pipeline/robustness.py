@@ -162,7 +162,8 @@ def main() -> None:
     r = pd.Series({c["slug"]: c["recent"]["deaths_per_100k"] for c in wc})
     w = pd.Series({c["slug"]: c["recent"]["deaths_per_100k_w"] for c in wc})
     mv = w.rank(ascending=False) - r.rank(ascending=False)  # places further down the ranking (safer) on workday population
-    out["denominator"] = {"cities": len(wc), "spearman": spearman(r.tolist(), w.tolist()), "moved_10": int((mv.abs() >= 10).sum()),
+    thr = max(10, round(len(wc) / 10))  # a tenth of the ranking, and at least ten places
+    out["denominator"] = {"cities": len(wc), "spearman": spearman(r.tolist(), w.tolist()), "moved": int((mv.abs() >= thr).sum()), "moved_threshold": thr,
                           "safer": [[names[s], int(v)] for s, v in mv.sort_values(ascending=False).head(3).items() if v > 0],
                           "worse": [[names[s], int(-v)] for s, v in mv.sort_values().head(3).items() if v < 0]}
 

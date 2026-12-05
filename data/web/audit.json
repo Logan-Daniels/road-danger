@@ -89,6 +89,7 @@
   },
   "augsburg": {
    "name": "Augsburg",
+   "workday_ratio": 1.069,
    "placed": 0.941,
    "users_split": true,
    "findings": []
@@ -113,6 +114,7 @@
   },
   "berlin": {
    "name": "Berlin",
+   "workday_ratio": 1.048,
    "placed": 0.874,
    "users_split": true,
    "findings": []
@@ -124,6 +126,7 @@
   },
   "bielefeld": {
    "name": "Bielefeld",
+   "workday_ratio": 1.096,
    "placed": 0.939,
    "users_split": true,
    "findings": []
@@ -137,6 +140,7 @@
   },
   "bochum": {
    "name": "Bochum",
+   "workday_ratio": 1.023,
    "placed": 0.879,
    "users_split": true,
    "findings": []
@@ -155,6 +159,7 @@
   },
   "bonn": {
    "name": "Bonn",
+   "workday_ratio": 1.198,
    "placed": 0.889,
    "users_split": true,
    "findings": []
@@ -181,6 +186,7 @@
   },
   "braunschweig": {
    "name": "Braunschweig",
+   "workday_ratio": 1.117,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -194,6 +200,7 @@
   },
   "bremen": {
    "name": "Bremen",
+   "workday_ratio": 1.137,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -278,6 +285,7 @@
   },
   "chemnitz": {
    "name": "Chemnitz",
+   "workday_ratio": 1.093,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -304,6 +312,7 @@
   },
   "cologne": {
    "name": "Cologne",
+   "workday_ratio": 1.178,
    "placed": 0.877,
    "users_split": true,
    "findings": []
@@ -375,18 +384,21 @@
   },
   "dortmund": {
    "name": "Dortmund",
+   "workday_ratio": 1.059,
    "placed": 0.857,
    "users_split": true,
    "findings": []
   },
   "dresden": {
    "name": "Dresden",
+   "workday_ratio": 1.068,
    "placed": 1.045,
    "users_split": true,
    "findings": []
   },
   "duisburg": {
    "name": "Duisburg",
+   "workday_ratio": 0.99,
    "placed": 0.902,
    "users_split": true,
    "findings": []
@@ -400,6 +412,7 @@
   },
   "dusseldorf": {
    "name": "Düsseldorf",
+   "workday_ratio": 1.303,
    "placed": 0.833,
    "users_split": true,
    "findings": []
@@ -432,6 +445,7 @@
   },
   "erfurt": {
    "name": "Erfurt",
+   "workday_ratio": 1.126,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -445,18 +459,21 @@
   },
   "essen": {
    "name": "Essen",
+   "workday_ratio": 1.089,
    "placed": 0.805,
    "users_split": true,
    "findings": []
   },
   "frankfurt": {
    "name": "Frankfurt",
+   "workday_ratio": 1.412,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "freiburg": {
    "name": "Freiburg im Breisgau",
+   "workday_ratio": 1.204,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -469,6 +486,7 @@
   },
   "gelsenkirchen": {
    "name": "Gelsenkirchen",
+   "workday_ratio": 0.968,
    "placed": 0.875,
    "users_split": true,
    "findings": []
@@ -520,24 +538,28 @@
   },
   "halle": {
    "name": "Halle (Saale)",
+   "workday_ratio": 1.04,
    "placed": 0.926,
    "users_split": true,
    "findings": []
   },
   "hamburg": {
    "name": "Hamburg",
+   "workday_ratio": 1.137,
    "placed": 0.907,
    "users_split": true,
    "findings": []
   },
   "hamm": {
    "name": "Hamm",
+   "workday_ratio": 0.958,
    "placed": 0.833,
    "users_split": true,
    "findings": []
   },
   "hanover": {
    "name": "Hanover",
+   "workday_ratio": 1.241,
    "placed": 0.986,
    "users_split": true,
    "findings": []
@@ -551,6 +573,7 @@
   },
   "herne": {
    "name": "Herne",
+   "workday_ratio": 0.962,
    "users_split": true,
    "findings": []
   },
@@ -575,6 +598,7 @@
   },
   "ingolstadt": {
    "name": "Ingolstadt",
+   "workday_ratio": 1.257,
    "placed": 0.955,
    "users_split": true,
    "findings": []
@@ -588,12 +612,14 @@
   },
   "karlsruhe": {
    "name": "Karlsruhe",
+   "workday_ratio": 1.248,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "kassel": {
    "name": "Kassel",
+   "workday_ratio": 1.196,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -606,6 +632,7 @@
   },
   "kiel": {
    "name": "Kiel",
+   "workday_ratio": 1.127,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -624,6 +651,7 @@
   },
   "krefeld": {
    "name": "Krefeld",
+   "workday_ratio": 1.031,
    "placed": 0.846,
    "users_split": true,
    "findings": []
@@ -670,12 +698,14 @@
   },
   "leipzig": {
    "name": "Leipzig",
+   "workday_ratio": 1.049,
    "placed": 0.991,
    "users_split": true,
    "findings": []
   },
   "leverkusen": {
    "name": "Leverkusen",
+   "workday_ratio": 1,
    "placed": 0.952,
    "users_split": true,
    "findings": []
@@ -708,6 +738,7 @@
   },
   "lubeck": {
    "name": "Lübeck",
+   "workday_ratio": 1.096,
    "users_split": true,
    "findings": []
   },
@@ -733,12 +764,14 @@
   },
   "magdeburg": {
    "name": "Magdeburg",
+   "workday_ratio": 1.054,
    "placed": 0.96,
    "users_split": true,
    "findings": []
   },
   "mainz": {
    "name": "Mainz",
+   "workday_ratio": 1.149,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -752,6 +785,7 @@
   },
   "mannheim": {
    "name": "Mannheim",
+   "workday_ratio": 1.2,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -797,6 +831,7 @@
   },
   "monchengladbach": {
    "name": "Mönchengladbach",
+   "workday_ratio": 1.015,
    "placed": 0.889,
    "users_split": true,
    "findings": []
@@ -816,17 +851,20 @@
   },
   "mulheim": {
    "name": "Mülheim an der Ruhr",
+   "workday_ratio": 1,
    "users_split": true,
    "findings": []
   },
   "munich": {
    "name": "Munich",
+   "workday_ratio": 1.166,
    "placed": 0.922,
    "users_split": true,
    "findings": []
   },
   "munster": {
    "name": "Münster",
+   "workday_ratio": 1.208,
    "placed": 0.966,
    "users_split": true,
    "findings": []
@@ -893,6 +931,7 @@
   },
   "nuremberg": {
    "name": "Nuremberg",
+   "workday_ratio": 1.164,
    "placed": 0.919,
    "users_split": true,
    "findings": []
@@ -906,6 +945,7 @@
   },
   "oberhausen": {
    "name": "Oberhausen",
+   "workday_ratio": 0.963,
    "placed": 0.81,
    "users_split": true,
    "findings": []
@@ -993,6 +1033,7 @@
   },
   "rostock": {
    "name": "Rostock",
+   "workday_ratio": 1.061,
    "users_split": true,
    "findings": []
   },
@@ -1101,6 +1142,7 @@
   },
   "solingen": {
    "name": "Solingen",
+   "workday_ratio": 0.924,
    "users_split": true,
    "findings": []
   },
@@ -1126,6 +1168,7 @@
   },
   "stuttgart": {
    "name": "Stuttgart",
+   "workday_ratio": 1.288,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -1252,6 +1295,7 @@
   },
   "wiesbaden": {
    "name": "Wiesbaden",
+   "workday_ratio": 1.117,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -1270,12 +1314,14 @@
   },
   "wuppertal": {
    "name": "Wuppertal",
+   "workday_ratio": 0.99,
    "placed": 0.886,
    "users_split": true,
    "findings": []
   },
   "wurzburg": {
    "name": "Würzburg",
+   "workday_ratio": 1.309,
    "users_split": true,
    "findings": []
   },

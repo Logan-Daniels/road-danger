@@ -595,15 +595,22 @@
     "deaths": 4.4,
     "deaths_per_100k": 1.46,
     "ksi": 116.3,
-    "ksi_per_100k": 38.6
+    "ksi_per_100k": 38.6,
+    "deaths_per_100k_w": 1.37,
+    "ksi_per_100k_w": 36.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.069,
+    "value": 321881,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -826,15 +833,22 @@
     "deaths": 39.8,
     "deaths_per_100k": 1.08,
     "ksi": 2034,
-    "ksi_per_100k": 55.2
+    "ksi_per_100k": 55.2,
+    "deaths_per_100k_w": 1.03,
+    "ksi_per_100k_w": 52.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.048,
+    "value": 3862158,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -931,15 +945,22 @@
     "deaths": 6.6,
     "deaths_per_100k": 1.99,
     "ksi": 219.2,
-    "ksi_per_100k": 66.1
+    "ksi_per_100k": 66.1,
+    "deaths_per_100k_w": 1.82,
+    "ksi_per_100k_w": 60.3
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.096,
+    "value": 363235,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -1057,15 +1078,22 @@
     "deaths": 5,
     "deaths_per_100k": 1.39,
     "ksi": 137.4,
-    "ksi_per_100k": 38.3
+    "ksi_per_100k": 38.3,
+    "deaths_per_100k_w": 1.36,
+    "ksi_per_100k_w": 37.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.023,
+    "value": 367134,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -1231,15 +1259,22 @@
     "deaths": 4.2,
     "deaths_per_100k": 1.3,
     "ksi": 171,
-    "ksi_per_100k": 52.8
+    "ksi_per_100k": 52.8,
+    "deaths_per_100k_w": 1.08,
+    "ksi_per_100k_w": 44.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.198,
+    "value": 387657,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -1418,15 +1453,22 @@
     "deaths": 3.4,
     "deaths_per_100k": 1.34,
     "ksi": 78.4,
-    "ksi_per_100k": 31
+    "ksi_per_100k": 31,
+    "deaths_per_100k_w": 1.2,
+    "ksi_per_100k_w": 27.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.117,
+    "value": 282559,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -1540,15 +1582,22 @@
     "deaths": 7.4,
     "deaths_per_100k": 1.26,
     "ksi": 224.6,
-    "ksi_per_100k": 38.3
+    "ksi_per_100k": 38.3,
+    "deaths_per_100k_w": 1.11,
+    "ksi_per_100k_w": 33.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.137,
+    "value": 666590,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -2039,15 +2088,22 @@
     "deaths": 5.6,
     "deaths_per_100k": 2.28,
     "ksi": 147.6,
-    "ksi_per_100k": 60.1
+    "ksi_per_100k": 60.1,
+    "deaths_per_100k_w": 2.09,
+    "ksi_per_100k_w": 55
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.093,
+    "value": 268460,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -2279,15 +2335,22 @@
     "deaths": 16.6,
     "deaths_per_100k": 1.62,
     "ksi": 711.2,
-    "ksi_per_100k": 69.3
+    "ksi_per_100k": 69.3,
+    "deaths_per_100k_w": 1.37,
+    "ksi_per_100k_w": 58.9
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.178,
+    "value": 1208066,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -2603,15 +2666,22 @@
     "deaths": 7,
     "deaths_per_100k": 1.16,
     "ksi": 254.4,
-    "ksi_per_100k": 42.3
+    "ksi_per_100k": 42.3,
+    "deaths_per_100k_w": 1.1,
+    "ksi_per_100k_w": 40
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.059,
+    "value": 636332,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -2662,15 +2732,22 @@
     "deaths": 5.8,
     "deaths_per_100k": 1.03,
     "ksi": 362.2,
-    "ksi_per_100k": 64.4
+    "ksi_per_100k": 64.4,
+    "deaths_per_100k_w": 0.97,
+    "ksi_per_100k_w": 60.3
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.068,
+    "value": 601032,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2016,
@@ -2721,15 +2798,22 @@
     "deaths": 6,
     "deaths_per_100k": 1.2,
     "ksi": 245.6,
-    "ksi_per_100k": 49
+    "ksi_per_100k": 49,
+    "deaths_per_100k_w": 1.21,
+    "ksi_per_100k_w": 49.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.99,
+    "value": 495802,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -2847,15 +2931,22 @@
     "deaths": 11.4,
     "deaths_per_100k": 1.84,
     "ksi": 371.6,
-    "ksi_per_100k": 60
+    "ksi_per_100k": 60,
+    "deaths_per_100k_w": 1.41,
+    "ksi_per_100k_w": 46
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.303,
+    "value": 807136,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -3159,15 +3250,22 @@
     "deaths": 3.6,
     "deaths_per_100k": 1.65,
     "ksi": 82,
-    "ksi_per_100k": 37.5
+    "ksi_per_100k": 37.5,
+    "deaths_per_100k_w": 1.46,
+    "ksi_per_100k_w": 33.3
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.126,
+    "value": 246361,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -3285,15 +3383,22 @@
     "deaths": 5.6,
     "deaths_per_100k": 0.98,
     "ksi": 232.8,
-    "ksi_per_100k": 40.6
+    "ksi_per_100k": 40.6,
+    "deaths_per_100k_w": 0.9,
+    "ksi_per_100k_w": 37.3
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.089,
+    "value": 624670,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -3344,15 +3449,22 @@
     "deaths": 10.6,
     "deaths_per_100k": 1.4,
     "ksi": 313.2,
-    "ksi_per_100k": 41.4
+    "ksi_per_100k": 41.4,
+    "deaths_per_100k_w": 0.99,
+    "ksi_per_100k_w": 29.3
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.412,
+    "value": 1067502,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": null,
    "shares": {
     "years": [
@@ -3391,15 +3503,22 @@
     "deaths": 4,
     "deaths_per_100k": 1.68,
     "ksi": 128.8,
-    "ksi_per_100k": 54.2
+    "ksi_per_100k": 54.2,
+    "deaths_per_100k_w": 1.4,
+    "ksi_per_100k_w": 45.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.204,
+    "value": 285902,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -3508,15 +3627,22 @@
     "deaths": 3.6,
     "deaths_per_100k": 1.35,
     "ksi": 120.4,
-    "ksi_per_100k": 45.2
+    "ksi_per_100k": 45.2,
+    "deaths_per_100k_w": 1.4,
+    "ksi_per_100k_w": 46.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.968,
+    "value": 257681,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -3982,15 +4108,22 @@
     "deaths": 3.2,
     "deaths_per_100k": 1.41,
     "ksi": 94.8,
-    "ksi_per_100k": 41.8
+    "ksi_per_100k": 41.8,
+    "deaths_per_100k_w": 1.36,
+    "ksi_per_100k_w": 40.2
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.04,
+    "value": 235838,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -4041,15 +4174,22 @@
     "deaths": 26.4,
     "deaths_per_100k": 1.42,
     "ksi": 750.2,
-    "ksi_per_100k": 40.3
+    "ksi_per_100k": 40.3,
+    "deaths_per_100k_w": 1.25,
+    "ksi_per_100k_w": 35.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.137,
+    "value": 2117736,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -4100,15 +4240,22 @@
     "deaths": 5,
     "deaths_per_100k": 2.79,
     "ksi": 129.6,
-    "ksi_per_100k": 72.4
+    "ksi_per_100k": 72.4,
+    "deaths_per_100k_w": 2.91,
+    "ksi_per_100k_w": 75.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.958,
+    "value": 171585,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -4159,15 +4306,22 @@
     "deaths": 9.6,
     "deaths_per_100k": 1.84,
     "ksi": 192.2,
-    "ksi_per_100k": 36.8
+    "ksi_per_100k": 36.8,
+    "deaths_per_100k_w": 1.48,
+    "ksi_per_100k_w": 29.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.241,
+    "value": 647965,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -4284,15 +4438,22 @@
     "deaths": 2.2,
     "deaths_per_100k": 1.41,
     "ksi": 75.4,
-    "ksi_per_100k": 48.3
+    "ksi_per_100k": 48.3,
+    "deaths_per_100k_w": 1.46,
+    "ksi_per_100k_w": 50.2
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.962,
+    "value": 150328,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -4526,15 +4687,22 @@
     "deaths": 2.4,
     "deaths_per_100k": 1.7,
     "ksi": 93.3,
-    "ksi_per_100k": 66.1
+    "ksi_per_100k": 66.1,
+    "deaths_per_100k_w": 1.35,
+    "ksi_per_100k_w": 52.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.257,
+    "value": 177470,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -4651,15 +4819,22 @@
     "deaths": 5.2,
     "deaths_per_100k": 1.68,
     "ksi": 132.2,
-    "ksi_per_100k": 42.8
+    "ksi_per_100k": 42.8,
+    "deaths_per_100k_w": 1.35,
+    "ksi_per_100k_w": 34.3
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.248,
+    "value": 385694,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -4710,15 +4885,22 @@
     "deaths": 3.2,
     "deaths_per_100k": 1.62,
     "ksi": 80,
-    "ksi_per_100k": 40.6
+    "ksi_per_100k": 40.6,
+    "deaths_per_100k_w": 1.36,
+    "ksi_per_100k_w": 33.9
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.196,
+    "value": 235887,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -4827,15 +5009,22 @@
     "deaths": 3.4,
     "deaths_per_100k": 1.35,
     "ksi": 86.4,
-    "ksi_per_100k": 34.2
+    "ksi_per_100k": 34.2,
+    "deaths_per_100k_w": 1.19,
+    "ksi_per_100k_w": 30.3
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.127,
+    "value": 284757,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -5002,15 +5191,22 @@
     "deaths": 4,
     "deaths_per_100k": 1.73,
     "ksi": 128.8,
-    "ksi_per_100k": 55.8
+    "ksi_per_100k": 55.8,
+    "deaths_per_100k_w": 1.68,
+    "ksi_per_100k_w": 54.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.031,
+    "value": 237891,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -5444,15 +5640,22 @@
     "deaths": 10.4,
     "deaths_per_100k": 1.64,
     "ksi": 270.4,
-    "ksi_per_100k": 42.7
+    "ksi_per_100k": 42.7,
+    "deaths_per_100k_w": 1.56,
+    "ksi_per_100k_w": 40.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.049,
+    "value": 664638,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2016,
@@ -5503,15 +5706,22 @@
     "deaths": 3,
     "deaths_per_100k": 1.78,
     "ksi": 81.6,
-    "ksi_per_100k": 48.5
+    "ksi_per_100k": 48.5,
+    "deaths_per_100k_w": 1.78,
+    "ksi_per_100k_w": 48.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1,
+    "value": 168299,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -5815,15 +6025,22 @@
     "deaths": 1.8,
     "deaths_per_100k": 0.83,
     "ksi": 105.2,
-    "ksi_per_100k": 48.5
+    "ksi_per_100k": 48.5,
+    "deaths_per_100k_w": 0.76,
+    "ksi_per_100k_w": 44.3
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.096,
+    "value": 237710,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -6068,15 +6285,22 @@
     "deaths": 4,
     "deaths_per_100k": 1.64,
     "ksi": 120.2,
-    "ksi_per_100k": 49.2
+    "ksi_per_100k": 49.2,
+    "deaths_per_100k_w": 1.55,
+    "ksi_per_100k_w": 46.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.054,
+    "value": 257523,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -6127,15 +6351,22 @@
     "deaths": 3.2,
     "deaths_per_100k": 1.42,
     "ksi": 69.2,
-    "ksi_per_100k": 30.8
+    "ksi_per_100k": 30.8,
+    "deaths_per_100k_w": 1.24,
+    "ksi_per_100k_w": 26.8
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.149,
+    "value": 258162,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -6253,15 +6484,22 @@
     "deaths": 5.8,
     "deaths_per_100k": 1.82,
     "ksi": 98,
-    "ksi_per_100k": 30.8
+    "ksi_per_100k": 30.8,
+    "deaths_per_100k_w": 1.52,
+    "ksi_per_100k_w": 25.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.2,
+    "value": 381642,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -6605,15 +6843,22 @@
     "deaths": 5.8,
     "deaths_per_100k": 2.17,
     "ksi": 172.2,
-    "ksi_per_100k": 64.5
+    "ksi_per_100k": 64.5,
+    "deaths_per_100k_w": 2.14,
+    "ksi_per_100k_w": 63.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.015,
+    "value": 271184,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -6783,15 +7028,22 @@
     "deaths": 3,
     "deaths_per_100k": 1.75,
     "ksi": 97.6,
-    "ksi_per_100k": 56.9
+    "ksi_per_100k": 56.9,
+    "deaths_per_100k_w": 1.75,
+    "ksi_per_100k_w": 56.9
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1,
+    "value": 171674,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -6842,15 +7094,22 @@
     "deaths": 14.8,
     "deaths_per_100k": 0.98,
     "ksi": 440.6,
-    "ksi_per_100k": 29.3
+    "ksi_per_100k": 29.3,
+    "deaths_per_100k_w": 0.84,
+    "ksi_per_100k_w": 25.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.166,
+    "value": 1754836,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -6901,15 +7160,22 @@
     "deaths": 5.4,
     "deaths_per_100k": 1.76,
     "ksi": 189,
-    "ksi_per_100k": 61.7
+    "ksi_per_100k": 61.7,
+    "deaths_per_100k_w": 1.46,
+    "ksi_per_100k_w": 51.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.208,
+    "value": 370093,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -7465,15 +7731,22 @@
     "deaths": 7.4,
     "deaths_per_100k": 1.4,
     "ksi": 218.7,
-    "ksi_per_100k": 41.3
+    "ksi_per_100k": 41.3,
+    "deaths_per_100k_w": 1.2,
+    "ksi_per_100k_w": 35.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.164,
+    "value": 616347,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -7588,15 +7861,22 @@
     "deaths": 3.2,
     "deaths_per_100k": 1.5,
     "ksi": 90,
-    "ksi_per_100k": 42.2
+    "ksi_per_100k": 42.2,
+    "deaths_per_100k_w": 1.56,
+    "ksi_per_100k_w": 43.8
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.963,
+    "value": 205290,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -8341,15 +8621,22 @@
     "deaths": 2.6,
     "deaths_per_100k": 1.27,
     "ksi": 55.4,
-    "ksi_per_100k": 27
+    "ksi_per_100k": 27,
+    "deaths_per_100k_w": 1.19,
+    "ksi_per_100k_w": 25.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.061,
+    "value": 217831,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -9137,15 +9424,22 @@
     "deaths": 2.2,
     "deaths_per_100k": 1.34,
     "ksi": 56.6,
-    "ksi_per_100k": 34.4
+    "ksi_per_100k": 34.4,
+    "deaths_per_100k_w": 1.45,
+    "ksi_per_100k_w": 37.2
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.924,
+    "value": 152110,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -9330,15 +9624,22 @@
     "deaths": 5.2,
     "deaths_per_100k": 0.85,
     "ksi": 173.8,
-    "ksi_per_100k": 28.4
+    "ksi_per_100k": 28.4,
+    "deaths_per_100k_w": 0.66,
+    "ksi_per_100k_w": 22
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.288,
+    "value": 789110,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -10379,15 +10680,22 @@
     "deaths": 3.6,
     "deaths_per_100k": 1.25,
     "ksi": 117.6,
-    "ksi_per_100k": 40.7
+    "ksi_per_100k": 40.7,
+    "deaths_per_100k_w": 1.12,
+    "ksi_per_100k_w": 36.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.117,
+    "value": 322645,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -10551,15 +10859,22 @@
     "deaths": 4.4,
     "deaths_per_100k": 1.23,
     "ksi": 182.2,
-    "ksi_per_100k": 51
+    "ksi_per_100k": 51,
+    "deaths_per_100k_w": 1.24,
+    "ksi_per_100k_w": 51.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.99,
+    "value": 353671,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
@@ -10610,15 +10925,22 @@
     "deaths": 2.6,
     "deaths_per_100k": 1.95,
     "ksi": 77.1,
-    "ksi_per_100k": 57.9
+    "ksi_per_100k": 57.9,
+    "deaths_per_100k_w": 1.49,
+    "ksi_per_100k_w": 44.2
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.309,
+    "value": 174435,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+   },
    "trend": {
     "before": [
      2020,
