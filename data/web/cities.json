@@ -163,15 +163,21 @@
      2025
     ],
     "deaths": 3,
-    "deaths_per_100k": 1.32
+    "deaths_per_100k": 1.32,
+    "deaths_per_100k_w": 1.58
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.836,
+    "value": 189358,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -220,15 +226,21 @@
      2025
     ],
     "deaths": 3.6,
-    "deaths_per_100k": 2.22
+    "deaths_per_100k": 2.22,
+    "deaths_per_100k_w": 2.11
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.053,
+    "value": 170402,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -277,15 +289,21 @@
      2025
     ],
     "deaths": 16.8,
-    "deaths_per_100k": 1.8
+    "deaths_per_100k": 1.8,
+    "deaths_per_100k_w": 1.4
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.292,
+    "value": 1203227,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -393,15 +411,21 @@
      2025
     ],
     "deaths": 7,
-    "deaths_per_100k": 4.16
+    "deaths_per_100k": 4.16,
+    "deaths_per_100k_w": 3.69
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.129,
+    "value": 189898,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -450,15 +474,21 @@
      2025
     ],
     "deaths": 4,
-    "deaths_per_100k": 2.39
+    "deaths_per_100k": 2.39,
+    "deaths_per_100k_w": 2.02
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.179,
+    "value": 197636,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -1445,15 +1475,21 @@
      2025
     ],
     "deaths": 7.4,
-    "deaths_per_100k": 3.93
+    "deaths_per_100k": 3.93,
+    "deaths_per_100k_w": 3.52
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.118,
+    "value": 210268,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -2995,15 +3031,21 @@
      2025
     ],
     "deaths": 4,
-    "deaths_per_100k": 1.62
+    "deaths_per_100k": 1.62,
+    "deaths_per_100k_w": 1.27
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.283,
+    "value": 316150,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -3052,15 +3094,21 @@
      2025
     ],
     "deaths": 5.2,
-    "deaths_per_100k": 3.22
+    "deaths_per_100k": 3.22,
+    "deaths_per_100k_w": 2.96
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.086,
+    "value": 175644,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -3170,15 +3218,22 @@
     "deaths": 2.8,
     "deaths_per_100k": 0.93,
     "ksi": 9.8,
-    "ksi_per_100k": 3.3
+    "ksi_per_100k": 3.3,
+    "deaths_per_100k_w": 1,
+    "ksi_per_100k_w": 3.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.935,
+    "value": 280664,
+    "year": 2024,
+    "when": "Paavo 2024: residents, minus employed residents, plus jobs"
+   },
    "trend": {
     "before": [
      2015,
@@ -3743,15 +3798,21 @@
      2025
     ],
     "deaths": 4,
-    "deaths_per_100k": 1.64
+    "deaths_per_100k": 1.64,
+    "deaths_per_100k_w": 1.41
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.165,
+    "value": 283969,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -3856,15 +3917,21 @@
      2025
     ],
     "deaths": 3.2,
-    "deaths_per_100k": 1.91
+    "deaths_per_100k": 1.91,
+    "deaths_per_100k_w": 2.07
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.923,
+    "value": 154727,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -4151,15 +4218,22 @@
     "deaths": 6,
     "deaths_per_100k": 0.92,
     "ksi": 21,
-    "ksi_per_100k": 3.2
+    "ksi_per_100k": 3.2,
+    "deaths_per_100k_w": 0.81,
+    "ksi_per_100k_w": 2.8
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.13,
+    "value": 737530,
+    "year": 2024,
+    "when": "Paavo 2024: residents, minus employed residents, plus jobs"
+   },
    "trend": {
     "before": [
      2015,
@@ -4511,15 +4585,22 @@
     "deaths": 3.6,
     "deaths_per_100k": 2.47,
     "ksi": 9.4,
-    "ksi_per_100k": 6.4
+    "ksi_per_100k": 6.4,
+    "deaths_per_100k_w": 2.47,
+    "ksi_per_100k_w": 6.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1,
+    "value": 145765,
+    "year": 2024,
+    "when": "Paavo 2024: residents, minus employed residents, plus jobs"
+   },
    "trend": {
     "before": [
      2015,
@@ -5038,15 +5119,22 @@
     "deaths": 2.6,
     "deaths_per_100k": 2.14,
     "ksi": 6.6,
-    "ksi_per_100k": 5.4
+    "ksi_per_100k": 5.4,
+    "deaths_per_100k_w": 2.17,
+    "ksi_per_100k_w": 5.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.985,
+    "value": 119609,
+    "year": 2024,
+    "when": "Paavo 2024: residents, minus employed residents, plus jobs"
+   },
    "trend": {
     "before": [
      2015,
@@ -5156,15 +5244,22 @@
     "deaths": 2.8,
     "deaths_per_100k": 2.33,
     "ksi": 10.4,
-    "ksi_per_100k": 8.7
+    "ksi_per_100k": 8.7,
+    "deaths_per_100k_w": 2.35,
+    "ksi_per_100k_w": 8.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.994,
+    "value": 119365,
+    "year": 2024,
+    "when": "Paavo 2024: residents, minus employed residents, plus jobs"
+   },
    "trend": {
     "before": [
      2015,
@@ -7173,15 +7268,21 @@
      2025
     ],
     "deaths": 3.6,
-    "deaths_per_100k": 1.92
+    "deaths_per_100k": 1.92,
+    "deaths_per_100k_w": 1.78
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.081,
+    "value": 202190,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -7718,15 +7819,22 @@
     "deaths": 3.8,
     "deaths_per_100k": 1.81,
     "ksi": 12.8,
-    "ksi_per_100k": 6.1
+    "ksi_per_100k": 6.1,
+    "deaths_per_100k_w": 1.82,
+    "ksi_per_100k_w": 6.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.994,
+    "value": 209196,
+    "year": 2024,
+    "when": "Paavo 2024: residents, minus employed residents, plus jobs"
+   },
    "trend": {
     "before": [
      2015,
@@ -8290,15 +8398,21 @@
      2025
     ],
     "deaths": 14.6,
-    "deaths_per_100k": 2.18
+    "deaths_per_100k": 2.18,
+    "deaths_per_100k_w": 1.86
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.17,
+    "value": 784596,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -9587,15 +9701,22 @@
     "deaths": 3.4,
     "deaths_per_100k": 1.37,
     "ksi": 14.6,
-    "ksi_per_100k": 5.9
+    "ksi_per_100k": 5.9,
+    "deaths_per_100k_w": 1.31,
+    "ksi_per_100k_w": 5.6
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.052,
+    "value": 260437,
+    "year": 2024,
+    "when": "Paavo 2024: residents, minus employed residents, plus jobs"
+   },
    "trend": {
     "before": [
      2015,
@@ -9644,15 +9765,21 @@
      2025
     ],
     "deaths": 10.4,
-    "deaths_per_100k": 1.84
+    "deaths_per_100k": 1.84,
+    "deaths_per_100k_w": 1.64
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.122,
+    "value": 635288,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -9701,15 +9828,21 @@
      2025
     ],
     "deaths": 8,
-    "deaths_per_100k": 3.48
+    "deaths_per_100k": 3.48,
+    "deaths_per_100k_w": 3.21
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.085,
+    "value": 249382,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -9882,15 +10015,22 @@
     "deaths": 3,
     "deaths_per_100k": 1.52,
     "ksi": 9.2,
-    "ksi_per_100k": 4.7
+    "ksi_per_100k": 4.7,
+    "deaths_per_100k_w": 1.42,
+    "ksi_per_100k_w": 4.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.066,
+    "value": 210856,
+    "year": 2024,
+    "when": "Paavo 2024: residents, minus employed residents, plus jobs"
+   },
    "trend": {
     "before": [
      2015,
@@ -9940,15 +10080,21 @@
      2025
     ],
     "deaths": 6,
-    "deaths_per_100k": 1.6
+    "deaths_per_100k": 1.6,
+    "deaths_per_100k_w": 1.14
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.41,
+    "value": 527643,
+    "year": 2024,
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -9999,15 +10145,22 @@
     "deaths": 4.2,
     "deaths_per_100k": 1.77,
     "ksi": 12.4,
-    "ksi_per_100k": 5.2
+    "ksi_per_100k": 5.2,
+    "deaths_per_100k_w": 1.76,
+    "ksi_per_100k_w": 5.2
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.004,
+    "value": 238787,
+    "year": 2024,
+    "when": "Paavo 2024: residents, minus employed residents, plus jobs"
+   },
    "trend": {
     "before": [
      2015,

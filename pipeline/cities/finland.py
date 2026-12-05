@@ -94,6 +94,17 @@ def totals(kunta: str) -> pd.DataFrame:
                          "slight": (t["ton-louk"] - t["ton-loukv"]).clip(lower=0)})
 
 
+WORKDAY_ENTRY = {"key": "w", "label": "Workday population", "per": 10_000, "year": 2024, "when": "Paavo 2024: residents, minus employed residents, plus jobs"}
+WORKDAY_CAVEAT = ("Workday population is residents, minus employed residents, plus the people who work in each postal code area, all from Paavo's "
+                  "2024 edition (Statistics Finland's employment statistics, by place of residence and place of work).")
+
+
+def workday(g) -> pd.Series:
+    """Residents, minus employed residents (pt_tyoll), plus the jobs located in the area (tp_tyopy), from the same Paavo file."""
+    num = lambda c: pd.to_numeric(g[c], errors="coerce").clip(lower=0).fillna(0)
+    return (num("he_vakiy") - num("pt_tyoll") + num("tp_tyopy")).clip(lower=0).round().astype(int)
+
+
 def build(slug: str, a: gpd.GeoDataFrame) -> None:
     cfg = CITIES[slug]
     _, _, web = dirs(slug)
@@ -104,11 +115,12 @@ def build(slug: str, a: gpd.GeoDataFrame) -> None:
     ids = sorted(g["id"])
     counts = flat_counts(pts, "id", ids, YEARS, USERS, MAP_SEVS)
     res = g.set_index("id")["resident"]
+    wd = pd.Series(workday(g).values, index=g["id"])
     data = {
         "schema": SCHEMA_VERSION, "slug": slug, "years": YEARS, "users": USERS, "severities": MAP_SEVS, "values": None, "unit": "collisions",
-        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2024, "when": "Paavo 2024 (Statistics Finland)"}],
+        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2024, "when": "Paavo 2024 (Statistics Finland)"}, WORKDAY_ENTRY],
         "traffic": [], "levels": [{"key": "postal", "label": "Postal code areas", "file": "areas.geojson", "roads": {},
-                                   "areas": {k: {"pop": [int(res.get(k, 0))], "c": counts[k]} for k in ids}}],
+                                   "areas": {k: {"pop": [int(res.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in ids}}],
         "extras": {},
     }
     write_json(web / "map.json", data)
@@ -152,6 +164,7 @@ def meta(slug, cfg, pop, n_areas, n, tot) -> dict:
             "The map counts accidents, each by its worst outcome, and gives each to the most vulnerable party named in it: pedestrian, then cyclist, then moped or motorcycle rider, then car occupant. The totals and the road-user shares count people, from Statistics Finland's own table.",
             "Statistics Finland's located accidents leave out property-damage accidents, and the police learn of only some injury accidents, so injuries are undercounted; deaths are counted fully.",
             "Postal code area populations come from Paavo's 2024 edition, used for every year.",
+            WORKDAY_CAVEAT,
             "There are no citywide traffic counts on the same basis, so the map has residents only.",
         ],
     }

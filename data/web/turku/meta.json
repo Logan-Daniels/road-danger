@@ -80,6 +80,7 @@
   "The map counts accidents, each by its worst outcome, and gives each to the most vulnerable party named in it: pedestrian, then cyclist, then moped or motorcycle rider, then car occupant. The totals and the road-user shares count people, from Statistics Finland's own table.",
   "Statistics Finland's located accidents leave out property-damage accidents, and the police learn of only some injury accidents, so injuries are undercounted; deaths are counted fully.",
   "Postal code area populations come from Paavo's 2024 edition, used for every year.",
-  "There are no citywide traffic counts on the same basis, so the map has residents only."
+  "There are no citywide traffic counts on the same basis, so the map has residents only.",
+  "Workday population is residents, minus employed residents, plus the people who work in each postal code area, all from Paavo's 2024 edition (Statistics Finland's employment statistics, by place of residence and place of work)."
  ]
 }

@@ -7,10 +7,16 @@ Australia: the 2016 Census DataPacks, by local government area or greater capita
 employed residents (G43B), plus the people who work there (Working Population Profile, W01B), the same definition as
 the 2021 figures in common/abs.py. Canada: still to come (the 2016 counts by census tract of work exist only as a
 custom tabulation; the municipal commuting flows are the next lead).
+
+The Netherlands (city-wide only, with no figure by area): Statistics Netherlands' employee jobs by municipality of
+residence and of work (StatLine 85481NED, December): residents, minus the jobs held by residents (anywhere), plus all
+the jobs located in the city. It counts employee jobs, not the self-employed, and jobs rather than people, so it is a
+partial source, which Logan allowed with a note (DECISIONS.md, 2026-12-05).
 """
 from __future__ import annotations
 
 import functools
+import json
 import zipfile
 
 import pandas as pd
@@ -50,8 +56,39 @@ def _au(geo: str, code: str) -> dict:
             "source": AU_SOURCE}
 
 
-def override(slug: str) -> dict | None:
-    """The city's 2016 ratio of workday population to residents, or None where its map areas' own ratio is used."""
+NL = {"amsterdam": "GM0363", "rotterdam": "GM0599", "thehague": "GM0518", "utrecht": "GM0344", "eindhoven": "GM0772", "groningen": "GM0014",
+      "tilburg": "GM0855", "almere": "GM0034", "breda": "GM0758", "nijmegen": "GM0268", "apeldoorn": "GM0200", "haarlem": "GM0392",
+      "arnhem": "GM0202", "enschede": "GM0153", "amersfoort": "GM0307"}
+NL_API = "https://opendata.cbs.nl/ODataApi/OData/85481NED/TypedDataSet"
+NL_SOURCE = {"name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+             "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED", "licence": "Creative Commons Attribution 4.0"}
+
+
+@functools.cache
+def _nl(gm: str) -> tuple[float, int]:
+    """Jobs located in the municipality minus jobs held by its residents (in jobs), and the December it refers to."""
+    f = ROOT / "data" / "raw" / "nl" / f"cbs_85481NED_{gm}.json"
+    if not f.exists():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        rows = []
+        for flt in (f"WoonregioS eq '{gm}' and WerkregioS eq 'NL00  '", f"WoonregioS eq 'NL00  ' and WerkregioS eq '{gm}'"):
+            r = requests.get(NL_API, params={"$filter": flt}, timeout=120)
+            r.raise_for_status()
+            rows += r.json()["value"]
+        f.write_text(json.dumps(rows, indent=1))
+    rows = json.loads(f.read_text())
+    held = {r["Perioden"]: r["BanenVanWerknemers_1"] for r in rows if r["WoonregioS"] == gm and r["BanenVanWerknemers_1"] is not None}
+    located = {r["Perioden"]: r["BanenVanWerknemers_1"] for r in rows if r["WerkregioS"] == gm and r["BanenVanWerknemers_1"] is not None}
+    per = max(set(held) & set(located))
+    return (located[per] - held[per]) * 1000, int(per[:4])  # the table counts thousands of jobs
+
+
+def override(slug: str, population: int) -> dict | None:
+    """The city's ratio of workday population to residents from a source other than its map areas, or None."""
     if slug in AU:
         return _au(*AU[slug])
+    if slug in NL:
+        net, year = _nl(NL[slug])
+        return {"ratio": round(1 + net / population, 3), "year": year, "source": NL_SOURCE,
+                "when": f"Statistics Netherlands' employee jobs, December {year} (the self-employed aren't counted)"}
     return None

@@ -19,15 +19,15 @@ Ottawa,Canada,2018-2022,24.2,not stated,people killed,1017449,2.38,1058147,1.04,
 Toronto,Canada,2021-2025,49.2,30 days,people killed,2794356,1.76,2897747,1.037,2021 Census residents and places of work,1.7,workday population,,,53.3,-20.9,2021-2025 against 2016-2020
 Bogotá,Colombia,2021-2025,536.6,30 days,people killed,8034649,6.68,,,,,residents,,,37.8,10.4,2021-2025 against 2016-2020
 Tallinn,Estonia,2021-2025,6,30 days,people killed,456518,1.31,,,,,residents,,,50,-18.9,2021-2025 against 2016-2020
-Espoo,Finland,2020-2024,2.8,30 days,people killed,300175,0.93,,,,,residents,3.3,,0,-17.6,2020-2024 against 2015-2019
-Helsinki,Finland,2020-2024,6,30 days,people killed,652681,0.92,,,,,residents,3.2,,43.3,3.4,2020-2024 against 2015-2019
-Jyväskylä,Finland,2020-2024,3.6,30 days,people killed,145765,2.47,,,,,residents,6.4,,22.2,-10,2020-2024 against 2015-2019
-Kuopio,Finland,2020-2024,2.6,30 days,people killed,121430,2.14,,,,,residents,5.4,,23.1,-23.5,2020-2024 against 2015-2019
-Lahti,Finland,2020-2024,2.8,30 days,people killed,120086,2.33,,,,,residents,8.7,,21.4,-12.5,2020-2024 against 2015-2019
-Oulu,Finland,2020-2024,3.8,30 days,people killed,210459,1.81,,,,,residents,6.1,,26.3,-34.5,2020-2024 against 2015-2019
-Tampere,Finland,2020-2024,3.4,30 days,people killed,247564,1.37,,,,,residents,5.9,,23.5,-5.6,2020-2024 against 2015-2019
-Turku,Finland,2020-2024,3,30 days,people killed,197801,1.52,,,,,residents,4.7,,40,15.4,2020-2024 against 2015-2019
-Vantaa,Finland,2020-2024,4.2,30 days,people killed,237836,1.77,,,,,residents,5.2,,28.6,40,2020-2024 against 2015-2019
+Espoo,Finland,2020-2024,2.8,30 days,people killed,300175,0.93,280664,0.935,"Paavo 2024: residents, minus employed residents, plus jobs",1,workday population,3.3,3.5,0,-17.6,2020-2024 against 2015-2019
+Helsinki,Finland,2020-2024,6,30 days,people killed,652681,0.92,737530,1.13,"Paavo 2024: residents, minus employed residents, plus jobs",0.81,workday population,3.2,2.8,43.3,3.4,2020-2024 against 2015-2019
+Jyväskylä,Finland,2020-2024,3.6,30 days,people killed,145765,2.47,145765,1,"Paavo 2024: residents, minus employed residents, plus jobs",2.47,workday population,6.4,6.4,22.2,-10,2020-2024 against 2015-2019
+Kuopio,Finland,2020-2024,2.6,30 days,people killed,121430,2.14,119609,0.985,"Paavo 2024: residents, minus employed residents, plus jobs",2.17,workday population,5.4,5.5,23.1,-23.5,2020-2024 against 2015-2019
+Lahti,Finland,2020-2024,2.8,30 days,people killed,120086,2.33,119365,0.994,"Paavo 2024: residents, minus employed residents, plus jobs",2.35,workday population,8.7,8.7,21.4,-12.5,2020-2024 against 2015-2019
+Oulu,Finland,2020-2024,3.8,30 days,people killed,210459,1.81,209196,0.994,"Paavo 2024: residents, minus employed residents, plus jobs",1.82,workday population,6.1,6.1,26.3,-34.5,2020-2024 against 2015-2019
+Tampere,Finland,2020-2024,3.4,30 days,people killed,247564,1.37,260437,1.052,"Paavo 2024: residents, minus employed residents, plus jobs",1.31,workday population,5.9,5.6,23.5,-5.6,2020-2024 against 2015-2019
+Turku,Finland,2020-2024,3,30 days,people killed,197801,1.52,210856,1.066,"Paavo 2024: residents, minus employed residents, plus jobs",1.42,workday population,4.7,4.4,40,15.4,2020-2024 against 2015-2019
+Vantaa,Finland,2020-2024,4.2,30 days,people killed,237836,1.77,238787,1.004,"Paavo 2024: residents, minus employed residents, plus jobs",1.76,workday population,5.2,5.2,28.6,40,2020-2024 against 2015-2019
 Lyon,France,2021-2025,11.2,30 days,people killed,519127,2.16,623991,1.202,INSEE 2022 census home-to-work flows,1.79,workday population,26.6,22.1,35.7,44,2023-2025 against 2020-2022
 Marseille,France,2021-2025,29.2,30 days,people killed,886040,3.3,921482,1.04,INSEE 2022 census home-to-work flows,3.17,workday population,34.3,33,26,19.5,2023-2025 against 2020-2022
 Paris,France,2021-2025,35.8,30 days,people killed,2103778,1.7,2943185,1.399,INSEE 2022 census home-to-work flows,1.22,workday population,19.2,13.7,46.9,-25,2023-2025 against 2020-2022
@@ -103,21 +103,21 @@ Yokohama,Japan,2021-2025,42.8,24 hours,people killed,3753462,1.14,,,,,residents,
 Guadalajara,Mexico,2019-2023,188.2,at the scene,people killed,5268642,3.57,,,,,residents,,,30.7,3.6,2021-2023 against 2018-2020
 Mexico City,Mexico,2019-2023,220,at the scene,people killed,9209944,2.39,,,,,residents,,,42.8,17.5,2021-2023 against 2018-2020
 Monterrey,Mexico,2019-2023,212.2,at the scene,people killed,5322117,3.99,,,,,residents,,,37,13.7,2021-2023 against 2018-2020
-Almere,Netherlands,2021-2025,3,30 days,fatal collisions,226505,1.32,,,,,residents,,,13.3,66.7,2021-2025 against 2016-2020
-Amersfoort,Netherlands,2021-2025,3.6,30 days,fatal collisions,161825,2.22,,,,,residents,,,5.6,80,2021-2025 against 2016-2020
-Amsterdam,Netherlands,2021-2025,16.8,30 days,fatal collisions,931290,1.8,,,,,residents,,,17.9,20,2021-2025 against 2016-2020
-Apeldoorn,Netherlands,2021-2025,7,30 days,fatal collisions,168200,4.16,,,,,residents,,,2.9,29.6,2021-2025 against 2016-2020
-Arnhem,Netherlands,2021-2025,4,30 days,fatal collisions,167630,2.39,,,,,residents,,,15,25,2021-2025 against 2016-2020
-Breda,Netherlands,2021-2025,7.4,30 days,fatal collisions,188075,3.93,,,,,residents,,,13.5,12.1,2021-2025 against 2016-2020
-Eindhoven,Netherlands,2021-2025,4,30 days,fatal collisions,246415,1.62,,,,,residents,,,25,-44.4,2021-2025 against 2016-2020
-Enschede,Netherlands,2021-2025,5.2,30 days,fatal collisions,161735,3.22,,,,,residents,,,7.7,23.8,2021-2025 against 2016-2020
-Groningen,Netherlands,2021-2025,4,30 days,fatal collisions,243750,1.64,,,,,residents,,,20,25,2021-2025 against 2016-2020
-Haarlem,Netherlands,2021-2025,3.2,30 days,fatal collisions,167635,1.91,,,,,residents,,,6.2,77.8,2021-2025 against 2016-2020
-Nijmegen,Netherlands,2021-2025,3.6,30 days,fatal collisions,187040,1.92,,,,,residents,,,11.1,28.6,2021-2025 against 2016-2020
-Rotterdam,Netherlands,2021-2025,14.6,30 days,fatal collisions,670595,2.18,,,,,residents,,,16.4,9,2021-2025 against 2016-2020
-The Hague,Netherlands,2021-2025,10.4,30 days,fatal collisions,566210,1.84,,,,,residents,,,21.2,30,2021-2025 against 2016-2020
-Tilburg,Netherlands,2021-2025,8,30 days,fatal collisions,229845,3.48,,,,,residents,,,7.5,33.3,2021-2025 against 2016-2020
-Utrecht,Netherlands,2021-2025,6,30 days,fatal collisions,374215,1.6,,,,,residents,,,20,-9.1,2021-2025 against 2016-2020
+Almere,Netherlands,2021-2025,3,30 days,fatal collisions,226505,1.32,189358,0.836,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",1.58,workday population,,,13.3,66.7,2021-2025 against 2016-2020
+Amersfoort,Netherlands,2021-2025,3.6,30 days,fatal collisions,161825,2.22,170402,1.053,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",2.11,workday population,,,5.6,80,2021-2025 against 2016-2020
+Amsterdam,Netherlands,2021-2025,16.8,30 days,fatal collisions,931290,1.8,1203227,1.292,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",1.4,workday population,,,17.9,20,2021-2025 against 2016-2020
+Apeldoorn,Netherlands,2021-2025,7,30 days,fatal collisions,168200,4.16,189898,1.129,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",3.69,workday population,,,2.9,29.6,2021-2025 against 2016-2020
+Arnhem,Netherlands,2021-2025,4,30 days,fatal collisions,167630,2.39,197636,1.179,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",2.02,workday population,,,15,25,2021-2025 against 2016-2020
+Breda,Netherlands,2021-2025,7.4,30 days,fatal collisions,188075,3.93,210268,1.118,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",3.52,workday population,,,13.5,12.1,2021-2025 against 2016-2020
+Eindhoven,Netherlands,2021-2025,4,30 days,fatal collisions,246415,1.62,316150,1.283,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",1.27,workday population,,,25,-44.4,2021-2025 against 2016-2020
+Enschede,Netherlands,2021-2025,5.2,30 days,fatal collisions,161735,3.22,175644,1.086,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",2.96,workday population,,,7.7,23.8,2021-2025 against 2016-2020
+Groningen,Netherlands,2021-2025,4,30 days,fatal collisions,243750,1.64,283969,1.165,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",1.41,workday population,,,20,25,2021-2025 against 2016-2020
+Haarlem,Netherlands,2021-2025,3.2,30 days,fatal collisions,167635,1.91,154727,0.923,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",2.07,workday population,,,6.2,77.8,2021-2025 against 2016-2020
+Nijmegen,Netherlands,2021-2025,3.6,30 days,fatal collisions,187040,1.92,202190,1.081,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",1.78,workday population,,,11.1,28.6,2021-2025 against 2016-2020
+Rotterdam,Netherlands,2021-2025,14.6,30 days,fatal collisions,670595,2.18,784596,1.17,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",1.86,workday population,,,16.4,9,2021-2025 against 2016-2020
+The Hague,Netherlands,2021-2025,10.4,30 days,fatal collisions,566210,1.84,635288,1.122,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",1.64,workday population,,,21.2,30,2021-2025 against 2016-2020
+Tilburg,Netherlands,2021-2025,8,30 days,fatal collisions,229845,3.48,249382,1.085,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",3.21,workday population,,,7.5,33.3,2021-2025 against 2016-2020
+Utrecht,Netherlands,2021-2025,6,30 days,fatal collisions,374215,1.6,527643,1.41,"Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",1.14,workday population,,,20,-9.1,2021-2025 against 2016-2020
 Auckland,New Zealand,2021-2025,45.8,30 days,people killed,1656417,2.77,1661386,1.003,2023 Census residents and travel to work,2.76,workday population,37.5,37.4,,-5,2021-2025 against 2016-2020
 Christchurch,New Zealand,2021-2025,9.8,30 days,people killed,391359,2.5,413275,1.056,2023 Census residents and travel to work,2.37,workday population,35.6,33.7,,-31.9,2021-2025 against 2016-2020
 Wellington,New Zealand,2021-2025,3.8,30 days,people killed,202683,1.87,226397,1.117,2023 Census residents and travel to work,1.68,workday population,30.2,27,,58.3,2021-2025 against 2016-2020

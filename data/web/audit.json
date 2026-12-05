@@ -3,7 +3,7 @@
  "cities_checked": 177,
  "cities_flagged": 0,
  "findings": 0,
- "explained": 25,
+ "explained": 26,
  "thresholds": {
   "workday_ratio": [
    0.85,
@@ -35,18 +35,27 @@
   },
   "almere": {
    "name": "Almere",
+   "workday_ratio": 0.836,
    "placed": 1,
    "users_split": true,
-   "findings": []
+   "findings": [
+    {
+     "check": "workday_ratio",
+     "msg": "workday population is 0.84 times residents (plausible: 0.85 to 1.75)",
+     "explained": "Almere is a new town built largely for people who commute to Amsterdam and Utrecht, so far more of its residents work elsewhere than people come in (0.84)."
+    }
+   ]
   },
   "amersfoort": {
    "name": "Amersfoort",
+   "workday_ratio": 1.053,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "amsterdam": {
    "name": "Amsterdam",
+   "workday_ratio": 1.292,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -59,12 +68,14 @@
   },
   "apeldoorn": {
    "name": "Apeldoorn",
+   "workday_ratio": 1.129,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "arnhem": {
    "name": "Arnhem",
+   "workday_ratio": 1.179,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -176,6 +187,7 @@
   },
   "breda": {
    "name": "Breda",
+   "workday_ratio": 1.118,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -406,12 +418,14 @@
   },
   "eindhoven": {
    "name": "Eindhoven",
+   "workday_ratio": 1.283,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "enschede": {
    "name": "Enschede",
+   "workday_ratio": 1.086,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -424,6 +438,7 @@
   },
   "espoo": {
    "name": "Espoo",
+   "workday_ratio": 0.935,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -485,6 +500,7 @@
   },
   "groningen": {
    "name": "Groningen",
+   "workday_ratio": 1.165,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -497,6 +513,7 @@
   },
   "haarlem": {
    "name": "Haarlem",
+   "workday_ratio": 0.923,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -527,6 +544,7 @@
   },
   "helsinki": {
    "name": "Helsinki",
+   "workday_ratio": 1.13,
    "placed": 0.966,
    "users_split": true,
    "findings": []
@@ -563,6 +581,7 @@
   },
   "jyvaskyla": {
    "name": "Jyväskylä",
+   "workday_ratio": 1,
    "placed": 0.974,
    "users_split": true,
    "findings": []
@@ -617,6 +636,7 @@
   },
   "kuopio": {
    "name": "Kuopio",
+   "workday_ratio": 0.985,
    "placed": 0.933,
    "users_split": true,
    "findings": []
@@ -629,6 +649,7 @@
   },
   "lahti": {
    "name": "Lahti",
+   "workday_ratio": 0.994,
    "placed": 0.933,
    "users_split": true,
    "findings": []
@@ -851,6 +872,7 @@
   },
   "nijmegen": {
    "name": "Nijmegen",
+   "workday_ratio": 1.081,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -915,6 +937,7 @@
   },
   "oulu": {
    "name": "Oulu",
+   "workday_ratio": 0.994,
    "placed": 0.896,
    "users_split": true,
    "findings": []
@@ -975,6 +998,7 @@
   },
   "rotterdam": {
    "name": "Rotterdam",
+   "workday_ratio": 1.17,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -1153,18 +1177,21 @@
   },
   "tampere": {
    "name": "Tampere",
+   "workday_ratio": 1.052,
    "placed": 0.886,
    "users_split": true,
    "findings": []
   },
   "thehague": {
    "name": "The Hague",
+   "workday_ratio": 1.122,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "tilburg": {
    "name": "Tilburg",
+   "workday_ratio": 1.085,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -1184,18 +1211,21 @@
   },
   "turku": {
    "name": "Turku",
+   "workday_ratio": 1.066,
    "placed": 0.821,
    "users_split": true,
    "findings": []
   },
   "utrecht": {
    "name": "Utrecht",
+   "workday_ratio": 1.41,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "vantaa": {
    "name": "Vantaa",
+   "workday_ratio": 1.004,
    "placed": 0.972,
    "users_split": true,
    "findings": []

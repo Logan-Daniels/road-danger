@@ -53,6 +53,7 @@ KNOWN = {
     ("dc", "user_break"): "DC's records mark few cyclists before 2012 and add a group for other road users in 2021 (in its caveats).",
     ("tallinn", "user_break"): "Tallinn's records mark light electric vehicles only from 2021 (in its caveats).",
     ("saopaulo", "user_break"): "Infosiga records deaths alone for 2015 to 2018, so its road users' injuries start in 2019 (in its caveats).",
+    ("almere", "workday_ratio"): "Almere is a new town built largely for people who commute to Amsterdam and Utrecht, so far more of its residents work elsewhere than people come in (0.84).",
     ("stoke", "year_gap"): "A gap in the police records for 2021 to 2023 (2022 about a third of 2024's injuries), noted in Stoke-on-Trent's caveats.",
 }
 

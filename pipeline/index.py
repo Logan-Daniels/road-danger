@@ -35,7 +35,7 @@ def workday(d, population: int) -> dict | None:
             if r > 0 and w > 0:
                 entry = m["population"][iw]
                 areas = {"ratio": round(w / r, 3), "year": entry.get("year"), "when": entry.get("when") or f"{entry.get('year')} Census"}
-    ov = workday_city.override(d.name)
+    ov = workday_city.override(d.name, population)
     if ov:
         out = {"ratio": ov["ratio"], "value": int(round(population * ov["ratio"])), "year": ov["year"], "when": ov["when"]}
         return {**out, "areas": areas} if areas else out

@@ -10,35 +10,35 @@
   "url": "https://www8.cao.go.jp/koutu/kihon/keikaku9/english/pdf/part1chapter1_section2.pdf"
  },
  "denominator": {
-  "cities": 61,
+  "cities": 85,
   "spearman": 0.93,
-  "moved_10": 3,
+  "moved_10": 8,
   "safer": [
    [
     "Melbourne",
-    38
+    58
    ],
    [
     "Sydney",
-    23
+    31
    ],
    [
     "Boston",
-    13
+    23
    ]
   ],
   "worse": [
    [
-    "Swansea",
-    6
+    "Almere",
+    21
    ],
    [
-    "Plymouth",
-    6
+    "Haarlem",
+    12
    ],
    [
-    "York",
-    6
+    "Kuopio",
+    10
    ]
   ]
  },
