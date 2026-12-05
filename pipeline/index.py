@@ -90,7 +90,7 @@ def main() -> None:
             # for the page's notes on definitions: days within which a death counts (null where it varies), whether the
             # source separates serious injuries, and whether the map counts collisions rather than people
             "fatal_days": meta["definitions"].get("fatal_days"),
-            "serious": str(meta.get("severity_map", {}).get("serious", "")).lower() not in ("", "none"),
+            "serious": (lambda v: v not in ("", "none") and not v.startswith("not "))(str(meta.get("severity_map", {}).get("serious", "")).strip().lower()),  # "none" or "not separated": no serious injuries
             "unit": json.loads((d / "map.json").read_text(encoding="utf-8")).get("unit", "people") if (d / "map.json").exists() else "people",
             # whether the totals and headline count fatal collisions rather than people killed (no count of people is
             # published), and deaths counted only at the scene rather than within a period
