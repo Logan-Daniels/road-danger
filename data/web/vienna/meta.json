@@ -12,7 +12,7 @@
  "boundary": {
   "description": "The City of Vienna, mapped by its 23 Gemeindebezirke",
   "source": "Stadt Wien, Bezirksgrenzen (Open Government Data)",
-  "url": "https://www.data.gv.at/katalog/dataset/stadt-wien_bezirksgrenzenwien"
+  "url": "https://web.archive.org/web/20241209055627/https://www.data.gv.at/katalog/dataset/stadt-wien_bezirksgrenzenwien"
  },
  "population": {
   "value": 2028289,
@@ -63,7 +63,7 @@
   },
   {
    "name": "Stadt Wien, Bezirksgrenzen Wien (WFS)",
-   "url": "https://www.data.gv.at/katalog/dataset/stadt-wien_bezirksgrenzenwien",
+   "url": "https://web.archive.org/web/20241209055627/https://www.data.gv.at/katalog/dataset/stadt-wien_bezirksgrenzenwien",
    "licence": "Creative Commons Attribution 4.0"
   }
  ],

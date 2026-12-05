@@ -13,7 +13,7 @@
  "boundary": {
   "description": "The city-state of Berlin, mapped by its 542 LOR planning areas (Planungsräume, 2021)",
   "source": "Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin, Lebensweltlich orientierte Räume (LOR) 2021",
-  "url": "https://gdi.berlin.de/services/wfs/lor_2021"
+  "url": "https://gdi.berlin.de/services/wfs/lor_2021?service=WFS&request=GetCapabilities"
  },
  "population": {
   "value": 3685265,
@@ -76,12 +76,12 @@
   },
   {
    "name": "Geoportal Berlin, Lebensweltlich orientierte Räume (LOR) 2021",
-   "url": "https://gdi.berlin.de/services/wfs/lor_2021",
+   "url": "https://gdi.berlin.de/services/wfs/lor_2021?service=WFS&request=GetCapabilities",
    "licence": "Datenlizenz Deutschland – Zero – Version 2.0"
   },
   {
    "name": "Geoportal Berlin, Verkehrsmengen DTV 2019 (Umweltatlas): average daily traffic on main roads",
-   "url": "https://gdi.berlin.de/services/wfs/ua_verkehrsmengen_2019",
+   "url": "https://gdi.berlin.de/services/wfs/ua_verkehrsmengen_2019?service=WFS&request=GetCapabilities",
    "licence": "Datenlizenz Deutschland – Zero – Version 2.0"
   }
  ],

@@ -24,9 +24,9 @@ CRS, YEARS, MAP_SEVS = 3067, list(range(2015, 2025)), ["fatal", "slight"]
 ACC = "https://geo.stat.fi/geoserver/tieliikenne/wfs"
 PNO = "https://geo.stat.fi/geoserver/postialue/wfs"
 PX = "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/ton/12z7.px"
-PX_PAGE = "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ton/statfin_ton_pxt_12z7.px/"
+PX_PAGE = "https://stat.fi/en/statistics/ton"
 ACC_PAGE = "https://www.stat.fi/en/statistics/ton"
-PNO_PAGE = "https://www.stat.fi/en/services/statistical-data-services/paavo"
+PNO_PAGE = "https://pxdata.stat.fi/PxWeb/pxweb/en/Postinumeroalueittainen_avoin_tieto/"
 CITIES = {
     "helsinki": {"name": "Helsinki", "kunta": "091", "centre": [60.1699, 24.9384]},
     "espoo": {"name": "Espoo", "kunta": "049", "centre": [60.2055, 24.6559]},

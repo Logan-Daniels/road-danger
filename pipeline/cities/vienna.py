@@ -25,7 +25,7 @@ STATS_PAGE = "https://www.wien.gv.at/statistik/verkehr-wohnen/strassen/"
 POP_PAGE = "https://www.wien.gv.at/statistik/bevoelkerung/bevoelkerungsstand/"
 WFS = ("https://data.wien.gv.at/daten/geo?service=WFS&request=GetFeature&version=1.1.0&typeName=ogdwien:BEZIRKSGRENZEOGD"
        "&srsName=EPSG:4326&outputFormat=json")
-WFS_PAGE = "https://www.data.gv.at/katalog/dataset/stadt-wien_bezirksgrenzenwien"
+WFS_PAGE = "https://web.archive.org/web/20241209055627/https://www.data.gv.at/katalog/dataset/stadt-wien_bezirksgrenzenwien"
 SEVS, USERS1, CRS = ["fatal", "slight"], ["Other"], 31256  # MGI / Austria GK East
 
 

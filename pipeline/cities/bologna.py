@@ -26,7 +26,7 @@ OD = "https://opendata.comune.bologna.it/api/explore/v2.1/catalog/datasets"
 ACC = f"{OD}/incidenti_new/exports/geojson"
 ACC_PAGE = "https://opendata.comune.bologna.it/explore/dataset/incidenti_new/"
 POP = f"{OD}/popolazione-per-quartiere-zona-sesso-eta-cittadinanza-provincia-di-nascita-serie/exports/json"
-POP_PAGE = "https://opendata.comune.bologna.it/explore/dataset/popolazione-per-quartiere-zona-sesso-eta-cittadinanza-provincia-di-nascita-serie/"
+POP_PAGE = "https://web.archive.org/web/20260715134330/https://opendata.comune.bologna.it/explore/dataset/popolazione-per-quartiere-zona-sesso-eta-cittadinanza-provincia-di-nascita-serie/"
 GRID = ROOT / "data" / "raw" / "eu" / "ESTAT_Census_2021_V3.parquet"
 GRID_PAGE = "https://ec.europa.eu/eurostat/web/gisco/geodata/population-distribution/population-grids"
 # (killed, injured) columns by road user; passengers are what's left of the totals

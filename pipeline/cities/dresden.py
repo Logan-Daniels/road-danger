@@ -38,7 +38,7 @@ AGS = "14612000"  # ULAND 14, statistical region 6 (Dresden), Kreis 12
 # from 243/25 and 2025 from 247/26 (2,543 casualties, 7 killed and 338 seriously injured, so 2,198 slightly injured).
 POLICE = {2016: (9, 390, 2182), 2017: (4, 408, 2097), 2018: (8, 405, 2266), 2019: (7, 407, 2210), 2020: (10, 404, 2023),
           2021: (3, 341, 1800), 2022: (6, 358, 2262), 2023: (6, 377, 2190), 2024: (7, 368, 2271), 2025: (7, 338, 2198)}
-POLICE_URL = "https://www.polizei.sachsen.de/de/dokumente/PDD/20220503X244XAnlageXDD.pdf"
+POLICE_URL = "https://web.archive.org/web/20240629161746/https://polizei.sachsen.de/de/dokumente/PDD/20220503X244XAnlageXDD.pdf"
 OVERPASS = "https://overpass.kumi.systems/api/interpreter"
 QUERY = ('[out:json][timeout:120];area["de:amtlicher_gemeindeschluessel"="14612000"]->.dd;'
          '(relation(area.dd)["boundary"="administrative"]["admin_level"~"^(9|10)$"];);out geom;')

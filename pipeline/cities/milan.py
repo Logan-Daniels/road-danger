@@ -25,7 +25,7 @@ LAST_YEAR = 2024  # see main(): 2025's deaths look provisional
 BASE = "https://dati.comune.milano.it/dataset"
 BY_MUNICIPIO = f"{BASE}/9f7bcc9c-20a4-4e48-a7cd-99b15ed11102/resource/45b317ca-710a-4a9e-b81b-f380c24d8398/download/ds177_trafficotrasporti_incidenti_stradali_persone_infortunate_mese_zona_2001-2025.csv"
 CITYWIDE = f"{BASE}/584ddc0f-419e-412e-a7ca-d90224418f06/resource/2664a1cd-fe74-436a-9114-6a265cc8eaef/download/ds175_trafficotrasporti_incidenti_stradali_persone_infortunate_mese_2001-2025.csv"
-PAGE177 = "https://dati.comune.milano.it/dataset/ds177-trafficotrasporti-incidenti-stradali-persone-infortunate-mese-zo"
+PAGE177 = "https://dati.comune.milano.it/dataset/9f7bcc9c-20a4-4e48-a7cd-99b15ed11102"
 PAGE175 = "https://dati.comune.milano.it/dataset/ds175-trafficotrasporti-incidenti-stradali-persone-infortunate-mese"
 POP_PAGE = "https://dati.comune.milano.it/dataset/ds29-popolazione-residenti-cittadinanza-municipio"
 

@@ -12,13 +12,13 @@
  "boundary": {
   "description": "The municipality of Tampere, mapped by its postal code areas",
   "source": "Statistics Finland, Paavo postal code areas 2024",
-  "url": "https://www.stat.fi/en/services/statistical-data-services/paavo"
+  "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/Postinumeroalueittainen_avoin_tieto/"
  },
  "population": {
   "value": 247564,
   "year": 2024,
   "source": "Statistics Finland, Paavo postal code area statistics, 2024 edition",
-  "url": "https://www.stat.fi/en/services/statistical-data-services/paavo",
+  "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/Postinumeroalueittainen_avoin_tieto/",
   "when": "Paavo 2024"
  },
  "years": [
@@ -66,12 +66,12 @@
   },
   {
    "name": "Statistics Finland, StatFin table 12z7: personal injuries in road traffic accidents by area and road user",
-   "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ton/statfin_ton_pxt_12z7.px/",
+   "url": "https://stat.fi/en/statistics/ton",
    "licence": "CC BY 4.0"
   },
   {
    "name": "Statistics Finland, Paavo: open data by postal code area, 2024",
-   "url": "https://www.stat.fi/en/services/statistical-data-services/paavo",
+   "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/Postinumeroalueittainen_avoin_tieto/",
    "licence": "CC BY 4.0"
   }
  ],
