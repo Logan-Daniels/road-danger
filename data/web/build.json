@@ -1,0 +1,24 @@
+{
+ "cities": 177,
+ "countries": 23,
+ "mapped": 176,
+ "workday": 61,
+ "road_by_road": 32,
+ "people_mapped": 3872863,
+ "collisions_mapped": 895999,
+ "areas": 10890,
+ "years": [
+  2006,
+  2025
+ ],
+ "stretches": 4286,
+ "sources": 169,
+ "python_lines": 10500,
+ "modules": 87,
+ "builders": 47,
+ "audit": {
+  "cities_checked": 177,
+  "cities_flagged": 0,
+  "explained": 25
+ }
+}

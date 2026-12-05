@@ -48,6 +48,11 @@ KNOWN = {
     ("dc", "last_year_deaths"): "Checked: 23 deaths in 2025 against the 25 the District reported, down from 52 in 2024.",
     ("okayama", "last_year_deaths"): "Small numbers: 9 deaths in 2025, while its injuries (2,342) were in line with the years before, so the year is complete.",
     ("saopaulo", "year_gap"): "Infosiga records deaths alone for 2015 to 2018 and injuries from 2019; São Paulo's caveats say so.",
+    ("denver", "user_break"): "From 2022 Denver's records follow a new crash form that no longer marks pedestrians or cyclists, so road users from 2022 count as Other (in its caveats).",
+    ("buenos-aires", "user_break"): "In 2019 most of Buenos Aires's records don't say who was hurt, so nearly everyone counts under Other that year (in its caveats).",
+    ("dc", "user_break"): "DC's records mark few cyclists before 2012 and add a group for other road users in 2021 (in its caveats).",
+    ("tallinn", "user_break"): "Tallinn's records mark light electric vehicles only from 2021 (in its caveats).",
+    ("saopaulo", "user_break"): "Infosiga records deaths alone for 2015 to 2018, so its road users' injuries start in 2019 (in its caveats).",
     ("stoke", "year_gap"): "A gap in the police records for 2021 to 2023 (2022 about a third of 2024's injuries), noted in Stoke-on-Trent's caveats.",
 }
 
@@ -118,6 +123,19 @@ def check_city(c: dict) -> tuple[list[dict], dict]:
             med = statistics.median(near) if near else 0
             if med >= 50 and total[i] < GAP * med:
                 add("year_gap", f"{y}: {total[i]:,.0f} casualties on the map against a median of {med:,.0f} in the years around it")
+        # a road user whose casualties stop or collapse in some years: usually a change in how the source records them
+        byu = [[0.0] * len(Y) for _ in range(NU)]
+        for a in m["levels"][0]["areas"].values():
+            for y in range(len(Y)):
+                for u in range(NU):
+                    byu[u][y] += sum(a["c"][(y * NU + u) * NS:(y * NU + u + 1) * NS])
+        for u, series in enumerate(byu):
+            for i, y in enumerate(Y):
+                near = [series[j] for j in range(max(0, i - 3), min(len(Y), i + 4)) if j != i]
+                med = statistics.median(near) if near else 0
+                if med >= 30 and series[i] < 0.2 * med:
+                    add("user_break", f"{m['users'][u]}: {series[i]:,.0f} casualties on the map in {y} against a median of {med:,.0f} in the years around it")
+                    break
         if len(Y) >= 4:
             before = sum(total[-4:-1]) / 3
             if before >= 50 and total[-1] < LAST * before:

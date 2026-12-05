@@ -41,7 +41,7 @@
   "Motorcyclist": "mode MOTORCYCLE or AUTOCYCLE",
   "Car occupant": "cars, SUVs, vans, pickups and trucks",
   "Bus passenger": "mode SCHOOL BUS",
-  "Other": "not separated"
+  "Other": "everyone from 2022: the records no longer mark pedestrians or cyclists"
  },
  "comparable": {
   "ksi": null
@@ -81,6 +81,7 @@
  "caveats": [
   "The records give the mode of the first person killed and the first seriously injured in each crash, and a second where there was one; everyone else killed or hurt in the same crash counts with the first.",
   "They're the Denver Police Department's crash reports; crashes on the interstates that the Colorado State Patrol handles may be missing, and minor injuries aren't in this dataset.",
+  "From 2022 the records follow a new crash form that no longer marks pedestrians or cyclists, so road users from 2022 count as Other, and the shares of deaths by road user use the five years before.",
   "Residents and walking to work are 2019 to 2023 American Community Survey estimates, with margins of error.",
   "Workday population is residents, minus those with a job, plus the jobs located in each area, from the Census Bureau's LODES 2023. It covers jobs insured against unemployment and federal jobs, not the self-employed, and leaves out students and visitors.",
   "Motor traffic is annual average daily traffic on arterials and major collectors, with traffic counts in the federal Highway Performance Monitoring System, from the Federal Highway Administration's HPMS layers for 2022, 2023, 2024, 2025 (layers whose road network doesn't match the others', such as 2020's, are left out). No earlier layer is consistent with these, so years before 2022 use 2022's traffic. The traffic view counts only casualties within 20 m of those roads."

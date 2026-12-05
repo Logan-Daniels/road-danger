@@ -139,6 +139,7 @@ def meta(years, pop, placed) -> dict:
         ],
         "attribution": "Transpordiamet (CC BY 3.0); Statistics Estonia; © OpenStreetMap contributors.",
         "caveats": [
+            "Accidents involving light electric vehicles, such as e-scooters, are marked only from 2021; before that they count with other road users.",
             "The file counts the people killed and injured in each accident but not who they were, so each accident's casualties go to its most vulnerable party: pedestrian, then cyclist, then e-scooter or other light vehicle, then motorcyclist or moped rider, then car occupant.",
             f"{placed:.0f}% of the casualties have coordinates inside a district; the rest count in the totals but not on the map.",
             f"District populations are the residents on 1 January {POP_YEAR}, used for every year.",

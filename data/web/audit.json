@@ -3,7 +3,7 @@
  "cities_checked": 177,
  "cities_flagged": 0,
  "findings": 0,
- "explained": 9,
+ "explained": 25,
  "thresholds": {
   "workday_ratio": [
    0.85,
@@ -223,7 +223,33 @@
    "name": "Buenos Aires",
    "placed": 1,
    "users_split": true,
-   "findings": []
+   "findings": [
+    {
+     "check": "user_break",
+     "msg": "Pedestrian: 132 casualties on the map in 2019 against a median of 939 in the years around it",
+     "explained": "In 2019 most of Buenos Aires's records don't say who was hurt, so nearly everyone counts under Other that year (in its caveats)."
+    },
+    {
+     "check": "user_break",
+     "msg": "Cyclist: 44 casualties on the map in 2019 against a median of 945 in the years around it",
+     "explained": "In 2019 most of Buenos Aires's records don't say who was hurt, so nearly everyone counts under Other that year (in its caveats)."
+    },
+    {
+     "check": "user_break",
+     "msg": "Motorcyclist: 246 casualties on the map in 2019 against a median of 2,457 in the years around it",
+     "explained": "In 2019 most of Buenos Aires's records don't say who was hurt, so nearly everyone counts under Other that year (in its caveats)."
+    },
+    {
+     "check": "user_break",
+     "msg": "Car occupant: 96 casualties on the map in 2019 against a median of 1,091 in the years around it",
+     "explained": "In 2019 most of Buenos Aires's records don't say who was hurt, so nearly everyone counts under Other that year (in its caveats)."
+    },
+    {
+     "check": "user_break",
+     "msg": "Bus passenger: 18 casualties on the map in 2019 against a median of 424 in the years around it",
+     "explained": "In 2019 most of Buenos Aires's records don't say who was hurt, so nearly everyone counts under Other that year (in its caveats)."
+    }
+   ]
   },
   "cardiff": {
    "name": "Cardiff",
@@ -284,6 +310,16 @@
    "users_split": true,
    "findings": [
     {
+     "check": "user_break",
+     "msg": "Cyclist: 0 casualties on the map in 2010 against a median of 77 in the years around it",
+     "explained": "DC's records mark few cyclists before 2012 and add a group for other road users in 2021 (in its caveats)."
+    },
+    {
+     "check": "user_break",
+     "msg": "Other: 0 casualties on the map in 2020 against a median of 50 in the years around it",
+     "explained": "DC's records mark few cyclists before 2012 and add a group for other road users in 2021 (in its caveats)."
+    },
+    {
      "check": "last_year_deaths",
      "msg": "2025: 23 deaths against 45 a year in the three years before",
      "explained": "Checked: 23 deaths in 2025 against the 25 the District reported, down from 52 in 2024."
@@ -295,7 +331,28 @@
    "workday_ratio": 1.254,
    "placed": 0.961,
    "users_split": true,
-   "findings": []
+   "findings": [
+    {
+     "check": "user_break",
+     "msg": "Pedestrian: 0 casualties on the map in 2022 against a median of 44 in the years around it",
+     "explained": "From 2022 Denver's records follow a new crash form that no longer marks pedestrians or cyclists, so road users from 2022 count as Other (in its caveats)."
+    },
+    {
+     "check": "user_break",
+     "msg": "Motorcyclist: 0 casualties on the map in 2022 against a median of 38 in the years around it",
+     "explained": "From 2022 Denver's records follow a new crash form that no longer marks pedestrians or cyclists, so road users from 2022 count as Other (in its caveats)."
+    },
+    {
+     "check": "user_break",
+     "msg": "Car occupant: 0 casualties on the map in 2022 against a median of 144 in the years around it",
+     "explained": "From 2022 Denver's records follow a new crash form that no longer marks pedestrians or cyclists, so road users from 2022 count as Other (in its caveats)."
+    },
+    {
+     "check": "user_break",
+     "msg": "Other: 0 casualties on the map in 2021 against a median of 223 in the years around it",
+     "explained": "From 2022 Denver's records follow a new crash form that no longer marks pedestrians or cyclists, so road users from 2022 count as Other (in its caveats)."
+    }
+   ]
   },
   "derby": {
    "name": "Derby",
@@ -956,6 +1013,26 @@
      "check": "year_gap",
      "msg": "2018: 753 casualties on the map against a median of 13,696 in the years around it",
      "explained": "Infosiga records deaths alone for 2015 to 2018 and injuries from 2019; São Paulo's caveats say so."
+    },
+    {
+     "check": "user_break",
+     "msg": "Motorcyclist: 320 casualties on the map in 2018 against a median of 7,960 in the years around it",
+     "explained": "Infosiga records deaths alone for 2015 to 2018, so its road users' injuries start in 2019 (in its caveats)."
+    },
+    {
+     "check": "user_break",
+     "msg": "Car occupant: 101 casualties on the map in 2018 against a median of 2,508 in the years around it",
+     "explained": "Infosiga records deaths alone for 2015 to 2018, so its road users' injuries start in 2019 (in its caveats)."
+    },
+    {
+     "check": "user_break",
+     "msg": "Bus passenger: 2 casualties on the map in 2018 against a median of 202 in the years around it",
+     "explained": "Infosiga records deaths alone for 2015 to 2018, so its road users' injuries start in 2019 (in its caveats)."
+    },
+    {
+     "check": "user_break",
+     "msg": "Other: 14 casualties on the map in 2017 against a median of 84 in the years around it",
+     "explained": "Infosiga records deaths alone for 2015 to 2018, so its road users' injuries start in 2019 (in its caveats)."
     }
    ]
   },
@@ -1066,7 +1143,13 @@
    "name": "Tallinn",
    "placed": 1,
    "users_split": true,
-   "findings": []
+   "findings": [
+    {
+     "check": "user_break",
+     "msg": "Other: 0 casualties on the map in 2020 against a median of 72 in the years around it",
+     "explained": "Tallinn's records mark light electric vehicles only from 2021 (in its caveats)."
+    }
+   ]
   },
   "tampere": {
    "name": "Tampere",

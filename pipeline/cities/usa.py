@@ -4,6 +4,7 @@
 """
 from __future__ import annotations
 
+import json
 import sys
 import zipfile
 
@@ -11,8 +12,9 @@ import geopandas as gpd
 import pandas as pd
 import requests
 
+from ..common.export import write_json
 from ..common.fetch import UA, arcgis, fetch, get_json, keys, socrata
-from ..common.schema import dirs
+from ..common.schema import WEB, dirs
 from . import us_build
 
 
@@ -166,7 +168,8 @@ def dc() -> None:
         "sources": [{"name": "District of Columbia, Crashes in DC (DDOT and MPD, Open Data DC)", "url": "https://opendata.dc.gov/datasets/crashes-in-dc",
                      "licence": "Creative Commons Attribution 4.0 (Open Data DC)"}],
         "attribution": "District Department of Transportation and Metropolitan Police Department, Open Data DC (CC BY 4.0); U.S. Census Bureau.",
-        "caveats": ["DC's crash data don't separate motorcyclists from other drivers and passengers, so they count as car occupants here."],
+        "caveats": ["DC's crash data don't separate motorcyclists from other drivers and passengers, so they count as car occupants here.",
+                    "DC's records mark few cyclists before 2012 (none in 2010) and start a separate group for other road users, such as scooter riders, in 2021, so road-user counts for those years aren't comparable with later ones."],
     }, people, ["fatal", "serious", "slight"])
 
 
@@ -621,6 +624,9 @@ DEN = "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_CR
 DEN_PAGE = "https://opendata-geospatialdenver.hub.arcgis.com/datasets/geospatialdenver::traffic-accidents-offenses"
 
 
+DEN_NEW_FORM = 2022  # the first year of the new crash form, which doesn't mark pedestrians or cyclists
+
+
 def denver_mode(mode, ped, bike) -> str:
     m = str(mode or "").strip().upper()
     if "PEDESTRIAN" in m:
@@ -670,6 +676,10 @@ def denver() -> None:
     people.loc[~people["lat"].between(39.5, 40.0) | ~people["lon"].between(-105.2, -104.5), ["lat", "lon"]] = None
     last = int(c["year"].max()) - 1  # the latest year is still in progress
     people = people[people["year"].between(2013, last)]
+    # From 2022 the records follow a new crash form: no PEDESTRIAN or BICYCLE mode, and the pedestrian and bicycle flags
+    # stop, so a person killed on foot was recorded under the vehicle that hit them. Road users from 2022 count as
+    # Other, and the shares of deaths use the five years before (fixed below, after the build)
+    people.loc[people["year"] >= DEN_NEW_FORM, "road_user"] = "Other"
     print("Denver by year:", people.groupby("year")[["fatal", "serious"]].sum().astype(int).to_dict("index"))
     print("Deaths by road user:", people.groupby("road_user")["fatal"].sum().to_dict(), "| unlocated:", int(people["lat"].isna().sum()))
     us_build.build({
@@ -682,13 +692,21 @@ def denver() -> None:
         "severity_map": {"fatal": "FATALITIES", "serious": "SERIOUSLY_INJURED"},
         "user_map": {"Pedestrian": "mode PEDESTRIAN, or the pedestrian flag where the mode is blank", "Cyclist": "mode BICYCLE or MOTORIZED BICYCLE, or the bicycle flag",
                      "Motorcyclist": "mode MOTORCYCLE or AUTOCYCLE", "Car occupant": "cars, SUVs, vans, pickups and trucks", "Bus passenger": "mode SCHOOL BUS",
-                     "Other": "not separated"},
+                     "Other": f"everyone from {DEN_NEW_FORM}: the records no longer mark pedestrians or cyclists"},
         "sources": [{"name": "Denver Police Department, Traffic Accidents (Offenses) (Denver open data)", "url": DEN_PAGE,
                      "licence": "Creative Commons Attribution 3.0"}],
         "attribution": "Denver Police Department (Denver open data); U.S. Census Bureau.",
         "caveats": ["The records give the mode of the first person killed and the first seriously injured in each crash, and a second where there was one; everyone else killed or hurt in the same crash counts with the first.",
-                    "They're the Denver Police Department's crash reports; crashes on the interstates that the Colorado State Patrol handles may be missing, and minor injuries aren't in this dataset."],
+                    "They're the Denver Police Department's crash reports; crashes on the interstates that the Colorado State Patrol handles may be missing, and minor injuries aren't in this dataset.",
+                    f"From {DEN_NEW_FORM} the records follow a new crash form that no longer marks pedestrians or cyclists, so road users from {DEN_NEW_FORM} count as Other, and the shares of deaths by road user use the five years before."],
     }, people.dropna(subset=["lat", "lon"]), ["fatal", "serious"], totals=people)
+    # the shares of deaths by road user: the latest five years in which the records mark road users
+    sp = WEB / "denver" / "summary.json"
+    s = json.loads(sp.read_text(encoding="utf-8"))
+    yrs = [y for y in s["years"] if y < DEN_NEW_FORM][-5:]
+    tot = {u: sum(v[s["years"].index(y)] for y in yrs) for u, v in s["deaths_by_user"].items() if u != "Other"}
+    s["death_shares"] = {"years": [yrs[0], yrs[-1]], **{u: round(t / sum(tot.values()) * 100, 1) for u, t in tot.items()}}
+    write_json(sp, s, pretty=True)
 
 
 def virginiabeach() -> None:

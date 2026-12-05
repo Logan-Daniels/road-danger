@@ -2455,13 +2455,13 @@
    },
    "shares": {
     "years": [
-     2021,
-     2025
+     2017,
+     2021
     ],
-    "Pedestrian": 7.1,
-    "Cyclist": 0.8,
-    "Motorcyclist": 25.7,
-    "Car occupant": 66.4,
+    "Pedestrian": 26.9,
+    "Cyclist": 4.3,
+    "Motorcyclist": 18.9,
+    "Car occupant": 49.8,
     "Bus passenger": 0
    }
   },

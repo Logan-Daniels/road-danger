@@ -9,12 +9,14 @@ from __future__ import annotations
 import shutil
 
 from .common.schema import ROOT, WEB
+from . import site_facts
 
 SITE = ROOT.parent / "logan-daniels.com"
 QUOTED = ("summary.json", "meta.json", "links_summary.json", "infra.json")
 
 
 def main() -> None:
+    site_facts.main()  # data/web/build.json and cities.csv, from the outputs and the code
     public, src = SITE / "public" / "data" / "road-danger", SITE / "src" / "data" / "road-danger"
     for d in (public, src):
         if d.exists():
@@ -24,6 +26,9 @@ def main() -> None:
     shutil.copy2(WEB / "cities.json", src / "cities.json")
     if (WEB / "london" / "cid_check.json").exists():
         shutil.copy2(WEB / "london" / "cid_check.json", src / "london_cid.json")
+    for name in ("build.json", "audit.json"):  # the page's "How I built it" figures and the data audit
+        if (WEB / name).exists():
+            shutil.copy2(WEB / name, src / name)
     if (WEB / "infra_gb.json").exists():
         shutil.copy2(WEB / "infra_gb.json", src / "infra_gb.json")
     for city in sorted(p for p in WEB.iterdir() if p.is_dir()):

@@ -77,6 +77,7 @@
   "The file counts the people killed and injured in each accident but not who they were, so each accident's casualties go to its most vulnerable party: pedestrian, then cyclist, then e-scooter or other light vehicle, then motorcyclist or moped rider, then car occupant.",
   "99% of the casualties have coordinates inside a district; the rest count in the totals but not on the map.",
   "District populations are the residents on 1 January 2025, used for every year.",
-  "There are no citywide traffic counts on the same basis, so the map has residents only."
+  "There are no citywide traffic counts on the same basis, so the map has residents only.",
+  "Accidents involving light electric vehicles, such as e-scooters, are marked only from 2021; before that they count with other road users."
  ]
 }

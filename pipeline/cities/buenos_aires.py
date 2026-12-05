@@ -119,6 +119,7 @@ def meta(years: list[int], n: int, pop: int, victims_n: int, placed: int) -> dic
         ],
         "attribution": "Gobierno de la Ciudad de Buenos Aires (Buenos Aires Data, CC BY) and INDEC.",
         "caveats": [
+            "In 2019 most records don't say who was hurt, so nearly everyone that year counts under Other; road users are recorded from 2020.",
             "Serious injuries come from the observatory's hospital survey, so their number swings from year to year (170 in 2020, 711 in 2025) more than the roads can explain; fatal and slight counts are steadier.",
             "About a third of victims have no recorded mode of travel and count as Other; nearly all of them were slightly hurt, so shares of deaths by road user are reliable but shares of all casualties aren't.",
             "Residents are from the 2022 Census; the city's population has changed little since.",
