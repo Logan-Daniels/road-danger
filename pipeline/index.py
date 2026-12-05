@@ -47,6 +47,24 @@ def per_workday(s: dict, wd: dict) -> dict:
     return out
 
 
+def trend(s: dict) -> dict | None:
+    """Deaths a year in the latest five years against the five before (three and three where a city has six to nine
+    years), from the yearly totals; None with fewer than six years."""
+    years, deaths = s["years"], s["deaths"]
+    k = 5 if len(years) >= 10 else 3 if len(years) >= 6 else 0
+    if not k:
+        return None
+    before, after = sum(deaths[-2 * k:-k]) / k, sum(deaths[-k:]) / k
+    return {"before": [years[-2 * k], years[-k - 1]], "after": [years[-k], years[-1]], "deaths_before": round(before, 1),
+            "deaths_after": round(after, 1), "change_pct": round((after / before - 1) * 100, 1) if before > 0 else None}
+
+
+def shares(s: dict) -> dict | None:
+    """Each road user's share of deaths in the latest five years, where the source separates road users at all."""
+    sh = {k: v for k, v in s.get("death_shares", {}).items() if k != "years"}
+    return {"years": s["death_shares"]["years"], **sh} if len(sh) > 1 else None
+
+
 def main() -> None:
     for d in sorted(p for p in WEB.iterdir() if p.is_dir() and p.name not in HOLD):
         dropped = tidy(d.name)  # road-user groups the source doesn't separate (pipeline/tidy.py)
@@ -75,6 +93,8 @@ def main() -> None:
             # the denominator the page uses by default: workday population where the city has one ("w"), else residents
             # ("r"); `workday` holds its ratio to residents, its value and its source year (null where there is none)
             "denom": "w" if wd else "r", "workday": wd,
+            # for the dashboard's comparisons: the change in deaths a year, and who was killed
+            "trend": trend(s), "shares": shares(s),
         })
     write_json(WEB / "cities.json", {"schema": SCHEMA_VERSION, "cities": cities}, pretty=True)
     print(f"cities.json: {len(cities)} cities: {', '.join(c['name'] for c in cities)}")

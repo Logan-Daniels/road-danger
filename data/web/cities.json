@@ -41,6 +41,31 @@
     "value": 257444,
     "year": 2022,
     "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 2.2,
+    "deaths_after": 2.2,
+    "change_pct": 0
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 45.5,
+    "Cyclist": 9.1,
+    "Motorcyclist": 9.1,
+    "Car occupant": 27.3,
+    "Bus passenger": 0,
+    "Other": 9.1
    }
   },
   {
@@ -83,6 +108,31 @@
     "value": 1456525,
     "year": 2021,
     "when": "2021 Census place of work with June 2025 residents"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 40.2,
+    "deaths_after": 41.8,
+    "change_pct": 4
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 25.4,
+    "Cyclist": 7.2,
+    "Motorcyclist": 23.4,
+    "Car occupant": 43.1,
+    "Bus passenger": 0,
+    "Other": 1
    }
   },
   {
@@ -116,7 +166,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 1.8,
+    "deaths_after": 3,
+    "change_pct": 66.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 13.3,
+    "Cyclist": 20,
+    "Motorcyclist": 0,
+    "Car occupant": 66.7,
+    "Other": 0
+   }
   },
   {
    "slug": "amersfoort",
@@ -149,7 +223,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 2,
+    "deaths_after": 3.6,
+    "change_pct": 80
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 5.6,
+    "Cyclist": 44.4,
+    "Motorcyclist": 11.1,
+    "Car occupant": 38.9,
+    "Other": 0
+   }
   },
   {
    "slug": "amsterdam",
@@ -182,7 +280,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 14,
+    "deaths_after": 16.8,
+    "change_pct": 20
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 17.9,
+    "Cyclist": 45.2,
+    "Motorcyclist": 17.9,
+    "Car occupant": 19,
+    "Other": 0
+   }
   },
   {
    "slug": "antwerp",
@@ -217,7 +339,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2019,
+     2021
+    ],
+    "after": [
+     2022,
+     2024
+    ],
+    "deaths_before": 14.7,
+    "deaths_after": 10.3,
+    "change_pct": -29.5
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 28.6,
+    "Cyclist": 19,
+    "Motorcyclist": 12.7,
+    "Car occupant": 36.5,
+    "Other": 3.2
+   }
   },
   {
    "slug": "apeldoorn",
@@ -250,7 +396,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 5.4,
+    "deaths_after": 7,
+    "change_pct": 29.6
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 2.9,
+    "Cyclist": 57.1,
+    "Motorcyclist": 8.6,
+    "Car occupant": 31.4,
+    "Other": 0
+   }
   },
   {
    "slug": "arnhem",
@@ -283,7 +453,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 3.2,
+    "deaths_after": 4,
+    "change_pct": 25
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 15,
+    "Cyclist": 30,
+    "Motorcyclist": 25,
+    "Car occupant": 30,
+    "Other": 0
+   }
   },
   {
    "slug": "auckland",
@@ -325,7 +519,21 @@
     "value": 1661925,
     "year": 2023,
     "when": "2023 Census residents and travel to work"
-   }
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 48.2,
+    "deaths_after": 45.8,
+    "change_pct": -5
+   },
+   "shares": null
   },
   {
    "slug": "augsburg",
@@ -360,7 +568,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 4.7,
+    "deaths_after": 4.3,
+    "change_pct": -7.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 27.3,
+    "Cyclist": 40.9,
+    "Motorcyclist": 4.5,
+    "Car occupant": 18.2,
+    "Other": 9.1
+   }
   },
   {
    "slug": "austin",
@@ -402,6 +634,30 @@
     "value": 1326238,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 76.8,
+    "deaths_after": 100,
+    "change_pct": 30.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 37.6,
+    "Cyclist": 3.6,
+    "Motorcyclist": 14.4,
+    "Car occupant": 43,
+    "Other": 1.4
    }
   },
   {
@@ -437,7 +693,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 19.6,
+    "deaths_after": 18.4,
+    "change_pct": -6.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 30.4,
+    "Cyclist": 3.3,
+    "Motorcyclist": 56.5,
+    "Car occupant": 7.6,
+    "Bus passenger": 1.1,
+    "Other": 1.1
+   }
   },
   {
    "slug": "basel",
@@ -472,7 +753,18 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": null,
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 55.6,
+    "Cyclist": 27.8,
+    "Motorcyclist": 11.1,
+    "Car occupant": 5.6
+   }
   },
   {
    "slug": "berlin",
@@ -507,7 +799,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 41.3,
+    "deaths_after": 41.7,
+    "change_pct": 0.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 40.8,
+    "Cyclist": 22.7,
+    "Motorcyclist": 15.6,
+    "Car occupant": 14.4,
+    "Other": 6.5
+   }
   },
   {
    "slug": "bern",
@@ -542,7 +858,18 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": null,
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 33.3,
+    "Cyclist": 33.3,
+    "Motorcyclist": 0,
+    "Car occupant": 33.3
+   }
   },
   {
    "slug": "bielefeld",
@@ -577,7 +904,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 5.3,
+    "deaths_after": 8,
+    "change_pct": 50
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 25.3,
+    "Cyclist": 9.1,
+    "Motorcyclist": 19.5,
+    "Car occupant": 33.4,
+    "Other": 12.7
+   }
   },
   {
    "slug": "birmingham",
@@ -619,6 +970,31 @@
     "value": 1213834,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 20,
+    "deaths_after": 24,
+    "change_pct": 20
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 38.3,
+    "Cyclist": 5.8,
+    "Motorcyclist": 18.3,
+    "Car occupant": 33.3,
+    "Bus passenger": 0,
+    "Other": 4.2
    }
   },
   {
@@ -654,7 +1030,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 5.3,
+    "deaths_after": 5,
+    "change_pct": -6.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 30.8,
+    "Cyclist": 23.6,
+    "Motorcyclist": 31.6,
+    "Car occupant": 10,
+    "Other": 4
+   }
   },
   {
    "slug": "bogota",
@@ -687,7 +1087,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 486.2,
+    "deaths_after": 536.6,
+    "change_pct": 10.4
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 37.8,
+    "Cyclist": 13,
+    "Motorcyclist": 44.5,
+    "Car occupant": 3.4,
+    "Bus passenger": 0.5,
+    "Other": 0.9
+   }
   },
   {
    "slug": "bologna",
@@ -720,7 +1145,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2019,
+     2021
+    ],
+    "after": [
+     2022,
+     2024
+    ],
+    "deaths_before": 14.7,
+    "deaths_after": 18.3,
+    "change_pct": 25
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 17.3,
+    "Cyclist": 12.3,
+    "Motorcyclist": 34.6,
+    "Car occupant": 34.6,
+    "Other": 1.2
+   }
   },
   {
    "slug": "bonn",
@@ -755,7 +1204,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3,
+    "deaths_after": 5.3,
+    "change_pct": 77.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 34,
+    "Cyclist": 41.5,
+    "Motorcyclist": 19.7,
+    "Car occupant": 0,
+    "Other": 4.8
+   }
   },
   {
    "slug": "boston",
@@ -794,6 +1267,28 @@
     "value": 1030315,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 14,
+    "deaths_after": 13.2,
+    "change_pct": -5.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 62.1,
+    "Cyclist": 4.5,
+    "Car occupant": 33.3
    }
   },
   {
@@ -836,6 +1331,31 @@
     "value": 540744,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 10,
+    "deaths_after": 11.4,
+    "change_pct": 14
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 43.9,
+    "Cyclist": 8.8,
+    "Motorcyclist": 12.3,
+    "Car occupant": 31.6,
+    "Bus passenger": 0,
+    "Other": 3.5
    }
   },
   {
@@ -871,7 +1391,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 2.7,
+    "deaths_after": 4.3,
+    "change_pct": 62.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 29.4,
+    "Cyclist": 17.6,
+    "Motorcyclist": 23.5,
+    "Car occupant": 17.6,
+    "Other": 11.8
+   }
   },
   {
    "slug": "breda",
@@ -904,7 +1448,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 6.6,
+    "deaths_after": 7.4,
+    "change_pct": 12.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 13.5,
+    "Cyclist": 48.6,
+    "Motorcyclist": 10.8,
+    "Car occupant": 27,
+    "Other": 0
+   }
   },
   {
    "slug": "bremen",
@@ -939,7 +1507,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 7.3,
+    "deaths_after": 8,
+    "change_pct": 9.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 32.4,
+    "Cyclist": 32.4,
+    "Motorcyclist": 8.1,
+    "Car occupant": 21.6,
+    "Other": 5.4
+   }
   },
   {
    "slug": "brighton",
@@ -981,6 +1573,31 @@
     "value": 271598,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 3.2,
+    "deaths_after": 2.8,
+    "change_pct": -12.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 64.3,
+    "Cyclist": 7.1,
+    "Motorcyclist": 21.4,
+    "Car occupant": 7.1,
+    "Bus passenger": 0,
+    "Other": 0
    }
   },
   {
@@ -1023,7 +1640,21 @@
     "value": 1526758,
     "year": 2021,
     "when": "2021 Census place of work with June 2025 residents"
-   }
+   },
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 25.8,
+    "deaths_after": 26.4,
+    "change_pct": 2.3
+   },
+   "shares": null
   },
   {
    "slug": "bristol",
@@ -1065,6 +1696,31 @@
     "value": 501427,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 6.6,
+    "deaths_after": 6.4,
+    "change_pct": -3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 28.1,
+    "Cyclist": 15.6,
+    "Motorcyclist": 15.6,
+    "Car occupant": 37.5,
+    "Bus passenger": 0,
+    "Other": 3.1
    }
   },
   {
@@ -1100,7 +1756,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2019,
+     2021
+    ],
+    "after": [
+     2022,
+     2024
+    ],
+    "deaths_before": 14.7,
+    "deaths_after": 13.7,
+    "change_pct": -6.8
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 39.1,
+    "Cyclist": 9.9,
+    "Motorcyclist": 15,
+    "Car occupant": 34.4,
+    "Other": 1.5
+   }
   },
   {
    "slug": "buenos-aires",
@@ -1135,7 +1815,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 96.3,
+    "deaths_after": 103.3,
+    "change_pct": 7.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 39.7,
+    "Cyclist": 7.9,
+    "Motorcyclist": 40.6,
+    "Car occupant": 9.1,
+    "Bus passenger": 1,
+    "Other": 1.7
+   }
   },
   {
    "slug": "cardiff",
@@ -1177,6 +1882,31 @@
     "value": 404388,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 5.4,
+    "deaths_after": 3,
+    "change_pct": -44.4
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 26.7,
+    "Cyclist": 6.7,
+    "Motorcyclist": 6.7,
+    "Car occupant": 33.3,
+    "Bus passenger": 0,
+    "Other": 26.7
    }
   },
   {
@@ -1212,7 +1942,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2019,
+     2021
+    ],
+    "after": [
+     2022,
+     2024
+    ],
+    "deaths_before": 9,
+    "deaths_after": 6.7,
+    "change_pct": -25.9
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 25,
+    "Cyclist": 2.8,
+    "Motorcyclist": 13.9,
+    "Car occupant": 55.6,
+    "Other": 2.8
+   }
   },
   {
    "slug": "chemnitz",
@@ -1247,7 +2001,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3.3,
+    "deaths_after": 6.7,
+    "change_pct": 100
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 32.1,
+    "Cyclist": 14.3,
+    "Motorcyclist": 10.7,
+    "Car occupant": 25,
+    "Other": 17.9
+   }
   },
   {
    "slug": "chiba",
@@ -1280,7 +2058,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 17,
+    "deaths_after": 17,
+    "change_pct": 0
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 45.7,
+    "Cyclist": 6.5,
+    "Motorcyclist": 25,
+    "Car occupant": 16.3,
+    "Bus passenger": 0,
+    "Other": 6.5
+   }
   },
   {
    "slug": "chicago",
@@ -1322,6 +2125,31 @@
     "value": 3009204,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 155.7,
+    "deaths_after": 121.3,
+    "change_pct": -22.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 29.6,
+    "Cyclist": 2.8,
+    "Motorcyclist": 7.4,
+    "Car occupant": 59.5,
+    "Bus passenger": 0.3,
+    "Other": 0.4
    }
   },
   {
@@ -1364,7 +2192,21 @@
     "value": 413307,
     "year": 2023,
     "when": "2023 Census residents and travel to work"
-   }
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 14.4,
+    "deaths_after": 9.8,
+    "change_pct": -31.9
+   },
+   "shares": null
   },
   {
    "slug": "cologne",
@@ -1399,7 +2241,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 13,
+    "deaths_after": 20.3,
+    "change_pct": 56.4
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 35.7,
+    "Cyclist": 22.1,
+    "Motorcyclist": 17.6,
+    "Car occupant": 18.7,
+    "Other": 5.9
+   }
   },
   {
    "slug": "coventry",
@@ -1441,6 +2307,31 @@
     "value": 357011,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 7.2,
+    "deaths_after": 4.2,
+    "change_pct": -41.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 23.8,
+    "Cyclist": 4.8,
+    "Motorcyclist": 28.6,
+    "Car occupant": 42.9,
+    "Bus passenger": 0,
+    "Other": 0
    }
   },
   {
@@ -1483,6 +2374,29 @@
     "value": 1027824,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 34.4,
+    "deaths_after": 39.6,
+    "change_pct": 15.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 41.9,
+    "Cyclist": 4,
+    "Car occupant": 51.5,
+    "Other": 2.5
    }
   },
   {
@@ -1525,6 +2439,30 @@
     "value": 897470,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 57.8,
+    "deaths_after": 50.6,
+    "change_pct": -12.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 7.1,
+    "Cyclist": 0.8,
+    "Motorcyclist": 25.7,
+    "Car occupant": 66.4,
+    "Bus passenger": 0
    }
   },
   {
@@ -1567,6 +2505,31 @@
     "value": 273457,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 5.2,
+    "deaths_after": 3.8,
+    "change_pct": -26.9
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 21.1,
+    "Cyclist": 10.5,
+    "Motorcyclist": 15.8,
+    "Car occupant": 36.8,
+    "Bus passenger": 0,
+    "Other": 15.8
    }
   },
   {
@@ -1602,7 +2565,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 7,
+    "deaths_after": 7.7,
+    "change_pct": 9.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 20,
+    "Cyclist": 18.6,
+    "Motorcyclist": 18.4,
+    "Car occupant": 26,
+    "Other": 17
+   }
   },
   {
    "slug": "dresden",
@@ -1637,7 +2624,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 7.6,
+    "deaths_after": 5.8,
+    "change_pct": -23.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 29.3,
+    "Cyclist": 23.9,
+    "Motorcyclist": 16.5,
+    "Car occupant": 21.6,
+    "Other": 8.7
+   }
   },
   {
    "slug": "duisburg",
@@ -1672,7 +2683,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 4.7,
+    "deaths_after": 7.3,
+    "change_pct": 57.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 18.7,
+    "Cyclist": 19.1,
+    "Motorcyclist": 10.8,
+    "Car occupant": 44.7,
+    "Other": 6.7
+   }
   },
   {
    "slug": "dundee",
@@ -1714,6 +2749,31 @@
     "value": 171051,
     "year": 2022,
     "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 1.2,
+    "deaths_after": 1,
+    "change_pct": -16.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 60,
+    "Cyclist": 0,
+    "Motorcyclist": 0,
+    "Car occupant": 40,
+    "Bus passenger": 0,
+    "Other": 0
    }
   },
   {
@@ -1749,7 +2809,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 13.7,
+    "deaths_after": 9.3,
+    "change_pct": -31.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 30.8,
+    "Cyclist": 22.5,
+    "Motorcyclist": 16.3,
+    "Car occupant": 14,
+    "Other": 16.3
+   }
   },
   {
    "slug": "edinburgh",
@@ -1791,6 +2875,31 @@
     "value": 593471,
     "year": 2022,
     "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 6.4,
+    "deaths_after": 5.6,
+    "change_pct": -12.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 60.7,
+    "Cyclist": 3.6,
+    "Motorcyclist": 3.6,
+    "Car occupant": 25,
+    "Bus passenger": 3.6,
+    "Other": 3.6
    }
   },
   {
@@ -1826,7 +2935,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2018,
+     2020
+    ],
+    "after": [
+     2021,
+     2023
+    ],
+    "deaths_before": 15,
+    "deaths_after": 18,
+    "change_pct": 20
+   },
+   "shares": {
+    "years": [
+     2019,
+     2023
+    ],
+    "Pedestrian": 23.8,
+    "Cyclist": 2.5,
+    "Motorcyclist": 15,
+    "Car occupant": 57.5,
+    "Bus passenger": 0,
+    "Other": 1.2
+   }
   },
   {
    "slug": "eindhoven",
@@ -1859,7 +2993,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 7.2,
+    "deaths_after": 4,
+    "change_pct": -44.4
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 25,
+    "Cyclist": 40,
+    "Motorcyclist": 10,
+    "Car occupant": 25,
+    "Other": 0
+   }
   },
   {
    "slug": "enschede",
@@ -1892,7 +3050,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 4.2,
+    "deaths_after": 5.2,
+    "change_pct": 23.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 7.7,
+    "Cyclist": 46.2,
+    "Motorcyclist": 15.4,
+    "Car occupant": 26.9,
+    "Other": 3.8
+   }
   },
   {
    "slug": "erfurt",
@@ -1927,7 +3109,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3.3,
+    "deaths_after": 3.7,
+    "change_pct": 10
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 22.2,
+    "Cyclist": 22.2,
+    "Motorcyclist": 11.1,
+    "Car occupant": 33.3,
+    "Other": 11.1
+   }
   },
   {
    "slug": "espoo",
@@ -1962,7 +3168,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 3.4,
+    "deaths_after": 2.8,
+    "change_pct": -17.6
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 0,
+    "Cyclist": 21.4,
+    "Motorcyclist": 28.6,
+    "Car occupant": 42.9,
+    "Bus passenger": 0,
+    "Other": 7.1
+   }
   },
   {
    "slug": "essen",
@@ -1997,7 +3228,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 6.3,
+    "deaths_after": 5.3,
+    "change_pct": -15.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 41.1,
+    "Cyclist": 18.8,
+    "Motorcyclist": 10.7,
+    "Car occupant": 13.4,
+    "Other": 16.1
+   }
   },
   {
    "slug": "frankfurt",
@@ -2032,7 +3287,19 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": null,
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 32.9,
+    "Cyclist": 17.9,
+    "Motorcyclist": 14.8,
+    "Car occupant": 17.8,
+    "Other": 16.6
+   }
   },
   {
    "slug": "freiburg",
@@ -2067,7 +3334,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3,
+    "deaths_after": 4.7,
+    "change_pct": 55.6
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 25,
+    "Cyclist": 35,
+    "Motorcyclist": 10,
+    "Car occupant": 25,
+    "Other": 5
+   }
   },
   {
    "slug": "fukuoka",
@@ -2100,7 +3391,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 13.3,
+    "deaths_after": 20.7,
+    "change_pct": 55
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 42,
+    "Cyclist": 17,
+    "Motorcyclist": 21.6,
+    "Car occupant": 14.8,
+    "Bus passenger": 2.3,
+    "Other": 2.3
+   }
   },
   {
    "slug": "gelsenkirchen",
@@ -2135,7 +3451,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3.3,
+    "deaths_after": 4.3,
+    "change_pct": 30
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 23.6,
+    "Cyclist": 25.5,
+    "Motorcyclist": 20.4,
+    "Car occupant": 30.6,
+    "Other": 0
+   }
   },
   {
    "slug": "geneva",
@@ -2170,7 +3510,18 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": null,
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 31.2,
+    "Cyclist": 31.2,
+    "Motorcyclist": 31.2,
+    "Car occupant": 6.2
+   }
   },
   {
    "slug": "ghent",
@@ -2205,7 +3556,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2019,
+     2021
+    ],
+    "after": [
+     2022,
+     2024
+    ],
+    "deaths_before": 9,
+    "deaths_after": 8.3,
+    "change_pct": -7.4
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 16.7,
+    "Cyclist": 33.3,
+    "Motorcyclist": 4.8,
+    "Car occupant": 40.5,
+    "Other": 4.8
+   }
   },
   {
    "slug": "glasgow",
@@ -2247,6 +3622,31 @@
     "value": 738803,
     "year": 2022,
     "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 10.2,
+    "deaths_after": 9.6,
+    "change_pct": -5.9
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 66.7,
+    "Cyclist": 4.2,
+    "Motorcyclist": 2.1,
+    "Car occupant": 22.9,
+    "Bus passenger": 0,
+    "Other": 4.2
    }
   },
   {
@@ -2289,7 +3689,21 @@
     "value": 660487,
     "year": 2021,
     "when": "2021 Census place of work with June 2025 residents"
-   }
+   },
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 14.2,
+    "deaths_after": 18.2,
+    "change_pct": 28.2
+   },
+   "shares": null
   },
   {
    "slug": "groningen",
@@ -2322,7 +3736,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 3.2,
+    "deaths_after": 4,
+    "change_pct": 25
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 20,
+    "Cyclist": 45,
+    "Motorcyclist": 10,
+    "Car occupant": 25,
+    "Other": 0
+   }
   },
   {
    "slug": "guadalajara",
@@ -2355,7 +3793,30 @@
    "totals_unit": "people",
    "fatal_rule": "scene",
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2018,
+     2020
+    ],
+    "after": [
+     2021,
+     2023
+    ],
+    "deaths_before": 193.7,
+    "deaths_after": 200.7,
+    "change_pct": 3.6
+   },
+   "shares": {
+    "years": [
+     2019,
+     2023
+    ],
+    "Pedestrian": 30.7,
+    "Cyclist": 4,
+    "Motorcyclist": 36.7,
+    "Car occupant": 28.6
+   }
   },
   {
    "slug": "haarlem",
@@ -2388,7 +3849,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 1.8,
+    "deaths_after": 3.2,
+    "change_pct": 77.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 6.2,
+    "Cyclist": 50,
+    "Motorcyclist": 6.2,
+    "Car occupant": 31.2,
+    "Other": 6.2
+   }
   },
   {
    "slug": "halle",
@@ -2423,7 +3908,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 4,
+    "deaths_after": 2.3,
+    "change_pct": -41.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 37.5,
+    "Cyclist": 37.5,
+    "Motorcyclist": 6.2,
+    "Car occupant": 6.2,
+    "Other": 12.5
+   }
   },
   {
    "slug": "hamburg",
@@ -2458,7 +3967,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 19.7,
+    "deaths_after": 29.3,
+    "change_pct": 49.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 35.2,
+    "Cyclist": 28.1,
+    "Motorcyclist": 15.6,
+    "Car occupant": 15.2,
+    "Other": 5.9
+   }
   },
   {
    "slug": "hamm",
@@ -2493,7 +4026,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3.7,
+    "deaths_after": 5.7,
+    "change_pct": 54.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 24.1,
+    "Cyclist": 29.5,
+    "Motorcyclist": 4.7,
+    "Car occupant": 32.9,
+    "Other": 8.8
+   }
   },
   {
    "slug": "hanover",
@@ -2528,7 +4085,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 5,
+    "deaths_after": 12.3,
+    "change_pct": 146.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 27.1,
+    "Cyclist": 31.2,
+    "Motorcyclist": 12.5,
+    "Car occupant": 25,
+    "Other": 4.2
+   }
   },
   {
    "slug": "helsinki",
@@ -2563,7 +4144,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 5.8,
+    "deaths_after": 6,
+    "change_pct": 3.4
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 43.3,
+    "Cyclist": 16.7,
+    "Motorcyclist": 13.3,
+    "Car occupant": 23.3,
+    "Other": 3.3
+   }
   },
   {
    "slug": "herne",
@@ -2598,7 +4203,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 2.3,
+    "deaths_after": 1.7,
+    "change_pct": -28.6
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 9.1,
+    "Cyclist": 0,
+    "Motorcyclist": 32.7,
+    "Car occupant": 38.2,
+    "Other": 20
+   }
   },
   {
    "slug": "hiroshima",
@@ -2631,7 +4260,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 19.3,
+    "deaths_after": 18.3,
+    "change_pct": -5.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 36.2,
+    "Cyclist": 8.5,
+    "Motorcyclist": 22.3,
+    "Car occupant": 22.3,
+    "Bus passenger": 0,
+    "Other": 10.6
+   }
   },
   {
    "slug": "hongkong",
@@ -2664,7 +4318,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 94.7,
+    "deaths_after": 93,
+    "change_pct": -1.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 56.9,
+    "Cyclist": 8.6,
+    "Motorcyclist": 13.1,
+    "Car occupant": 21.5,
+    "Bus passenger": 0,
+    "Other": 0
+   }
   },
   {
    "slug": "hull",
@@ -2706,6 +4385,31 @@
     "value": 281181,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 6.6,
+    "deaths_after": 6.4,
+    "change_pct": -3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 37.5,
+    "Cyclist": 18.8,
+    "Motorcyclist": 28.1,
+    "Car occupant": 9.4,
+    "Bus passenger": 3.1,
+    "Other": 3.1
    }
   },
   {
@@ -2741,7 +4445,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3.3,
+    "deaths_after": 2.3,
+    "change_pct": -30
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 16.7,
+    "Cyclist": 25,
+    "Motorcyclist": 8.3,
+    "Car occupant": 41.7,
+    "Other": 8.3
+   }
   },
   {
    "slug": "jyvaskyla",
@@ -2776,7 +4504,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 4,
+    "deaths_after": 3.6,
+    "change_pct": -10
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 22.2,
+    "Cyclist": 11.1,
+    "Motorcyclist": 16.7,
+    "Car occupant": 50,
+    "Other": 0
+   }
   },
   {
    "slug": "karlsruhe",
@@ -2811,7 +4563,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 5,
+    "deaths_after": 5,
+    "change_pct": 0
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 19.2,
+    "Cyclist": 38.5,
+    "Motorcyclist": 19.2,
+    "Car occupant": 15.4,
+    "Other": 7.7
+   }
   },
   {
    "slug": "kassel",
@@ -2846,7 +4622,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 2.3,
+    "deaths_after": 3.3,
+    "change_pct": 42.9
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 62.5,
+    "Cyclist": 18.8,
+    "Motorcyclist": 18.8,
+    "Car occupant": 0,
+    "Other": 0
+   }
   },
   {
    "slug": "kawasaki",
@@ -2879,7 +4679,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 19,
+    "deaths_after": 20.7,
+    "change_pct": 8.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 41.2,
+    "Cyclist": 13.4,
+    "Motorcyclist": 30.9,
+    "Car occupant": 9.3,
+    "Bus passenger": 0,
+    "Other": 5.2
+   }
   },
   {
    "slug": "kiel",
@@ -2914,7 +4739,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3,
+    "deaths_after": 4,
+    "change_pct": 33.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 11.8,
+    "Cyclist": 52.9,
+    "Motorcyclist": 17.6,
+    "Car occupant": 5.9,
+    "Other": 11.8
+   }
   },
   {
    "slug": "kitakyushu",
@@ -2947,7 +4796,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 19.3,
+    "deaths_after": 14.3,
+    "change_pct": -25.9
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 50.6,
+    "Cyclist": 8.9,
+    "Motorcyclist": 21.5,
+    "Car occupant": 8.9,
+    "Bus passenger": 0,
+    "Other": 10.1
+   }
   },
   {
    "slug": "kobe",
@@ -2980,7 +4854,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 27,
+    "deaths_after": 24.3,
+    "change_pct": -9.9
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 36.6,
+    "Cyclist": 7.6,
+    "Motorcyclist": 32.1,
+    "Car occupant": 14.5,
+    "Bus passenger": 0,
+    "Other": 9.2
+   }
   },
   {
    "slug": "krefeld",
@@ -3015,7 +4914,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 2.7,
+    "deaths_after": 4.7,
+    "change_pct": 75
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 23.3,
+    "Cyclist": 43.1,
+    "Motorcyclist": 5,
+    "Car occupant": 28.6,
+    "Other": 0
+   }
   },
   {
    "slug": "kumamoto",
@@ -3048,7 +4971,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 10.3,
+    "deaths_after": 13,
+    "change_pct": 25.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 38.7,
+    "Cyclist": 11.3,
+    "Motorcyclist": 17.7,
+    "Car occupant": 24.2,
+    "Bus passenger": 0,
+    "Other": 8.1
+   }
   },
   {
    "slug": "kuopio",
@@ -3083,7 +5031,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 3.4,
+    "deaths_after": 2.6,
+    "change_pct": -23.5
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 23.1,
+    "Cyclist": 7.7,
+    "Motorcyclist": 7.7,
+    "Car occupant": 61.5,
+    "Bus passenger": 0,
+    "Other": 0
+   }
   },
   {
    "slug": "kyoto",
@@ -3116,7 +5089,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 20.3,
+    "deaths_after": 24,
+    "change_pct": 18
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 33.6,
+    "Cyclist": 11.2,
+    "Motorcyclist": 38.3,
+    "Car occupant": 12.1,
+    "Bus passenger": 0,
+    "Other": 4.7
+   }
   },
   {
    "slug": "lahti",
@@ -3151,7 +5149,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 3.2,
+    "deaths_after": 2.8,
+    "change_pct": -12.5
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 21.4,
+    "Cyclist": 7.1,
+    "Motorcyclist": 7.1,
+    "Car occupant": 57.1,
+    "Other": 7.1
+   }
   },
   {
    "slug": "leeds",
@@ -3193,6 +5215,31 @@
     "value": 871049,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 16.8,
+    "deaths_after": 17.4,
+    "change_pct": 3.6
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 43.7,
+    "Cyclist": 9.2,
+    "Motorcyclist": 12.6,
+    "Car occupant": 28.7,
+    "Bus passenger": 0,
+    "Other": 5.7
    }
   },
   {
@@ -3235,6 +5282,31 @@
     "value": 397468,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 4.8,
+    "deaths_after": 4.6,
+    "change_pct": -4.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 26.1,
+    "Cyclist": 21.7,
+    "Motorcyclist": 21.7,
+    "Car occupant": 26.1,
+    "Bus passenger": 0,
+    "Other": 4.3
    }
   },
   {
@@ -3270,7 +5342,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 13,
+    "deaths_after": 10.4,
+    "change_pct": -20
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 50.1,
+    "Cyclist": 20.2,
+    "Motorcyclist": 10.4,
+    "Car occupant": 13.4,
+    "Other": 5.9
+   }
   },
   {
    "slug": "leverkusen",
@@ -3305,7 +5401,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 2.7,
+    "deaths_after": 3,
+    "change_pct": 12.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 41.7,
+    "Cyclist": 23.3,
+    "Motorcyclist": 15,
+    "Car occupant": 20,
+    "Other": 0
+   }
   },
   {
    "slug": "liege",
@@ -3340,7 +5460,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2019,
+     2021
+    ],
+    "after": [
+     2022,
+     2024
+    ],
+    "deaths_before": 6,
+    "deaths_after": 8.3,
+    "change_pct": 38.9
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 20.6,
+    "Cyclist": 0,
+    "Motorcyclist": 20.6,
+    "Car occupant": 58.8,
+    "Other": 0
+   }
   },
   {
    "slug": "liverpool",
@@ -3382,6 +5526,31 @@
     "value": 527063,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 9,
+    "deaths_after": 7.4,
+    "change_pct": -17.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 62.2,
+    "Cyclist": 0,
+    "Motorcyclist": 5.4,
+    "Car occupant": 29.7,
+    "Bus passenger": 0,
+    "Other": 2.7
    }
   },
   {
@@ -3417,7 +5586,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 5.8,
+    "deaths_after": 4.8,
+    "change_pct": -17.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 12.5,
+    "Cyclist": 16.7,
+    "Motorcyclist": 12.5,
+    "Car occupant": 58.3,
+    "Bus passenger": 0,
+    "Other": 0
+   }
   },
   {
    "slug": "london",
@@ -3459,6 +5653,31 @@
     "value": 9341199,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 116,
+    "deaths_after": 97.2,
+    "change_pct": -16.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 50,
+    "Cyclist": 8.2,
+    "Motorcyclist": 18.1,
+    "Car occupant": 19.5,
+    "Bus passenger": 1.2,
+    "Other": 2.9
    }
   },
   {
@@ -3494,7 +5713,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 1.7,
+    "deaths_after": 1.7,
+    "change_pct": 0
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 22.2,
+    "Cyclist": 33.3,
+    "Motorcyclist": 22.2,
+    "Car occupant": 22.2,
+    "Other": 0
+   }
   },
   {
    "slug": "luton",
@@ -3536,6 +5779,31 @@
     "value": 226121,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 2.8,
+    "deaths_after": 2.8,
+    "change_pct": 0
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 57.1,
+    "Cyclist": 0,
+    "Motorcyclist": 14.3,
+    "Car occupant": 14.3,
+    "Bus passenger": 0,
+    "Other": 14.3
    }
   },
   {
@@ -3578,6 +5846,31 @@
     "value": 623902,
     "year": 2022,
     "when": "INSEE 2022 census home-to-work flows"
+   },
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 8.3,
+    "deaths_after": 12,
+    "change_pct": 44
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 35.7,
+    "Cyclist": 19.6,
+    "Motorcyclist": 16.1,
+    "Car occupant": 14.3,
+    "Bus passenger": 0,
+    "Other": 14.3
    }
   },
   {
@@ -3613,7 +5906,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 28,
+    "deaths_after": 29.7,
+    "change_pct": 6
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 43.2,
+    "Cyclist": 5.8,
+    "Motorcyclist": 33.8,
+    "Car occupant": 15.8,
+    "Bus passenger": 0.7,
+    "Other": 0.7
+   }
   },
   {
    "slug": "magdeburg",
@@ -3648,7 +5966,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3,
+    "deaths_after": 4.3,
+    "change_pct": 44.4
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 25,
+    "Cyclist": 15,
+    "Motorcyclist": 5,
+    "Car occupant": 35,
+    "Other": 20
+   }
   },
   {
    "slug": "mainz",
@@ -3683,7 +6025,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3,
+    "deaths_after": 2.7,
+    "change_pct": -11.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 56.2,
+    "Cyclist": 18.8,
+    "Motorcyclist": 6.2,
+    "Car occupant": 6.2,
+    "Other": 12.5
+   }
   },
   {
    "slug": "manchester",
@@ -3725,6 +6091,31 @@
     "value": 668636,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 11.6,
+    "deaths_after": 11.8,
+    "change_pct": 1.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 57.6,
+    "Cyclist": 8.5,
+    "Motorcyclist": 8.5,
+    "Car occupant": 23.7,
+    "Bus passenger": 0,
+    "Other": 1.7
    }
   },
   {
@@ -3760,7 +6151,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 5.7,
+    "deaths_after": 6.3,
+    "change_pct": 11.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 34.5,
+    "Cyclist": 31,
+    "Motorcyclist": 10.3,
+    "Car occupant": 6.9,
+    "Other": 17.2
+   }
   },
   {
    "slug": "marseille",
@@ -3802,6 +6217,31 @@
     "value": 921296,
     "year": 2022,
     "when": "INSEE 2022 census home-to-work flows"
+   },
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 25.7,
+    "deaths_after": 30.7,
+    "change_pct": 19.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 26,
+    "Cyclist": 3.4,
+    "Motorcyclist": 50.7,
+    "Car occupant": 15.1,
+    "Bus passenger": 0,
+    "Other": 4.8
    }
   },
   {
@@ -3844,6 +6284,31 @@
     "value": 604684,
     "year": 2024,
     "when": "CLUE 2024 jobs with 2023 residents"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 3,
+    "deaths_after": 4.4,
+    "change_pct": 46.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 27.3,
+    "Cyclist": 13.6,
+    "Motorcyclist": 22.7,
+    "Car occupant": 27.3,
+    "Bus passenger": 0,
+    "Other": 9.1
    }
   },
   {
@@ -3877,7 +6342,31 @@
    "totals_unit": "people",
    "fatal_rule": "scene",
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2018,
+     2020
+    ],
+    "after": [
+     2021,
+     2023
+    ],
+    "deaths_before": 205.3,
+    "deaths_after": 241.3,
+    "change_pct": 17.5
+   },
+   "shares": {
+    "years": [
+     2019,
+     2023
+    ],
+    "Pedestrian": 42.8,
+    "Cyclist": 2.6,
+    "Motorcyclist": 25.5,
+    "Car occupant": 27.8,
+    "Other": 1.3
+   }
   },
   {
    "slug": "milan",
@@ -3910,7 +6399,9 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": null,
+   "shares": null
   },
   {
    "slug": "miltonkeynes",
@@ -3952,6 +6443,31 @@
     "value": 305828,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 7.6,
+    "deaths_after": 5.6,
+    "change_pct": -26.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 21.4,
+    "Cyclist": 3.6,
+    "Motorcyclist": 21.4,
+    "Car occupant": 46.4,
+    "Bus passenger": 0,
+    "Other": 7.1
    }
   },
   {
@@ -3987,7 +6503,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 4.3,
+    "deaths_after": 6.7,
+    "change_pct": 53.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 31.7,
+    "Cyclist": 14.1,
+    "Motorcyclist": 14.5,
+    "Car occupant": 25.2,
+    "Other": 14.5
+   }
   },
   {
    "slug": "monterrey",
@@ -4020,7 +6560,31 @@
    "totals_unit": "people",
    "fatal_rule": "scene",
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2018,
+     2020
+    ],
+    "after": [
+     2021,
+     2023
+    ],
+    "deaths_before": 197.7,
+    "deaths_after": 224.7,
+    "change_pct": 13.7
+   },
+   "shares": {
+    "years": [
+     2019,
+     2023
+    ],
+    "Pedestrian": 37,
+    "Cyclist": 2.5,
+    "Motorcyclist": 18,
+    "Car occupant": 41.6,
+    "Other": 0.8
+   }
   },
   {
    "slug": "montreal",
@@ -4059,6 +6623,29 @@
     "value": 1897234,
     "year": 2021,
     "when": "2021 Census residents and places of work"
+   },
+   "trend": {
+    "before": [
+     2012,
+     2016
+    ],
+    "after": [
+     2017,
+     2021
+    ],
+    "deaths_before": 22.4,
+    "deaths_after": 24.4,
+    "change_pct": 8.9
+   },
+   "shares": {
+    "years": [
+     2017,
+     2021
+    ],
+    "Pedestrian": 66.4,
+    "Cyclist": 9.8,
+    "Motorcyclist": 4.9,
+    "Car occupant": 18.9
    }
   },
   {
@@ -4094,7 +6681,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 2.7,
+    "deaths_after": 2.7,
+    "change_pct": 0
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 30.6,
+    "Cyclist": 18.9,
+    "Motorcyclist": 15,
+    "Car occupant": 35.6,
+    "Other": 0
+   }
   },
   {
    "slug": "munich",
@@ -4129,7 +6740,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 14.7,
+    "deaths_after": 16.3,
+    "change_pct": 11.4
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 32.4,
+    "Cyclist": 29.7,
+    "Motorcyclist": 14.9,
+    "Car occupant": 16.2,
+    "Other": 6.8
+   }
   },
   {
    "slug": "munster",
@@ -4164,7 +6799,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3,
+    "deaths_after": 6.3,
+    "change_pct": 111.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 19.1,
+    "Cyclist": 38.3,
+    "Motorcyclist": 15.4,
+    "Car occupant": 11.1,
+    "Other": 16
+   }
   },
   {
    "slug": "nagoya",
@@ -4197,7 +6856,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 32.3,
+    "deaths_after": 33.3,
+    "change_pct": 3.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 39.4,
+    "Cyclist": 22.6,
+    "Motorcyclist": 19.4,
+    "Car occupant": 12.3,
+    "Bus passenger": 1.3,
+    "Other": 5.2
+   }
   },
   {
    "slug": "nashville",
@@ -4236,6 +6920,27 @@
     "value": 913066,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 124.7,
+    "deaths_after": 120.3,
+    "change_pct": -3.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 29.8,
+    "Car occupant": 70.2
    }
   },
   {
@@ -4278,6 +6983,31 @@
     "value": 354204,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 5,
+    "deaths_after": 5,
+    "change_pct": 0
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 28,
+    "Cyclist": 8,
+    "Motorcyclist": 28,
+    "Car occupant": 32,
+    "Bus passenger": 0,
+    "Other": 4
    }
   },
   {
@@ -4320,6 +7050,31 @@
     "value": 169401,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 5.4,
+    "deaths_after": 3.6,
+    "change_pct": -33.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 11.1,
+    "Cyclist": 16.7,
+    "Motorcyclist": 33.3,
+    "Car occupant": 33.3,
+    "Bus passenger": 0,
+    "Other": 5.6
    }
   },
   {
@@ -4353,7 +7108,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 12.7,
+    "deaths_after": 11,
+    "change_pct": -13.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 48.3,
+    "Cyclist": 11.7,
+    "Motorcyclist": 10,
+    "Car occupant": 20,
+    "Bus passenger": 0,
+    "Other": 10
+   }
   },
   {
    "slug": "nijmegen",
@@ -4386,7 +7166,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 2.8,
+    "deaths_after": 3.6,
+    "change_pct": 28.6
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 11.1,
+    "Cyclist": 66.7,
+    "Motorcyclist": 11.1,
+    "Car occupant": 11.1,
+    "Other": 0
+   }
   },
   {
    "slug": "norfolk",
@@ -4428,6 +7232,29 @@
     "value": 277457,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 25.3,
+    "deaths_after": 20.3,
+    "change_pct": -19.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 32.1,
+    "Cyclist": 2.7,
+    "Motorcyclist": 19.6,
+    "Car occupant": 45.5
    }
   },
   {
@@ -4470,6 +7297,31 @@
     "value": 377743,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 4.2,
+    "deaths_after": 5.6,
+    "change_pct": 33.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 39.3,
+    "Cyclist": 10.7,
+    "Motorcyclist": 14.3,
+    "Car occupant": 14.3,
+    "Bus passenger": 3.6,
+    "Other": 17.9
    }
   },
   {
@@ -4505,7 +7357,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 7.3,
+    "deaths_after": 7.7,
+    "change_pct": 4.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 40.5,
+    "Cyclist": 29.7,
+    "Motorcyclist": 8.1,
+    "Car occupant": 18.9,
+    "Other": 2.7
+   }
   },
   {
    "slug": "nyc",
@@ -4544,6 +7420,31 @@
     "value": 9545637,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 248.8,
+    "deaths_after": 272.8,
+    "change_pct": 9.6
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 45.2,
+    "Cyclist": 8.5,
+    "Motorcyclist": 16.6,
+    "Car occupant": 22.8,
+    "Bus passenger": 0,
+    "Other": 6.9
    }
   },
   {
@@ -4579,7 +7480,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 2.7,
+    "deaths_after": 3,
+    "change_pct": 12.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 31.2,
+    "Cyclist": 0,
+    "Motorcyclist": 18.8,
+    "Car occupant": 28.1,
+    "Other": 21.9
+   }
   },
   {
    "slug": "okayama",
@@ -4612,7 +7537,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 20.7,
+    "deaths_after": 14.3,
+    "change_pct": -30.6
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 29.4,
+    "Cyclist": 23.5,
+    "Motorcyclist": 11.8,
+    "Car occupant": 25.9,
+    "Bus passenger": 0,
+    "Other": 9.4
+   }
   },
   {
    "slug": "osaka",
@@ -4645,7 +7595,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 41.7,
+    "deaths_after": 43.7,
+    "change_pct": 4.8
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 34.4,
+    "Cyclist": 22,
+    "Motorcyclist": 29.8,
+    "Car occupant": 10.1,
+    "Bus passenger": 0,
+    "Other": 3.7
+   }
   },
   {
    "slug": "ottawa",
@@ -4687,7 +7662,21 @@
     "value": 1058189,
     "year": 2021,
     "when": "2021 Census residents and places of work"
-   }
+   },
+   "trend": {
+    "before": [
+     2013,
+     2017
+    ],
+    "after": [
+     2018,
+     2022
+    ],
+    "deaths_before": 27.4,
+    "deaths_after": 24.2,
+    "change_pct": -11.7
+   },
+   "shares": null
   },
   {
    "slug": "oulu",
@@ -4722,7 +7711,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 5.8,
+    "deaths_after": 3.8,
+    "change_pct": -34.5
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 26.3,
+    "Cyclist": 36.8,
+    "Motorcyclist": 5.3,
+    "Car occupant": 26.3,
+    "Other": 5.3
+   }
   },
   {
    "slug": "paris",
@@ -4764,6 +7777,31 @@
     "value": 2942886,
     "year": 2022,
     "when": "INSEE 2022 census home-to-work flows"
+   },
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 42.7,
+    "deaths_after": 32,
+    "change_pct": -25
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 46.9,
+    "Cyclist": 10.1,
+    "Motorcyclist": 31.8,
+    "Car occupant": 6.7,
+    "Bus passenger": 0.6,
+    "Other": 3.9
    }
   },
   {
@@ -4806,6 +7844,17 @@
     "value": 2366037,
     "year": 2021,
     "when": "2021 Census place of work with June 2025 residents"
+   },
+   "trend": null,
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 21.4,
+    "Cyclist": 1.5,
+    "Motorcyclist": 30.9,
+    "Car occupant": 46.3
    }
   },
   {
@@ -4848,6 +7897,30 @@
     "value": 1682866,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2019,
+     2021
+    ],
+    "after": [
+     2022,
+     2024
+    ],
+    "deaths_before": 120.7,
+    "deaths_after": 123,
+    "change_pct": 1.9
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 40.5,
+    "Cyclist": 4.3,
+    "Motorcyclist": 17.5,
+    "Car occupant": 37.7,
+    "Other": 0
    }
   },
   {
@@ -4890,6 +7963,30 @@
     "value": 464985,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 19.8,
+    "deaths_after": 21.8,
+    "change_pct": 10.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 27.5,
+    "Cyclist": 4.6,
+    "Motorcyclist": 20.2,
+    "Car occupant": 47.7,
+    "Other": 0
    }
   },
   {
@@ -4932,6 +8029,31 @@
     "value": 269371,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 4.4,
+    "deaths_after": 3.6,
+    "change_pct": -18.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 33.3,
+    "Cyclist": 11.1,
+    "Motorcyclist": 22.2,
+    "Car occupant": 33.3,
+    "Bus passenger": 0,
+    "Other": 0
    }
   },
   {
@@ -4974,6 +8096,31 @@
     "value": 184638,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 2.8,
+    "deaths_after": 2.2,
+    "change_pct": -21.4
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 54.5,
+    "Cyclist": 9.1,
+    "Motorcyclist": 27.3,
+    "Car occupant": 9.1,
+    "Bus passenger": 0,
+    "Other": 0
    }
   },
   {
@@ -5016,6 +8163,29 @@
     "value": 290523,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 25.3,
+    "deaths_after": 23.7,
+    "change_pct": -6.6
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 35.5,
+    "Cyclist": 1.7,
+    "Motorcyclist": 15.7,
+    "Car occupant": 47.1
    }
   },
   {
@@ -5051,7 +8221,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 2.7,
+    "deaths_after": 2.7,
+    "change_pct": 0
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 46.2,
+    "Cyclist": 23.1,
+    "Motorcyclist": 7.7,
+    "Car occupant": 23.1,
+    "Other": 0
+   }
   },
   {
    "slug": "rotterdam",
@@ -5084,7 +8278,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 13.4,
+    "deaths_after": 14.6,
+    "change_pct": 9
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 16.4,
+    "Cyclist": 27.4,
+    "Motorcyclist": 31.5,
+    "Car occupant": 23.3,
+    "Other": 1.4
+   }
   },
   {
    "slug": "sagamihara",
@@ -5117,7 +8335,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 12.3,
+    "deaths_after": 9.3,
+    "change_pct": -24.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 37,
+    "Cyclist": 16.7,
+    "Motorcyclist": 31.5,
+    "Car occupant": 7.4,
+    "Bus passenger": 0,
+    "Other": 7.4
+   }
   },
   {
    "slug": "saitama",
@@ -5150,7 +8393,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 12.7,
+    "deaths_after": 12.7,
+    "change_pct": 0
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 40.3,
+    "Cyclist": 19.4,
+    "Motorcyclist": 27.4,
+    "Car occupant": 6.5,
+    "Bus passenger": 0,
+    "Other": 6.5
+   }
   },
   {
    "slug": "sakai",
@@ -5183,7 +8451,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 15,
+    "deaths_after": 13,
+    "change_pct": -13.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 31.5,
+    "Cyclist": 24.7,
+    "Motorcyclist": 26,
+    "Car occupant": 12.3,
+    "Bus passenger": 0,
+    "Other": 5.5
+   }
   },
   {
    "slug": "salford",
@@ -5225,6 +8518,31 @@
     "value": 277859,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 5,
+    "deaths_after": 6,
+    "change_pct": 20
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 33.3,
+    "Cyclist": 10,
+    "Motorcyclist": 26.7,
+    "Car occupant": 26.7,
+    "Bus passenger": 0,
+    "Other": 3.3
    }
   },
   {
@@ -5260,7 +8578,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 817.4,
+    "deaths_after": 922.8,
+    "change_pct": 12.9
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 36.1,
+    "Cyclist": 4.1,
+    "Motorcyclist": 45.6,
+    "Car occupant": 11.1,
+    "Bus passenger": 0.3,
+    "Other": 2.9
+   }
   },
   {
    "slug": "sapporo",
@@ -5293,7 +8636,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 24.7,
+    "deaths_after": 21.7,
+    "change_pct": -12.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 48.6,
+    "Cyclist": 13.8,
+    "Motorcyclist": 5.5,
+    "Car occupant": 23.9,
+    "Bus passenger": 0,
+    "Other": 8.3
+   }
   },
   {
    "slug": "seattle",
@@ -5335,6 +8703,29 @@
     "value": 980587,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 23,
+    "deaths_after": 29.6,
+    "change_pct": 28.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 52,
+    "Cyclist": 6.8,
+    "Motorcyclist": 12.8,
+    "Car occupant": 28.4
    }
   },
   {
@@ -5368,7 +8759,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 9.7,
+    "deaths_after": 13,
+    "change_pct": 34.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 43.9,
+    "Cyclist": 12.3,
+    "Motorcyclist": 19.3,
+    "Car occupant": 21.1,
+    "Bus passenger": 0,
+    "Other": 3.5
+   }
   },
   {
    "slug": "sf",
@@ -5410,6 +8826,31 @@
     "value": 1169598,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 26.2,
+    "deaths_after": 31.8,
+    "change_pct": 21.4
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 56.6,
+    "Cyclist": 5,
+    "Motorcyclist": 15.1,
+    "Car occupant": 17.6,
+    "Bus passenger": 0,
+    "Other": 5.7
    }
   },
   {
@@ -5452,6 +8893,31 @@
     "value": 573731,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 13,
+    "deaths_after": 11.4,
+    "change_pct": -12.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 29.8,
+    "Cyclist": 10.5,
+    "Motorcyclist": 21.1,
+    "Car occupant": 36.8,
+    "Bus passenger": 0,
+    "Other": 1.8
    }
   },
   {
@@ -5485,7 +8951,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 17.3,
+    "deaths_after": 14,
+    "change_pct": -19.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 37.3,
+    "Cyclist": 20,
+    "Motorcyclist": 17.3,
+    "Car occupant": 18.7,
+    "Bus passenger": 0,
+    "Other": 6.7
+   }
   },
   {
    "slug": "solingen",
@@ -5520,7 +9011,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 2.7,
+    "deaths_after": 2,
+    "change_pct": -25
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 81.8,
+    "Cyclist": 9.1,
+    "Motorcyclist": 9.1,
+    "Car occupant": 0,
+    "Other": 0
+   }
   },
   {
    "slug": "southampton",
@@ -5562,6 +9077,31 @@
     "value": 249197,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 5.4,
+    "deaths_after": 1.8,
+    "change_pct": -66.7
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 22.2,
+    "Cyclist": 11.1,
+    "Motorcyclist": 33.3,
+    "Car occupant": 33.3,
+    "Bus passenger": 0,
+    "Other": 0
    }
   },
   {
@@ -5604,6 +9144,31 @@
     "value": 264681,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 3.2,
+    "deaths_after": 5.6,
+    "change_pct": 75
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 39.3,
+    "Cyclist": 7.1,
+    "Motorcyclist": 25,
+    "Car occupant": 28.6,
+    "Bus passenger": 0,
+    "Other": 0
    }
   },
   {
@@ -5639,7 +9204,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 4.3,
+    "deaths_after": 6.3,
+    "change_pct": 46.2
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 38.5,
+    "Cyclist": 34.6,
+    "Motorcyclist": 15.4,
+    "Car occupant": 7.7,
+    "Other": 3.8
+   }
   },
   {
    "slug": "sunderland",
@@ -5681,6 +9270,31 @@
     "value": 278731,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 4.6,
+    "deaths_after": 6,
+    "change_pct": 30.4
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 30,
+    "Cyclist": 10,
+    "Motorcyclist": 16.7,
+    "Car occupant": 40,
+    "Bus passenger": 0,
+    "Other": 3.3
    }
   },
   {
@@ -5723,6 +9337,31 @@
     "value": 246149,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 4.8,
+    "deaths_after": 3.2,
+    "change_pct": -33.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 18.8,
+    "Cyclist": 0,
+    "Motorcyclist": 18.8,
+    "Car occupant": 62.5,
+    "Bus passenger": 0,
+    "Other": 0
    }
   },
   {
@@ -5765,7 +9404,21 @@
     "value": 658853,
     "year": 2021,
     "when": "2021 Census place of work with June 2025 residents"
-   }
+   },
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 5.3,
+    "deaths_after": 4.3,
+    "change_pct": -18.8
+   },
+   "shares": null
   },
   {
    "slug": "taipei",
@@ -5800,7 +9453,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2019,
+     2021
+    ],
+    "after": [
+     2022,
+     2024
+    ],
+    "deaths_before": 91,
+    "deaths_after": 82.3,
+    "change_pct": -9.5
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 33.6,
+    "Cyclist": 7.5,
+    "Motorcyclist": 50.3,
+    "Car occupant": 2.3,
+    "Bus passenger": 0,
+    "Other": 6.3
+   }
   },
   {
    "slug": "tallinn",
@@ -5833,7 +9511,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 7.4,
+    "deaths_after": 6,
+    "change_pct": -18.9
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 50,
+    "Cyclist": 0,
+    "Motorcyclist": 26.7,
+    "Car occupant": 16.7,
+    "Other": 6.7
+   }
   },
   {
    "slug": "tampere",
@@ -5868,7 +9570,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 3.6,
+    "deaths_after": 3.4,
+    "change_pct": -5.6
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 23.5,
+    "Cyclist": 17.6,
+    "Motorcyclist": 11.8,
+    "Car occupant": 47.1,
+    "Other": 0
+   }
   },
   {
    "slug": "thehague",
@@ -5901,7 +9627,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 8,
+    "deaths_after": 10.4,
+    "change_pct": 30
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 21.2,
+    "Cyclist": 38.5,
+    "Motorcyclist": 25,
+    "Car occupant": 15.4,
+    "Other": 0
+   }
   },
   {
    "slug": "tilburg",
@@ -5934,7 +9684,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 6,
+    "deaths_after": 8,
+    "change_pct": 33.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 7.5,
+    "Cyclist": 42.5,
+    "Motorcyclist": 12.5,
+    "Car occupant": 37.5,
+    "Other": 0
+   }
   },
   {
    "slug": "tokyo",
@@ -5967,7 +9741,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 99.7,
+    "deaths_after": 99.3,
+    "change_pct": -0.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 41,
+    "Cyclist": 18.8,
+    "Motorcyclist": 29.2,
+    "Car occupant": 6.9,
+    "Bus passenger": 0,
+    "Other": 4.1
+   }
   },
   {
    "slug": "toronto",
@@ -6006,6 +9805,31 @@
     "value": 2899019,
     "year": 2021,
     "when": "2021 Census residents and places of work"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 62.2,
+    "deaths_after": 49.2,
+    "change_pct": -20.9
+   },
+   "shares": {
+    "years": [
+     2019,
+     2023
+    ],
+    "Pedestrian": 53.3,
+    "Cyclist": 3.5,
+    "Motorcyclist": 16.2,
+    "Car occupant": 26.6,
+    "Bus passenger": 0.4,
+    "Other": 0
    }
   },
   {
@@ -6041,7 +9865,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 2.6,
+    "deaths_after": 3,
+    "change_pct": 15.4
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 40,
+    "Cyclist": 33.3,
+    "Motorcyclist": 0,
+    "Car occupant": 26.7,
+    "Bus passenger": 0,
+    "Other": 0
+   }
   },
   {
    "slug": "utrecht",
@@ -6074,7 +9923,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 6.6,
+    "deaths_after": 6,
+    "change_pct": -9.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 20,
+    "Cyclist": 50,
+    "Motorcyclist": 10,
+    "Car occupant": 20,
+    "Other": 0
+   }
   },
   {
    "slug": "vantaa",
@@ -6109,7 +9982,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 3,
+    "deaths_after": 4.2,
+    "change_pct": 40
+   },
+   "shares": {
+    "years": [
+     2020,
+     2024
+    ],
+    "Pedestrian": 28.6,
+    "Cyclist": 4.8,
+    "Motorcyclist": 19,
+    "Car occupant": 42.9,
+    "Other": 4.8
+   }
   },
   {
    "slug": "vienna",
@@ -6142,7 +10039,21 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2015,
+     2019
+    ],
+    "after": [
+     2020,
+     2024
+    ],
+    "deaths_before": 16.4,
+    "deaths_after": 15.6,
+    "change_pct": -4.9
+   },
+   "shares": null
   },
   {
    "slug": "virginiabeach",
@@ -6184,6 +10095,29 @@
     "value": 442737,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   },
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 29.7,
+    "deaths_after": 29.3,
+    "change_pct": -1.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 21.2,
+    "Cyclist": 7.3,
+    "Motorcyclist": 25.2,
+    "Car occupant": 46.4
    }
   },
   {
@@ -6226,7 +10160,21 @@
     "value": 226365,
     "year": 2023,
     "when": "2023 Census residents and travel to work"
-   }
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 2.4,
+    "deaths_after": 3.8,
+    "change_pct": 58.3
+   },
+   "shares": null
   },
   {
    "slug": "wiesbaden",
@@ -6261,7 +10209,31 @@
    "totals_unit": "collisions",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 3.7,
+    "deaths_after": 3.3,
+    "change_pct": -9.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 16.7,
+    "Cyclist": 11.1,
+    "Motorcyclist": 16.7,
+    "Car occupant": 50,
+    "Other": 5.6
+   }
   },
   {
    "slug": "winterthur",
@@ -6296,7 +10268,18 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": null,
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 12.5,
+    "Cyclist": 37.5,
+    "Motorcyclist": 12.5,
+    "Car occupant": 37.5
+   }
   },
   {
    "slug": "wolverhampton",
@@ -6338,6 +10321,31 @@
     "value": 267647,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 3.8,
+    "deaths_after": 3.6,
+    "change_pct": -5.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 27.8,
+    "Cyclist": 0,
+    "Motorcyclist": 5.6,
+    "Car occupant": 61.1,
+    "Bus passenger": 0,
+    "Other": 5.6
    }
   },
   {
@@ -6373,7 +10381,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 5.3,
+    "deaths_after": 3.3,
+    "change_pct": -37.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 34.1,
+    "Cyclist": 10.2,
+    "Motorcyclist": 15.2,
+    "Car occupant": 34.5,
+    "Other": 6.1
+   }
   },
   {
    "slug": "wurzburg",
@@ -6408,7 +10440,31 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 2.7,
+    "deaths_after": 2.3,
+    "change_pct": -12.5
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 38.5,
+    "Cyclist": 23.1,
+    "Motorcyclist": 7.7,
+    "Car occupant": 30.8,
+    "Other": 0
+   }
   },
   {
    "slug": "yokohama",
@@ -6441,7 +10497,32 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 45.3,
+    "deaths_after": 43,
+    "change_pct": -5.1
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 42.1,
+    "Cyclist": 10.7,
+    "Motorcyclist": 31.3,
+    "Car occupant": 9.8,
+    "Bus passenger": 0,
+    "Other": 6.1
+   }
   },
   {
    "slug": "york",
@@ -6483,6 +10564,31 @@
     "value": 207122,
     "year": 2011,
     "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 4.4,
+    "deaths_after": 3.2,
+    "change_pct": -27.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 25,
+    "Cyclist": 0,
+    "Motorcyclist": 12.5,
+    "Car occupant": 50,
+    "Bus passenger": 0,
+    "Other": 12.5
    }
   },
   {
@@ -6518,7 +10624,18 @@
    "totals_unit": "people",
    "fatal_rule": null,
    "denom": "r",
-   "workday": null
+   "workday": null,
+   "trend": null,
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 75,
+    "Cyclist": 9.4,
+    "Motorcyclist": 6.2,
+    "Car occupant": 9.4
+   }
   }
  ]
 }
