@@ -40,6 +40,11 @@ def main() -> None:
         for s in m.get("sources", []):
             if str(s.get("url", "")).startswith("http"):
                 links.setdefault(s["url"], set()).add(m["slug"])
+    # city-wide workday sources live in cities.json (common/workday_city.py), not in each city's meta.json
+    for c in json.loads((ROOT / "data" / "web" / "cities.json").read_text(encoding="utf-8"))["cities"]:
+        u = str(((c.get("workday") or {}).get("source") or {}).get("url", ""))
+        if u.startswith("http"):
+            links.setdefault(u, set()).add(c["slug"])
     res = list(cf.ThreadPoolExecutor(10).map(check, links))
     bad = [(u, c) for u, c in res if not (isinstance(c, int) and c < 400)]
     print(f"links: {len(res)} checked, {len(res) - len(bad)} answer, {len(bad)} don't")

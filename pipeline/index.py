@@ -41,7 +41,8 @@ def workday(d, population: int) -> dict | None:
                 areas = {"ratio": round(w / r, 3), "year": entry.get("year"), "when": entry.get("when") or f"{entry.get('year')} Census"}
     ov = workday_city.override(d.name, population)
     if ov:
-        out = {"ratio": ov["ratio"], "value": int(round(population * ov["ratio"])), "year": ov["year"], "when": ov["when"]}
+        out = {"ratio": ov["ratio"], "value": int(round(population * ov["ratio"])), "year": ov["year"], "when": ov["when"],
+               **({"source": ov["source"]} if ov.get("source") else {})}  # listed with the city's sources on the page
         return {**out, "areas": areas} if areas else out
     return {"ratio": areas["ratio"], "value": int(round(population * areas["ratio"])), "year": areas["year"], "when": areas["when"]} if areas else None
 

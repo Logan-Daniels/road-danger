@@ -108,6 +108,11 @@
     "value": 1459704,
     "year": 2016,
     "when": "the 2016 Census",
+    "source": {
+     "name": "Australian Bureau of Statistics, 2016 Census DataPacks: General Community Profile (G01, G43B) and Working Population Profile (W01B)",
+     "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+     "licence": "Creative Commons Attribution 4.0 International"
+    },
     "areas": {
      "ratio": 0.982,
      "year": 2016,
@@ -176,7 +181,12 @@
     "ratio": 0.836,
     "value": 189358,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -239,7 +249,12 @@
     "ratio": 1.053,
     "value": 170402,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -302,7 +317,12 @@
     "ratio": 1.292,
     "value": 1203227,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -368,7 +388,12 @@
     "ratio": 1.133,
     "value": 616383,
     "year": 2021,
-    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)"
+    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)",
+    "source": {
+     "name": "Statbel, Census 2021, T01_BE_LPW_REFNIS: employed population by municipality of residence and place of work",
+     "url": "https://statbel.fgov.be/fr/themes/census/marche-du-travail/caracteristiques-de-lemploi",
+     "licence": "Statbel open data licence (CC BY 4.0)"
+    }
    },
    "trend": {
     "before": [
@@ -431,7 +456,12 @@
     "ratio": 1.129,
     "value": 189898,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -494,7 +524,12 @@
     "ratio": 1.179,
     "value": 197636,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -616,7 +651,12 @@
     "ratio": 1.069,
     "value": 321881,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -809,7 +849,12 @@
     "ratio": 1.262,
     "value": 219023,
     "year": 2018,
-    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"
+    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)",
+    "source": {
+     "name": "Federal Statistical Office (BFS), Erwerbstätige nach Wohn- und Arbeitsgemeinde, 2018",
+     "url": "https://www.bfs.admin.ch/asset/en/ts-x-11.04.04.05-2018",
+     "licence": "Non-commercial use allowed with the source named (opendata.swiss terms: by ask)"
+    }
    },
    "trend": null,
    "shares": {
@@ -862,7 +907,12 @@
     "ratio": 1.048,
     "value": 3862158,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -928,7 +978,12 @@
     "ratio": 1.663,
     "value": 223683,
     "year": 2018,
-    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"
+    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)",
+    "source": {
+     "name": "Federal Statistical Office (BFS), Erwerbstätige nach Wohn- und Arbeitsgemeinde, 2018",
+     "url": "https://www.bfs.admin.ch/asset/en/ts-x-11.04.04.05-2018",
+     "licence": "Non-commercial use allowed with the source named (opendata.swiss terms: by ask)"
+    }
    },
    "trend": null,
    "shares": {
@@ -981,7 +1036,12 @@
     "ratio": 1.096,
     "value": 363235,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -1114,7 +1174,12 @@
     "ratio": 1.023,
     "value": 367134,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -1236,7 +1301,12 @@
     "ratio": 1.104,
     "value": 433641,
     "year": 2021,
-    "when": "Istat's 2021 commuting matrix for work, from employer and tax records (so lockdowns don't affect it)"
+    "when": "Istat's 2021 commuting matrix for work, from employer and tax records (so lockdowns don't affect it)",
+    "source": {
+     "name": "Istat, commuting matrix for work 2021 (matrice di pendolarismo per lavoro, permanent census, from administrative records)",
+     "url": "https://www.istat.it/notizia/matrice-di-pendolarismo-per-lavoro/",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -1302,7 +1372,12 @@
     "ratio": 1.198,
     "value": 387657,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -1496,7 +1571,12 @@
     "ratio": 1.117,
     "value": 282559,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -1559,7 +1639,12 @@
     "ratio": 1.118,
     "value": 210268,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -1625,7 +1710,12 @@
     "ratio": 1.137,
     "value": 666590,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -1759,6 +1849,11 @@
     "value": 1549677,
     "year": 2016,
     "when": "the 2016 Census",
+    "source": {
+     "name": "Australian Bureau of Statistics, 2016 Census DataPacks: General Community Profile (G01, G43B) and Working Population Profile (W01B)",
+     "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+     "licence": "Creative Commons Attribution 4.0 International"
+    },
     "areas": {
      "ratio": 1.105,
      "year": 2016,
@@ -1886,7 +1981,12 @@
     "ratio": 1.272,
     "value": 1597371,
     "year": 2021,
-    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)"
+    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)",
+    "source": {
+     "name": "Statbel, Census 2021, T01_BE_LPW_REFNIS: employed population by municipality of residence and place of work",
+     "url": "https://statbel.fgov.be/fr/themes/census/marche-du-travail/caracteristiques-de-lemploi",
+     "licence": "Statbel open data licence (CC BY 4.0)"
+    }
    },
    "trend": {
     "before": [
@@ -2080,7 +2180,12 @@
     "ratio": 1.092,
     "value": 222992,
     "year": 2021,
-    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)"
+    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)",
+    "source": {
+     "name": "Statbel, Census 2021, T01_BE_LPW_REFNIS: employed population by municipality of residence and place of work",
+     "url": "https://statbel.fgov.be/fr/themes/census/marche-du-travail/caracteristiques-de-lemploi",
+     "licence": "Statbel open data licence (CC BY 4.0)"
+    }
    },
    "trend": {
     "before": [
@@ -2146,7 +2251,12 @@
     "ratio": 1.093,
     "value": 268460,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -2210,6 +2320,11 @@
     "value": 961021,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 0.967,
      "year": 2020,
@@ -2404,7 +2519,12 @@
     "ratio": 1.178,
     "value": 1208066,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -2735,7 +2855,12 @@
     "ratio": 1.059,
     "value": 636332,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -2801,7 +2926,12 @@
     "ratio": 1.068,
     "value": 601032,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -2867,7 +2997,12 @@
     "ratio": 0.99,
     "value": 495802,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -3000,7 +3135,12 @@
     "ratio": 1.303,
     "value": 807136,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -3133,7 +3273,12 @@
     "ratio": 1.024,
     "value": 1155902,
     "year": 2016,
-    "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)"
+    "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)",
+    "source": {
+     "name": "Statistics Canada, 2016 Census, Commuting Flow from Geography of Residence to Geography of Work: Census Subdivisions (98-400-X2016325)",
+     "url": "https://www150.statcan.gc.ca/n1/en/catalogue/98-400-X2016325",
+     "licence": "Statistics Canada Open Licence"
+    }
    },
    "trend": {
     "before": [
@@ -3197,7 +3342,12 @@
     "ratio": 1.283,
     "value": 316150,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -3260,7 +3410,12 @@
     "ratio": 1.086,
     "value": 175644,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -3326,7 +3481,12 @@
     "ratio": 1.126,
     "value": 246361,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -3459,7 +3619,12 @@
     "ratio": 1.089,
     "value": 624670,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -3525,7 +3690,12 @@
     "ratio": 1.412,
     "value": 1067502,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": null,
    "shares": {
@@ -3579,7 +3749,12 @@
     "ratio": 1.204,
     "value": 285902,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -3643,6 +3818,11 @@
     "value": 1792491,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.076,
      "year": 2020,
@@ -3714,7 +3894,12 @@
     "ratio": 0.968,
     "value": 257681,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -3780,7 +3965,12 @@
     "ratio": 1.193,
     "value": 243181,
     "year": 2018,
-    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"
+    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)",
+    "source": {
+     "name": "Federal Statistical Office (BFS), Erwerbstätige nach Wohn- und Arbeitsgemeinde, 2018",
+     "url": "https://www.bfs.admin.ch/asset/en/ts-x-11.04.04.05-2018",
+     "licence": "Non-commercial use allowed with the source named (opendata.swiss terms: by ask)"
+    }
    },
    "trend": null,
    "shares": {
@@ -3833,7 +4023,12 @@
     "ratio": 1.255,
     "value": 337970,
     "year": 2021,
-    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)"
+    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)",
+    "source": {
+     "name": "Statbel, Census 2021, T01_BE_LPW_REFNIS: employed population by municipality of residence and place of work",
+     "url": "https://statbel.fgov.be/fr/themes/census/marche-du-travail/caracteristiques-de-lemploi",
+     "licence": "Statbel open data licence (CC BY 4.0)"
+    }
    },
    "trend": {
     "before": [
@@ -3967,6 +4162,11 @@
     "value": 660125,
     "year": 2016,
     "when": "the 2016 Census",
+    "source": {
+     "name": "Australian Bureau of Statistics, 2016 Census DataPacks: General Community Profile (G01, G43B) and Working Population Profile (W01B)",
+     "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+     "licence": "Creative Commons Attribution 4.0 International"
+    },
     "areas": {
      "ratio": 0.964,
      "year": 2016,
@@ -4024,7 +4224,12 @@
     "ratio": 1.165,
     "value": 283969,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -4144,7 +4349,12 @@
     "ratio": 0.923,
     "value": 154727,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -4210,7 +4420,12 @@
     "ratio": 1.04,
     "value": 235838,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -4276,7 +4491,12 @@
     "ratio": 1.137,
     "value": 2117736,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -4342,7 +4562,12 @@
     "ratio": 0.958,
     "value": 171585,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -4408,7 +4633,12 @@
     "ratio": 1.241,
     "value": 647965,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -4540,7 +4770,12 @@
     "ratio": 0.962,
     "value": 150328,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -4604,6 +4839,11 @@
     "value": 1177775,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.005,
      "year": 2020,
@@ -4801,7 +5041,12 @@
     "ratio": 1.257,
     "value": 177470,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -4933,7 +5178,12 @@
     "ratio": 1.248,
     "value": 385694,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -4999,7 +5249,12 @@
     "ratio": 1.196,
     "value": 235887,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -5063,6 +5318,11 @@
     "value": 1334993,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 0.858,
      "year": 2020,
@@ -5134,7 +5394,12 @@
     "ratio": 1.127,
     "value": 284757,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -5198,6 +5463,11 @@
     "value": 918049,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.017,
      "year": 2020,
@@ -5267,6 +5537,11 @@
     "value": 1515927,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.014,
      "year": 2020,
@@ -5338,7 +5613,12 @@
     "ratio": 1.031,
     "value": 237891,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -5402,6 +5682,11 @@
     "value": 727958,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 0.996,
      "year": 2020,
@@ -5538,6 +5823,11 @@
     "value": 1508715,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.056,
      "year": 2020,
@@ -5809,7 +6099,12 @@
     "ratio": 1.049,
     "value": 664638,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -5875,7 +6170,12 @@
     "ratio": 1,
     "value": 168299,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -5941,7 +6241,12 @@
     "ratio": 1.193,
     "value": 233421,
     "year": 2021,
-    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)"
+    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)",
+    "source": {
+     "name": "Statbel, Census 2021, T01_BE_LPW_REFNIS: employed population by municipality of residence and place of work",
+     "url": "https://statbel.fgov.be/fr/themes/census/marche-du-travail/caracteristiques-de-lemploi",
+     "licence": "Statbel open data licence (CC BY 4.0)"
+    }
    },
    "trend": {
     "before": [
@@ -6074,7 +6379,12 @@
     "ratio": 1.397,
     "value": 410879,
     "year": 2025,
-    "when": "the Statistical Office's employed people by municipality of residence and of work, 2025 (farmers aren't counted)"
+    "when": "the Statistical Office's employed people by municipality of residence and of work, 2025 (farmers aren't counted)",
+    "source": {
+     "name": "Statistical Office of the Republic of Slovenia, SiStat 0723420S: employed persons (excluding farmers) by municipality of residence and of work",
+     "url": "https://pxweb.stat.si/SiStat/sl/Podatki/0723420S",
+     "licence": "Free to use with the source named (SURS)"
+    }
    },
    "trend": {
     "before": [
@@ -6208,7 +6518,12 @@
     "ratio": 1.096,
     "value": 237710,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -6469,7 +6784,12 @@
     "ratio": 1.054,
     "value": 257523,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -6535,7 +6855,12 @@
     "ratio": 1.149,
     "value": 258162,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -6668,7 +6993,12 @@
     "ratio": 1.2,
     "value": 381642,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -6923,7 +7253,12 @@
     "ratio": 1.205,
     "value": 1685890,
     "year": 2021,
-    "when": "Istat's 2021 commuting matrix for work, from employer and tax records (so lockdowns don't affect it)"
+    "when": "Istat's 2021 commuting matrix for work, from employer and tax records (so lockdowns don't affect it)",
+    "source": {
+     "name": "Istat, commuting matrix for work 2021 (matrice di pendolarismo per lavoro, permanent census, from administrative records)",
+     "url": "https://www.istat.it/notizia/matrice-di-pendolarismo-per-lavoro/",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": null,
    "shares": null
@@ -7034,7 +7369,12 @@
     "ratio": 1.015,
     "value": 271184,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -7156,6 +7496,11 @@
     "value": 2034443,
     "year": 2016,
     "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)",
+    "source": {
+     "name": "Statistics Canada, 2016 Census, Commuting Flow from Geography of Residence to Geography of Work: Census Subdivisions (98-400-X2016325)",
+     "url": "https://www150.statcan.gc.ca/n1/en/catalogue/98-400-X2016325",
+     "licence": "Statistics Canada Open Licence"
+    },
     "areas": {
      "ratio": 1.076,
      "year": 2021,
@@ -7225,7 +7570,12 @@
     "ratio": 1,
     "value": 171674,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -7291,7 +7641,12 @@
     "ratio": 1.166,
     "value": 1754836,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -7357,7 +7712,12 @@
     "ratio": 1.208,
     "value": 370093,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -7421,6 +7781,11 @@
     "value": 2573146,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.092,
      "year": 2020,
@@ -7684,6 +8049,11 @@
     "value": 760657,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.002,
      "year": 2020,
@@ -7752,7 +8122,12 @@
     "ratio": 1.081,
     "value": 202190,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -7950,7 +8325,12 @@
     "ratio": 1.164,
     "value": 616347,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -8080,7 +8460,12 @@
     "ratio": 0.963,
     "value": 205290,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -8144,6 +8529,11 @@
     "value": 720120,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.018,
      "year": 2020,
@@ -8213,6 +8603,11 @@
     "value": 3696547,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.304,
      "year": 2020,
@@ -8285,6 +8680,11 @@
     "value": 1093758,
     "year": 2016,
     "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)",
+    "source": {
+     "name": "Statistics Canada, 2016 Census, Commuting Flow from Geography of Residence to Geography of Work: Census Subdivisions (98-400-X2016325)",
+     "url": "https://www150.statcan.gc.ca/n1/en/catalogue/98-400-X2016325",
+     "licence": "Statistics Canada Open Licence"
+    },
     "areas": {
      "ratio": 1.04,
      "year": 2021,
@@ -8479,6 +8879,11 @@
     "value": 2364465,
     "year": 2016,
     "when": "the 2016 Census",
+    "source": {
+     "name": "Australian Bureau of Statistics, 2016 Census DataPacks: General Community Profile (G01, G43B) and Working Population Profile (W01B)",
+     "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+     "licence": "Creative Commons Attribution 4.0 International"
+    },
     "areas": {
      "ratio": 0.971,
      "year": 2016,
@@ -8867,7 +9272,12 @@
     "ratio": 1.061,
     "value": 217831,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -8930,7 +9340,12 @@
     "ratio": 1.17,
     "value": 784596,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -8994,6 +9409,11 @@
     "value": 622574,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 0.865,
      "year": 2020,
@@ -9063,6 +9483,11 @@
     "value": 1227862,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 0.914,
      "year": 2020,
@@ -9132,6 +9557,11 @@
     "value": 757700,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 0.943,
      "year": 2020,
@@ -9329,6 +9759,11 @@
     "value": 1956110,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 0.997,
      "year": 2020,
@@ -9463,6 +9898,11 @@
     "value": 1137800,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.038,
      "year": 2020,
@@ -9666,6 +10106,11 @@
     "value": 671298,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.02,
      "year": 2020,
@@ -9737,7 +10182,12 @@
     "ratio": 0.924,
     "value": 152110,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -9937,7 +10387,12 @@
     "ratio": 1.288,
     "value": 789110,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -10138,6 +10593,11 @@
     "value": 703589,
     "year": 2016,
     "when": "the 2016 Census",
+    "source": {
+     "name": "Australian Bureau of Statistics, 2016 Census DataPacks: General Community Profile (G01, G43B) and Working Population Profile (W01B)",
+     "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+     "licence": "Creative Commons Attribution 4.0 International"
+    },
     "areas": {
      "ratio": 2.49,
      "year": 2016,
@@ -10256,7 +10716,12 @@
     "ratio": 1.113,
     "value": 508105,
     "year": 2021,
-    "when": "Statistics Estonia's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it)"
+    "when": "Statistics Estonia's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it)",
+    "source": {
+     "name": "Statistics Estonia, 2021 Population and Housing Census, RL21163: employed persons by location of place of work and place of residence",
+     "url": "https://andmed.stat.ee/en/stat/rahvaloendus__rel2021__rahvastiku-majanduslik-aktiivsus__hoivatud-ja-tooranne/RL21163",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -10385,7 +10850,12 @@
     "ratio": 1.122,
     "value": 635288,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -10448,7 +10918,12 @@
     "ratio": 1.085,
     "value": 249382,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -10512,6 +10987,11 @@
     "value": 12988369,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 1.292,
      "year": 2020,
@@ -10581,6 +11061,11 @@
     "value": 3048642,
     "year": 2016,
     "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)",
+    "source": {
+     "name": "Statistics Canada, 2016 Census, Commuting Flow from Geography of Residence to Geography of Work: Census Subdivisions (98-400-X2016325)",
+     "url": "https://www150.statcan.gc.ca/n1/en/catalogue/98-400-X2016325",
+     "licence": "Statistics Canada Open Licence"
+    },
     "areas": {
      "ratio": 1.037,
      "year": 2021,
@@ -10716,7 +11201,12 @@
     "ratio": 1.41,
     "value": 527643,
     "year": 2024,
-    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)"
+    "when": "Statistics Netherlands' employee jobs, December 2024 (the self-employed aren't counted)",
+    "source": {
+     "name": "Statistics Netherlands (CBS), StatLine 85481NED: employee jobs by region of residence and region of work",
+     "url": "https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=85481NED",
+     "licence": "Creative Commons Attribution 4.0"
+    }
    },
    "trend": {
     "before": [
@@ -10845,7 +11335,12 @@
     "ratio": 1.085,
     "value": 2200694,
     "year": 2024,
-    "when": "Statistik Austria's employed people at home and at work, 31 October 2024 (people commuting from abroad aren't counted)"
+    "when": "Statistik Austria's employed people at home and at work, 31 October 2024 (people commuting from abroad aren't counted)",
+    "source": {
+     "name": "Statistik Austria, Abgestimmte Erwerbsstatistik: Erwerbs- und Schulpendler:innen (municipal results)",
+     "url": "https://www.statistik.at/blickgem/ae2/g90001.pdf",
+     "licence": "Free to reproduce with the source named (STATISTIK AUSTRIA)"
+    }
    },
    "trend": {
     "before": [
@@ -11022,7 +11517,12 @@
     "ratio": 1.117,
     "value": 322645,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -11088,7 +11588,12 @@
     "ratio": 1.04,
     "value": 121582,
     "year": 2018,
-    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"
+    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)",
+    "source": {
+     "name": "Federal Statistical Office (BFS), Erwerbstätige nach Wohn- und Arbeitsgemeinde, 2018",
+     "url": "https://www.bfs.admin.ch/asset/en/ts-x-11.04.04.05-2018",
+     "licence": "Non-commercial use allowed with the source named (opendata.swiss terms: by ask)"
+    }
    },
    "trend": null,
    "shares": {
@@ -11208,7 +11713,12 @@
     "ratio": 0.99,
     "value": 353671,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -11274,7 +11784,12 @@
     "ratio": 1.309,
     "value": 174435,
     "year": 2025,
-    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)"
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
    },
    "trend": {
     "before": [
@@ -11338,6 +11853,11 @@
     "value": 3441925,
     "year": 2020,
     "when": "the 2020 Census's employed people by place of work",
+    "source": {
+     "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+     "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+     "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
+    },
     "areas": {
      "ratio": 0.917,
      "year": 2020,
@@ -11476,7 +11996,12 @@
     "ratio": 1.395,
     "value": 631127,
     "year": 2018,
-    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"
+    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)",
+    "source": {
+     "name": "Federal Statistical Office (BFS), Erwerbstätige nach Wohn- und Arbeitsgemeinde, 2018",
+     "url": "https://www.bfs.admin.ch/asset/en/ts-x-11.04.04.05-2018",
+     "licence": "Non-commercial use allowed with the source named (opendata.swiss terms: by ask)"
+    }
    },
    "trend": null,
    "shares": {
