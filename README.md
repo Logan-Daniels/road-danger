@@ -15,6 +15,22 @@ It grew out of my [London road safety](https://logan-daniels.com/projects/road-s
 
 Every number on the page comes from the files this pipeline writes; nothing is typed by hand.
 
+## How it fits together
+
+```mermaid
+flowchart LR
+    S["Each city's sources<br/>police and city records, censuses,<br/>commuting registers, traffic counts"] --> B["Builders<br/>pipeline/cities/"]
+    C["Shared loaders and maths<br/>pipeline/common/"] --> B
+    B --> W["One data contract per city<br/>data/web/&lt;slug&gt;/<br/>(SCHEMA.md)"]
+    W --> V["Schema check<br/>pipeline.common.validate"]
+    W --> I["City index, workday rates<br/>pipeline.index"]
+    I --> A["Data audit<br/>pipeline.audit"]
+    I --> R["Sensitivity tests and build facts<br/>pipeline.robustness, site_facts"]
+    A --> P["The page on logan-daniels.com"]
+    R --> P
+    P --> Q["Checks on the live page<br/>tools/: smoke test, phone check, links"]
+```
+
 ## Layout
 
 - `pipeline/common/`: the shared schema and exporters, the validator, exposure maths (`exposure.py`, including empirical Bayes), and loaders for sources that cover many cities: Great Britain (`stats19.py`, `dft.py`, `nomis.py`, `gb_links.py`), the US (`us.py`, `lodes.py`, `hpms.py`), Canada (`canada.py`), Australia (`abs.py`), city-wide workday population (`workday_city.py`), and downloads with retries and portal paging (`fetch.py`).
