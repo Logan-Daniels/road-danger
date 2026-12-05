@@ -63,7 +63,7 @@ def main() -> None:
     POP_YEAR = min(sorted(pop["year"].unique()), key=lambda y: abs(int(y) - 2021))  # the census year, or the nearest forecast year
     pop = pop[pop["year"] == POP_YEAR]
     whole_city = pop["geography"].str.lower() == "city of melbourne"
-    city_total, pop = pd.to_numeric(pop.loc[whole_city, "value"], errors="coerce"), pop[~whole_city]
+    pop = pop[~whole_city]
     pop = pop[~pop["gender"].astype(str).str.lower().str.contains("total") & ~pop["age"].astype(str).str.lower().str.contains("total")]
     resident = pop.groupby(pop["geography"].str.lower().str.replace(r"\W+", "-", regex=True))["value"].sum()
 

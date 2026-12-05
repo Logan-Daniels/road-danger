@@ -10,7 +10,6 @@ from __future__ import annotations
 
 import sys
 
-import pandas as pd
 
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.geo import points_in_areas
@@ -135,7 +134,7 @@ def meta(slug, c, years, lv, pop, grid) -> dict:
                      "Bus passenger": "not separated", "Other": "not separated"},
         "comparable": {"ksi": None},
         "levels": [{"key": k, "label": label, "count": n, "boundary": f"{c['name']}'s {n} {label} (OpenStreetMap)"} for k, label, n in lv],
-        "match": f"Accidents placed in the area their coordinates fall in (within 100 m of an edge)",
+        "match": "Accidents placed in the area their coordinates fall in (within 100 m of an edge)",
         "sources": [
             {"name": "Federal Roads Office (ASTRA), road traffic accident locations with personal injury since 2011", "url": ASTRA_PAGE,
              "licence": "Open use with attribution (opendata.swiss)"},

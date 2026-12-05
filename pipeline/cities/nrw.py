@@ -45,13 +45,11 @@ CITIES = {
     "munster": {"name": "Münster", "ags": "05515000", "centre": [51.9607, 7.6261]},
     "monchengladbach": {"name": "Mönchengladbach", "ags": "05116000", "centre": [51.1805, 6.4428]},
     "gelsenkirchen": {"name": "Gelsenkirchen", "ags": "05513000", "centre": [51.5177, 7.0857]},
-    "krefeld": {"name": "Krefeld", "ags": "05114000", "centre": [51.3388, 6.5853]},
     "oberhausen": {"name": "Oberhausen", "ags": "05119000", "centre": [51.4963, 6.8638]},
     "hagen": {"name": "Hagen", "ags": "05914000", "centre": [51.3671, 7.4633], "promote": ["Haspe"]},  # OSM maps the Stadtbezirk Haspe at level 10
     "hamm": {"name": "Hamm", "ags": "05915000", "centre": [51.6739, 7.8159]},
     "mulheim": {"name": "Mülheim an der Ruhr", "ags": "05117000", "centre": [51.4275, 6.8825]},
     "leverkusen": {"name": "Leverkusen", "ags": "05316000", "centre": [51.0459, 7.0192]},
-    "solingen": {"name": "Solingen", "ags": "05122000", "centre": [51.1652, 7.0671]},
     "herne": {"name": "Herne", "ags": "05916000", "centre": [51.5369, 7.2009]},
     "krefeld": {"name": "Krefeld", "ags": "05114000", "centre": [51.3388, 6.5853], "pbf": "nordrhein-westfalen/duesseldorf-regbez"},
     "solingen": {"name": "Solingen", "ags": "05122000", "centre": [51.1652, 7.0671], "pbf": "nordrhein-westfalen/duesseldorf-regbez",

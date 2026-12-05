@@ -7,7 +7,6 @@ from OpenStreetMap.
 """
 from __future__ import annotations
 
-import json
 import zipfile
 
 import geopandas as gpd

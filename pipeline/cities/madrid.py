@@ -84,7 +84,6 @@ def people(raw) -> pd.DataFrame:
 def areas(raw) -> gpd.GeoDataFrame:
     z = gpd.read_file(f"zip://{fetch(BARRIOS, raw / 'barrios.zip')}").to_crs(CRS)
     cols = {c.lower(): c for c in z.columns}
-    dis = next(cols[c] for c in cols if c in ("cod_dis", "coddistrit", "cod_distri", "coddis"))
     bar = next(cols[c] for c in cols if c in ("cod_bar", "codbarrio", "cod_barrio", "codbar"))
     name = next(cols[c] for c in cols if c in ("nombre", "nom_bar", "nombarrio", "barrio"))
     dname = next((cols[c] for c in cols if c in ("nomdis", "nom_dis", "nombredis", "distrito")), None)

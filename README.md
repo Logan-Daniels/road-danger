@@ -34,6 +34,7 @@ Every number on the page comes from the files this pipeline writes; nothing is t
     .venv/bin/python -m pipeline.audit                  # the data audit: expect 0 flagged
     .venv/bin/python -m pipeline.sync_site              # robustness tests, build facts and the site's copies
     .venv/bin/python -m pytest                          # unit tests of the method (run on every push)
+    .venv/bin/ruff check --select F pipeline tools tests   # lint: unused imports, undefined names, repeated keys
 
 API keys, where a portal offers them, go in `~/.config/road-danger/keys.env` (`SOCRATA_APP_TOKEN=`, `CENSUS_API_KEY=`), never in the repo.
 

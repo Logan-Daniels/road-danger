@@ -5,7 +5,6 @@ residents from the municipal register (Padró). The Guàrdia Urbana counts a dea
 """
 from __future__ import annotations
 
-import io
 import re
 
 import geopandas as gpd

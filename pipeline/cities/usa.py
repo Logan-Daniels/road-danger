@@ -313,40 +313,6 @@ def pa_year(raw, year: int, county: int):
     return p
 
 
-def philadelphia() -> None:
-    """PennDOT's crash, person and vehicle files: every injured person in Philadelphia County (the city), with their
-    own severity and road user (pedestrians from their person type, everyone else from their unit's vehicle type)."""
-    raw, _, _ = dirs("philadelphia")
-    p = pd.concat([pa_year(raw, y, 67) for y in range(2016, 2026)], ignore_index=True)
-    p["road_user"] = p["VEH_TYPE"].map(PA_VEH).fillna("Other")
-    p.loc[p["PERSON_TYPE"] == 7, "road_user"] = "Pedestrian"
-    sev = p["INJ_SEVERITY"].map(PA_SEV)
-    for s in ("fatal", "serious", "slight"):
-        p[s] = (sev == s).astype(int)
-    p.loc[(p["lat"] == 0) | (p["lon"] == 0), ["lat", "lon"]] = None
-    print("Philadelphia by year:", p.groupby("year")[["fatal", "serious", "slight"]].sum().astype(int).to_dict("index"))
-    print("Deaths by road user:", p.groupby("road_user")["fatal"].sum().to_dict(), "| unlocated:", int(p["lat"].isna().sum()))
-    us_build.build({
-        "slug": "philadelphia", "name": "Philadelphia", "nation": "Pennsylvania", "state": "42", "place": "60000", "counties": ["101"],
-        "crs": 32618, "centre": [39.9526, -75.1652], "start": 2016, "census_name": "Philadelphia city, Pennsylvania",
-        "boundary": "The City of Philadelphia, which is also Philadelphia County",
-        "definitions": {"fatal": "Fatal injury: died within 30 days of the crash", "fatal_days": 30,
-                        "serious": "Suspected serious injury (KABCO A), as the officer recorded it",
-                        "slight": "Suspected minor injury, possible injury or injury of unknown severity (KABCO B and C)",
-                        "reported": "Reportable crashes on police crash reports submitted to PennDOT, in Philadelphia County"},
-        "severity_map": {"fatal": "INJ_SEVERITY 1", "serious": "INJ_SEVERITY 2", "slight": "INJ_SEVERITY 3, 4 and 8"},
-        "user_map": {"Pedestrian": "PERSON_TYPE 7 (pedestrians), and people in wheelchairs or mobility devices",
-                     "Cyclist": "people on bicycles and other pedalcycles (VEH_TYPE 20, 21)",
-                     "Motorcyclist": "people on motorcycles and autocycles (VEH_TYPE 2, 8)", "Bus passenger": "people on buses (VEH_TYPE 3)",
-                     "Car occupant": "people in cars, SUVs, vans and small trucks (VEH_TYPE 1, 4, 6, 7)",
-                     "Other": "large trucks, trains and trolleys, scooters, skateboards and other or unknown vehicles"},
-        "sources": [{"name": "Pennsylvania Department of Transportation, public crash data (statewide CRASH, PERSON and VEHICLE files)",
-                     "url": PA_PAGE, "licence": "PennDOT open data (public)"}],
-        "attribution": "Pennsylvania Department of Transportation (police crash reports); U.S. Census Bureau.",
-        "caveats": ["Each person's road user is their own: pedestrians from their person type, everyone else from the vehicle or conveyance they were on.",
-                    "PennDOT's public files leave out a few details for privacy, but every reportable crash and injured person is included."],
-    }, p.dropna(subset=["lat", "lon"]), ["fatal", "serious", "slight"], totals=p)
-
 PHL = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/{}/FeatureServer/0"
 PHL_MODES = {"Pedestrian": "ped", "Cyclist": "bicycle", "Motorcyclist": "mcycle"}
 

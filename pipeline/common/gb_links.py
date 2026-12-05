@@ -93,7 +93,6 @@ def build(col: pd.DataFrame, cas: pd.DataFrame, aadf: pd.DataFrame, boundary, ti
     cps = count_points(aadf)
     links = stretches(links, cps)
     hit = match_collisions(col, links)
-    yi = {y: i for i, y in enumerate(years)}
     n = len(years)
 
     length = links.groupby("count_point_id")["km"].sum()

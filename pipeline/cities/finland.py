@@ -16,7 +16,7 @@ import requests
 from ..common.export import flat_counts, report, write_areas, write_json
 from ..common.fetch import UA, fetch
 from ..common.geo import points_in_areas
-from ..common.schema import ROOT, SCHEMA_VERSION, SEVERITIES, USERS, dirs
+from ..common.schema import ROOT, SCHEMA_VERSION, USERS, dirs
 from ..common.summary import summarize
 
 RAW = ROOT / "data" / "raw" / "fi"

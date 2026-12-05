@@ -74,7 +74,6 @@ WORKDAY_CAVEAT = ("Workday population is residents, minus employed residents, pl
 
 def workday_sa2(residents: pd.Series) -> pd.Series:
     """Residents (indexed by SA2 code), minus employed residents, plus employed people by place of work, 2021 Census."""
-    import io
     import zipfile
     if not WPP_FILE.exists():
         WPP_FILE.parent.mkdir(parents=True, exist_ok=True)

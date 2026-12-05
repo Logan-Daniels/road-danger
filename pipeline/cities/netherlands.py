@@ -9,7 +9,6 @@ killed or hurt, or how badly, so the map counts accidents: fatal ones and injury
 """
 from __future__ import annotations
 
-import json
 import sys
 import urllib.parse
 import zipfile

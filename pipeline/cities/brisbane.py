@@ -9,7 +9,6 @@ The portal's file downloads sit behind a bot check, so crashes come through its 
 """
 from __future__ import annotations
 
-import io
 import sys
 
 import geopandas as gpd

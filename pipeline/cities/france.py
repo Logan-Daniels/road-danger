@@ -112,7 +112,6 @@ def paris_traffic(arr: gpd.GeoDataFrame) -> tuple[pd.Series, gpd.GeoDataFrame, s
 def commuting() -> tuple[pd.Series, pd.Series]:
     """People leaving each commune or arrondissement to work elsewhere, and people arriving from elsewhere to work there,
     from INSEE's 2022 census home-to-work flows (employed people aged 15 and over; Paris, Lyon and Marseille by arrondissement)."""
-    import io
     import zipfile
     f = ROOT / "data" / "raw" / "france" / "flux_domicile_travail_2022.zip"
     if not f.exists():

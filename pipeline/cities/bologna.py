@@ -8,11 +8,9 @@ out from Eurostat's 2021 Census 1 km grid and scaled to their quartiere's total.
 from __future__ import annotations
 
 import io
-import json
 import re
 
 import geopandas as gpd
-import numpy as np
 import pandas as pd
 import shapely
 

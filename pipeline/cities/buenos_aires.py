@@ -9,7 +9,6 @@ survey of the city's 14 acute hospitals); every other victim counts as slight.
 from __future__ import annotations
 
 import geopandas as gpd
-import numpy as np
 import pandas as pd
 import requests
 
