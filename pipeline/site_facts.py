@@ -72,11 +72,26 @@ def table(cities: list[dict]) -> None:
                         f"{t['after'][0]}-{t['after'][1]} against {t['before'][0]}-{t['before'][1]}" if t else ""])
 
 
+def notes(cities: list[dict]) -> None:
+    """Every city's notes for the page's "Notes by city" (loaded only when a reader opens it): its boundary, how deaths
+    are defined, its denominator and its caveats, grouped by country."""
+    out = {}
+    for c in sorted(cities, key=lambda c: (c["country"], c["name"])):
+        meta = json.loads((WEB / c["slug"] / "meta.json").read_text(encoding="utf-8"))
+        wd = c.get("workday")
+        out.setdefault(c["country"], []).append({
+            "slug": c["slug"], "name": c["name"], "boundary": meta["boundary"]["description"],
+            "deaths": meta["definitions"].get("fatal"), "per": f"workday population ({wd['when']})" if wd else "residents",
+            "notes": meta.get("caveats", [])})
+    write_json(WEB / "notes.json", out)
+
+
 def main() -> None:
     cities = json.loads((WEB / "cities.json").read_text(encoding="utf-8"))["cities"]
     f = facts(cities)
     write_json(WEB / "build.json", f, pretty=True)
     table(cities)
+    notes(cities)
     print(f"site facts: {f}")
 
 

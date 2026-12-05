@@ -27,6 +27,7 @@ def main() -> None:
     shutil.copy2(WEB / "cities.json", src / "cities.json")
     if (WEB / "london" / "cid_check.json").exists():
         shutil.copy2(WEB / "london" / "cid_check.json", src / "london_cid.json")
+    shutil.copy2(ROOT / "data" / "left_out.json", src / "left_out.json")  # places checked and left out (curated)
     for name in ("build.json", "audit.json", "robustness.json"):  # the page's "How I built it" figures and the data audit
         if (WEB / name).exists():
             shutil.copy2(WEB / name, src / name)
