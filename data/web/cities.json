@@ -787,15 +787,22 @@
     "deaths": 3.6,
     "deaths_per_100k": 2.07,
     "ksi": 97.4,
-    "ksi_per_100k": 56.1
+    "ksi_per_100k": 56.1,
+    "deaths_per_100k_w": 1.64,
+    "ksi_per_100k_w": 44.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.262,
+    "value": 219023,
+    "year": 2018,
+    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"
+   },
    "trend": null,
    "shares": {
     "years": [
@@ -899,15 +906,22 @@
     "deaths": 0.8,
     "deaths_per_100k": 0.59,
     "ksi": 50.4,
-    "ksi_per_100k": 37.5
+    "ksi_per_100k": 37.5,
+    "deaths_per_100k_w": 0.36,
+    "ksi_per_100k_w": 22.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.663,
+    "value": 223683,
+    "year": 2018,
+    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"
+   },
    "trend": null,
    "shares": {
     "years": [
@@ -3693,15 +3707,22 @@
     "deaths": 3.2,
     "deaths_per_100k": 1.57,
     "ksi": 171.2,
-    "ksi_per_100k": 84
+    "ksi_per_100k": 84,
+    "deaths_per_100k_w": 1.32,
+    "ksi_per_100k_w": 70.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.193,
+    "value": 243181,
+    "year": 2018,
+    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"
+   },
    "trend": null,
    "shares": {
     "years": [
@@ -10746,15 +10767,22 @@
     "deaths": 1.6,
     "deaths_per_100k": 1.37,
     "ksi": 27,
-    "ksi_per_100k": 23.1
+    "ksi_per_100k": 23.1,
+    "deaths_per_100k_w": 1.32,
+    "ksi_per_100k_w": 22.2
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.04,
+    "value": 121582,
+    "year": 2018,
+    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"
+   },
    "trend": null,
    "shares": {
     "years": [
@@ -11116,15 +11144,22 @@
     "deaths": 6.4,
     "deaths_per_100k": 1.41,
     "ksi": 182.8,
-    "ksi_per_100k": 40.4
+    "ksi_per_100k": 40.4,
+    "deaths_per_100k_w": 1.01,
+    "ksi_per_100k_w": 29
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.395,
+    "value": 631127,
+    "year": 2018,
+    "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"
+   },
    "trend": null,
    "shares": {
     "years": [

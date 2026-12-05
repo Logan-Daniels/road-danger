@@ -17,6 +17,9 @@ Germany (city-wide only): the Federal Employment Agency's municipal data on empl
 of residence and of work (Gemeindedaten, 30 June): residents, minus out-commuters, plus in-commuters. It leaves out civil
 servants, the self-employed and marginal jobs (about one worker in four), so the net flow of workers is understated: a
 partial source, allowed with a note.
+
+Switzerland (city-wide only): the Federal Statistical Office's employed people by commune of residence and commune of
+work (2018, before the pandemic), which leaves out people commuting from abroad (many in Geneva and Basel).
 """
 from __future__ import annotations
 
@@ -127,6 +130,30 @@ def _de(name: str) -> float:
     return float(row.ein.iloc[0] - row.aus.iloc[0])
 
 
+CH = {"zurich": 261, "bern": 351, "basel": 2701, "geneva": 6621, "winterthur": 230}  # BFS commune numbers
+CH_URL = "https://dam-api.bfs.admin.ch/hub/api/dam/assets/19004193/master"
+CH_SOURCE = {"name": "Federal Statistical Office (BFS), Erwerbstätige nach Wohn- und Arbeitsgemeinde, 2018",
+             "url": "https://www.bfs.admin.ch/asset/en/ts-x-11.04.04.05-2018", "licence": "Non-commercial use allowed with the source named (opendata.swiss terms: by ask)"}
+
+
+@functools.cache
+def _ch_table() -> "pd.DataFrame":
+    f = ROOT / "data" / "raw" / "ch_pendler" / "pendler_2018.csv"
+    if not f.exists():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        r = requests.get(CH_URL, headers=BROWSER, timeout=300)
+        r.raise_for_status()
+        f.write_bytes(r.content)
+    return pd.read_csv(f, sep=";", encoding="utf-8-sig")
+
+
+def _ch(bfs: int) -> float:
+    """People working in the commune (the table's work side) minus its employed residents (its residence side), 2018,
+    the last year before the pandemic; each side lists every flow to or from the commune, small ones grouped."""
+    d = _ch_table()
+    return float(d[(d.PERSPECTIVE == "W") & (d.GEO_COMM_WORK == bfs)].VALUE.sum() - d[(d.PERSPECTIVE == "R") & (d.GEO_COMM_RESID == bfs)].VALUE.sum())
+
+
 def override(slug: str, population: int) -> dict | None:
     """The city's ratio of workday population to residents from a source other than its map areas, or None."""
     if slug in AU:  # the whole city's 2016 ratio, as Britain's 2011 ratios are used; the map's areas add their 2016 commuting
@@ -135,6 +162,9 @@ def override(slug: str, population: int) -> dict | None:
         net, year = _nl(NL[slug])
         return {"ratio": round(1 + net / population, 3), "year": year, "source": NL_SOURCE,
                 "when": f"Statistics Netherlands' employee jobs, December {year} (the self-employed aren't counted)"}
+    if slug in CH:
+        return {"ratio": round(1 + _ch(CH[slug]) / population, 3), "year": 2018, "source": CH_SOURCE,
+                "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"}
     if slug in DE:
         return {"ratio": round(1 + _de(DE[slug]) / population, 3), "year": int(DE_PERIOD[:4]), "source": DE_SOURCE,
                 "when": f"the Federal Employment Agency's commuters, June {DE_PERIOD[:4]} (employees paying social insurance only, about three workers in four)"}

@@ -124,11 +124,11 @@ Wellington,New Zealand,2021-2025,3.8,30 days,people killed,202683,1.87,226397,1.
 Ljubljana,Slovenia,2021-2025,4.8,not stated,people killed,294115,1.63,,,,,residents,40.3,,12.5,-17.2,2021-2025 against 2016-2020
 Barcelona,Spain,2021-2025,18.4,24 hours,people killed,1729963,1.06,,,,,residents,13.3,,30.4,-6.1,2021-2025 against 2016-2020
 Madrid,Spain,2021-2025,27.8,24 hours,people killed,3497277,0.79,,,,,residents,15.9,,43.2,6,2023-2025 against 2020-2022
-Basel,Switzerland,2021-2025,3.6,30 days,people killed,173552,2.07,,,,,residents,56.1,,55.6,,
-Bern,Switzerland,2021-2025,0.8,30 days,people killed,134506,0.59,,,,,residents,37.5,,33.3,,
-Geneva,Switzerland,2021-2025,3.2,30 days,people killed,203840,1.57,,,,,residents,84,,31.2,,
-Winterthur,Switzerland,2021-2025,1.6,30 days,people killed,116906,1.37,,,,,residents,23.1,,12.5,,
-Zurich,Switzerland,2021-2025,6.4,30 days,people killed,452421,1.41,,,,,residents,40.4,,75,,
+Basel,Switzerland,2021-2025,3.6,30 days,people killed,173552,2.07,219023,1.262,"the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)",1.64,workday population,56.1,44.5,55.6,,
+Bern,Switzerland,2021-2025,0.8,30 days,people killed,134506,0.59,223683,1.663,"the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)",0.36,workday population,37.5,22.5,33.3,,
+Geneva,Switzerland,2021-2025,3.2,30 days,people killed,203840,1.57,243181,1.193,"the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)",1.32,workday population,84,70.4,31.2,,
+Winterthur,Switzerland,2021-2025,1.6,30 days,people killed,116906,1.37,121582,1.04,"the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)",1.32,workday population,23.1,22.2,12.5,,
+Zurich,Switzerland,2021-2025,6.4,30 days,people killed,452421,1.41,631127,1.395,"the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)",1.01,workday population,40.4,29,75,,
 Taipei,Taiwan,2020-2024,85.8,30 days,people killed,2418872,3.55,,,,,residents,3.5,,33.6,-9.5,2022-2024 against 2019-2021
 Aberdeen,United Kingdom,2021-2025,2.2,30 days,people killed,230180,0.96,257341,1.118,"Scotland's Census 2022 daytime population, with mid-2020 children",0.85,workday population,17.4,15.5,45.5,0,2021-2025 against 2016-2020
 Birmingham,United Kingdom,2021-2025,24,30 days,people killed,1144919,2.1,1213614,1.06,2011 Census,1.98,workday population,42.1,39.7,38.3,20,2021-2025 against 2016-2020
