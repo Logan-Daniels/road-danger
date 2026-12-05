@@ -22,7 +22,7 @@
  },
  "years": [
   2018,
-  2024
+  2025
  ],
  "definitions": {
   "fatal": "Died within 30 days of the crash (PennDOT's definition)",
@@ -81,6 +81,6 @@
   "The latest published file covers 2020 to 2024, so the map ends in 2024.",
   "Residents and walking to work are 2019 to 2023 American Community Survey estimates, with margins of error.",
   "Workday population is residents, minus those with a job, plus the jobs located in each area, from the Census Bureau's LODES 2023. It covers jobs insured against unemployment and federal jobs, not the self-employed, and leaves out students and visitors.",
-  "Motor traffic is annual average daily traffic on arterials and major collectors, with traffic counts in the federal Highway Performance Monitoring System, from the Federal Highway Administration's HPMS layers for 2022, 2023, 2024 (layers whose road network doesn't match the others', such as 2020's, are left out). No earlier layer is consistent with these, so years before 2022 use 2022's traffic. The traffic view counts only casualties within 20 m of those roads."
+  "Motor traffic is annual average daily traffic on arterials and major collectors, with traffic counts in the federal Highway Performance Monitoring System, from the Federal Highway Administration's HPMS layers for 2022, 2023, 2024, 2025 (layers whose road network doesn't match the others', such as 2020's, are left out). No earlier layer is consistent with these, so years before 2022 use 2022's traffic. The traffic view counts only casualties within 20 m of those roads."
  ]
 }

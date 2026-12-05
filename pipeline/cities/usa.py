@@ -361,7 +361,9 @@ def philadelphia() -> None:
     short = {c[:10] if c != "dec_latitude" and c != "dec_longitude" else {"dec_latitude": "dec_lat", "dec_longitude": "dec_long"}[c]: c
              for c in cols}  # the 2018-2022 file has shapefile-style names, cut to 10 characters
     parts = []
-    for table, (y0, y1), names in (("collision_crash_2018_2022", (2018, 2019), short), ("collision_crash_2020_2024", (2020, 2024), None)):
+    # each year from the newest five-year file that has it, since PennDOT revises earlier years
+    for table, (y0, y1), names in (("collision_crash_2018_2022", (2018, 2019), short), ("collision_crash_2020_2024", (2020, 2020), None),
+                                   ("collision_crash_2021_2025", (2021, 2025), None)):
         path = raw / f"{table}.csv"
         if not path.exists():
             raw.mkdir(parents=True, exist_ok=True)
@@ -370,7 +372,8 @@ def philadelphia() -> None:
             where = f"crash_year >= {y0} AND crash_year <= {y1} AND ({fat} > 0 OR {ser} > 0)"
             rows = arcgis(PHL.format(table), where, ",".join(back.get(c, c) for c in cols))
             pd.DataFrame(rows).rename(columns=names or {}).to_csv(path, index=False)
-        parts.append(pd.read_csv(path))
+        part = pd.read_csv(path)
+        parts.append(part[pd.to_numeric(part.crash_year, errors="coerce").between(y0, y1)])  # cached files can hold more years
     c = pd.concat(parts, ignore_index=True).rename(columns={"crash_year": "year", "dec_latitude": "lat", "dec_longitude": "lon"})
     c = c.dropna(subset=["year"]).astype({"year": int})
     for k in kinds:

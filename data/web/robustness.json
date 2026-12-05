@@ -12,7 +12,7 @@
  "denominator": {
   "cities": 167,
   "spearman": 0.92,
-  "moved": 31,
+  "moved": 30,
   "moved_threshold": 17,
   "safer": [
    [
@@ -25,7 +25,7 @@
    ],
    [
     "Boston",
-    57
+    56
    ]
   ],
   "worse": [
@@ -38,14 +38,14 @@
     51
    ],
    [
-    "Sagamihara",
-    40
+    "Solingen",
+    39
    ]
   ]
  },
  "windows": {
-  "cities": 53,
-  "spearman": 0.8,
+  "cities": 54,
+  "spearman": 0.79,
   "top10_same": 8
  },
  "definitions": {
@@ -70,8 +70,8 @@
  },
  "traffic_us": {
   "cities": 14,
-  "spearman_resident": 0.35,
-  "spearman_workday": 0.4,
+  "spearman_resident": 0.34,
+  "spearman_workday": 0.36,
   "lowest": "Boston",
   "highest": "Nashville"
  },
@@ -168,9 +168,9 @@
     },
     {
      "test": "2023 to 2025 against 2017 to 2019, leaving out the lockdown years",
-     "result": "median +5.0%, fewer deaths in 25 of 56",
+     "result": "median +5.3%, fewer deaths in 25 of 57",
      "holds": false,
-     "say": "Comparing 2023 to 2025 against 2017 to 2019, leaving out the lockdown years, the median city’s road deaths rose 5.0% and 25 of 56 cities had fewer."
+     "say": "Comparing 2023 to 2025 against 2017 to 2019, leaving out the lockdown years, the median city’s road deaths rose 5.3% and 25 of 57 cities had fewer."
     }
    ]
   },

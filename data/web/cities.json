@@ -1821,22 +1821,22 @@
    "population": 1375046,
    "years": [
     2010,
-    2024
+    2025
    ],
    "map": true,
    "links": false,
    "ksi_group": null,
    "recent": {
     "years": [
-     2020,
-     2024
+     2021,
+     2025
     ],
-    "deaths": 26.4,
-    "deaths_per_100k": 1.92,
-    "ksi": 1521.8,
-    "ksi_per_100k": 110.7,
-    "deaths_per_100k_w": 1.7,
-    "ksi_per_100k_w": 98.2
+    "deaths": 32,
+    "deaths_per_100k": 2.33,
+    "ksi": 1582.8,
+    "ksi_per_100k": 115.1,
+    "deaths_per_100k_w": 2.06,
+    "ksi_per_100k_w": 102.1
    },
    "fatal_days": 30,
    "serious": true,
@@ -1855,23 +1855,23 @@
      "licence": "Creative Commons Attribution 4.0 International"
     },
     "areas": {
-     "ratio": 1.105,
+     "ratio": 1.104,
      "year": 2016,
      "when": "2016 Census place of work, on 2021 areas, with June 2025 residents"
     }
    },
    "trend": {
     "before": [
-     2015,
-     2019
+     2016,
+     2020
     ],
     "after": [
-     2020,
-     2024
+     2021,
+     2025
     ],
-    "deaths_before": 25.8,
-    "deaths_after": 26.4,
-    "change_pct": 2.3
+    "deaths_before": 24,
+    "deaths_after": 32,
+    "change_pct": 33.3
    },
    "shares": null
   },
@@ -8914,22 +8914,22 @@
    "population": 1603797,
    "years": [
     2018,
-    2024
+    2025
    ],
    "map": true,
    "links": false,
    "ksi_group": null,
    "recent": {
     "years": [
-     2020,
-     2024
+     2021,
+     2025
     ],
-    "deaths": 129.4,
-    "deaths_per_100k": 8.07,
-    "ksi": 546,
-    "ksi_per_100k": 34,
-    "deaths_per_100k_w": 7.69,
-    "ksi_per_100k_w": 32.5
+    "deaths": 116.2,
+    "deaths_per_100k": 7.25,
+    "ksi": 526.8,
+    "ksi_per_100k": 32.8,
+    "deaths_per_100k_w": 6.91,
+    "ksi_per_100k_w": 31.3
    },
    "fatal_days": 30,
    "serious": true,
@@ -8945,27 +8945,27 @@
    },
    "trend": {
     "before": [
-     2019,
-     2021
+     2020,
+     2022
     ],
     "after": [
-     2022,
-     2024
+     2023,
+     2025
     ],
-    "deaths_before": 120.7,
-    "deaths_after": 123,
-    "change_pct": 1.9
+    "deaths_before": 134.7,
+    "deaths_after": 110.7,
+    "change_pct": -17.8
    },
    "shares": {
     "years": [
-     2020,
-     2024
+     2021,
+     2025
     ],
-    "Pedestrian": 40.5,
-    "Cyclist": 4.3,
-    "Motorcyclist": 17.5,
-    "Car occupant": 37.7,
-    "Other": 0
+    "Pedestrian": 40.6,
+    "Cyclist": 4.8,
+    "Motorcyclist": 16.9,
+    "Car occupant": 34.4,
+    "Other": 3.3
    }
   },
   {

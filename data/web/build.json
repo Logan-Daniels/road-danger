@@ -4,7 +4,7 @@
  "mapped": 176,
  "workday": 167,
  "road_by_road": 32,
- "people_mapped": 3872863,
+ "people_mapped": 3877842,
  "collisions_mapped": 895999,
  "areas": 10890,
  "years": [
@@ -13,7 +13,7 @@
  ],
  "stretches": 4286,
  "sources": 171,
- "python_lines": 11257,
+ "python_lines": 11260,
  "modules": 90,
  "builders": 47,
  "audit": {
