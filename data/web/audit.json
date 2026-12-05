@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "cities_checked": 177,
+ "cities_checked": 181,
  "cities_flagged": 0,
  "findings": 0,
  "explained": 26,
@@ -275,6 +275,12 @@
     }
    ]
   },
+  "cambridge": {
+   "name": "Cambridge",
+   "workday_ratio": 1.281,
+   "users_split": true,
+   "findings": []
+  },
   "cardiff": {
    "name": "Cardiff",
    "workday_ratio": 1.116,
@@ -469,6 +475,13 @@
    "name": "Essen",
    "workday_ratio": 1.089,
    "placed": 0.805,
+   "users_split": true,
+   "findings": []
+  },
+  "exeter": {
+   "name": "Exeter",
+   "workday_ratio": 1.222,
+   "placed": 1,
    "users_split": true,
    "findings": []
   },
@@ -944,6 +957,13 @@
    "users_split": true,
    "findings": []
   },
+  "norwich": {
+   "name": "Norwich",
+   "workday_ratio": 1.203,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
   "nottingham": {
    "name": "Nottingham",
    "workday_ratio": 1.167,
@@ -1003,6 +1023,13 @@
    "name": "Oulu",
    "workday_ratio": 0.994,
    "placed": 0.896,
+   "users_split": true,
+   "findings": []
+  },
+  "oxford": {
+   "name": "Oxford",
+   "workday_ratio": 1.196,
+   "placed": 1,
    "users_split": true,
    "findings": []
   },

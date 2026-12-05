@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "oxford",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 400,
+  "stretches": 23,
+  "count_points": 23,
+  "road_km": 34.6,
+  "dft_link_km": 38,
+  "major_collisions": 2871,
+  "matched_collisions": 2375,
+  "matched_share": 82.7,
+  "median_match_m": 3.6
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 9.78,
+  "mvkm_a_year": 258,
+  "stretches": 22
+ },
+ "top_ksi": [
+  {
+   "id": "57031",
+   "road": "A420",
+   "km": 0.72,
+   "mvkm": 0.9,
+   "ksi": 0.98,
+   "rate": 108,
+   "rate_eb": 45.2
+  },
+  {
+   "id": "47125",
+   "road": "A420",
+   "km": 1.97,
+   "mvkm": 10,
+   "ksi": 4.09,
+   "rate": 40.8,
+   "rate_eb": 36.5
+  },
+  {
+   "id": "27135",
+   "road": "A4144",
+   "km": 2.14,
+   "mvkm": 6.8,
+   "ksi": 2.49,
+   "rate": 36.8,
+   "rate_eb": 31.6
+  },
+  {
+   "id": "17051",
+   "road": "A420",
+   "km": 2.21,
+   "mvkm": 9.5,
+   "ksi": 3.08,
+   "rate": 32.3,
+   "rate_eb": 29.1
+  },
+  {
+   "id": "17629",
+   "road": "A4158",
+   "km": 3.21,
+   "mvkm": 13.3,
+   "ksi": 3.59,
+   "rate": 26.9,
+   "rate_eb": 25.1
+  },
+  {
+   "id": "75029",
+   "road": "A420",
+   "km": 0.4,
+   "mvkm": 0.6,
+   "ksi": 0.25,
+   "rate": 44.6,
+   "rate_eb": 18.8
+  },
+  {
+   "id": "75032",
+   "road": "A4144",
+   "km": 0.28,
+   "mvkm": 1,
+   "ksi": 0.3,
+   "rate": 29.7,
+   "rate_eb": 17.4
+  },
+  {
+   "id": "47139",
+   "road": "A4165",
+   "km": 3.32,
+   "mvkm": 15.5,
+   "ksi": 2.77,
+   "rate": 17.9,
+   "rate_eb": 17.2
+  },
+  {
+   "id": "27721",
+   "road": "A44",
+   "km": 0.68,
+   "mvkm": 7.5,
+   "ksi": 1.04,
+   "rate": 13.9,
+   "rate_eb": 13.2
+  },
+  {
+   "id": "37968",
+   "road": "A420",
+   "km": 1,
+   "mvkm": 5.1,
+   "ksi": 0.62,
+   "rate": 12.2,
+   "rate_eb": 11.7
+  }
+ ]
+}

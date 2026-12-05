@@ -1,10 +1,5 @@
 [
  {
-  "place": "Oxford, Cambridge, Norwich and Exeter",
-  "country": "United Kingdom",
-  "why": "Each is a district under a county council, and the Department for Transport files their traffic counts under the county, so the road-by-road method can’t run there."
- },
- {
   "place": "Hagen",
   "country": "Germany",
   "why": "OpenStreetMap’s district boundaries there are incomplete, and the city publishes none of its own."

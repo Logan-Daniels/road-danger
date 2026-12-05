@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "norwich",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 598,
+  "stretches": 39,
+  "count_points": 40,
+  "road_km": 41.3,
+  "dft_link_km": 43.1,
+  "major_collisions": 2516,
+  "matched_collisions": 2314,
+  "matched_share": 92,
+  "median_match_m": 3.6
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 11.85,
+  "mvkm_a_year": 243,
+  "stretches": 36
+ },
+ "top_ksi": [
+  {
+   "id": "27524",
+   "road": "A1067",
+   "km": 1.26,
+   "mvkm": 3.9,
+   "ksi": 2,
+   "rate": 51.9,
+   "rate_eb": 32.2
+  },
+  {
+   "id": "27532",
+   "road": "A1074",
+   "km": 1.21,
+   "mvkm": 4.2,
+   "ksi": 2,
+   "rate": 47.7,
+   "rate_eb": 30.9
+  },
+  {
+   "id": "37610",
+   "road": "A1151",
+   "km": 0.78,
+   "mvkm": 3.1,
+   "ksi": 1.25,
+   "rate": 40.5,
+   "rate_eb": 24.8
+  },
+  {
+   "id": "26696",
+   "road": "A11",
+   "km": 0.71,
+   "mvkm": 4.5,
+   "ksi": 1.5,
+   "rate": 33.1,
+   "rate_eb": 23.5
+  },
+  {
+   "id": "58101",
+   "road": "A1074",
+   "km": 0.76,
+   "mvkm": 3.9,
+   "ksi": 1.25,
+   "rate": 32.3,
+   "rate_eb": 22.3
+  },
+  {
+   "id": "28879",
+   "road": "A1242",
+   "km": 0.54,
+   "mvkm": 0.9,
+   "ksi": 0.5,
+   "rate": 56.8,
+   "rate_eb": 20.5
+  },
+  {
+   "id": "56933",
+   "road": "A147",
+   "km": 1.14,
+   "mvkm": 8.4,
+   "ksi": 2,
+   "rate": 23.7,
+   "rate_eb": 20.1
+  },
+  {
+   "id": "56679",
+   "road": "A1056",
+   "km": 1.08,
+   "mvkm": 3.7,
+   "ksi": 1,
+   "rate": 27,
+   "rate_eb": 19.4
+  },
+  {
+   "id": "17449",
+   "road": "A147",
+   "km": 0.85,
+   "mvkm": 5.1,
+   "ksi": 1,
+   "rate": 19.4,
+   "rate_eb": 16.3
+  },
+  {
+   "id": "47531",
+   "road": "A147",
+   "km": 0.46,
+   "mvkm": 3.9,
+   "ksi": 0.75,
+   "rate": 19,
+   "rate_eb": 15.5
+  }
+ ]
+}

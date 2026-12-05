@@ -135,11 +135,13 @@ Birmingham,United Kingdom,2021-2025,24,30 days,people killed,1144919,2.1,1213614
 Bradford,United Kingdom,2021-2025,11.4,30 days,people killed,546412,2.09,540948,0.99,2011 Census,2.11,workday population,58.9,59.5,43.9,14,2021-2025 against 2016-2020
 Brighton and Hove,United Kingdom,2021-2025,2.8,30 days,people killed,277103,1.01,271561,0.98,2011 Census,1.03,workday population,60.8,62.1,64.3,-12.5,2021-2025 against 2016-2020
 Bristol,United Kingdom,2021-2025,6.4,30 days,people killed,472465,1.35,501285,1.061,2011 Census,1.28,workday population,47.4,44.7,28.1,-3,2021-2025 against 2016-2020
+Cambridge,United Kingdom,2021-2025,0.4,30 days,people killed,145674,0.27,186608,1.281,2011 Census,0.21,workday population,43.8,34.2,50,-50,2021-2025 against 2016-2020
 Cardiff,United Kingdom,2021-2025,3,30 days,people killed,362308,0.83,404336,1.116,2011 Census,0.74,workday population,15.9,14.2,26.7,-44.4,2021-2025 against 2016-2020
 Coventry,United Kingdom,2021-2025,4.2,30 days,people killed,345325,1.22,357066,1.034,2011 Census,1.18,workday population,27,26.1,23.8,-41.7,2021-2025 against 2016-2020
 Derby,United Kingdom,2021-2025,3.8,30 days,people killed,261364,1.45,273387,1.046,2011 Census,1.39,workday population,44.9,43,21.1,-26.9,2021-2025 against 2016-2020
 Dundee,United Kingdom,2021-2025,1,30 days,people killed,148390,0.67,171094,1.153,"Scotland's Census 2022 daytime population, with mid-2020 children",0.58,workday population,32.9,28.5,60,-16.7,2021-2025 against 2016-2020
 Edinburgh,United Kingdom,2021-2025,5.6,30 days,people killed,531370,1.05,593540,1.117,"Scotland's Census 2022 daytime population, with mid-2020 children",0.94,workday population,29.9,26.8,60.7,-12.5,2021-2025 against 2016-2020
+Exeter,United Kingdom,2021-2025,2.2,30 days,people killed,130709,1.68,159726,1.222,2011 Census,1.38,workday population,30.4,24.9,27.3,83.3,2021-2025 against 2016-2020
 Glasgow,United Kingdom,2021-2025,9.6,30 days,people killed,654330,1.47,738739,1.129,"Scotland's Census 2022 daytime population, with mid-2020 children",1.3,workday population,36.7,32.5,66.7,-5.9,2021-2025 against 2016-2020
 Hull,United Kingdom,2021-2025,6.4,30 days,people killed,267014,2.4,281166,1.053,2011 Census,2.28,workday population,54.5,51.7,37.5,-3,2021-2025 against 2016-2020
 Leeds,United Kingdom,2021-2025,17.4,30 days,people killed,811956,2.14,871229,1.073,2011 Census,2,workday population,59.7,55.6,43.7,3.6,2021-2025 against 2016-2020
@@ -151,7 +153,9 @@ Manchester,United Kingdom,2021-2025,11.8,30 days,people killed,551938,2.14,66839
 Milton Keynes,United Kingdom,2021-2025,5.6,30 days,people killed,287060,1.95,305719,1.065,2011 Census,1.83,workday population,23.1,21.7,21.4,-26.3,2021-2025 against 2016-2020
 Newcastle upon Tyne,United Kingdom,2021-2025,5,30 days,people killed,300125,1.67,354148,1.18,2011 Census,1.41,workday population,34.8,29.5,28,0,2021-2025 against 2016-2020
 Newport,United Kingdom,2021-2025,3.6,30 days,people killed,159592,2.26,169327,1.061,2011 Census,2.13,workday population,44.3,41.8,11.1,-33.3,2021-2025 against 2016-2020
+Norwich,United Kingdom,2021-2025,2,30 days,people killed,143922,1.39,173138,1.203,2011 Census,1.16,workday population,45.2,37.5,50,42.9,2021-2025 against 2016-2020
 Nottingham,United Kingdom,2021-2025,5.6,30 days,people killed,323632,1.73,377679,1.167,2011 Census,1.48,workday population,55.5,47.5,39.3,33.3,2021-2025 against 2016-2020
+Oxford,United Kingdom,2021-2025,1.4,30 days,people killed,162040,0.86,193800,1.196,2011 Census,0.72,workday population,35.7,29.8,14.3,-30,2021-2025 against 2016-2020
 Plymouth,United Kingdom,2021-2025,3.6,30 days,people killed,264695,1.36,269460,1.018,2011 Census,1.34,workday population,27.5,27,33.3,-18.2,2021-2025 against 2016-2020
 Reading,United Kingdom,2021-2025,2.2,30 days,people killed,174224,1.26,184677,1.06,2011 Census,1.19,workday population,26.6,25.1,54.5,-21.4,2021-2025 against 2016-2020
 Salford,United Kingdom,2021-2025,6,30 days,people killed,269923,2.22,277751,1.029,2011 Census,2.16,workday population,37.4,36.4,33.3,20,2021-2025 against 2016-2020

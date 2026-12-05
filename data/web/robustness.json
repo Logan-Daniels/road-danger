@@ -10,42 +10,42 @@
   "url": "https://www8.cao.go.jp/koutu/kihon/keikaku9/english/pdf/part1chapter1_section2.pdf"
  },
  "denominator": {
-  "cities": 167,
+  "cities": 171,
   "spearman": 0.92,
-  "moved": 30,
+  "moved": 31,
   "moved_threshold": 17,
   "safer": [
    [
     "Melbourne",
-    131
+    133
    ],
    [
     "Sydney",
-    92
+    95
    ],
    [
     "Boston",
-    56
+    57
    ]
   ],
   "worse": [
    [
     "Almere",
-    55
+    57
    ],
    [
     "Kawasaki",
-    51
+    53
    ],
    [
     "Solingen",
-    39
+    41
    ]
   ]
  },
  "windows": {
-  "cities": 54,
-  "spearman": 0.79,
+  "cities": 58,
+  "spearman": 0.8,
   "top10_same": 8
  },
  "definitions": {
@@ -53,17 +53,17 @@
   "in_japan": 20,
   "median_up": 30,
   "spearman": 0.97,
-  "lowest_before": "Bern",
-  "lowest_after": "Bern"
+  "lowest_before": "Cambridge",
+  "lowest_after": "Cambridge"
  },
  "traffic_gb": {
-  "cities": 32,
+  "cities": 36,
   "years": [
    2021,
    2025
   ],
-  "spearman_resident": 0.71,
-  "spearman_workday": 0.71,
+  "spearman_resident": 0.72,
+  "spearman_workday": 0.7,
   "lowest": "Milton Keynes",
   "highest": "London",
   "london_rank": 1
@@ -162,15 +162,15 @@
    "tests": [
     {
      "test": "Latest five years against the five before (as on the page)",
-     "result": "median −1.5%, fewer deaths in 41 of 82",
+     "result": "median −1.5%, fewer deaths in 43 of 86",
      "holds": true,
-     "say": "Comparing latest five years against the five before (as on the page), the median city’s road deaths fell 1.5% and 41 of 82 cities had fewer."
+     "say": "Comparing latest five years against the five before (as on the page), the median city’s road deaths fell 1.5% and 43 of 86 cities had fewer."
     },
     {
      "test": "2023 to 2025 against 2017 to 2019, leaving out the lockdown years",
-     "result": "median +5.3%, fewer deaths in 25 of 57",
+     "result": "median +5.3%, fewer deaths in 26 of 61",
      "holds": false,
-     "say": "Comparing 2023 to 2025 against 2017 to 2019, leaving out the lockdown years, the median city’s road deaths rose 5.3% and 25 of 57 cities had fewer."
+     "say": "Comparing 2023 to 2025 against 2017 to 2019, leaving out the lockdown years, the median city’s road deaths rose 5.3% and 26 of 61 cities had fewer."
     }
    ]
   },
@@ -182,12 +182,12 @@
    "tests": [
     {
      "test": "Latest five years (as on the page)",
-     "result": "83 of 168 cities",
+     "result": "85 of 172 cities",
      "holds": true
     },
     {
      "test": "2016 to 2020",
-     "result": "38 of 78 cities",
+     "result": "39 of 82 cities",
      "holds": true
     }
    ]
@@ -223,19 +223,19 @@
    "tests": [
     {
      "test": "Per workday population (as on the page)",
-     "result": "Cardiff the lowest, Brighton and Hove the highest of 32",
+     "result": "Cardiff the lowest, Brighton and Hove the highest of 36",
      "holds": true
     },
     {
      "test": "Per resident",
-     "result": "Cardiff 2nd lowest, Brighton and Hove the highest of 32",
+     "result": "Cardiff 2nd lowest, Brighton and Hove the highest of 36",
      "holds": true
     },
     {
      "test": "Per 100 million vehicle-km on counted main roads",
-     "result": "Cardiff 3rd lowest, Brighton and Hove 5th highest of 32",
+     "result": "Cardiff 3rd lowest, Brighton and Hove 7th highest of 36",
      "holds": false,
-     "say": "Per vehicle-km on counted main roads, London has the most and Milton Keynes the fewest, with Cardiff 3rd lowest and Brighton and Hove 5th highest."
+     "say": "Per vehicle-km on counted main roads, London has the most and Milton Keynes the fewest, with Cardiff 3rd lowest and Brighton and Hove 7th highest."
     }
    ]
   },

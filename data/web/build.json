@@ -1,23 +1,23 @@
 {
- "cities": 177,
+ "cities": 181,
  "countries": 23,
- "mapped": 176,
- "workday": 167,
- "road_by_road": 32,
- "people_mapped": 3877842,
+ "mapped": 180,
+ "workday": 171,
+ "road_by_road": 36,
+ "people_mapped": 3900409,
  "collisions_mapped": 895999,
- "areas": 10890,
+ "areas": 10959,
  "years": [
   2006,
   2025
  ],
- "stretches": 4286,
+ "stretches": 4393,
  "sources": 171,
- "python_lines": 11260,
+ "python_lines": 11270,
  "modules": 90,
  "builders": 47,
  "audit": {
-  "cities_checked": 177,
+  "cities_checked": 181,
   "cities_flagged": 0,
   "explained": 26
  }

@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "cambridge",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 504,
+  "stretches": 37,
+  "count_points": 38,
+  "road_km": 39.1,
+  "dft_link_km": 45.4,
+  "major_collisions": 2261,
+  "matched_collisions": 2107,
+  "matched_share": 93.2,
+  "median_match_m": 4.4
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 11.18,
+  "mvkm_a_year": 215,
+  "stretches": 33
+ },
+ "top_ksi": [
+  {
+   "id": "8703",
+   "road": "A603",
+   "km": 1.22,
+   "mvkm": 5.4,
+   "ksi": 3.25,
+   "rate": 60.4,
+   "rate_eb": 44.3
+  },
+  {
+   "id": "80889",
+   "road": "A1307",
+   "km": 2.35,
+   "mvkm": 8.5,
+   "ksi": 3,
+   "rate": 35.4,
+   "rate_eb": 29.7
+  },
+  {
+   "id": "27565",
+   "road": "A1134",
+   "km": 1.62,
+   "mvkm": 3.9,
+   "ksi": 1,
+   "rate": 25.6,
+   "rate_eb": 19.8
+  },
+  {
+   "id": "47563",
+   "road": "A1134",
+   "km": 1.94,
+   "mvkm": 9.2,
+   "ksi": 2,
+   "rate": 21.7,
+   "rate_eb": 19.4
+  },
+  {
+   "id": "37631",
+   "road": "A1307",
+   "km": 0.08,
+   "mvkm": 0.3,
+   "ksi": 0.25,
+   "rate": 87,
+   "rate_eb": 18.7
+  },
+  {
+   "id": "28350",
+   "road": "A1134",
+   "km": 1.41,
+   "mvkm": 4.7,
+   "ksi": 1,
+   "rate": 21.3,
+   "rate_eb": 17.7
+  },
+  {
+   "id": "81424",
+   "road": "A1301",
+   "km": 0.84,
+   "mvkm": 2.2,
+   "ksi": 0.5,
+   "rate": 23.1,
+   "rate_eb": 16.6
+  },
+  {
+   "id": "27591",
+   "road": "A1303",
+   "km": 0.66,
+   "mvkm": 2.3,
+   "ksi": 0.5,
+   "rate": 21.5,
+   "rate_eb": 16
+  },
+  {
+   "id": "18379",
+   "road": "A1303",
+   "km": 0.75,
+   "mvkm": 4.2,
+   "ksi": 0.75,
+   "rate": 17.8,
+   "rate_eb": 15.2
+  },
+  {
+   "id": "57484",
+   "road": "A1134",
+   "km": 0.86,
+   "mvkm": 4.2,
+   "ksi": 0.75,
+   "rate": 17.7,
+   "rate_eb": 15.2
+  }
+ ]
+}

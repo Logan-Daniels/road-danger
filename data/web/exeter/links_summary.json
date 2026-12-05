@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "slug": "exeter",
+ "years": [
+  2022,
+  2025
+ ],
+ "checks": {
+  "links": 269,
+  "stretches": 16,
+  "count_points": 16,
+  "road_km": 22.8,
+  "dft_link_km": 38.8,
+  "major_collisions": 950,
+  "matched_collisions": 708,
+  "matched_share": 74.5,
+  "median_match_m": 3.8
+ },
+ "pooled": {
+  "ksi_per_100m_vkm": 2.62,
+  "mvkm_a_year": 211,
+  "stretches": 16
+ },
+ "top_ksi": [
+  {
+   "id": "26410",
+   "road": "A379",
+   "km": 1.63,
+   "mvkm": 19.7,
+   "ksi": 1.5,
+   "rate": 7.6,
+   "rate_eb": 5.7
+  },
+  {
+   "id": "16971",
+   "road": "A377",
+   "km": 2.57,
+   "mvkm": 11.4,
+   "ksi": 1,
+   "rate": 8.8,
+   "rate_eb": 5.7
+  },
+  {
+   "id": "77996",
+   "road": "A379",
+   "km": 0.63,
+   "mvkm": 8.8,
+   "ksi": 0.75,
+   "rate": 8.5,
+   "rate_eb": 5.2
+  },
+  {
+   "id": "77997",
+   "road": "A3015",
+   "km": 1.45,
+   "mvkm": 7.9,
+   "ksi": 0.5,
+   "rate": 6.3,
+   "rate_eb": 4.1
+  },
+  {
+   "id": "6407",
+   "road": "A379",
+   "km": 0.87,
+   "mvkm": 11,
+   "ksi": 0.5,
+   "rate": 4.6,
+   "rate_eb": 3.6
+  },
+  {
+   "id": "16972",
+   "road": "A377",
+   "km": 1.37,
+   "mvkm": 9.8,
+   "ksi": 0.25,
+   "rate": 2.5,
+   "rate_eb": 2.6
+  },
+  {
+   "id": "97408",
+   "road": "A396",
+   "km": 0.4,
+   "mvkm": 0.8,
+   "ksi": 0,
+   "rate": 0,
+   "rate_eb": 2.6
+  },
+  {
+   "id": "97498",
+   "road": "A3015",
+   "km": 0.68,
+   "mvkm": 4.7,
+   "ksi": 0,
+   "rate": 0,
+   "rate_eb": 2.4
+  },
+  {
+   "id": "56414",
+   "road": "A379",
+   "km": 1.31,
+   "mvkm": 14.5,
+   "ksi": 0.25,
+   "rate": 1.7,
+   "rate_eb": 2.1
+  },
+  {
+   "id": "56731",
+   "road": "A396",
+   "km": 2.64,
+   "mvkm": 4.6,
+   "ksi": 0,
+   "rate": 0,
+   "rate_eb": 2
+  }
+ ]
+}

@@ -49,6 +49,11 @@ CITIES = {
     "miltonkeynes": {"name": "Milton Keynes", "lad": "E06000042", "nation": "England", "centre": [52.0406, -0.7594], "council": "Milton Keynes City Council"},
     "reading": {"name": "Reading", "lad": "E06000038", "nation": "England", "centre": [51.4543, -0.9781], "council": "Reading Borough Council"},
     "luton": {"name": "Luton", "lad": "E06000032", "nation": "England", "centre": [51.8787, -0.4200], "council": "Luton Borough Council"},
+    # districts under a county council: the DfT files their count points under the county ("county"), so those inside the district are taken
+    "oxford": {"name": "Oxford", "lad": "E07000178", "county": "E10000025", "nation": "England", "centre": [51.7520, -1.2577], "council": "Oxford City Council"},
+    "cambridge": {"name": "Cambridge", "lad": "E07000008", "county": "E10000003", "nation": "England", "centre": [52.2053, 0.1218], "council": "Cambridge City Council"},
+    "norwich": {"name": "Norwich", "lad": "E07000148", "county": "E10000020", "nation": "England", "centre": [52.6309, 1.2974], "council": "Norwich City Council"},
+    "exeter": {"name": "Exeter", "lad": "E07000041", "county": "E10000008", "nation": "England", "centre": [50.7184, -3.5339], "council": "Exeter City Council"},
     # two-tier districts (Oxford, Cambridge, Norwich, Exeter) are left out: DfT's traffic counts are filed under their
     # county, so the builder finds no counted roads inside them
     "newport": {"name": "Newport", "lad": "W06000022", "nation": "Wales", "centre": [51.5842, -2.9977], "council": "Newport City Council"},
@@ -135,7 +140,12 @@ def build(slug: str) -> None:
     years = list(range(2010, int(cas["year"].max()) + 1))
     pop = census_2011()
     a = dft.aadf()
-    a = a[(a["local_authority_code"] == cfg["lad"]) & (a["road_type"] == "Major") & a["year"].between(years[0], years[-1])].copy()
+    a = a[(a["road_type"] == "Major") & a["year"].between(years[0], years[-1])]
+    if cfg.get("county"):  # a district: its count points are filed under the county, so keep those inside the district
+        a = a[a["local_authority_code"] == cfg["county"]]
+        a = a[gpd.GeoSeries(gpd.points_from_xy(a["easting"], a["northing"]), crs=27700).within(w.union_all()).values].copy()
+    else:
+        a = a[a["local_authority_code"] == cfg["lad"]].copy()
     for src, k in (("all_motor_vehicles", "t"), ("pedal_cycles", "cy"), ("buses_and_coaches", "bu")):
         a[k] = aadf_to_mkm(a[src], a["link_length_km"])
     pts = gpd.GeoDataFrame(a, geometry=gpd.points_from_xy(a["easting"], a["northing"]), crs=27700)

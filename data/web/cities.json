@@ -2075,6 +2075,73 @@
    }
   },
   {
+   "slug": "cambridge",
+   "name": "Cambridge",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    52.2053,
+    0.1218
+   ],
+   "population": 145674,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 0.4,
+    "deaths_per_100k": 0.27,
+    "ksi": 63.8,
+    "ksi_per_100k": 43.8,
+    "deaths_per_100k_w": 0.21,
+    "ksi_per_100k_w": 34.2
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.281,
+    "value": 186608,
+    "year": 2011,
+    "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 0.8,
+    "deaths_after": 0.4,
+    "change_pct": -50
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 50,
+    "Cyclist": 50,
+    "Motorcyclist": 0,
+    "Car occupant": 0,
+    "Bus passenger": 0,
+    "Other": 0
+   }
+  },
+  {
    "slug": "cardiff",
    "name": "Cardiff",
    "country": "United Kingdom",
@@ -3649,6 +3716,73 @@
     "Motorcyclist": 10.7,
     "Car occupant": 13.4,
     "Other": 16.1
+   }
+  },
+  {
+   "slug": "exeter",
+   "name": "Exeter",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    50.7184,
+    -3.5339
+   ],
+   "population": 130709,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 2.2,
+    "deaths_per_100k": 1.68,
+    "ksi": 39.8,
+    "ksi_per_100k": 30.4,
+    "deaths_per_100k_w": 1.38,
+    "ksi_per_100k_w": 24.9
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.222,
+    "value": 159726,
+    "year": 2011,
+    "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 1.2,
+    "deaths_after": 2.2,
+    "change_pct": 83.3
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 27.3,
+    "Cyclist": 9.1,
+    "Motorcyclist": 18.2,
+    "Car occupant": 45.5,
+    "Bus passenger": 0,
+    "Other": 0
    }
   },
   {
@@ -8220,6 +8354,73 @@
    }
   },
   {
+   "slug": "norwich",
+   "name": "Norwich",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    52.6309,
+    1.2974
+   ],
+   "population": 143922,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 2,
+    "deaths_per_100k": 1.39,
+    "ksi": 65,
+    "ksi_per_100k": 45.2,
+    "deaths_per_100k_w": 1.16,
+    "ksi_per_100k_w": 37.5
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.203,
+    "value": 173138,
+    "year": 2011,
+    "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 1.4,
+    "deaths_after": 2,
+    "change_pct": 42.9
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 50,
+    "Cyclist": 30,
+    "Motorcyclist": 0,
+    "Car occupant": 20,
+    "Bus passenger": 0,
+    "Other": 0
+   }
+  },
+  {
    "slug": "nottingham",
    "name": "Nottingham",
    "country": "United Kingdom",
@@ -8770,6 +8971,73 @@
     "Motorcyclist": 5.3,
     "Car occupant": 26.3,
     "Other": 5.3
+   }
+  },
+  {
+   "slug": "oxford",
+   "name": "Oxford",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "centre": [
+    51.752,
+    -1.2577
+   ],
+   "population": 162040,
+   "years": [
+    2010,
+    2025
+   ],
+   "map": true,
+   "links": true,
+   "ksi_group": "stats19",
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 1.4,
+    "deaths_per_100k": 0.86,
+    "ksi": 57.9,
+    "ksi_per_100k": 35.7,
+    "deaths_per_100k_w": 0.72,
+    "ksi_per_100k_w": 29.8
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.196,
+    "value": 193800,
+    "year": 2011,
+    "when": "2011 Census"
+   },
+   "trend": {
+    "before": [
+     2016,
+     2020
+    ],
+    "after": [
+     2021,
+     2025
+    ],
+    "deaths_before": 2,
+    "deaths_after": 1.4,
+    "change_pct": -30
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 14.3,
+    "Cyclist": 42.9,
+    "Motorcyclist": 14.3,
+    "Car occupant": 14.3,
+    "Bus passenger": 14.3,
+    "Other": 0
    }
   },
   {
