@@ -5,6 +5,7 @@
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 from .common.export import write_json
 from .common.schema import SCHEMA_VERSION, WEB
@@ -15,6 +16,9 @@ from .tidy import tidy
 # Cities built but not yet published; listed here so they stay off the site. (Taipei was held here from run 48 until
 # Logan approved publishing it on 5 December 2026.)
 HOLD: set[str] = set()
+
+
+MISSING = json.loads((Path(__file__).resolve().parents[1] / "data" / "workday_missing.json").read_text(encoding="utf-8"))
 
 
 def workday(d, population: int) -> dict | None:
@@ -98,6 +102,8 @@ def main() -> None:
             # the denominator the page uses by default: workday population where the city has one ("w"), else residents
             # ("r"); `workday` holds its ratio to residents, its value and its source year (null where there is none)
             "denom": "w" if wd else "r", "workday": wd,
+            # where there's none, why (data/workday_missing.json; the audit flags a city with neither)
+            **({"workday_note": MISSING[d.name]} if not wd and d.name in MISSING else {}),
             # for the dashboard's comparisons: the change in deaths a year, and who was killed
             "trend": trend(s), "shares": shares(s),
         })

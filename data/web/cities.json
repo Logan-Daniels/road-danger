@@ -743,6 +743,7 @@
    "fatal_rule": null,
    "denom": "r",
    "workday": null,
+   "workday_note": "Spain's census says where each city's residents work, but not who comes in to work there",
    "trend": {
     "before": [
      2016,
@@ -1172,6 +1173,7 @@
    "fatal_rule": null,
    "denom": "r",
    "workday": null,
+   "workday_note": "no official count of the people who come in to work has been found",
    "trend": {
     "before": [
      2016,
@@ -1945,6 +1947,7 @@
    "fatal_rule": null,
    "denom": "r",
    "workday": null,
+   "workday_note": "no official count of the people who come in to work has been found",
    "trend": {
     "before": [
      2020,
@@ -4080,6 +4083,7 @@
    "fatal_rule": "scene",
    "denom": "r",
    "workday": null,
+   "workday_note": "Mexico's census tables by place of work haven't been found in a usable form, and the city here is its whole metropolitan area, where most commuting stays inside anyway",
    "trend": {
     "before": [
      2018,
@@ -4664,6 +4668,7 @@
    "fatal_rule": null,
    "denom": "r",
    "workday": null,
+   "workday_note": "the city here is the whole territory, and Hong Kong's census places work only in four broad areas; a workday figure would differ from residents only by the people working outside Hong Kong",
    "trend": {
     "before": [
      2020,
@@ -6398,6 +6403,7 @@
    "fatal_rule": null,
    "denom": "r",
    "workday": null,
+   "workday_note": "Spain's census says where each city's residents work, but not who comes in to work there",
    "trend": {
     "before": [
      2020,
@@ -6855,6 +6861,7 @@
    "fatal_rule": "scene",
    "denom": "r",
    "workday": null,
+   "workday_note": "Mexico's 2020 Census asked where people work, but its tables by place of work haven't been found in a usable form",
    "trend": {
     "before": [
      2018,
@@ -7086,6 +7093,7 @@
    "fatal_rule": "scene",
    "denom": "r",
    "workday": null,
+   "workday_note": "Mexico's census tables by place of work haven't been found in a usable form, and the city here is its whole metropolitan area, where most commuting stays inside anyway",
    "trend": {
     "before": [
      2018,
@@ -9257,6 +9265,7 @@
    "fatal_rule": null,
    "denom": "r",
    "workday": null,
+   "workday_note": "no official count of the people who come in to work has been found",
    "trend": {
     "before": [
      2016,
@@ -10184,6 +10193,7 @@
    "fatal_rule": null,
    "denom": "r",
    "workday": null,
+   "workday_note": "no published count of the people working in Taipei by where they live has been found",
    "trend": {
     "before": [
      2019,

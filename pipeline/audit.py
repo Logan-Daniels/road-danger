@@ -88,6 +88,8 @@ def check_city(c: dict) -> tuple[list[dict], dict]:
 
     # 1. Workday population
     wd = c.get("workday")
+    if not wd and not c.get("workday_note"):
+        add("workday_missing", "no workday population, and no note saying why (data/workday_missing.json)")
     if wd:
         info["workday_ratio"] = wd["ratio"]
         if not RATIO[0] <= wd["ratio"] <= RATIO[1]:
