@@ -111,3 +111,59 @@ def employed_in(areas: gpd.GeoDataFrame, crs: int) -> pd.Series:
     bits = gpd.overlay(sa[["emp", "whole", "geometry"]], areas[["id", "geometry"]].to_crs(crs), how="intersection")
     bits["share"] = bits.emp * bits.area / bits.whole
     return bits.groupby("id").share.sum()
+
+
+# The 2016 Census, the last before the pandemic (Logan's choice, DECISIONS.md 2026-12-05): workers by place of work (WPP
+# W01B) and employed residents (GCP G43B) by 2016 SA2, carried onto 2021 SA2s by the ABS's population-weighted
+# correspondence, and added to current residents. Replaces workday_sa2 (2021) in the builders; the city's rates use its
+# whole-area 2016 ratio (common/workday_city.py).
+D16 = ROOT / "data" / "raw" / "au" / "2016"
+DP16 = "https://www.abs.gov.au/census/find-census-data/datapacks/download/{name}.zip"
+CG16 = ("https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3/jul2021-jun2026/"
+        "access-and-downloads/correspondences/CG_SA2_2016_SA2_2021.csv")
+WORKDAY_SOURCES_2016 = [
+    {"name": "Australian Bureau of Statistics, 2016 Census DataPacks: Working Population Profile (W01B, employed people by place of work) and General Community Profile (G43B, employed residents), by SA2",
+     "url": "https://www.abs.gov.au/census/find-census-data/datapacks", "licence": "Creative Commons Attribution 4.0 International"},
+    {"name": "Australian Bureau of Statistics, correspondence from 2016 SA2s to 2021 SA2s (CG_SA2_2016_SA2_2021)", "url": CG16,
+     "licence": "Creative Commons Attribution 4.0 International"},
+]
+WORKDAY_CAVEAT_2016 = ("Workday population comes from the 2016 Census (the last before the pandemic: the 2021 Census fell during lockdowns): "
+                       "residents, minus employed residents, plus the people who work there. The city's rates apply its 2016 ratio of workday "
+                       "population to residents to its current residents; the map adds each area's 2016 commuting, carried onto today's areas by "
+                       "the ABS's correspondence, to its current residents.")
+
+
+def _dp16(pack: str, part: str, col: str) -> pd.Series:
+    import zipfile
+    name = f"2016_{pack}_SA2_for_AUS_short-header"
+    f = D16 / f"{name}.zip"
+    if not f.exists():
+        D16.mkdir(parents=True, exist_ok=True)
+        r = requests.get(DP16.format(name=name), headers=BROWSER, timeout=900)
+        r.raise_for_status()
+        f.write_bytes(r.content)
+    z = zipfile.ZipFile(f)
+    member = next(n for n in z.namelist() if n.endswith(f"{part}_AUS_SA2.csv"))
+    d = pd.read_csv(z.open(member), dtype=str)
+    key = next(c for c in d.columns if c.upper().startswith("SA2_"))
+    return pd.to_numeric(d.set_index(key)[col], errors="coerce").fillna(0)
+
+
+def workday_sa2_2016(residents: pd.Series) -> pd.Series:
+    """Residents (indexed by 2021 SA2 code), minus 2016 employed residents, plus 2016 workers by place of work, both
+    carried from 2016 SA2s to 2021 SA2s by the correspondence's population ratios."""
+    f = D16 / "CG_SA2_2016_SA2_2021.csv"
+    if not f.exists():
+        D16.mkdir(parents=True, exist_ok=True)
+        r = requests.get(CG16, headers=BROWSER, timeout=300)
+        r.raise_for_status()
+        f.write_bytes(r.content)
+    cg = pd.read_csv(f, dtype=str, encoding="utf-8-sig")
+    cg["ratio"] = pd.to_numeric(cg["RATIO_FROM_TO"], errors="coerce").fillna(0)
+    moved = lambda v: (cg.assign(x=cg["SA2_MAINCODE_2016"].map(v).fillna(0) * cg["ratio"]).groupby("SA2_CODE_2021")["x"].sum())
+    emp, work = moved(_dp16("GCP", "G43B", "P_Tot_Emp_Tot")), moved(_dp16("WPP", "W01B", "P_Tot_Tot"))
+    idx = residents.index.astype(str)
+    # each area's 2016 commuting (workers in, minus employed residents) added to its current residents: scaling the
+    # 2016 ratio instead would multiply new homes in central areas by their commuting, overstating growing centres
+    out = residents.values - emp.reindex(idx).fillna(0).values + work.reindex(idx).fillna(0).values
+    return pd.Series(out, index=residents.index).clip(lower=0)

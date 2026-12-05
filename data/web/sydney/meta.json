@@ -64,13 +64,13 @@
    "licence": "Creative Commons Attribution 4.0 International"
   },
   {
-   "name": "Australian Bureau of Statistics, 2021 Census Working Population Profile DataPack (employed people by place of work, SA2)",
+   "name": "Australian Bureau of Statistics, 2016 Census DataPacks: Working Population Profile (W01B, employed people by place of work) and General Community Profile (G43B, employed residents), by SA2",
    "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
    "licence": "Creative Commons Attribution 4.0 International"
   },
   {
-   "name": "Australian Bureau of Statistics, 2021 Census G46 labour force status by SA2 (employed people by place of usual residence)",
-   "url": "https://data.api.abs.gov.au/",
+   "name": "Australian Bureau of Statistics, correspondence from 2016 SA2s to 2021 SA2s (CG_SA2_2016_SA2_2021)",
+   "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3/jul2021-jun2026/access-and-downloads/correspondences/CG_SA2_2016_SA2_2021.csv",
    "licence": "Creative Commons Attribution 4.0 International"
   }
  ],
@@ -78,7 +78,7 @@
  "caveats": [
   "The City of Sydney is the central council area: far more people work and visit there than live there, so rates per resident are high.",
   "The crash table counts the people killed and injured in each crash but not who they were, so the map can't be split by road user.",
-  "Workday population is residents, minus employed residents, plus the people who work in each area, from the 2021 Census. Census night (10 August 2021) fell during a pandemic lockdown in Sydney and Melbourne and just after one in Brisbane, so commuting may differ from a normal year.",
+  "Workday population comes from the 2016 Census (the last before the pandemic: the 2021 Census fell during lockdowns): residents, minus employed residents, plus the people who work there. The city's rates apply its 2016 ratio of workday population to residents to its current residents; the map adds each area's 2016 commuting, carried onto today's areas by the ABS's correspondence, to its current residents.",
   "There are no citywide traffic counts on the same basis, so the map has residents and workday population only."
  ]
 }

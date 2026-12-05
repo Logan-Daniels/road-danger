@@ -96,11 +96,11 @@ def build() -> None:
     k = k[k.year.isin(years)]
     p, outside = points_in_areas(k.dropna(subset=["x", "y"]), "x", "y", CRS, z, ["id"], 100)
     counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
-    wd = absau.workday_sa2(res)
+    wd = absau.workday_sa2_2016(res)
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": pop_year, "when": f"ABS estimated resident population, June {pop_year}"},
-                       {"key": "w", "label": "Workday population", "per": 10_000, "year": 2021, "when": f"2021 Census place of work with June {pop_year} residents"}],
+                       {"key": "w", "label": "Workday population", "per": 10_000, "year": 2016, "when": f"2016 Census place of work, on 2021 areas, with June {pop_year} residents"}],
         "traffic": [],
         "levels": [{"key": "sa2", "label": "Neighbourhoods", "file": "areas.geojson", "roads": {},
                     "areas": {c: {"pop": [int(res.get(c, 0)), int(wd.get(c, 0))], "c": counts[c]} for c in codes}}],
@@ -140,13 +140,13 @@ def meta(years, n, pop, pop_year) -> dict:
         "sources": [
             {"name": "Department for Infrastructure and Transport (South Australia), Road Crash Data", "url": PAGE, "licence": "Creative Commons Attribution 4.0"},
             {"name": "Australian Bureau of Statistics, ASGS 2021 boundaries and estimated resident population by SA2", "url": "https://www.abs.gov.au/", "licence": "Creative Commons Attribution 4.0"},
-            *absau.WORKDAY_SOURCES,
+            *absau.WORKDAY_SOURCES_2016,
         ],
         "attribution": "Government of South Australia, Department for Infrastructure and Transport (CC BY 4.0); Australian Bureau of Statistics (CC BY 4.0).",
         "caveats": [
             "Greater Adelaide is the ABS's capital city area, which takes in the Adelaide Hills and the edge of the Barossa as well as the metropolitan councils.",
             "Only crashes reported to the police are counted; many injury crashes, especially cyclists falling alone, aren't reported.",
-            absau.WORKDAY_CAVEAT,
+            absau.WORKDAY_CAVEAT_2016,
             "There are no metro-wide traffic counts on the same basis, so the map has residents and workday population only.",
         ],
     }

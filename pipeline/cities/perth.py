@@ -68,11 +68,11 @@ def build() -> None:
     c = c[c.year.isin(years)]
     p, outside = points_in_areas(c.dropna(subset=["lat", "lon"]), "lon", "lat", 4326, z, ["id"], 100)
     counts = flat_counts(p, "id", codes, years, USERS, SEVERITIES)
-    wd = absau.workday_sa2(res)
+    wd = absau.workday_sa2_2016(res)
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None, "unit": "collisions",
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": pop_year, "when": f"ABS estimated resident population, June {pop_year}"},
-                       {"key": "w", "label": "Workday population", "per": 10_000, "year": 2021, "when": f"2021 Census place of work with June {pop_year} residents"}],
+                       {"key": "w", "label": "Workday population", "per": 10_000, "year": 2016, "when": f"2016 Census place of work, on 2021 areas, with June {pop_year} residents"}],
         "traffic": [],
         "levels": [{"key": "sa2", "label": "Neighbourhoods", "file": "areas.geojson", "roads": {},
                     "areas": {k: {"pop": [int(res.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],
@@ -112,14 +112,14 @@ def meta(years, n, pop, pop_year) -> dict:
         "sources": [
             {"name": "Main Roads Western Australia, Crash Information (last 5 years)", "url": PAGE, "licence": "Creative Commons Attribution 4.0"},
             {"name": "Australian Bureau of Statistics, ASGS 2021 boundaries and estimated resident population by SA2", "url": "https://www.abs.gov.au/", "licence": "Creative Commons Attribution 4.0"},
-            *absau.WORKDAY_SOURCES,
+            *absau.WORKDAY_SOURCES_2016,
         ],
         "attribution": "Main Roads Western Australia (CC BY 4.0); Australian Bureau of Statistics (CC BY 4.0).",
         "caveats": [
             "Main Roads' open layer counts crashes, not people: a crash that killed one person and injured two counts once, as fatal, so the deaths here are fatal crashes, a little below the number of people killed.",
             "Each crash goes to its most vulnerable party: pedestrian, then cyclist, then motorcyclist, then car occupant. The layer doesn't say who was hurt.",
             "The open layer holds only the last five years, so Perth's series is short.",
-            absau.WORKDAY_CAVEAT,
+            absau.WORKDAY_CAVEAT_2016,
             "There are no metro-wide traffic counts on the same basis, so the map has residents and workday population only.",
         ],
     }

@@ -129,7 +129,7 @@ def _de(name: str) -> float:
 
 def override(slug: str, population: int) -> dict | None:
     """The city's ratio of workday population to residents from a source other than its map areas, or None."""
-    if slug in AU:
+    if slug in AU:  # the whole city's 2016 ratio, as Britain's 2011 ratios are used; the map's areas add their 2016 commuting
         return _au(*AU[slug])
     if slug in NL:
         net, year = _nl(NL[slug])
