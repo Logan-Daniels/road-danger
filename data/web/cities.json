@@ -10233,15 +10233,21 @@
      2025
     ],
     "deaths": 6,
-    "deaths_per_100k": 1.31
+    "deaths_per_100k": 1.31,
+    "deaths_per_100k_w": 1.18
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.113,
+    "value": 508105,
+    "year": 2021,
+    "when": "Statistics Estonia's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it)"
+   },
    "trend": {
     "before": [
      2016,

@@ -10,18 +10,18 @@
   "url": "https://www8.cao.go.jp/koutu/kihon/keikaku9/english/pdf/part1chapter1_section2.pdf"
  },
  "denominator": {
-  "cities": 166,
+  "cities": 167,
   "spearman": 0.92,
   "moved": 31,
   "moved_threshold": 17,
   "safer": [
    [
     "Melbourne",
-    130
+    131
    ],
    [
     "Sydney",
-    91
+    92
    ],
    [
     "Boston",
@@ -35,7 +35,7 @@
    ],
    [
     "Kawasaki",
-    50
+    51
    ],
    [
     "Sagamihara",

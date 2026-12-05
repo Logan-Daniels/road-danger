@@ -323,6 +323,43 @@ def _it(prov: str, com: str) -> float:
     return inn - out
 
 
+EE = {"tallinn": "..Tallinn"}
+EE_API = "https://andmed.stat.ee/api/v1/en/stat/rahvaloendus/rel2021/rahvastiku-majanduslik-aktiivsus/hoivatud-ja-tooranne/RL21163.px"
+EE_SOURCE = {"name": "Statistics Estonia, 2021 Population and Housing Census, RL21163: employed persons by location of place of work and place of residence",
+             "url": "https://andmed.stat.ee/en/stat/rahvaloendus__rel2021__rahvastiku-majanduslik-aktiivsus__hoivatud-ja-tooranne/RL21163", "licence": "Creative Commons Attribution 4.0"}
+
+
+@functools.cache
+def _ee(unit: str) -> float:
+    """People working in Tallinn (the census's own column for it) minus its residents working elsewhere in Estonia or
+    abroad, 31 December 2021 (a register count); places of work unknown count as staying."""
+    f = ROOT / "data" / "raw" / "ee" / "RL21163_tallinn.json"
+    meta = None
+    if not f.exists():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        meta = requests.get(EE_API, timeout=60).json()
+        code = lambda var, text: next(v for v in meta["variables"] if v["code"] == var)["values"][next(v for v in meta["variables"] if v["code"] == var)["valueTexts"].index(text)]
+        sel = lambda var, vals: {"code": var, "selection": {"filter": "item", "values": vals}}
+        r = requests.post(EE_API, timeout=120, json={"query": [sel("Sugu", [code("Sugu", "Males and females")]),
+                                                              sel("Elukoht", [code("Elukoht", "Whole country"), code("Elukoht", unit)])],
+                                                    "response": {"format": "json"}})
+        r.raise_for_status()
+        f.write_text(json.dumps({"meta": meta, "data": r.json()}, ensure_ascii=False))
+    d = json.loads(f.read_text())
+    meta, data = d["meta"], d["data"]
+    texts = {v["code"]: dict(zip(v["values"], v["valueTexts"])) for v in meta["variables"]}
+    cols = [c["code"] for c in data["columns"]]
+    val = {}
+    for row in data["data"]:
+        k = dict(zip(cols, row["key"]))
+        val[(texts["Elukoht"][k["Elukoht"]], texts["Töökoha asukoht"][k["Töökoha asukoht"]])] = float(row["values"][0])
+    here = "..place of work in Tallinn"
+    inn = val[("Whole country", here)] - val[(unit, here)]
+    out = (val[(unit, "Location of place of work total")] - val[(unit, here)]
+           - val[(unit, "Location of place of work in Estonia unknown")] - val[(unit, "Location of place of work unknown")])
+    return inn - out
+
+
 def override(slug: str, population: int) -> dict | None:
     """The city's ratio of workday population to residents from a source other than its map areas, or None."""
     if slug in AU:  # the whole city's 2016 ratio, as Britain's 2011 ratios are used; the map's areas add their 2016 commuting
@@ -339,6 +376,9 @@ def override(slug: str, population: int) -> dict | None:
         net, pop16 = got
         return {"ratio": round(1 + net / pop16, 3), "year": 2016, "source": CA_SOURCE,
                 "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)"}
+    if slug in EE:
+        return {"ratio": round(1 + _ee(EE[slug]) / population, 3), "year": 2021, "source": EE_SOURCE,
+                "when": "Statistics Estonia's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it)"}
     if slug in IT:
         prov, com, pop11 = IT[slug]
         return {"ratio": round(1 + _it(prov, com) / pop11, 3), "year": 2011, "source": IT_SOURCE,

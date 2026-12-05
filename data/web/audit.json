@@ -1238,6 +1238,7 @@
   },
   "tallinn": {
    "name": "Tallinn",
+   "workday_ratio": 1.113,
    "placed": 1,
    "users_split": true,
    "findings": [
