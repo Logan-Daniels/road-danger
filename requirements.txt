@@ -13,3 +13,4 @@ osm2geojson
 osmium
 xlrd
 python-calamine
+pypdf

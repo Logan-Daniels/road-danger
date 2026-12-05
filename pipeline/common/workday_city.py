@@ -187,6 +187,103 @@ JP = {"sapporo": "01100", "sendai": "04100", "saitama": "11100", "chiba": "12100
       "kobe": "28100", "okayama": "33100", "hiroshima": "34100", "kitakyushu": "40100", "fukuoka": "40130", "kumamoto": "43100"}  # 13100: the 23 wards
 
 
+BE = {"brussels": "04000", "antwerp": "11002", "ghent": "44021", "charleroi": "52011", "liege": "62063"}  # INS codes (Brussels: the region)
+BE_URL = "https://statbel.fgov.be/sites/default/files/files/documents/Census2021/T01_BE_LPW_REFNIS_07JAN25_FR.xlsx"
+BE_SOURCE = {"name": "Statbel, Census 2021, T01_BE_LPW_REFNIS: employed population by municipality of residence and place of work",
+             "url": "https://statbel.fgov.be/fr/themes/census/marche-du-travail/caracteristiques-de-lemploi", "licence": "Statbel open data licence (CC BY 4.0)"}
+
+
+@functools.cache
+def _be_matrix() -> "pd.DataFrame":
+    f = ROOT / "data" / "raw" / "be_census" / "T01_BE_LPW_REFNIS.xlsx"
+    if not f.exists():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        r = requests.get(BE_URL, headers=BROWSER, timeout=300)
+        r.raise_for_status()
+        f.write_bytes(r.content)
+    d = pd.read_excel(f, header=None, dtype=str)
+    cols = [str(c).strip() if str(c) != "nan" else "TOTAL" for c in d.iloc[5].tolist()]
+    m = d.iloc[8:].copy()
+    m.index = m[0].astype(str).str.strip()
+    m = m.iloc[:, 2:]
+    m.columns = cols[2:]
+    return m.apply(pd.to_numeric, errors="coerce")
+
+
+def _be(ins: str) -> float:
+    """Belgian residents coming in to work, minus residents leaving (for elsewhere in Belgium or abroad), 1 January 2021.
+    Places of work known only to a province or region, or unknown, count as staying; people living abroad aren't in
+    a Belgian census, so commuters from France, the Netherlands or Luxembourg are missing."""
+    m = _be_matrix()
+    row = m.loc[ins]
+    within = row[ins]
+    unknown = row["BE_UNK"] + row[[c for c in m.columns if c.endswith("_ZZZZZ")]].sum()
+    out = row["01000"] - within - unknown + row["FOR"]
+    inn = m.loc["01000", ins] - within
+    return float(inn - out)
+
+
+SI = {"ljubljana": "061"}
+SI_API = "https://pxweb.stat.si/SiStatData/api/v1/sl/Data/0723420S.px"
+SI_SOURCE = {"name": "Statistical Office of the Republic of Slovenia, SiStat 0723420S: employed persons (excluding farmers) by municipality of residence and of work",
+             "url": "https://pxweb.stat.si/SiStat/sl/Podatki/0723420S", "licence": "Free to use with the source named (SURS)"}
+
+
+@functools.cache
+def _si(code: str) -> tuple[float, int]:
+    """Employed people working in the municipality minus those living there (register counts, latest year)."""
+    f = ROOT / "data" / "raw" / "si" / f"0723420S_{code}.json"
+    if not f.exists():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        meta = requests.get(SI_API, timeout=60).json()
+        year = next(v for v in meta["variables"] if v["code"] == "LETO")["values"][-1]
+        sel = lambda c, v: {"code": c, "selection": {"filter": "item", "values": v}}
+        r = requests.post(SI_API, timeout=120, json={"query": [sel("OBČINE", [code]), sel("SPOL", ["0"]), sel("LETO", [year]), sel("MERITVE", ["1", "2"])],
+                                                    "response": {"format": "json"}})
+        r.raise_for_status()
+        f.write_text(json.dumps(r.json(), ensure_ascii=False))
+    d = json.loads(f.read_text())
+    v = {row["key"][-1]: float(row["values"][0]) for row in d["data"]}
+    return v["2"] - v["1"], int(d["data"][0]["key"][2])
+
+
+AT = {"vienna": "90001"}
+AT_URL = "https://www.statistik.at/blickgem/ae2/g{code}.pdf"
+AT_SOURCE = {"name": "Statistik Austria, Abgestimmte Erwerbsstatistik: Erwerbs- und Schulpendler:innen (municipal results)",
+             "url": "https://www.statistik.at/blickgem/ae2/g90001.pdf", "licence": "Free to reproduce with the source named (STATISTIK AUSTRIA)"}
+
+
+def _firsts(text: str) -> list[int]:
+    """The possible first numbers on a line like '938 544 261 377' (spaces separate thousands and columns alike)."""
+    t = text.split()
+    return [int("".join(t[:k])) for k in range(1, len(t) + 1) if len(t[0]) <= 3 and all(len(x) == 3 for x in t[1:k])]
+
+
+@functools.cache
+def _at(code: str) -> tuple[float, int]:
+    """Employed people working in the municipality minus those living there, from its commuter page; the split of each
+    line into workers and students is the one where residents, minus out-commuters, plus in-commuters gives workers."""
+    import itertools
+    import re
+    from pypdf import PdfReader
+    f = ROOT / "data" / "raw" / "at" / f"g{code}.pdf"
+    if not f.exists():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        r = requests.get(AT_URL.format(code=code), headers=BROWSER, timeout=120)
+        r.raise_for_status()
+        f.write_bytes(r.content)
+    text = "\n".join(p.extract_text() or "" for p in PdfReader(f).pages)
+    line = lambda label: re.search(rf"{label}\s+([\d ]+)", text).group(1).strip()
+    home, out, inn, work = (_firsts(line(x)) for x in (r"am Wohnort", r"Auspendler:innen", r"Einpendler:innen", r"am Arbeitsort / Schulort"))
+    # the thousands alone also fit (938 - 111 + 284 = 1,111), since the sum holds to the nearest thousand, so the
+    # longest reading that fits is the full number
+    fits = [(h, w) for h, o, i, w in itertools.product(home, out, inn, work) if h - o + i == w]
+    assert fits, f"{f.name}: no reading of the table adds up"
+    h, w = max(fits)
+    year = int(re.search(r"Abgestimmte Erwerbsstatistik (\d{4}) mit Stichtag", text).group(1))
+    return float(w - h), year
+
+
 def override(slug: str, population: int) -> dict | None:
     """The city's ratio of workday population to residents from a source other than its map areas, or None."""
     if slug in AU:  # the whole city's 2016 ratio, as Britain's 2011 ratios are used; the map's areas add their 2016 commuting
@@ -203,6 +300,17 @@ def override(slug: str, population: int) -> dict | None:
         net, pop16 = got
         return {"ratio": round(1 + net / pop16, 3), "year": 2016, "source": CA_SOURCE,
                 "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)"}
+    if slug in AT:
+        net, year = _at(AT[slug])
+        return {"ratio": round(1 + net / population, 3), "year": year, "source": AT_SOURCE,
+                "when": f"Statistik Austria's employed people at home and at work, 31 October {year} (people commuting from abroad aren't counted)"}
+    if slug in SI:
+        net, year = _si(SI[slug])
+        return {"ratio": round(1 + net / population, 3), "year": year, "source": SI_SOURCE,
+                "when": f"the Statistical Office's employed people by municipality of residence and of work, {year} (farmers aren't counted)"}
+    if slug in BE:
+        return {"ratio": round(1 + _be(BE[slug]) / population, 3), "year": 2021, "source": BE_SOURCE,
+                "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)"}
     if slug in CH:
         return {"ratio": round(1 + _ch(CH[slug]) / population, 3), "year": 2018, "source": CH_SOURCE,
                 "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"}

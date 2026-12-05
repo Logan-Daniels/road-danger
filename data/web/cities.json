@@ -354,15 +354,22 @@
     "deaths": 12.6,
     "deaths_per_100k": 2.32,
     "ksi": 162.8,
-    "ksi_per_100k": 29.9
+    "ksi_per_100k": 29.9,
+    "deaths_per_100k_w": 2.04,
+    "ksi_per_100k_w": 26.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.133,
+    "value": 616383,
+    "year": 2021,
+    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)"
+   },
    "trend": {
     "before": [
      2019,
@@ -1857,15 +1864,22 @@
     "deaths": 13,
     "deaths_per_100k": 1.04,
     "ksi": 182.4,
-    "ksi_per_100k": 14.5
+    "ksi_per_100k": 14.5,
+    "deaths_per_100k_w": 0.81,
+    "ksi_per_100k_w": 11.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.272,
+    "value": 1597371,
+    "year": 2021,
+    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)"
+   },
    "trend": {
     "before": [
      2019,
@@ -2043,15 +2057,22 @@
     "deaths": 7.2,
     "deaths_per_100k": 3.53,
     "ksi": 47.4,
-    "ksi_per_100k": 23.2
+    "ksi_per_100k": 23.2,
+    "deaths_per_100k_w": 3.23,
+    "ksi_per_100k_w": 21.3
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.092,
+    "value": 222992,
+    "year": 2021,
+    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)"
+   },
    "trend": {
     "before": [
      2019,
@@ -3789,15 +3810,22 @@
     "deaths": 8.4,
     "deaths_per_100k": 3.12,
     "ksi": 101.8,
-    "ksi_per_100k": 37.8
+    "ksi_per_100k": 37.8,
+    "deaths_per_100k_w": 2.49,
+    "ksi_per_100k_w": 30.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.255,
+    "value": 337970,
+    "year": 2021,
+    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)"
+   },
    "trend": {
     "before": [
      2019,
@@ -5888,15 +5916,22 @@
     "deaths": 6.8,
     "deaths_per_100k": 3.48,
     "ksi": 33,
-    "ksi_per_100k": 16.9
+    "ksi_per_100k": 16.9,
+    "deaths_per_100k_w": 2.91,
+    "ksi_per_100k_w": 14.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.193,
+    "value": 233421,
+    "year": 2021,
+    "when": "Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)"
+   },
    "trend": {
     "before": [
      2019,
@@ -6014,15 +6049,22 @@
     "deaths": 4.8,
     "deaths_per_100k": 1.63,
     "ksi": 118.6,
-    "ksi_per_100k": 40.3
+    "ksi_per_100k": 40.3,
+    "deaths_per_100k_w": 1.17,
+    "ksi_per_100k_w": 28.9
    },
    "fatal_days": null,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.397,
+    "value": 410879,
+    "year": 2025,
+    "when": "the Statistical Office's employed people by municipality of residence and of work, 2025 (farmers aren't counted)"
+   },
    "trend": {
     "before": [
      2016,
@@ -10762,15 +10804,21 @@
      2024
     ],
     "deaths": 15.6,
-    "deaths_per_100k": 0.77
+    "deaths_per_100k": 0.77,
+    "deaths_per_100k_w": 0.71
    },
    "fatal_days": 30,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.085,
+    "value": 2200694,
+    "year": 2024,
+    "when": "Statistik Austria's employed people at home and at work, 31 October 2024 (people commuting from abroad aren't counted)"
+   },
    "trend": {
     "before": [
      2015,

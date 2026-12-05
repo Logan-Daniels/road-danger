@@ -6,12 +6,12 @@ Gold Coast,Australia,2020-2024,18.2,30 days,people killed,691230,2.63,660125,0.9
 Melbourne,Australia,2021-2025,4.4,30 days,people killed,177402,2.48,604763,3.409,CLUE 2024 jobs with 2023 residents,0.73,workday population,134.9,39.6,27.3,46.7,2021-2025 against 2016-2020
 Perth,Australia,2021-2025,67.4,30 days,fatal collisions,2452765,2.75,2364465,0.964,the 2016 Census,2.85,workday population,42.8,44.4,21.4,,
 Sydney,Australia,2021-2025,4.4,30 days,people killed,248706,1.77,703589,2.829,the 2016 Census,0.63,workday population,47.8,16.9,,-18.8,2023-2025 against 2020-2022
-Vienna,Austria,2020-2024,15.6,30 days,people killed,2028289,0.77,,,,,residents,,,,-4.9,2020-2024 against 2015-2019
-Antwerp,Belgium,2020-2024,12.6,30 days,fatal collisions,544027,2.32,,,,,residents,29.9,,28.6,-29.5,2022-2024 against 2019-2021
-Brussels,Belgium,2020-2024,13,30 days,people killed,1255795,1.04,,,,,residents,14.5,,39.1,-6.8,2022-2024 against 2019-2021
-Charleroi,Belgium,2020-2024,7.2,30 days,fatal collisions,204205,3.53,,,,,residents,23.2,,25,-25.9,2022-2024 against 2019-2021
-Ghent,Belgium,2020-2024,8.4,30 days,fatal collisions,269299,3.12,,,,,residents,37.8,,16.7,-7.4,2022-2024 against 2019-2021
-Liège,Belgium,2020-2024,6.8,30 days,fatal collisions,195659,3.48,,,,,residents,16.9,,20.6,38.9,2022-2024 against 2019-2021
+Vienna,Austria,2020-2024,15.6,30 days,people killed,2028289,0.77,2200694,1.085,"Statistik Austria's employed people at home and at work, 31 October 2024 (people commuting from abroad aren't counted)",0.71,workday population,,,,-4.9,2020-2024 against 2015-2019
+Antwerp,Belgium,2020-2024,12.6,30 days,fatal collisions,544027,2.32,616383,1.133,"Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)",2.04,workday population,29.9,26.4,28.6,-29.5,2022-2024 against 2019-2021
+Brussels,Belgium,2020-2024,13,30 days,people killed,1255795,1.04,1597371,1.272,"Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)",0.81,workday population,14.5,11.4,39.1,-6.8,2022-2024 against 2019-2021
+Charleroi,Belgium,2020-2024,7.2,30 days,fatal collisions,204205,3.53,222992,1.092,"Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)",3.23,workday population,23.2,21.3,25,-25.9,2022-2024 against 2019-2021
+Ghent,Belgium,2020-2024,8.4,30 days,fatal collisions,269299,3.12,337970,1.255,"Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)",2.49,workday population,37.8,30.1,16.7,-7.4,2022-2024 against 2019-2021
+Liège,Belgium,2020-2024,6.8,30 days,fatal collisions,195659,3.48,233421,1.193,"Statbel's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it; people commuting from abroad aren't counted)",2.91,workday population,16.9,14.1,20.6,38.9,2022-2024 against 2019-2021
 São Paulo,Brazil,2021-2025,922.8,30 days,people killed,11451999,8.06,,,,,residents,27.4,,36.1,12.9,2021-2025 against 2016-2020
 Edmonton,Canada,2019-2023,16,not stated,people killed,1128811,1.42,1155902,1.024,the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown),1.38,workday population,26.9,26.3,23.8,20,2021-2023 against 2018-2020
 Montréal,Canada,2017-2021,24.4,not stated,people killed,1762949,1.38,2034443,1.154,the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown),1.2,workday population,,,66.4,8.9,2017-2021 against 2012-2016
@@ -121,7 +121,7 @@ Utrecht,Netherlands,2021-2025,6,30 days,fatal collisions,374215,1.6,527643,1.41,
 Auckland,New Zealand,2021-2025,45.8,30 days,people killed,1656417,2.77,1661386,1.003,2023 Census residents and travel to work,2.76,workday population,37.5,37.4,,-5,2021-2025 against 2016-2020
 Christchurch,New Zealand,2021-2025,9.8,30 days,people killed,391359,2.5,413275,1.056,2023 Census residents and travel to work,2.37,workday population,35.6,33.7,,-31.9,2021-2025 against 2016-2020
 Wellington,New Zealand,2021-2025,3.8,30 days,people killed,202683,1.87,226397,1.117,2023 Census residents and travel to work,1.68,workday population,30.2,27,,58.3,2021-2025 against 2016-2020
-Ljubljana,Slovenia,2021-2025,4.8,not stated,people killed,294115,1.63,,,,,residents,40.3,,12.5,-17.2,2021-2025 against 2016-2020
+Ljubljana,Slovenia,2021-2025,4.8,not stated,people killed,294115,1.63,410879,1.397,"the Statistical Office's employed people by municipality of residence and of work, 2025 (farmers aren't counted)",1.17,workday population,40.3,28.9,12.5,-17.2,2021-2025 against 2016-2020
 Barcelona,Spain,2021-2025,18.4,24 hours,people killed,1729963,1.06,,,,,residents,13.3,,30.4,-6.1,2021-2025 against 2016-2020
 Madrid,Spain,2021-2025,27.8,24 hours,people killed,3497277,0.79,,,,,residents,15.9,,43.2,6,2023-2025 against 2020-2022
 Basel,Switzerland,2021-2025,3.6,30 days,people killed,173552,2.07,219023,1.262,"the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)",1.64,workday population,56.1,44.5,55.6,,

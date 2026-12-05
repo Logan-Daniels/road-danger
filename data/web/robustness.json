@@ -10,18 +10,18 @@
   "url": "https://www8.cao.go.jp/koutu/kihon/keikaku9/english/pdf/part1chapter1_section2.pdf"
  },
  "denominator": {
-  "cities": 157,
-  "spearman": 0.91,
-  "moved": 31,
+  "cities": 164,
+  "spearman": 0.92,
+  "moved": 33,
   "moved_threshold": 16,
   "safer": [
    [
     "Melbourne",
-    127
+    130
    ],
    [
     "Sydney",
-    88
+    91
    ],
    [
     "Boston",
@@ -31,21 +31,21 @@
   "worse": [
    [
     "Almere",
-    54
+    55
    ],
    [
     "Kawasaki",
-    49
+    50
    ],
    [
     "Sagamihara",
-    39
+    40
    ]
   ]
  },
  "windows": {
   "cities": 53,
-  "spearman": 0.79,
+  "spearman": 0.8,
   "top10_same": 8
  },
  "definitions": {
@@ -136,7 +136,7 @@
     },
     {
      "test": "Per workday population, among countries with it",
-     "result": "United States: median 5.17, 2.2 times New Zealand",
+     "result": "United States: median 5.17, 2.1 times Belgium",
      "holds": true,
      "say": "Per workday population, among countries with it, cities in the United States have the highest rates."
     },
