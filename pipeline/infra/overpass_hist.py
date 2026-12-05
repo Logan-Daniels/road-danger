@@ -100,8 +100,10 @@ def run(slug: str) -> None:
         print(f"  {slug} {y}: {len(els):,} elements, {time.time() - t0:.0f} s", flush=True)
         time.sleep(5)  # fair use of the public server
     rows = []
-    for y in YEARS:
-        d = json.loads((cache / f"{y}.json").read_text())
+    # 2010 to 2012 repeat the 2013 snapshot, so the panel's before period (2010 to 2014) is the same for every city:
+    # a constant can't show a change, so it adds nothing to the estimated effect of one
+    for y in [*range(2010, YEARS[0]), *YEARS]:
+        d = json.loads((cache / f"{max(y, YEARS[0])}.json").read_text())
         for k in wards["id"]:
             rows.append({"ward": k, "year": y, **{m: d.get(m, {}).get(k, 0.0) for m in MEASURES}})
     df = pd.DataFrame(rows)

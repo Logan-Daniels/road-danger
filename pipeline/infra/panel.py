@@ -27,7 +27,11 @@ WEB = ROOT / 'data' / 'web'
 MEASURES = ['track_km', 'lane_km', 'limit20_km', 'road_km', 'calming_n']
 BEFORE, AFTER = range(2010, 2015), range(2021, 2026)
 GAIN_20MPH = 0.5  # an area "went 20 mph" if the share of its roads mapped at 20 mph rose by at least 50 points
-OTHERS = ['birmingham', 'bristol', 'cardiff', 'edinburgh', 'glasgow', 'leeds', 'liverpool', 'manchester', 'newcastle', 'sheffield']
+FIRST_TEN = ['birmingham', 'bristol', 'cardiff', 'edinburgh', 'glasgow', 'leeds', 'liverpool', 'manchester', 'newcastle', 'sheffield']
+# every British city but London whose street measures exist (ohsome for the first ten, Overpass's history for the rest)
+OTHERS = sorted(c['slug'] for c in json.loads((ROOT / 'data' / 'web' / 'cities.json').read_text())['cities']
+                if c.get('ksi_group') == 'stats19' and c['slug'] != 'london'
+                and (ROOT / 'data' / 'interim' / c['slug'] / 'infra_wards.parquet').exists())
 
 
 def r(v, d=3):
@@ -141,7 +145,7 @@ def britain() -> None:
                        'track_km_first': y0.track_km.sum(), 'track_km_last': y1.track_km.sum(),
                        'ksi_before': b.ksi.sum() / len(BEFORE), 'ksi_after': a.ksi.sum() / len(AFTER),
                        'ksi_change_pct': (a.ksi.sum() / b.ksi.sum() - 1) * 100})
-    grp, cuts = groups(p, 'All ten cities')
+    grp, cuts = groups(p, f'All {len(OTHERS)} cities')
     out = {'cities_used': OTHERS, 'years': [int(p.year.min()), int(p.year.max())], 'before': [BEFORE[0], BEFORE[-1]], 'after': [AFTER[0], AFTER[-1]],
            'cities': [tidy(c, 3) for c in sorted(cities, key=lambda c: -c['share20_last'])], 'groups': [tidy(g) for g in grp],
            'thresholds': tidy(cuts, 3), 'regression': regression(p, 'ward'),
