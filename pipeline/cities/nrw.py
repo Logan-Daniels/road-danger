@@ -35,6 +35,9 @@ CITIES = {
     "essen": {"name": "Essen", "ags": "05113000", "centre": [51.4556, 7.0116]},
     "duisburg": {"name": "Duisburg", "ags": "05112000", "centre": [51.4344, 6.7623], "small": "Ortsteile"},
     "bochum": {"name": "Bochum", "ags": "05911000", "centre": [51.4818, 7.2162]},
+    "bottrop": {"name": "Bottrop", "ags": "05512000", "centre": [51.5232, 6.9285]},
+    "remscheid": {"name": "Remscheid", "ags": "05120000", "centre": [51.1787, 7.1897], "exclude": ["Cronenberg"],
+                  "note": "OpenStreetMap gives Wuppertal's Cronenberg district Remscheid's municipality key, so it's left out; Remscheid's four Stadtbezirke cover the whole city."},
     "wuppertal": {"name": "Wuppertal", "ags": "05124000", "centre": [51.2562, 7.1508], "small": "Gemarkungen", "big": None,
                   "note": "OpenStreetMap maps Wuppertal's cadastral districts (Gemarkungen) at its finest level and only 9 of the 10 Stadtbezirke, so the map uses the 10 Gemarkungen, which cover the whole city."},
     "bielefeld": {"name": "Bielefeld", "ags": "05711000", "centre": [52.0302, 8.5325]},
@@ -64,29 +67,34 @@ def kreis(c: dict) -> tuple[str, str]:
 
 
 def atlas_all() -> pd.DataFrame:
-    """The atlas's accidents in every city in CITIES, cut once from the yearly national files."""
+    """The atlas's accidents in every city in CITIES, cut once from the yearly national files (and cut again when a
+    city is added that the saved cut doesn't hold)."""
     path = SHARED / "unfallorte_nrw_cities.csv"
-    if not path.exists():
-        want = {kreis(c) for c in CITIES.values()}
-        frames = []
-        for y in range(START, LAST + 1):
-            r = requests.get(ATLAS.format(y=y), headers=UA, timeout=600)
-            r.raise_for_status()
-            z = zipfile.ZipFile(io.BytesIO(r.content))
-            member = max((i for i in z.infolist() if i.filename.lower().endswith((".csv", ".txt"))), key=lambda i: i.file_size)
-            data = z.read(member.filename)
-            try:
-                d = pd.read_csv(io.BytesIO(data), sep=";", dtype=str, encoding="utf-8-sig")
-            except UnicodeDecodeError:
-                d = pd.read_csv(io.BytesIO(data), sep=";", dtype=str, encoding="latin-1")
-            d.columns = [c.strip() for c in d.columns]
-            d = d[d["ULAND"].str.strip().str.lstrip("0") == "5"]
-            keys = list(zip(d["UREGBEZ"].str.strip(), d["UKREIS"].str.strip().str.zfill(2)))
-            d = d[[k in want for k in keys]]
-            print(f"  atlas {y}: {len(d):,} accidents in the {len(want)} cities", flush=True)
-            frames.append(d)
-        SHARED.mkdir(parents=True, exist_ok=True)
-        pd.concat(frames).to_csv(path, index=False)
+    want = {kreis(c) for c in CITIES.values()}
+    if path.exists():
+        d = pd.read_csv(path, dtype=str)
+        if want <= set(zip(d["UREGBEZ"].str.strip(), d["UKREIS"].str.strip().str.zfill(2))):
+            return d
+        print("  the saved atlas cut lacks a city in CITIES, so it's cut again", flush=True)
+    frames = []
+    for y in range(START, LAST + 1):
+        r = requests.get(ATLAS.format(y=y), headers=UA, timeout=600)
+        r.raise_for_status()
+        z = zipfile.ZipFile(io.BytesIO(r.content))
+        member = max((i for i in z.infolist() if i.filename.lower().endswith((".csv", ".txt"))), key=lambda i: i.file_size)
+        data = z.read(member.filename)
+        try:
+            d = pd.read_csv(io.BytesIO(data), sep=";", dtype=str, encoding="utf-8-sig")
+        except UnicodeDecodeError:
+            d = pd.read_csv(io.BytesIO(data), sep=";", dtype=str, encoding="latin-1")
+        d.columns = [c.strip() for c in d.columns]
+        d = d[d["ULAND"].str.strip().str.lstrip("0") == "5"]
+        keys = list(zip(d["UREGBEZ"].str.strip(), d["UKREIS"].str.strip().str.zfill(2)))
+        d = d[[k in want for k in keys]]
+        print(f"  atlas {y}: {len(d):,} accidents in the {len(want)} cities", flush=True)
+        frames.append(d)
+    SHARED.mkdir(parents=True, exist_ok=True)
+    pd.concat(frames).to_csv(path, index=False)
     return pd.read_csv(path, dtype=str)
 
 

@@ -1466,6 +1466,77 @@
    }
   },
   {
+   "slug": "bottrop",
+   "name": "Bottrop",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.5232,
+    6.9285
+   ],
+   "population": 118482,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 1.8,
+    "deaths_per_100k": 1.52,
+    "ksi": 61.2,
+    "ksi_per_100k": 51.7,
+    "deaths_per_100k_w": 1.67,
+    "ksi_per_100k_w": 56.9
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "people",
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.908,
+    "value": 107582,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
+   },
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 2.3,
+    "deaths_after": 1.7,
+    "change_pct": -28.6
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 12.8,
+    "Cyclist": 23.9,
+    "Motorcyclist": 15.4,
+    "Car occupant": 35.9,
+    "Other": 12
+   }
+  },
+  {
    "slug": "bradford",
    "name": "Bradford",
    "country": "United Kingdom",
@@ -9433,6 +9504,77 @@
     "Motorcyclist": 27.3,
     "Car occupant": 9.1,
     "Bus passenger": 0,
+    "Other": 0
+   }
+  },
+  {
+   "slug": "remscheid",
+   "name": "Remscheid",
+   "country": "Germany",
+   "country_code": "DE",
+   "centre": [
+    51.1787,
+    7.1897
+   ],
+   "population": 113333,
+   "years": [
+    2019,
+    2025
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2021,
+     2025
+    ],
+    "deaths": 1.6,
+    "deaths_per_100k": 1.41,
+    "ksi": 50.6,
+    "ksi_per_100k": 44.6,
+    "deaths_per_100k_w": 1.38,
+    "ksi_per_100k_w": 43.7
+   },
+   "fatal_days": 30,
+   "serious": true,
+   "unit": "collisions",
+   "totals_unit": "people",
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.021,
+    "value": 115713,
+    "year": 2025,
+    "when": "the Federal Employment Agency's commuters, June 2025 (employees paying social insurance only, about three workers in four)",
+    "source": {
+     "name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
+     "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",
+     "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
+    }
+   },
+   "trend": {
+    "before": [
+     2020,
+     2022
+    ],
+    "after": [
+     2023,
+     2025
+    ],
+    "deaths_before": 1.3,
+    "deaths_after": 1.3,
+    "change_pct": 0
+   },
+   "shares": {
+    "years": [
+     2021,
+     2025
+    ],
+    "Pedestrian": 50,
+    "Cyclist": 12.5,
+    "Motorcyclist": 25,
+    "Car occupant": 12.5,
     "Other": 0
    }
   },

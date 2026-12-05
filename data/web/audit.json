@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "cities_checked": 181,
+ "cities_checked": 183,
  "cities_flagged": 0,
  "findings": 0,
  "explained": 26,
@@ -180,6 +180,12 @@
      "explained": "Checked: the deaths are the City's own Vision Zero count of people killed. Boston is dense, walkable and has few through highways for its size, and is known for low road death rates among US cities."
     }
    ]
+  },
+  "bottrop": {
+   "name": "Bottrop",
+   "workday_ratio": 0.908,
+   "users_split": true,
+   "findings": []
   },
   "bradford": {
    "name": "Bradford",
@@ -1072,6 +1078,12 @@
    "name": "Reading",
    "workday_ratio": 1.06,
    "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "remscheid": {
+   "name": "Remscheid",
+   "workday_ratio": 1.021,
    "users_split": true,
    "findings": []
   },

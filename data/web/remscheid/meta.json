@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "slug": "remscheid",
+ "name": "Remscheid",
+ "country": "Germany",
+ "country_code": "DE",
+ "nation": "North Rhine-Westphalia",
+ "centre": [
+  51.1787,
+  7.1897
+ ],
+ "counts": "collisions",
+ "boundary": {
+  "description": "The City of Remscheid, mapped by its 4 Stadtbezirke",
+  "source": "OpenStreetMap's administrative boundaries (admin levels 10 and 9)",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "population": {
+  "value": 113333,
+  "year": 2025,
+  "source": "IT.NRW, official population at 31 December 2025 (Census 2022 basis, table 12411-01i); the map's areas use the 2022 Census's 100 m grid (113,640 residents in all)",
+  "url": "https://www.landesdatenbank.nrw.de/ldbnrw/online",
+  "when": "31 December 2025"
+ },
+ "years": [
+  2019,
+  2025
+ ],
+ "definitions": {
+  "fatal": "Died within 30 days of the accident",
+  "fatal_days": 30,
+  "serious": "Seriously injured: admitted to hospital for at least 24 hours",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury recorded by the police",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
+ },
+ "severity_map": {
+  "fatal": "UKATEGORIE 1 (map); Getötete Personen (totals)",
+  "serious": "UKATEGORIE 2 (map); Schwerverletzte (totals)",
+  "slight": "UKATEGORIE 3 (map); Verunglückte minus the killed and seriously injured (totals)"
+ },
+ "user_map": {
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a cyclist (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle or moped",
+  "Other": "other road users, such as e-scooters, buses and trams",
+  "Car occupant": "involving cars and goods vehicles only"
+ },
+ "comparable": {
+  "ksi": null
+ },
+ "levels": [
+  {
+   "key": "big",
+   "label": "Stadtbezirke",
+   "count": 4,
+   "boundary": "Remscheid's 4 Stadtbezirke (OpenStreetMap)"
+  }
+ ],
+ "match": "Accidents placed in the Stadtbezirk their coordinates fall in (within 100 m of an edge)",
+ "sources": [
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)",
+   "url": "https://unfallatlas.statistikportal.de/",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "IT.NRW, Landesdatenbank NRW: tables 46241-05i (accidents and casualties by Kreis and month) and 12411-01i (population)",
+   "url": "https://www.landesdatenbank.nrw.de/ldbnrw/online",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  },
+  {
+   "name": "OpenStreetMap, administrative boundaries via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database License 1.0"
+  },
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Zensus 2022: population in 100 m grid cells",
+   "url": "https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
+  }
+ ],
+ "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas, Zensus 2022), IT.NRW and © OpenStreetMap contributors.",
+ "caveats": [
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's totals by road user share IT.NRW's yearly counts of people out in the atlas's proportions.",
+  "The map's areas are OpenStreetMap's administrative boundaries, and their residents come from the 2022 Census's 100 m grid (each cell placed by its centre): 113,640 in all, against the official 113,333 at 31 December 2025.",
+  "There are no citywide traffic counts on the same basis, so the map has residents only.",
+  "OpenStreetMap gives Wuppertal's Cronenberg district Remscheid's municipality key, so it's left out; Remscheid's four Stadtbezirke cover the whole city."
+ ]
+}

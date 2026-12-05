@@ -10,36 +10,36 @@
   "url": "https://www8.cao.go.jp/koutu/kihon/keikaku9/english/pdf/part1chapter1_section2.pdf"
  },
  "denominator": {
-  "cities": 171,
+  "cities": 173,
   "spearman": 0.92,
-  "moved": 31,
+  "moved": 33,
   "moved_threshold": 17,
   "safer": [
    [
     "Melbourne",
-    133
+    135
    ],
    [
     "Sydney",
-    95
+    97
    ],
    [
     "Boston",
-    57
+    59
    ]
   ],
   "worse": [
    [
     "Almere",
-    57
+    58
    ],
    [
     "Kawasaki",
-    53
+    54
    ],
    [
     "Solingen",
-    41
+    42
    ]
   ]
  },
@@ -182,7 +182,7 @@
    "tests": [
     {
      "test": "Latest five years (as on the page)",
-     "result": "85 of 172 cities",
+     "result": "86 of 174 cities",
      "holds": true
     },
     {

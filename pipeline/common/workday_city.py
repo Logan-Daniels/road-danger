@@ -93,14 +93,14 @@ def _nl(gm: str) -> tuple[float, int]:
 
 DE_PERIOD = "202506"
 DE_URL = "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/{p}/iiia6/beschaeftigung-sozbe-gemband/gemband-dlk-0-{p}-xlsx.xlsx"
-DE = {"augsburg": "Augsburg", "berlin": "Berlin", "bielefeld": "Bielefeld", "bochum": "Bochum", "bonn": "Bonn", "braunschweig": "Braunschweig",
+DE = {"augsburg": "Augsburg", "berlin": "Berlin", "bielefeld": "Bielefeld", "bochum": "Bochum", "bonn": "Bonn", "bottrop": "Bottrop", "braunschweig": "Braunschweig",
       "bremen": "Bremen", "chemnitz": "Chemnitz", "cologne": "Köln", "dortmund": "Dortmund", "dresden": "Dresden", "duisburg": "Duisburg",
       "dusseldorf": "Düsseldorf", "erfurt": "Erfurt", "essen": "Essen", "frankfurt": "Frankfurt am Main", "freiburg": "Freiburg im Breisgau",
       "gelsenkirchen": "Gelsenkirchen", "halle": "Halle (Saale)", "hamburg": "Hamburg", "hamm": "Hamm", "hanover": "Hannover", "herne": "Herne",
       "ingolstadt": "Ingolstadt", "karlsruhe": "Karlsruhe", "kassel": "Kassel", "kiel": "Kiel", "krefeld": "Krefeld", "leipzig": "Leipzig",
       "leverkusen": "Leverkusen", "lubeck": "Lübeck", "magdeburg": "Magdeburg", "mainz": "Mainz", "mannheim": "Mannheim",
       "monchengladbach": "Mönchengladbach", "mulheim": "Mülheim an der Ruhr", "munich": "München", "munster": "Münster", "nuremberg": "Nürnberg",
-      "oberhausen": "Oberhausen", "rostock": "Rostock", "solingen": "Solingen", "stuttgart": "Stuttgart", "wiesbaden": "Wiesbaden",
+      "oberhausen": "Oberhausen", "remscheid": "Remscheid", "rostock": "Rostock", "solingen": "Solingen", "stuttgart": "Stuttgart", "wiesbaden": "Wiesbaden",
       "wuppertal": "Wuppertal", "wurzburg": "Würzburg"}
 DE_SOURCE = {"name": "Statistik der Bundesagentur für Arbeit, Gemeindedaten der sozialversicherungspflichtig Beschäftigten nach Wohn- und Arbeitsort",
              "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html",

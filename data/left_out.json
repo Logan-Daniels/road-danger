@@ -10,11 +10,6 @@
   "why": "No level of OpenStreetMap’s boundaries covers the city with districts."
  },
  {
-  "place": "Bottrop and Remscheid",
-  "country": "Germany",
-  "why": "Not tried yet: they are among the smallest cities in North Rhine-Westphalia, where a handful of deaths a year would make their rates swing."
- },
- {
   "place": "Hamamatsu",
   "country": "Japan",
   "why": "Its seven wards became three in January 2024, so the police’s ward codes change partway through the records."
