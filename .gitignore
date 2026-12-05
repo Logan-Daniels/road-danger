@@ -9,3 +9,7 @@ logs/
 *.part
 .env
 keys.env
+
+# Working notes, kept in the private road-danger-notes repo and symlinked here
+HANDOVER.md
+PROGRESS.md
