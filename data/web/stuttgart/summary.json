@@ -76,16 +76,6 @@
    1,
    1
   ],
-  "Bus passenger": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
   "Other": [
    0,
    0,
@@ -116,7 +106,6 @@
   "Cyclist": 34.6,
   "Motorcyclist": 15.4,
   "Car occupant": 7.7,
-  "Bus passenger": 0,
   "Other": 3.8
  },
  "ksi": [

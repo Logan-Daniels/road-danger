@@ -83,7 +83,9 @@ def main() -> None:
     raw, _, web = dirs(SLUG)
     raw.mkdir(parents=True, exist_ok=True)
     a = accidents(raw)
-    years = [y for y in range(2011, int(a.year.max())) if (a.year == y).any()]  # the latest year is still in progress
+    # the latest year is still in progress; 2011, the file's first year, holds about a third of the city's usual
+    # accidents (146 against 433 in 2012, and Tartu's likewise), so the series starts in 2012
+    years = [y for y in range(2012, int(a.year.max())) if (a.year == y).any()]
     a = a[a.year.isin(years)]
     g = districts(raw)
     pts, outside = points_in_areas(a.dropna(subset=["x", "y"]), "x", "y", CRS, g[["id", "geometry"]], ["id"], 150)

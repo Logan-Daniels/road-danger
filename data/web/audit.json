@@ -1,0 +1,1189 @@
+{
+ "schema": 1,
+ "cities_checked": 177,
+ "cities_flagged": 0,
+ "findings": 0,
+ "explained": 9,
+ "thresholds": {
+  "workday_ratio": [
+   0.85,
+   1.75
+  ],
+  "country_factor": 2.5,
+  "year_gap": 0.5,
+  "last_year": 0.6,
+  "placed": [
+   0.85,
+   1.15
+  ],
+  "other_share": 25
+ },
+ "cities": {
+  "aberdeen": {
+   "name": "Aberdeen",
+   "workday_ratio": 1.118,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "adelaide": {
+   "name": "Adelaide",
+   "workday_ratio": 0.977,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "almere": {
+   "name": "Almere",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "amersfoort": {
+   "name": "Amersfoort",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "amsterdam": {
+   "name": "Amsterdam",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "antwerp": {
+   "name": "Antwerp",
+   "placed": 0.796,
+   "users_split": true,
+   "findings": []
+  },
+  "apeldoorn": {
+   "name": "Apeldoorn",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "arnhem": {
+   "name": "Arnhem",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "auckland": {
+   "name": "Auckland",
+   "workday_ratio": 1.003,
+   "placed": 1,
+   "users_split": false,
+   "findings": []
+  },
+  "augsburg": {
+   "name": "Augsburg",
+   "placed": 0.941,
+   "users_split": true,
+   "findings": []
+  },
+  "austin": {
+   "name": "Austin",
+   "workday_ratio": 1.379,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "barcelona": {
+   "name": "Barcelona",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "basel": {
+   "name": "Basel",
+   "users_split": true,
+   "findings": []
+  },
+  "berlin": {
+   "name": "Berlin",
+   "placed": 0.874,
+   "users_split": true,
+   "findings": []
+  },
+  "bern": {
+   "name": "Bern",
+   "users_split": true,
+   "findings": []
+  },
+  "bielefeld": {
+   "name": "Bielefeld",
+   "placed": 0.939,
+   "users_split": true,
+   "findings": []
+  },
+  "birmingham": {
+   "name": "Birmingham",
+   "workday_ratio": 1.06,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "bochum": {
+   "name": "Bochum",
+   "placed": 0.879,
+   "users_split": true,
+   "findings": []
+  },
+  "bogota": {
+   "name": "Bogotá",
+   "placed": 0.993,
+   "users_split": true,
+   "findings": []
+  },
+  "bologna": {
+   "name": "Bologna",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "bonn": {
+   "name": "Bonn",
+   "placed": 0.889,
+   "users_split": true,
+   "findings": []
+  },
+  "boston": {
+   "name": "Boston",
+   "workday_ratio": 1.525,
+   "placed": 1,
+   "users_split": true,
+   "findings": [
+    {
+     "check": "rate_vs_country",
+     "msg": "1.95 deaths per 100,000 residents, 0.3 times the median city in United States (6.82); p = 2.9e-27 at the median rate",
+     "explained": "Checked: the deaths are the City's own Vision Zero count of people killed. Boston is dense, walkable and has few through highways for its size, and is known for low road death rates among US cities."
+    }
+   ]
+  },
+  "bradford": {
+   "name": "Bradford",
+   "workday_ratio": 0.99,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "braunschweig": {
+   "name": "Braunschweig",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "breda": {
+   "name": "Breda",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "bremen": {
+   "name": "Bremen",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "brighton": {
+   "name": "Brighton and Hove",
+   "workday_ratio": 0.98,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "brisbane": {
+   "name": "Brisbane",
+   "workday_ratio": 1.11,
+   "placed": 1,
+   "users_split": false,
+   "findings": []
+  },
+  "bristol": {
+   "name": "Bristol",
+   "workday_ratio": 1.061,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "brussels": {
+   "name": "Brussels",
+   "placed": 0.823,
+   "users_split": true,
+   "findings": [
+    {
+     "check": "rate_vs_country",
+     "msg": "1.04 deaths per 100,000 residents, 0.3 times the median city in Belgium (3.12); p = 1.8e-20 at the median rate",
+     "explained": "Checked: the Brussels-Capital Region is entirely urban, while Belgium's other cities here take in outskirts and ring roads; its totals are Statbel's people killed."
+    }
+   ]
+  },
+  "buenos-aires": {
+   "name": "Buenos Aires",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "cardiff": {
+   "name": "Cardiff",
+   "workday_ratio": 1.116,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "charleroi": {
+   "name": "Charleroi",
+   "placed": 0.842,
+   "users_split": true,
+   "findings": []
+  },
+  "chemnitz": {
+   "name": "Chemnitz",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "chiba": {
+   "name": "Chiba",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "chicago": {
+   "name": "Chicago",
+   "workday_ratio": 1.096,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "christchurch": {
+   "name": "Christchurch",
+   "workday_ratio": 1.056,
+   "placed": 1,
+   "users_split": false,
+   "findings": []
+  },
+  "cologne": {
+   "name": "Cologne",
+   "placed": 0.877,
+   "users_split": true,
+   "findings": []
+  },
+  "coventry": {
+   "name": "Coventry",
+   "workday_ratio": 1.034,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "dc": {
+   "name": "Washington, DC",
+   "workday_ratio": 1.491,
+   "placed": 1,
+   "users_split": true,
+   "findings": [
+    {
+     "check": "last_year_deaths",
+     "msg": "2025: 23 deaths against 45 a year in the three years before",
+     "explained": "Checked: 23 deaths in 2025 against the 25 the District reported, down from 52 in 2024."
+    }
+   ]
+  },
+  "denver": {
+   "name": "Denver",
+   "workday_ratio": 1.254,
+   "placed": 0.961,
+   "users_split": true,
+   "findings": []
+  },
+  "derby": {
+   "name": "Derby",
+   "workday_ratio": 1.046,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "dortmund": {
+   "name": "Dortmund",
+   "placed": 0.857,
+   "users_split": true,
+   "findings": []
+  },
+  "dresden": {
+   "name": "Dresden",
+   "placed": 1.045,
+   "users_split": true,
+   "findings": []
+  },
+  "duisburg": {
+   "name": "Duisburg",
+   "placed": 0.902,
+   "users_split": true,
+   "findings": []
+  },
+  "dundee": {
+   "name": "Dundee",
+   "workday_ratio": 1.153,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "dusseldorf": {
+   "name": "Düsseldorf",
+   "placed": 0.833,
+   "users_split": true,
+   "findings": []
+  },
+  "edinburgh": {
+   "name": "Edinburgh",
+   "workday_ratio": 1.117,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "edmonton": {
+   "name": "Edmonton",
+   "users_split": true,
+   "findings": []
+  },
+  "eindhoven": {
+   "name": "Eindhoven",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "enschede": {
+   "name": "Enschede",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "erfurt": {
+   "name": "Erfurt",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "espoo": {
+   "name": "Espoo",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "essen": {
+   "name": "Essen",
+   "placed": 0.805,
+   "users_split": true,
+   "findings": []
+  },
+  "frankfurt": {
+   "name": "Frankfurt",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "freiburg": {
+   "name": "Freiburg im Breisgau",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "fukuoka": {
+   "name": "Fukuoka",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "gelsenkirchen": {
+   "name": "Gelsenkirchen",
+   "placed": 0.875,
+   "users_split": true,
+   "findings": []
+  },
+  "geneva": {
+   "name": "Geneva",
+   "users_split": true,
+   "findings": []
+  },
+  "ghent": {
+   "name": "Ghent",
+   "placed": 0.82,
+   "users_split": true,
+   "findings": []
+  },
+  "glasgow": {
+   "name": "Glasgow",
+   "workday_ratio": 1.129,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "goldcoast": {
+   "name": "Gold Coast",
+   "workday_ratio": 0.956,
+   "placed": 1,
+   "users_split": false,
+   "findings": []
+  },
+  "groningen": {
+   "name": "Groningen",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "guadalajara": {
+   "name": "Guadalajara",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "haarlem": {
+   "name": "Haarlem",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "halle": {
+   "name": "Halle (Saale)",
+   "placed": 0.926,
+   "users_split": true,
+   "findings": []
+  },
+  "hamburg": {
+   "name": "Hamburg",
+   "placed": 0.907,
+   "users_split": true,
+   "findings": []
+  },
+  "hamm": {
+   "name": "Hamm",
+   "placed": 0.833,
+   "users_split": true,
+   "findings": []
+  },
+  "hanover": {
+   "name": "Hanover",
+   "placed": 0.986,
+   "users_split": true,
+   "findings": []
+  },
+  "helsinki": {
+   "name": "Helsinki",
+   "placed": 0.966,
+   "users_split": true,
+   "findings": []
+  },
+  "herne": {
+   "name": "Herne",
+   "users_split": true,
+   "findings": []
+  },
+  "hiroshima": {
+   "name": "Hiroshima",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "hongkong": {
+   "name": "Hong Kong",
+   "placed": 0.942,
+   "users_split": true,
+   "findings": []
+  },
+  "hull": {
+   "name": "Hull",
+   "workday_ratio": 1.053,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "ingolstadt": {
+   "name": "Ingolstadt",
+   "placed": 0.955,
+   "users_split": true,
+   "findings": []
+  },
+  "jyvaskyla": {
+   "name": "Jyväskylä",
+   "placed": 0.974,
+   "users_split": true,
+   "findings": []
+  },
+  "karlsruhe": {
+   "name": "Karlsruhe",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "kassel": {
+   "name": "Kassel",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "kawasaki": {
+   "name": "Kawasaki",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "kiel": {
+   "name": "Kiel",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "kitakyushu": {
+   "name": "Kitakyushu",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "kobe": {
+   "name": "Kobe",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "krefeld": {
+   "name": "Krefeld",
+   "placed": 0.846,
+   "users_split": true,
+   "findings": []
+  },
+  "kumamoto": {
+   "name": "Kumamoto",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "kuopio": {
+   "name": "Kuopio",
+   "placed": 0.933,
+   "users_split": true,
+   "findings": []
+  },
+  "kyoto": {
+   "name": "Kyoto",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "lahti": {
+   "name": "Lahti",
+   "placed": 0.933,
+   "users_split": true,
+   "findings": []
+  },
+  "leeds": {
+   "name": "Leeds",
+   "workday_ratio": 1.073,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "leicester": {
+   "name": "Leicester",
+   "workday_ratio": 1.078,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "leipzig": {
+   "name": "Leipzig",
+   "placed": 0.991,
+   "users_split": true,
+   "findings": []
+  },
+  "leverkusen": {
+   "name": "Leverkusen",
+   "placed": 0.952,
+   "users_split": true,
+   "findings": []
+  },
+  "liege": {
+   "name": "Liège",
+   "placed": 0.786,
+   "users_split": true,
+   "findings": []
+  },
+  "liverpool": {
+   "name": "Liverpool",
+   "workday_ratio": 1.084,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "ljubljana": {
+   "name": "Ljubljana",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "london": {
+   "name": "London",
+   "workday_ratio": 1.062,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "lubeck": {
+   "name": "Lübeck",
+   "users_split": true,
+   "findings": []
+  },
+  "luton": {
+   "name": "Luton",
+   "workday_ratio": 1.004,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "lyon": {
+   "name": "Lyon",
+   "workday_ratio": 1.202,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "madrid": {
+   "name": "Madrid",
+   "placed": 0.99,
+   "users_split": true,
+   "findings": []
+  },
+  "magdeburg": {
+   "name": "Magdeburg",
+   "placed": 0.96,
+   "users_split": true,
+   "findings": []
+  },
+  "mainz": {
+   "name": "Mainz",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "manchester": {
+   "name": "Manchester",
+   "workday_ratio": 1.211,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "mannheim": {
+   "name": "Mannheim",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "marseille": {
+   "name": "Marseille",
+   "workday_ratio": 1.04,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "melbourne": {
+   "name": "Melbourne",
+   "workday_ratio": 3.409,
+   "placed": 1,
+   "users_split": true,
+   "findings": [
+    {
+     "check": "workday_ratio",
+     "msg": "workday population is 3.41 times residents (plausible: 0.85 to 1.75)",
+     "explained": "The City of Melbourne is the central business district's council only (about 180,000 residents), so its workday population is far above its residents."
+    }
+   ]
+  },
+  "mexicocity": {
+   "name": "Mexico City",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "milan": {
+   "name": "Milan",
+   "placed": 0.978,
+   "users_split": false,
+   "findings": []
+  },
+  "miltonkeynes": {
+   "name": "Milton Keynes",
+   "workday_ratio": 1.065,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "monchengladbach": {
+   "name": "Mönchengladbach",
+   "placed": 0.889,
+   "users_split": true,
+   "findings": []
+  },
+  "monterrey": {
+   "name": "Monterrey",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "montreal": {
+   "name": "Montréal",
+   "workday_ratio": 1.076,
+   "placed": 1.03,
+   "users_split": true,
+   "findings": []
+  },
+  "mulheim": {
+   "name": "Mülheim an der Ruhr",
+   "users_split": true,
+   "findings": []
+  },
+  "munich": {
+   "name": "Munich",
+   "placed": 0.922,
+   "users_split": true,
+   "findings": []
+  },
+  "munster": {
+   "name": "Münster",
+   "placed": 0.966,
+   "users_split": true,
+   "findings": []
+  },
+  "nagoya": {
+   "name": "Nagoya",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "nashville": {
+   "name": "Nashville",
+   "workday_ratio": 1.324,
+   "placed": 0.992,
+   "users_split": true,
+   "findings": [
+    {
+     "check": "rate_vs_country",
+     "msg": "18.01 deaths per 100,000 residents, 2.6 times the median city in United States (6.82); p = 2.4e-139 at the median rate",
+     "explained": "Checked: Nashville is the consolidated Metro Nashville-Davidson County, about 1,300 km2 with interstates and rural roads inside its limits, in a state with one of the highest road death rates in the US."
+    }
+   ]
+  },
+  "newcastle": {
+   "name": "Newcastle upon Tyne",
+   "workday_ratio": 1.18,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "newport": {
+   "name": "Newport",
+   "workday_ratio": 1.061,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "niigata": {
+   "name": "Niigata",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "nijmegen": {
+   "name": "Nijmegen",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "norfolk": {
+   "name": "Norfolk",
+   "workday_ratio": 1.166,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "nottingham": {
+   "name": "Nottingham",
+   "workday_ratio": 1.167,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "nuremberg": {
+   "name": "Nuremberg",
+   "placed": 0.919,
+   "users_split": true,
+   "findings": []
+  },
+  "nyc": {
+   "name": "New York City",
+   "workday_ratio": 1.084,
+   "placed": 0.867,
+   "users_split": true,
+   "findings": []
+  },
+  "oberhausen": {
+   "name": "Oberhausen",
+   "placed": 0.81,
+   "users_split": true,
+   "findings": []
+  },
+  "okayama": {
+   "name": "Okayama",
+   "placed": 1,
+   "users_split": true,
+   "findings": [
+    {
+     "check": "last_year_deaths",
+     "msg": "2025: 9 deaths against 21 a year in the three years before",
+     "explained": "Small numbers: 9 deaths in 2025, while its injuries (2,342) were in line with the years before, so the year is complete."
+    }
+   ]
+  },
+  "osaka": {
+   "name": "Osaka",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "ottawa": {
+   "name": "Ottawa",
+   "workday_ratio": 1.04,
+   "placed": 1,
+   "users_split": false,
+   "findings": []
+  },
+  "oulu": {
+   "name": "Oulu",
+   "placed": 0.896,
+   "users_split": true,
+   "findings": []
+  },
+  "paris": {
+   "name": "Paris",
+   "workday_ratio": 1.399,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "perth": {
+   "name": "Perth",
+   "workday_ratio": 0.965,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "philadelphia": {
+   "name": "Philadelphia",
+   "workday_ratio": 1.049,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "pittsburgh": {
+   "name": "Pittsburgh",
+   "workday_ratio": 1.535,
+   "placed": 0.986,
+   "users_split": true,
+   "findings": []
+  },
+  "plymouth": {
+   "name": "Plymouth",
+   "workday_ratio": 1.018,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "reading": {
+   "name": "Reading",
+   "workday_ratio": 1.06,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "richmond": {
+   "name": "Richmond",
+   "workday_ratio": 1.282,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "rostock": {
+   "name": "Rostock",
+   "users_split": true,
+   "findings": []
+  },
+  "rotterdam": {
+   "name": "Rotterdam",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "sagamihara": {
+   "name": "Sagamihara",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "saitama": {
+   "name": "Saitama",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "sakai": {
+   "name": "Sakai",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "salford": {
+   "name": "Salford",
+   "workday_ratio": 1.029,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "saopaulo": {
+   "name": "São Paulo",
+   "placed": 0.907,
+   "users_split": true,
+   "findings": [
+    {
+     "check": "year_gap",
+     "msg": "2018: 753 casualties on the map against a median of 13,696 in the years around it",
+     "explained": "Infosiga records deaths alone for 2015 to 2018 and injuries from 2019; São Paulo's caveats say so."
+    }
+   ]
+  },
+  "sapporo": {
+   "name": "Sapporo",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "seattle": {
+   "name": "Seattle",
+   "workday_ratio": 1.33,
+   "placed": 0.989,
+   "users_split": true,
+   "findings": []
+  },
+  "sendai": {
+   "name": "Sendai",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "sf": {
+   "name": "San Francisco",
+   "workday_ratio": 1.338,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "sheffield": {
+   "name": "Sheffield",
+   "workday_ratio": 1.031,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "shizuoka": {
+   "name": "Shizuoka",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "solingen": {
+   "name": "Solingen",
+   "users_split": true,
+   "findings": []
+  },
+  "southampton": {
+   "name": "Southampton",
+   "workday_ratio": 1.001,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "stoke": {
+   "name": "Stoke-on-Trent",
+   "workday_ratio": 1.024,
+   "placed": 1,
+   "users_split": true,
+   "findings": [
+    {
+     "check": "year_gap",
+     "msg": "2022: 130 casualties on the map against a median of 377 in the years around it",
+     "explained": "A gap in the police records for 2021 to 2023 (2022 about a third of 2024's injuries), noted in Stoke-on-Trent's caveats."
+    }
+   ]
+  },
+  "stuttgart": {
+   "name": "Stuttgart",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "sunderland": {
+   "name": "Sunderland",
+   "workday_ratio": 1.017,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "swansea": {
+   "name": "Swansea",
+   "workday_ratio": 1.032,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "sydney": {
+   "name": "Sydney",
+   "workday_ratio": 2.649,
+   "placed": 1,
+   "users_split": false,
+   "findings": [
+    {
+     "check": "workday_ratio",
+     "msg": "workday population is 2.65 times residents (plausible: 0.85 to 1.75)",
+     "explained": "The City of Sydney is the central business district's council only (about 250,000 residents), so its workday population is far above its residents."
+    }
+   ]
+  },
+  "taipei": {
+   "name": "Taipei",
+   "placed": 0.997,
+   "users_split": true,
+   "findings": []
+  },
+  "tallinn": {
+   "name": "Tallinn",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "tampere": {
+   "name": "Tampere",
+   "placed": 0.886,
+   "users_split": true,
+   "findings": []
+  },
+  "thehague": {
+   "name": "The Hague",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "tilburg": {
+   "name": "Tilburg",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "tokyo": {
+   "name": "Tokyo",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "toronto": {
+   "name": "Toronto",
+   "workday_ratio": 1.037,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "turku": {
+   "name": "Turku",
+   "placed": 0.821,
+   "users_split": true,
+   "findings": []
+  },
+  "utrecht": {
+   "name": "Utrecht",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "vantaa": {
+   "name": "Vantaa",
+   "placed": 0.972,
+   "users_split": true,
+   "findings": []
+  },
+  "vienna": {
+   "name": "Vienna",
+   "placed": 1,
+   "users_split": false,
+   "findings": []
+  },
+  "virginiabeach": {
+   "name": "Virginia Beach",
+   "workday_ratio": 0.964,
+   "placed": 0.996,
+   "users_split": true,
+   "findings": []
+  },
+  "wellington": {
+   "name": "Wellington",
+   "workday_ratio": 1.117,
+   "placed": 1,
+   "users_split": false,
+   "findings": []
+  },
+  "wiesbaden": {
+   "name": "Wiesbaden",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "winterthur": {
+   "name": "Winterthur",
+   "users_split": true,
+   "findings": []
+  },
+  "wolverhampton": {
+   "name": "Wolverhampton",
+   "workday_ratio": 1.015,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "wuppertal": {
+   "name": "Wuppertal",
+   "placed": 0.886,
+   "users_split": true,
+   "findings": []
+  },
+  "wurzburg": {
+   "name": "Würzburg",
+   "users_split": true,
+   "findings": []
+  },
+  "yokohama": {
+   "name": "Yokohama",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "york": {
+   "name": "York",
+   "workday_ratio": 1.021,
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  },
+  "zurich": {
+   "name": "Zurich",
+   "placed": 1,
+   "users_split": true,
+   "findings": []
+  }
+ }
+}

@@ -64,7 +64,7 @@ def build(cfg: dict, people: pd.DataFrame, severities: list[str], zones: gpd.Geo
         "schema": SCHEMA_VERSION, "slug": slug, "years": years, "users": USERS, "severities": severities, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": us.ACS_YEAR, "when": ACS},
                        {"key": "walk", "label": "Walking to work", "per": 1_000, "year": us.ACS_YEAR, "when": ACS, "user": "Pedestrian"},
-                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": lyear, "when": f"LODES {lyear} jobs with {ACS} residents"}],
+                       {"key": "w", "label": "Workday population", "per": 10_000, "year": lyear, "when": f"LODES {lyear} jobs with {ACS} residents"}],
         "traffic": [{"key": "t", "label": "Motor traffic", "unit": "vehicle-km", "per": 100}],
         "counted_roads": hpms.COUNTED,
         "levels": [{"key": "areas", "label": label, "file": "areas.geojson", "roads": {"t": "counted"},

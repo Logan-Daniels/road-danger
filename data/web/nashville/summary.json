@@ -42,24 +42,6 @@
    32,
    27
   ],
-  "Cyclist": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  "Motorcyclist": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
   "Car occupant": [
    76,
    73,
@@ -68,24 +50,6 @@
    95,
    79,
    85
-  ],
-  "Bus passenger": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  "Other": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
   ]
  },
  "recent": {
@@ -102,10 +66,6 @@
    2025
   ],
   "Pedestrian": 29.8,
-  "Cyclist": 0,
-  "Motorcyclist": 0,
-  "Car occupant": 70.2,
-  "Bus passenger": 0,
-  "Other": 0
+  "Car occupant": 70.2
  }
 }

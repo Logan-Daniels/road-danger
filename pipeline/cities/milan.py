@@ -21,6 +21,7 @@ from ..common.schema import SCHEMA_VERSION, dirs
 from ..common.summary import summarize
 
 SLUG, CRS, SEVS, USERS1 = "milan", 32632, ["fatal", "slight"], ["Other"]  # WGS 84 / UTM 32N
+LAST_YEAR = 2024  # see main(): 2025's deaths look provisional
 BASE = "https://dati.comune.milano.it/dataset"
 BY_MUNICIPIO = f"{BASE}/9f7bcc9c-20a4-4e48-a7cd-99b15ed11102/resource/45b317ca-710a-4a9e-b81b-f380c24d8398/download/ds177_trafficotrasporti_incidenti_stradali_persone_infortunate_mese_zona_2001-2025.csv"
 CITYWIDE = f"{BASE}/584ddc0f-419e-412e-a7ca-d90224418f06/resource/2664a1cd-fe74-436a-9114-6a265cc8eaef/download/ds175_trafficotrasporti_incidenti_stradali_persone_infortunate_mese_2001-2025.csv"
@@ -66,7 +67,10 @@ def build() -> None:
     raw.mkdir(parents=True, exist_ok=True)
     zm = pd.read_csv(fetch(BY_MUNICIPIO, raw / "ds177.csv"), sep=";")
     cw = pd.read_csv(fetch(CITYWIDE, raw / "ds175.csv"), sep=";")
-    years = sorted(int(y) for y in zm["Anno"].unique())
+    # 2025 has all twelve months and the usual injuries but 21 deaths against 43 and 38 in the two years before, which
+    # looks like a provisional count that doesn't yet include people who died later, so the series ends in 2024
+    # until the Comune revises it (DECISIONS.md, 2026-12-05)
+    years = sorted(int(y) for y in zm["Anno"].unique() if int(y) <= LAST_YEAR)
     zm["Municipio"] = zm["Municipio"].astype("string").str.replace(r"\.0$", "", regex=True)
     by = zm.groupby(["Anno", "Municipio"])[["Morti", "Feriti"]].sum()
     g = municipi(raw)
@@ -123,6 +127,7 @@ def meta(years, pop, pop_year, unassigned) -> dict:
         ],
         "attribution": "Comune di Milano (CC BY 4.0) and © OpenStreetMap contributors.",
         "caveats": [
+            "2025 is left out for now: its table has the usual injuries but half the usual deaths, which looks like a provisional count.",
             "The City's tables count the people killed and injured but not whether each was walking, cycling, riding or in a vehicle, or how badly they were hurt, so the map shows deaths and all injuries for everyone together.",
             f"The totals are the City's citywide tables; {unassigned:,} of the people killed or injured have no Municipio, so they count in the totals but not on the map.",
             "The tables by Municipio start in 2020, so the map does too. The latest year's figures may still be revised.",

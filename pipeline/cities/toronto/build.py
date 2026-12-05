@@ -79,7 +79,7 @@ def main() -> None:
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2021},
                        {"key": "walk", "label": "Walking to work", "per": 1_000, "year": 2021, "user": "Pedestrian"},
-                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2021, "when": "2021 Census residents and places of work"}],
+                       {"key": "w", "label": "Workday population", "per": 10_000, "year": 2021, "when": "2021 Census residents and places of work"}],
         "traffic": [],
         "levels": [{"key": "neighbourhoods", "label": "Neighbourhoods", "file": "areas.geojson", "roads": {},
                     "areas": {code: {"pop": [int(prof["resident"].get(code, 0)), int(prof["walk"].get(code, 0)), int(wd.get(code, 0))],

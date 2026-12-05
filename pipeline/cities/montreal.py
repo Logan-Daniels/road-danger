@@ -66,7 +66,7 @@ def main() -> None:
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": ["fatal"], "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2021},
-                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2021, "when": "2021 Census residents and places of work"}],
+                       {"key": "w", "label": "Workday population", "per": 10_000, "year": 2021, "when": "2021 Census residents and places of work"}],
         "traffic": [],
         "levels": [{"key": "arrondissements", "label": "Boroughs", "file": "areas.geojson", "roads": {},
                     "areas": {k: {"pop": [int(pop.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],

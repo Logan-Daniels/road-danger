@@ -94,7 +94,7 @@ def main() -> None:
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": POP_YEAR, "when": f"City of Melbourne estimate for {POP_YEAR}"},
-                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": jobs_year, "when": f"CLUE {jobs_year} jobs with {POP_YEAR} residents"}],
+                       {"key": "w", "label": "Workday population", "per": 10_000, "year": jobs_year, "when": f"CLUE {jobs_year} jobs with {POP_YEAR} residents"}],
         "traffic": [],
         "levels": [{"key": "areas", "label": "Small areas", "file": "areas.geojson", "roads": {},
                     "areas": {k: {"pop": [int(resident.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],

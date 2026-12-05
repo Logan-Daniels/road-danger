@@ -26,13 +26,22 @@
     "deaths": 2.2,
     "deaths_per_100k": 0.96,
     "ksi": 40,
-    "ksi_per_100k": 17.4
+    "ksi_per_100k": 17.4,
+    "deaths_per_100k_w": 0.85,
+    "ksi_per_100k_w": 15.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.118,
+    "value": 257444,
+    "year": 2022,
+    "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
+   }
   },
   {
    "slug": "adelaide",
@@ -59,13 +68,22 @@
     "deaths": 41.8,
     "deaths_per_100k": 2.8,
     "ksi": 545.8,
-    "ksi_per_100k": 36.6
+    "ksi_per_100k": 36.6,
+    "deaths_per_100k_w": 2.87,
+    "ksi_per_100k_w": 37.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.977,
+    "value": 1456525,
+    "year": 2021,
+    "when": "2021 Census place of work with June 2025 residents"
+   }
   },
   {
    "slug": "almere",
@@ -96,7 +114,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "amersfoort",
@@ -127,7 +147,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "amsterdam",
@@ -158,7 +180,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "antwerp",
@@ -191,7 +215,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "apeldoorn",
@@ -222,7 +248,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "arnhem",
@@ -253,7 +281,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "auckland",
@@ -280,13 +310,22 @@
     "deaths": 45.8,
     "deaths_per_100k": 2.77,
     "ksi": 621.2,
-    "ksi_per_100k": 37.5
+    "ksi_per_100k": 37.5,
+    "deaths_per_100k_w": 2.76,
+    "ksi_per_100k_w": 37.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.003,
+    "value": 1661925,
+    "year": 2023,
+    "when": "2023 Census residents and travel to work"
+   }
   },
   {
    "slug": "augsburg",
@@ -319,7 +358,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "austin",
@@ -346,13 +387,22 @@
     "deaths": 100,
     "deaths_per_100k": 10.4,
     "ksi": 535.4,
-    "ksi_per_100k": 55.7
+    "ksi_per_100k": 55.7,
+    "deaths_per_100k_w": 7.54,
+    "ksi_per_100k_w": 40.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.379,
+    "value": 1326238,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "barcelona",
@@ -385,7 +435,9 @@
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "basel",
@@ -418,7 +470,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "berlin",
@@ -451,7 +505,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "bern",
@@ -484,7 +540,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "bielefeld",
@@ -517,7 +575,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "birmingham",
@@ -544,13 +604,22 @@
     "deaths": 24,
     "deaths_per_100k": 2.1,
     "ksi": 482.2,
-    "ksi_per_100k": 42.1
+    "ksi_per_100k": 42.1,
+    "deaths_per_100k_w": 1.98,
+    "ksi_per_100k_w": 39.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.06,
+    "value": 1213834,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "bochum",
@@ -583,7 +652,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "bogota",
@@ -614,7 +685,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "bologna",
@@ -645,7 +718,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "bonn",
@@ -678,7 +753,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "boston",
@@ -703,13 +780,21 @@
      2025
     ],
     "deaths": 13.2,
-    "deaths_per_100k": 1.95
+    "deaths_per_100k": 1.95,
+    "deaths_per_100k_w": 1.28
    },
    "fatal_days": null,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.525,
+    "value": 1030315,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "bradford",
@@ -736,13 +821,22 @@
     "deaths": 11.4,
     "deaths_per_100k": 2.09,
     "ksi": 322.1,
-    "ksi_per_100k": 58.9
+    "ksi_per_100k": 58.9,
+    "deaths_per_100k_w": 2.11,
+    "ksi_per_100k_w": 59.6
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.99,
+    "value": 540744,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "braunschweig",
@@ -775,7 +869,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "breda",
@@ -806,7 +902,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "bremen",
@@ -839,7 +937,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "brighton",
@@ -866,13 +966,22 @@
     "deaths": 2.8,
     "deaths_per_100k": 1.01,
     "ksi": 168.6,
-    "ksi_per_100k": 60.8
+    "ksi_per_100k": 60.8,
+    "deaths_per_100k_w": 1.03,
+    "ksi_per_100k_w": 62.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.98,
+    "value": 271598,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "brisbane",
@@ -899,13 +1008,22 @@
     "deaths": 26.4,
     "deaths_per_100k": 1.92,
     "ksi": 1521.8,
-    "ksi_per_100k": 110.7
+    "ksi_per_100k": 110.7,
+    "deaths_per_100k_w": 1.73,
+    "ksi_per_100k_w": 99.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.11,
+    "value": 1526758,
+    "year": 2021,
+    "when": "2021 Census place of work with June 2025 residents"
+   }
   },
   {
    "slug": "bristol",
@@ -932,13 +1050,22 @@
     "deaths": 6.4,
     "deaths_per_100k": 1.35,
     "ksi": 224.2,
-    "ksi_per_100k": 47.4
+    "ksi_per_100k": 47.4,
+    "deaths_per_100k_w": 1.28,
+    "ksi_per_100k_w": 44.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.061,
+    "value": 501427,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "brussels",
@@ -971,7 +1098,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "buenos-aires",
@@ -1004,7 +1133,9 @@
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "cardiff",
@@ -1031,13 +1162,22 @@
     "deaths": 3,
     "deaths_per_100k": 0.83,
     "ksi": 57.6,
-    "ksi_per_100k": 15.9
+    "ksi_per_100k": 15.9,
+    "deaths_per_100k_w": 0.74,
+    "ksi_per_100k_w": 14.2
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.116,
+    "value": 404388,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "charleroi",
@@ -1070,7 +1210,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "chemnitz",
@@ -1103,7 +1245,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "chiba",
@@ -1134,7 +1278,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "chicago",
@@ -1161,13 +1307,22 @@
     "deaths": 135.8,
     "deaths_per_100k": 4.94,
     "ksi": 2237.4,
-    "ksi_per_100k": 81.5
+    "ksi_per_100k": 81.5,
+    "deaths_per_100k_w": 4.51,
+    "ksi_per_100k_w": 74.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.096,
+    "value": 3009204,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "christchurch",
@@ -1194,13 +1349,22 @@
     "deaths": 9.8,
     "deaths_per_100k": 2.5,
     "ksi": 139.2,
-    "ksi_per_100k": 35.6
+    "ksi_per_100k": 35.6,
+    "deaths_per_100k_w": 2.37,
+    "ksi_per_100k_w": 33.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.056,
+    "value": 413307,
+    "year": 2023,
+    "when": "2023 Census residents and travel to work"
+   }
   },
   {
    "slug": "cologne",
@@ -1233,7 +1397,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "coventry",
@@ -1260,13 +1426,22 @@
     "deaths": 4.2,
     "deaths_per_100k": 1.22,
     "ksi": 93.2,
-    "ksi_per_100k": 27
+    "ksi_per_100k": 27,
+    "deaths_per_100k_w": 1.18,
+    "ksi_per_100k_w": 26.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.034,
+    "value": 357011,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "dc",
@@ -1293,13 +1468,22 @@
     "deaths": 39.6,
     "deaths_per_100k": 5.74,
     "ksi": 405.2,
-    "ksi_per_100k": 58.8
+    "ksi_per_100k": 58.8,
+    "deaths_per_100k_w": 3.85,
+    "ksi_per_100k_w": 39.4
    },
    "fatal_days": null,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.491,
+    "value": 1027824,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "denver",
@@ -1326,13 +1510,22 @@
     "deaths": 50.6,
     "deaths_per_100k": 7.07,
     "ksi": 502.8,
-    "ksi_per_100k": 70.3
+    "ksi_per_100k": 70.3,
+    "deaths_per_100k_w": 5.64,
+    "ksi_per_100k_w": 56
    },
    "fatal_days": null,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.254,
+    "value": 897470,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "derby",
@@ -1359,13 +1552,22 @@
     "deaths": 3.8,
     "deaths_per_100k": 1.45,
     "ksi": 117.4,
-    "ksi_per_100k": 44.9
+    "ksi_per_100k": 44.9,
+    "deaths_per_100k_w": 1.39,
+    "ksi_per_100k_w": 42.9
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.046,
+    "value": 273457,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "dortmund",
@@ -1398,7 +1600,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "dresden",
@@ -1431,7 +1635,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "duisburg",
@@ -1464,7 +1670,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "dundee",
@@ -1491,13 +1699,22 @@
     "deaths": 1,
     "deaths_per_100k": 0.67,
     "ksi": 48.8,
-    "ksi_per_100k": 32.9
+    "ksi_per_100k": 32.9,
+    "deaths_per_100k_w": 0.58,
+    "ksi_per_100k_w": 28.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.153,
+    "value": 171051,
+    "year": 2022,
+    "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
+   }
   },
   {
    "slug": "dusseldorf",
@@ -1530,7 +1747,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "edinburgh",
@@ -1557,13 +1776,22 @@
     "deaths": 5.6,
     "deaths_per_100k": 1.05,
     "ksi": 158.8,
-    "ksi_per_100k": 29.9
+    "ksi_per_100k": 29.9,
+    "deaths_per_100k_w": 0.94,
+    "ksi_per_100k_w": 26.8
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.117,
+    "value": 593471,
+    "year": 2022,
+    "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
+   }
   },
   {
    "slug": "edmonton",
@@ -1596,7 +1824,9 @@
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "eindhoven",
@@ -1627,7 +1857,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "enschede",
@@ -1658,7 +1890,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "erfurt",
@@ -1691,7 +1925,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "espoo",
@@ -1724,7 +1960,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "essen",
@@ -1757,7 +1995,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "frankfurt",
@@ -1790,7 +2030,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "freiburg",
@@ -1823,7 +2065,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "fukuoka",
@@ -1854,7 +2098,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "gelsenkirchen",
@@ -1887,7 +2133,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "geneva",
@@ -1920,7 +2168,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "ghent",
@@ -1953,7 +2203,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "glasgow",
@@ -1980,13 +2232,22 @@
     "deaths": 9.6,
     "deaths_per_100k": 1.47,
     "ksi": 240,
-    "ksi_per_100k": 36.7
+    "ksi_per_100k": 36.7,
+    "deaths_per_100k_w": 1.3,
+    "ksi_per_100k_w": 32.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.129,
+    "value": 738803,
+    "year": 2022,
+    "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
+   }
   },
   {
    "slug": "goldcoast",
@@ -2013,13 +2274,22 @@
     "deaths": 18.2,
     "deaths_per_100k": 2.63,
     "ksi": 815.8,
-    "ksi_per_100k": 118
+    "ksi_per_100k": 118,
+    "deaths_per_100k_w": 2.76,
+    "ksi_per_100k_w": 123.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.956,
+    "value": 660487,
+    "year": 2021,
+    "when": "2021 Census place of work with June 2025 residents"
+   }
   },
   {
    "slug": "groningen",
@@ -2050,7 +2320,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "guadalajara",
@@ -2081,7 +2353,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": "scene"
+   "fatal_rule": "scene",
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "haarlem",
@@ -2112,7 +2386,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "halle",
@@ -2145,7 +2421,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "hamburg",
@@ -2178,7 +2456,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "hamm",
@@ -2211,7 +2491,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "hanover",
@@ -2244,7 +2526,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "helsinki",
@@ -2277,7 +2561,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "herne",
@@ -2310,7 +2596,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "hiroshima",
@@ -2341,7 +2629,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "hongkong",
@@ -2372,7 +2662,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "hull",
@@ -2399,13 +2691,22 @@
     "deaths": 6.4,
     "deaths_per_100k": 2.4,
     "ksi": 145.4,
-    "ksi_per_100k": 54.5
+    "ksi_per_100k": 54.5,
+    "deaths_per_100k_w": 2.28,
+    "ksi_per_100k_w": 51.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.053,
+    "value": 281181,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "ingolstadt",
@@ -2438,7 +2739,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "jyvaskyla",
@@ -2471,7 +2774,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "karlsruhe",
@@ -2504,7 +2809,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "kassel",
@@ -2537,7 +2844,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "kawasaki",
@@ -2568,7 +2877,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "kiel",
@@ -2601,7 +2912,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "kitakyushu",
@@ -2632,7 +2945,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "kobe",
@@ -2663,7 +2978,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "krefeld",
@@ -2696,7 +3013,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "kumamoto",
@@ -2727,7 +3046,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "kuopio",
@@ -2760,7 +3081,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "kyoto",
@@ -2791,7 +3114,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "lahti",
@@ -2824,7 +3149,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "leeds",
@@ -2851,13 +3178,22 @@
     "deaths": 17.4,
     "deaths_per_100k": 2.14,
     "ksi": 484.7,
-    "ksi_per_100k": 59.7
+    "ksi_per_100k": 59.7,
+    "deaths_per_100k_w": 2,
+    "ksi_per_100k_w": 55.6
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.073,
+    "value": 871049,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "leicester",
@@ -2884,13 +3220,22 @@
     "deaths": 4.6,
     "deaths_per_100k": 1.25,
     "ksi": 125.6,
-    "ksi_per_100k": 34.1
+    "ksi_per_100k": 34.1,
+    "deaths_per_100k_w": 1.16,
+    "ksi_per_100k_w": 31.6
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.078,
+    "value": 397468,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "leipzig",
@@ -2923,7 +3268,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "leverkusen",
@@ -2956,7 +3303,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "liege",
@@ -2989,7 +3338,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "liverpool",
@@ -3016,13 +3367,22 @@
     "deaths": 7.4,
     "deaths_per_100k": 1.52,
     "ksi": 268.9,
-    "ksi_per_100k": 55.3
+    "ksi_per_100k": 55.3,
+    "deaths_per_100k_w": 1.4,
+    "ksi_per_100k_w": 51
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.084,
+    "value": 527063,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "ljubljana",
@@ -3055,7 +3415,9 @@
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "london",
@@ -3082,13 +3444,22 @@
     "deaths": 97.2,
     "deaths_per_100k": 1.1,
     "ksi": 3797.2,
-    "ksi_per_100k": 43.2
+    "ksi_per_100k": 43.2,
+    "deaths_per_100k_w": 1.04,
+    "ksi_per_100k_w": 40.6
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.062,
+    "value": 9341199,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "lubeck",
@@ -3121,7 +3492,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "luton",
@@ -3148,13 +3521,22 @@
     "deaths": 2.8,
     "deaths_per_100k": 1.24,
     "ksi": 75.8,
-    "ksi_per_100k": 33.6
+    "ksi_per_100k": 33.6,
+    "deaths_per_100k_w": 1.24,
+    "ksi_per_100k_w": 33.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.004,
+    "value": 226121,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "lyon",
@@ -3168,26 +3550,35 @@
    "population": 519127,
    "years": [
     2019,
-    2024
+    2025
    ],
    "map": true,
    "links": false,
    "ksi_group": null,
    "recent": {
     "years": [
-     2020,
-     2024
+     2021,
+     2025
     ],
-    "deaths": 9.6,
-    "deaths_per_100k": 1.85,
-    "ksi": 134.8,
-    "ksi_per_100k": 26
+    "deaths": 11.2,
+    "deaths_per_100k": 2.16,
+    "ksi": 138,
+    "ksi_per_100k": 26.6,
+    "deaths_per_100k_w": 1.8,
+    "ksi_per_100k_w": 22.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.202,
+    "value": 623902,
+    "year": 2022,
+    "when": "INSEE 2022 census home-to-work flows"
+   }
   },
   {
    "slug": "madrid",
@@ -3220,7 +3611,9 @@
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "magdeburg",
@@ -3253,7 +3646,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "mainz",
@@ -3286,7 +3681,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "manchester",
@@ -3313,13 +3710,22 @@
     "deaths": 11.8,
     "deaths_per_100k": 2.14,
     "ksi": 233.4,
-    "ksi_per_100k": 42.3
+    "ksi_per_100k": 42.3,
+    "deaths_per_100k_w": 1.76,
+    "ksi_per_100k_w": 34.9
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.211,
+    "value": 668636,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "mannheim",
@@ -3352,7 +3758,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "marseille",
@@ -3366,26 +3774,35 @@
    "population": 886040,
    "years": [
     2019,
-    2024
+    2025
    ],
    "map": true,
    "links": false,
    "ksi_group": null,
    "recent": {
     "years": [
-     2020,
-     2024
+     2021,
+     2025
     ],
-    "deaths": 27.2,
-    "deaths_per_100k": 3.07,
-    "ksi": 305.8,
-    "ksi_per_100k": 34.5
+    "deaths": 29.2,
+    "deaths_per_100k": 3.3,
+    "ksi": 304.2,
+    "ksi_per_100k": 34.3,
+    "deaths_per_100k_w": 3.17,
+    "ksi_per_100k_w": 33
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.04,
+    "value": 921296,
+    "year": 2022,
+    "when": "INSEE 2022 census home-to-work flows"
+   }
   },
   {
    "slug": "melbourne",
@@ -3412,13 +3829,22 @@
     "deaths": 4.4,
     "deaths_per_100k": 2.48,
     "ksi": 239.4,
-    "ksi_per_100k": 134.9
+    "ksi_per_100k": 134.9,
+    "deaths_per_100k_w": 0.73,
+    "ksi_per_100k_w": 39.6
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 3.409,
+    "value": 604684,
+    "year": 2024,
+    "when": "CLUE 2024 jobs with 2023 residents"
+   }
   },
   {
    "slug": "mexicocity",
@@ -3449,7 +3875,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": "scene"
+   "fatal_rule": "scene",
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "milan",
@@ -3463,24 +3891,26 @@
    "population": 1399079,
    "years": [
     2020,
-    2025
+    2024
    ],
    "map": true,
    "links": false,
    "ksi_group": null,
    "recent": {
     "years": [
-     2021,
-     2025
+     2020,
+     2024
     ],
-    "deaths": 35,
-    "deaths_per_100k": 2.5
+    "deaths": 36.6,
+    "deaths_per_100k": 2.62
    },
    "fatal_days": null,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "miltonkeynes",
@@ -3507,13 +3937,22 @@
     "deaths": 5.6,
     "deaths_per_100k": 1.95,
     "ksi": 66.2,
-    "ksi_per_100k": 23.1
+    "ksi_per_100k": 23.1,
+    "deaths_per_100k_w": 1.83,
+    "ksi_per_100k_w": 21.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.065,
+    "value": 305828,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "monchengladbach",
@@ -3546,7 +3985,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "monterrey",
@@ -3577,7 +4018,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": "scene"
+   "fatal_rule": "scene",
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "montreal",
@@ -3602,13 +4045,21 @@
      2021
     ],
     "deaths": 24.4,
-    "deaths_per_100k": 1.38
+    "deaths_per_100k": 1.38,
+    "deaths_per_100k_w": 1.29
    },
    "fatal_days": null,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.076,
+    "value": 1897234,
+    "year": 2021,
+    "when": "2021 Census residents and places of work"
+   }
   },
   {
    "slug": "mulheim",
@@ -3641,7 +4092,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "munich",
@@ -3674,7 +4127,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "munster",
@@ -3707,7 +4162,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "nagoya",
@@ -3738,7 +4195,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "nashville",
@@ -3763,13 +4222,21 @@
      2025
     ],
     "deaths": 124.2,
-    "deaths_per_100k": 18.01
+    "deaths_per_100k": 18.01,
+    "deaths_per_100k_w": 13.6
    },
    "fatal_days": null,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.324,
+    "value": 913066,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "newcastle",
@@ -3796,13 +4263,22 @@
     "deaths": 5,
     "deaths_per_100k": 1.67,
     "ksi": 104.4,
-    "ksi_per_100k": 34.8
+    "ksi_per_100k": 34.8,
+    "deaths_per_100k_w": 1.41,
+    "ksi_per_100k_w": 29.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.18,
+    "value": 354204,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "newport",
@@ -3829,13 +4305,22 @@
     "deaths": 3.6,
     "deaths_per_100k": 2.26,
     "ksi": 70.7,
-    "ksi_per_100k": 44.3
+    "ksi_per_100k": 44.3,
+    "deaths_per_100k_w": 2.13,
+    "ksi_per_100k_w": 41.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.061,
+    "value": 169401,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "niigata",
@@ -3866,7 +4351,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "nijmegen",
@@ -3897,7 +4384,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "norfolk",
@@ -3924,13 +4413,22 @@
     "deaths": 22.4,
     "deaths_per_100k": 9.41,
     "ksi": 201.6,
-    "ksi_per_100k": 84.7
+    "ksi_per_100k": 84.7,
+    "deaths_per_100k_w": 8.07,
+    "ksi_per_100k_w": 72.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.166,
+    "value": 277457,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "nottingham",
@@ -3957,13 +4455,22 @@
     "deaths": 5.6,
     "deaths_per_100k": 1.73,
     "ksi": 179.6,
-    "ksi_per_100k": 55.5
+    "ksi_per_100k": 55.5,
+    "deaths_per_100k_w": 1.48,
+    "ksi_per_100k_w": 47.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.167,
+    "value": 377743,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "nuremberg",
@@ -3996,7 +4503,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "nyc",
@@ -4021,13 +4530,21 @@
      2025
     ],
     "deaths": 272.8,
-    "deaths_per_100k": 3.1
+    "deaths_per_100k": 3.1,
+    "deaths_per_100k_w": 2.86
    },
    "fatal_days": null,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.084,
+    "value": 9545637,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "oberhausen",
@@ -4060,7 +4577,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "okayama",
@@ -4091,7 +4610,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "osaka",
@@ -4122,7 +4643,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "ottawa",
@@ -4149,13 +4672,22 @@
     "deaths": 24.2,
     "deaths_per_100k": 2.38,
     "ksi": 149.2,
-    "ksi_per_100k": 14.7
+    "ksi_per_100k": 14.7,
+    "deaths_per_100k_w": 2.29,
+    "ksi_per_100k_w": 14.1
    },
    "fatal_days": null,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.04,
+    "value": 1058189,
+    "year": 2021,
+    "when": "2021 Census residents and places of work"
+   }
   },
   {
    "slug": "oulu",
@@ -4188,7 +4720,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "paris",
@@ -4202,26 +4736,35 @@
    "population": 2103778,
    "years": [
     2019,
-    2024
+    2025
    ],
    "map": true,
    "links": false,
    "ksi_group": null,
    "recent": {
     "years": [
-     2020,
-     2024
+     2021,
+     2025
     ],
-    "deaths": 38.4,
-    "deaths_per_100k": 1.83,
-    "ksi": 397.8,
-    "ksi_per_100k": 18.9
+    "deaths": 35.8,
+    "deaths_per_100k": 1.7,
+    "ksi": 403.4,
+    "ksi_per_100k": 19.2,
+    "deaths_per_100k_w": 1.22,
+    "ksi_per_100k_w": 13.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.399,
+    "value": 2942886,
+    "year": 2022,
+    "when": "INSEE 2022 census home-to-work flows"
+   }
   },
   {
    "slug": "perth",
@@ -4248,13 +4791,22 @@
     "deaths": 67.4,
     "deaths_per_100k": 2.75,
     "ksi": 1051,
-    "ksi_per_100k": 42.8
+    "ksi_per_100k": 42.8,
+    "deaths_per_100k_w": 2.85,
+    "ksi_per_100k_w": 44.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.965,
+    "value": 2366037,
+    "year": 2021,
+    "when": "2021 Census place of work with June 2025 residents"
+   }
   },
   {
    "slug": "philadelphia",
@@ -4281,13 +4833,22 @@
     "deaths": 129.4,
     "deaths_per_100k": 8.07,
     "ksi": 546,
-    "ksi_per_100k": 34
+    "ksi_per_100k": 34,
+    "deaths_per_100k_w": 7.69,
+    "ksi_per_100k_w": 32.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.049,
+    "value": 1682866,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "pittsburgh",
@@ -4314,13 +4875,22 @@
     "deaths": 21.8,
     "deaths_per_100k": 7.2,
     "ksi": 157.6,
-    "ksi_per_100k": 52
+    "ksi_per_100k": 52,
+    "deaths_per_100k_w": 4.69,
+    "ksi_per_100k_w": 33.9
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.535,
+    "value": 464985,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "plymouth",
@@ -4347,13 +4917,22 @@
     "deaths": 3.6,
     "deaths_per_100k": 1.36,
     "ksi": 72.8,
-    "ksi_per_100k": 27.5
+    "ksi_per_100k": 27.5,
+    "deaths_per_100k_w": 1.34,
+    "ksi_per_100k_w": 27
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.018,
+    "value": 269371,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "reading",
@@ -4380,13 +4959,22 @@
     "deaths": 2.2,
     "deaths_per_100k": 1.26,
     "ksi": 46.4,
-    "ksi_per_100k": 26.6
+    "ksi_per_100k": 26.6,
+    "deaths_per_100k_w": 1.19,
+    "ksi_per_100k_w": 25.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.06,
+    "value": 184638,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "richmond",
@@ -4413,13 +5001,22 @@
     "deaths": 24.2,
     "deaths_per_100k": 10.68,
     "ksi": 270.6,
-    "ksi_per_100k": 119.4
+    "ksi_per_100k": 119.4,
+    "deaths_per_100k_w": 8.33,
+    "ksi_per_100k_w": 93.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.282,
+    "value": 290523,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "rostock",
@@ -4452,7 +5049,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "rotterdam",
@@ -4483,7 +5082,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "sagamihara",
@@ -4514,7 +5115,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "saitama",
@@ -4545,7 +5148,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "sakai",
@@ -4576,7 +5181,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "salford",
@@ -4603,13 +5210,22 @@
     "deaths": 6,
     "deaths_per_100k": 2.22,
     "ksi": 101,
-    "ksi_per_100k": 37.4
+    "ksi_per_100k": 37.4,
+    "deaths_per_100k_w": 2.16,
+    "ksi_per_100k_w": 36.3
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.029,
+    "value": 277859,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "saopaulo",
@@ -4642,7 +5258,9 @@
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "sapporo",
@@ -4673,7 +5291,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "seattle",
@@ -4700,13 +5320,22 @@
     "deaths": 29.6,
     "deaths_per_100k": 4.02,
     "ksi": 268.6,
-    "ksi_per_100k": 36.4
+    "ksi_per_100k": 36.4,
+    "deaths_per_100k_w": 3.02,
+    "ksi_per_100k_w": 27.4
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.33,
+    "value": 980587,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "sendai",
@@ -4737,7 +5366,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "sf",
@@ -4764,13 +5395,22 @@
     "deaths": 31.8,
     "deaths_per_100k": 3.64,
     "ksi": 298.4,
-    "ksi_per_100k": 34.1
+    "ksi_per_100k": 34.1,
+    "deaths_per_100k_w": 2.72,
+    "ksi_per_100k_w": 25.5
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.338,
+    "value": 1169598,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "sheffield",
@@ -4797,13 +5437,22 @@
     "deaths": 11.4,
     "deaths_per_100k": 2.05,
     "ksi": 288.3,
-    "ksi_per_100k": 51.8
+    "ksi_per_100k": 51.8,
+    "deaths_per_100k_w": 1.99,
+    "ksi_per_100k_w": 50.3
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.031,
+    "value": 573731,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "shizuoka",
@@ -4834,7 +5483,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "solingen",
@@ -4867,7 +5518,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "southampton",
@@ -4894,13 +5547,22 @@
     "deaths": 1.8,
     "deaths_per_100k": 0.72,
     "ksi": 103.6,
-    "ksi_per_100k": 41.6
+    "ksi_per_100k": 41.6,
+    "deaths_per_100k_w": 0.72,
+    "ksi_per_100k_w": 41.6
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.001,
+    "value": 249197,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "stoke",
@@ -4927,13 +5589,22 @@
     "deaths": 5.6,
     "deaths_per_100k": 2.17,
     "ksi": 60.4,
-    "ksi_per_100k": 23.4
+    "ksi_per_100k": 23.4,
+    "deaths_per_100k_w": 2.12,
+    "ksi_per_100k_w": 22.8
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.024,
+    "value": 264681,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "stuttgart",
@@ -4966,7 +5637,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "sunderland",
@@ -4993,13 +5666,22 @@
     "deaths": 6,
     "deaths_per_100k": 2.19,
     "ksi": 79.6,
-    "ksi_per_100k": 29
+    "ksi_per_100k": 29,
+    "deaths_per_100k_w": 2.15,
+    "ksi_per_100k_w": 28.6
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.017,
+    "value": 278731,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "swansea",
@@ -5026,13 +5708,22 @@
     "deaths": 3.2,
     "deaths_per_100k": 1.34,
     "ksi": 35,
-    "ksi_per_100k": 14.7
+    "ksi_per_100k": 14.7,
+    "deaths_per_100k_w": 1.3,
+    "ksi_per_100k_w": 14.2
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.032,
+    "value": 246149,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "sydney",
@@ -5059,13 +5750,57 @@
     "deaths": 4.4,
     "deaths_per_100k": 1.77,
     "ksi": 119,
-    "ksi_per_100k": 47.8
+    "ksi_per_100k": 47.8,
+    "deaths_per_100k_w": 0.67,
+    "ksi_per_100k_w": 18.1
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 2.649,
+    "value": 658853,
+    "year": 2021,
+    "when": "2021 Census place of work with June 2025 residents"
+   }
+  },
+  {
+   "slug": "taipei",
+   "name": "Taipei",
+   "country": "Taiwan",
+   "country_code": "TW",
+   "centre": [
+    25.0375,
+    121.5637
+   ],
+   "population": 2418872,
+   "years": [
+    2016,
+    2024
+   ],
+   "map": true,
+   "links": false,
+   "ksi_group": null,
+   "recent": {
+    "years": [
+     2020,
+     2024
+    ],
+    "deaths": 85.8,
+    "deaths_per_100k": 3.55,
+    "ksi": 85.8,
+    "ksi_per_100k": 3.5
+   },
+   "fatal_days": 30,
+   "serious": false,
+   "unit": "people",
+   "totals_unit": "people",
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "tallinn",
@@ -5078,7 +5813,7 @@
    ],
    "population": 456518,
    "years": [
-    2011,
+    2012,
     2025
    ],
    "map": true,
@@ -5096,7 +5831,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "tampere",
@@ -5129,7 +5866,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "thehague",
@@ -5160,7 +5899,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "tilburg",
@@ -5191,7 +5932,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "tokyo",
@@ -5222,7 +5965,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "toronto",
@@ -5247,13 +5992,21 @@
      2025
     ],
     "deaths": 49.2,
-    "deaths_per_100k": 1.76
+    "deaths_per_100k": 1.76,
+    "deaths_per_100k_w": 1.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.037,
+    "value": 2899019,
+    "year": 2021,
+    "when": "2021 Census residents and places of work"
+   }
   },
   {
    "slug": "turku",
@@ -5286,7 +6039,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "utrecht",
@@ -5317,7 +6072,9 @@
    "serious": false,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "vantaa",
@@ -5350,7 +6107,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "vienna",
@@ -5381,7 +6140,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "virginiabeach",
@@ -5408,13 +6169,22 @@
     "deaths": 30.2,
     "deaths_per_100k": 6.57,
     "ksi": 243,
-    "ksi_per_100k": 52.9
+    "ksi_per_100k": 52.9,
+    "deaths_per_100k_w": 6.82,
+    "ksi_per_100k_w": 54.9
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.964,
+    "value": 442737,
+    "year": 2023,
+    "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
+   }
   },
   {
    "slug": "wellington",
@@ -5441,13 +6211,22 @@
     "deaths": 3.8,
     "deaths_per_100k": 1.87,
     "ksi": 61.2,
-    "ksi_per_100k": 30.2
+    "ksi_per_100k": 30.2,
+    "deaths_per_100k_w": 1.68,
+    "ksi_per_100k_w": 27
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.117,
+    "value": 226365,
+    "year": 2023,
+    "when": "2023 Census residents and travel to work"
+   }
   },
   {
    "slug": "wiesbaden",
@@ -5480,7 +6259,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "collisions",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "winterthur",
@@ -5513,7 +6294,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "wolverhampton",
@@ -5540,13 +6323,22 @@
     "deaths": 3.6,
     "deaths_per_100k": 1.37,
     "ksi": 83.4,
-    "ksi_per_100k": 31.6
+    "ksi_per_100k": 31.6,
+    "deaths_per_100k_w": 1.35,
+    "ksi_per_100k_w": 31.2
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.015,
+    "value": 267647,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "wuppertal",
@@ -5579,7 +6371,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "wurzburg",
@@ -5612,7 +6406,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "yokohama",
@@ -5643,7 +6439,9 @@
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   },
   {
    "slug": "york",
@@ -5670,13 +6468,22 @@
     "deaths": 3.2,
     "deaths_per_100k": 1.58,
     "ksi": 69.5,
-    "ksi_per_100k": 34.3
+    "ksi_per_100k": 34.3,
+    "deaths_per_100k_w": 1.54,
+    "ksi_per_100k_w": 33.6
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.021,
+    "value": 207122,
+    "year": 2011,
+    "when": "2011 Census"
+   }
   },
   {
    "slug": "zurich",
@@ -5709,7 +6516,9 @@
    "serious": true,
    "unit": "collisions",
    "totals_unit": "people",
-   "fatal_rule": null
+   "fatal_rule": null,
+   "denom": "r",
+   "workday": null
   }
  ]
 }

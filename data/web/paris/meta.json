@@ -22,7 +22,7 @@
  },
  "years": [
   2019,
-  2024
+  2025
  ],
  "definitions": {
   "fatal": "Killed: died within 30 days of the accident",
@@ -58,7 +58,7 @@
  "match": "Accidents placed in the arrondissement their coordinates fall in (within 100 m of an edge)",
  "sources": [
   {
-   "name": "ONISR, Bases de données annuelles des accidents corporels de la circulation routière (BAAC), 2019 to 2024",
+   "name": "ONISR, Bases de données annuelles des accidents corporels de la circulation routière (BAAC), 2019 to 2025",
    "url": "https://www.data.gouv.fr/datasets/53698f4ca3a729239d2036df/",
    "licence": "Licence Ouverte / Open Licence (Etalab)"
   },

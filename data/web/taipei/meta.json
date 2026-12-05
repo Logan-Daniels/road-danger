@@ -23,7 +23,7 @@
  },
  "years": [
   2016,
-  2025
+  2024
  ],
  "definitions": {
   "fatal": "Died within 30 days of the accident (within 24 hours, or 2 to 30 days later)",
@@ -78,6 +78,7 @@
  "caveats": [
   "Taipei's records don't separate serious from slight injuries, so its map's serious category is empty and every injury counts as slight.",
   "Passengers are recorded without their vehicle, so they count under Other, whatever they were riding in.",
-  "There are no citywide traffic counts on the same basis, so the map has residents only."
+  "There are no citywide traffic counts on the same basis, so the map has residents only.",
+  "The 2025 file lists only the first party in each accident, not everyone involved, so it can't count the people hurt; the series ends in 2024."
  ]
 }

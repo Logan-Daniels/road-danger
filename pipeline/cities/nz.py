@@ -101,7 +101,7 @@ def build(slug: str) -> None:
     data = {
         "schema": SCHEMA_VERSION, "slug": slug, "years": years, "users": USERS, "severities": SEVERITIES, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2023},
-                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2023, "when": "2023 Census residents and travel to work"}],
+                       {"key": "w", "label": "Workday population", "per": 10_000, "year": 2023, "when": "2023 Census residents and travel to work"}],
         "traffic": [],
         "levels": [{"key": "sa2", "label": "Neighbourhoods", "file": "areas.geojson", "roads": {},
                     "areas": {k: {"pop": [int(res.get(k, 0)), int(round(wd.get(k, 0)))], "c": counts[k]} for k in codes}}],

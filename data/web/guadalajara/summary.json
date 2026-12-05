@@ -61,22 +61,6 @@
    39,
    55,
    46
-  ],
-  "Bus passenger": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  "Other": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
   ]
  },
  "recent": {
@@ -95,8 +79,6 @@
   "Pedestrian": 30.7,
   "Cyclist": 4,
   "Motorcyclist": 36.7,
-  "Car occupant": 28.6,
-  "Bus passenger": 0,
-  "Other": 0
+  "Car occupant": 28.6
  }
 }

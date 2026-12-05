@@ -90,18 +90,6 @@
    2,
    4
   ],
-  "Bus passenger": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
   "Other": [
    0,
    0,
@@ -132,7 +120,6 @@
   "Cyclist": 42.5,
   "Motorcyclist": 12.5,
   "Car occupant": 37.5,
-  "Bus passenger": 0,
   "Other": 0
  }
 }

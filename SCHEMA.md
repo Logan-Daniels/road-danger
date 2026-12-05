@@ -57,6 +57,7 @@ The data behind the area map. Present only where located records allow a map.
 
 - `values` (optional): the cost to society of each casualty, for the cost view. `null` where there's no official figure.
 - `population`: the population exposures, in the order of each area's `pop` array. A rate is casualties a year ÷ population × `per`. `user` (optional) is the road-user group the measure suits, which the page selects with it (walking to work suits pedestrians). `when` (optional) names the source period where it isn't a census year, such as "2019 to 2023 American Community Survey".
+- Population keys: `r` residents; `w` workday population, one definition everywhere: residents, minus employed residents, plus the people who work in the area (so people working from home count where they live); `walk` people walking to work (`user: Pedestrian`); `d` daytime population, which also moves students (Tokyo only, not used as workday population). `pipeline.index` prefers `w` for a city's rates and the page opens its map on `w` where it exists.
 - `traffic`: the traffic exposures. Each area has one yearly series per key. A rate is casualties ÷ traffic (millions of km) × `per`, so `per: 100` means per 100 million km. Rates use only the years in which the area had counted traffic, for both casualties and traffic (`exposure.matched_years`).
 - `levels[].roads`: for each traffic key, `counted` compares the traffic with casualties on counted roads (array `m`), and `all` compares it with casualties on all roads (array `c`), for traffic estimates that cover every road.
 - `areas[id].c`: casualties on all roads, a flat array laid out year × road user × severity: the value for year `y`, user `u` and severity `s` is at `(y * U + u) * S + s`.
@@ -83,3 +84,11 @@ City totals for the comparison view, one value per year in `years`: `deaths`, `d
 ## `data/web/cities.json`
 
 The list the city switcher reads, built by `pipeline/index.py` from every city's `meta.json` and `summary.json`: slug, name, country and code, centre, population, years, whether there's a map or links, the KSI group, and the recent averages.
+
+## `cities.json`
+
+Written by `pipeline/index.py` from every city's files: `slug`, `name`, `country`, `country_code`, `centre`, `population` (headline residents), `years`, `map`, `links`, `ksi_group`, `recent` (latest five years: `deaths`, `deaths_per_100k` per resident, and where the city has workday population `deaths_per_100k_w`, plus `ksi` and `ksi_per_100k`, `ksi_per_100k_w` for STATS19 cities), `fatal_days`, `serious`, `unit`, `totals_unit`, `fatal_rule`, `denom` (`w` where the city has workday population, else `r`) and `workday` (null, or `ratio` of workday population to residents over the map's areas, `value` = headline residents times `ratio`, `year` and `when` of its source).
+
+## `audit.json`
+
+Written by `pipeline/audit.py`: the thresholds, and for each city its workday ratio, the share of the headline's deaths placed on its map (`placed`), whether its source splits road users (`users_split`) and its findings, each with a `check`, a message and, where it is explained, the reason.

@@ -23,7 +23,7 @@
  },
  "years": [
   2020,
-  2025
+  2024
  ],
  "definitions": {
   "fatal": "Killed in a road accident, as the City's statistics record it",
@@ -74,6 +74,7 @@
  ],
  "attribution": "Comune di Milano (CC BY 4.0) and © OpenStreetMap contributors.",
  "caveats": [
+  "2025 is left out for now: its table has the usual injuries but half the usual deaths, which looks like a provisional count.",
   "The City's tables count the people killed and injured but not whether each was walking, cycling, riding or in a vehicle, or how badly they were hurt, so the map shows deaths and all injuries for everyone together.",
   "The totals are the City's citywide tables; 437 of the people killed or injured have no Municipio, so they count in the totals but not on the map.",
   "The tables by Municipio start in 2020, so the map does too. The latest year's figures may still be revised.",

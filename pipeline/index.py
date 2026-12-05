@@ -8,17 +8,57 @@ import json
 
 from .common.export import write_json
 from .common.schema import SCHEMA_VERSION, WEB
+from .tidy import tidy
 
 
-# Cities built by another session and not yet committed (see PROGRESS.md); listed here so they stay off the site until
-# their owner commits them. Remove a slug once its builder and data are committed.
-HOLD = {"taipei"}
+# Cities built but not yet published; listed here so they stay off the site. (Taipei was held here from run 48 until
+# Logan approved publishing it on 5 December 2026.)
+HOLD: set[str] = set()
+
+
+def workday(d, population: int) -> dict | None:
+    """The city's workday population, where its map has one (population key "w": residents, minus employed residents,
+    plus the people who work in the area; see SCHEMA.md). The census or survey gives the ratio of workday population to
+    residents over the map's areas; applied to the city's headline residents, it gives a workday population on the same
+    footing as the per-resident rates (DECISIONS.md, 2026-12-05)."""
+    if not (d / "map.json").exists():
+        return None
+    m = json.loads((d / "map.json").read_text(encoding="utf-8"))
+    keys = [p["key"] for p in m["population"]]
+    if "w" not in keys or "r" not in keys:
+        return None
+    iw, ir = keys.index("w"), keys.index("r")
+    areas = m["levels"][0]["areas"].values()
+    w, r = sum(a["pop"][iw] for a in areas), sum(a["pop"][ir] for a in areas)
+    if r <= 0 or w <= 0:
+        return None
+    entry = m["population"][iw]
+    return {"ratio": round(w / r, 3), "value": int(round(population * w / r)), "year": entry.get("year"),
+            "when": entry.get("when") or f"{entry.get('year')} Census"}
+
+
+def per_workday(s: dict, wd: dict) -> dict:
+    """The latest five years' deaths (and KSI) per 100,000 workday population, from the yearly totals."""
+    years = s["years"]
+    window = [i for i, y in enumerate(years) if s["recent"]["years"][0] <= y <= s["recent"]["years"][1]]
+    out = {"deaths_per_100k_w": round(sum(s["deaths"][i] for i in window) / len(window) / wd["value"] * 1e5, 2)}
+    if "ksi" in s and "ksi" in s["recent"]:
+        out["ksi_per_100k_w"] = round(sum(s["ksi"][i] for i in window) / len(window) / wd["value"] * 1e5, 1)
+    return out
+
 
 def main() -> None:
+    for d in sorted(p for p in WEB.iterdir() if p.is_dir() and p.name not in HOLD):
+        dropped = tidy(d.name)  # road-user groups the source doesn't separate (pipeline/tidy.py)
+        if dropped:
+            print(f"tidy {d.name}: dropped {', '.join(dropped)}")
     cities = []
     for d in sorted(p for p in WEB.iterdir() if (p / "meta.json").exists() and (p / "summary.json").exists() and p.name not in HOLD):
         meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
         s = json.loads((d / "summary.json").read_text(encoding="utf-8"))
+        wd = workday(d, meta["population"]["value"])
+        if wd:
+            s["recent"] = {**s["recent"], **per_workday(s, wd)}
         cities.append({
             "slug": meta["slug"], "name": meta["name"], "country": meta["country"], "country_code": meta["country_code"],
             "centre": meta["centre"], "population": meta["population"]["value"], "years": meta["years"],
@@ -32,6 +72,9 @@ def main() -> None:
             # whether the totals and headline count fatal collisions rather than people killed (no count of people is
             # published), and deaths counted only at the scene rather than within a period
             "totals_unit": meta.get("totals", "people"), "fatal_rule": meta["definitions"].get("fatal_rule"),
+            # the denominator the page uses by default: workday population where the city has one ("w"), else residents
+            # ("r"); `workday` holds its ratio to residents, its value and its source year (null where there is none)
+            "denom": "w" if wd else "r", "workday": wd,
         })
     write_json(WEB / "cities.json", {"schema": SCHEMA_VERSION, "cities": cities}, pretty=True)
     print(f"cities.json: {len(cities)} cities: {', '.join(c['name'] for c in cities)}")

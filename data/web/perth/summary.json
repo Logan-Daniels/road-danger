@@ -54,20 +54,6 @@
    38,
    32,
    36
-  ],
-  "Bus passenger": [
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  "Other": [
-   0,
-   0,
-   0,
-   0,
-   0
   ]
  },
  "recent": {
@@ -88,9 +74,7 @@
   "Pedestrian": 21.4,
   "Cyclist": 1.5,
   "Motorcyclist": 30.9,
-  "Car occupant": 46.3,
-  "Bus passenger": 0,
-  "Other": 0
+  "Car occupant": 46.3
  },
  "ksi": [
   1005,

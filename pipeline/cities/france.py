@@ -173,7 +173,7 @@ def build(slug: str) -> None:
     data = {
         "schema": SCHEMA_VERSION, "slug": slug, "years": YEARS, "users": USERS, "severities": SEVERITIES, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": None, "when": "latest INSEE legal population"},
-                       {"key": "wd", "label": "Workday population", "per": 10_000, "year": 2022, "when": "INSEE 2022 census home-to-work flows"}],
+                       {"key": "w", "label": "Workday population", "per": 10_000, "year": 2022, "when": "INSEE 2022 census home-to-work flows"}],
         "traffic": traffic,
         **({"counted_roads": "roads with the City of Paris's permanent traffic counters (its main roads and the Boulevard Périphérique)"} if traffic else {}),
         "levels": [{"key": "arrondissements", "label": "Arrondissements", "file": "areas.geojson", "roads": roads,

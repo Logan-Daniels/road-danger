@@ -37,7 +37,8 @@ CITIES = {
     "brighton": {"name": "Brighton and Hove", "lad": "E06000043", "nation": "England", "centre": [50.8225, -0.1372], "council": "Brighton & Hove City Council"},
     "hull": {"name": "Hull", "lad": "E06000010", "nation": "England", "centre": [53.7676, -0.3274], "council": "Hull City Council"},
     "plymouth": {"name": "Plymouth", "lad": "E06000026", "nation": "England", "centre": [50.3755, -4.1427], "council": "Plymouth City Council"},
-    "stoke": {"name": "Stoke-on-Trent", "lad": "E06000021", "nation": "England", "centre": [53.0027, -2.1794], "council": "Stoke-on-Trent City Council"},
+    "stoke": {"name": "Stoke-on-Trent", "lad": "E06000021", "nation": "England", "centre": [53.0027, -2.1794], "council": "Stoke-on-Trent City Council",
+              "note": "The police records for Stoke-on-Trent hold far fewer injuries in 2021 to 2023 than in the years around them (2022 about a third of 2024's), which looks like a gap in reporting rather than safer roads, so injury rates for those years run low; its deaths look complete."},
     "wolverhampton": {"name": "Wolverhampton", "lad": "E08000031", "nation": "England", "centre": [52.5862, -2.1288], "council": "City of Wolverhampton Council"},
     "derby": {"name": "Derby", "lad": "E06000015", "nation": "England", "centre": [52.9225, -1.4746], "council": "Derby City Council"},
     "southampton": {"name": "Southampton", "lad": "E06000045", "nation": "England", "centre": [50.9097, -1.4044], "council": "Southampton City Council"},
@@ -215,7 +216,7 @@ def meta(slug: str, cfg: dict, years: list[int], n: int, resident: int) -> dict:
                                        "licence": "Open Government Licence v3.0"}],
         "attribution": ("Contains public sector information licensed under the Open Government Licence v3.0: DfT and ONS. "
                         "Contains National Statistics and OS data, Crown copyright and database right."),
-        "caveats": stats19.CAVEATS,
+        "caveats": stats19.CAVEATS + ([cfg["note"]] if cfg.get("note") else []),  # a city's own note, where it has one
     }
 
 
