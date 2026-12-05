@@ -17,6 +17,7 @@ import pandas as pd
 import requests
 
 from ..common.export import flat_counts, report, write_areas, write_json
+from ..common import estat
 from ..common.schema import ROOT, SCHEMA_VERSION, SEVERITIES, USERS, dirs
 from ..common.summary import summarize
 from .tokyo import BROWSER, NPA, NPA_PAGE, kind
@@ -252,12 +253,14 @@ def build(slug: str) -> None:
     p = casualties(d, cfg["pref"])
     years = list(range(START, LAST + 1))
     counts = flat_counts(p, "id", codes, years, USERS, SEVS)
+    w = estat.workday_areas(pd.Series([res.get(k, 0) for k in codes], index=codes))  # None without an e-Stat key
     data = {
         "schema": SCHEMA_VERSION, "slug": slug, "years": years, "users": USERS, "severities": SEVS, "values": None,
-        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2026, "when": f"city population estimate, {cfg['pop_when']}"}],
+        "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2026, "when": f"city population estimate, {cfg['pop_when']}"}]
+                      + ([estat.WORKDAY_ENTRY] if w is not None else []),
         "traffic": [],
         "levels": [{"key": "wards", "label": "Wards", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(res.get(k, 0))], "c": counts[k]} for k in codes}}],
+                    "areas": {k: {"pop": [int(res.get(k, 0))] + ([int(w[k])] if w is not None else []), "c": counts[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)

@@ -2,7 +2,7 @@
  "cities": 177,
  "countries": 23,
  "mapped": 176,
- "workday": 136,
+ "workday": 157,
  "road_by_road": 32,
  "people_mapped": 3872863,
  "collisions_mapped": 895999,
@@ -12,9 +12,9 @@
   2025
  ],
  "stretches": 4286,
- "sources": 170,
- "python_lines": 10986,
- "modules": 89,
+ "sources": 171,
+ "python_lines": 11097,
+ "modules": 90,
  "builders": 47,
  "audit": {
   "cities_checked": 177,

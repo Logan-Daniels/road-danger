@@ -18,6 +18,7 @@ import pandas as pd
 import requests
 
 from ..common.export import flat_counts, report, write_areas, write_json
+from ..common import estat
 from ..common.schema import SCHEMA_VERSION, SEVERITIES, USERS, dirs
 from ..common.summary import summarize
 
@@ -105,10 +106,11 @@ def build() -> None:
     data = {
         "schema": SCHEMA_VERSION, "slug": SLUG, "years": years, "users": USERS, "severities": SEVS, "values": None,
         "population": [{"key": "r", "label": "Residents", "per": 10_000, "year": 2026, "when": "TMG population estimate, 1 September 2026"},
-                       {"key": "d", "label": "Daytime population", "per": 10_000, "year": 2020, "when": "TMG daytime population, 2020"}],
+                       {"key": "d", "label": "Daytime population", "per": 10_000, "year": 2020, "when": "TMG daytime population, 2020"}]
+                      + ([estat.WORKDAY_ENTRY] if (w := estat.workday_areas(pd.Series([res.get(k, 0) for k in codes], index=codes))) is not None else []),
         "traffic": [],
         "levels": [{"key": "wards", "label": "Wards", "file": "areas.geojson", "roads": {},
-                    "areas": {k: {"pop": [int(res.get(k, 0)), int(wd.get(k, 0))], "c": counts[k]} for k in codes}}],
+                    "areas": {k: {"pop": [int(res.get(k, 0)), int(wd.get(k, 0))] + ([int(w[k])] if w is not None else []), "c": counts[k]} for k in codes}}],
         "extras": {},
     }
     write_json(web / "map.json", data)

@@ -13,10 +13,10 @@ Charleroi,Belgium,2020-2024,7.2,30 days,fatal collisions,204205,3.53,,,,,residen
 Ghent,Belgium,2020-2024,8.4,30 days,fatal collisions,269299,3.12,,,,,residents,37.8,,16.7,-7.4,2022-2024 against 2019-2021
 Liège,Belgium,2020-2024,6.8,30 days,fatal collisions,195659,3.48,,,,,residents,16.9,,20.6,38.9,2022-2024 against 2019-2021
 São Paulo,Brazil,2021-2025,922.8,30 days,people killed,11451999,8.06,,,,,residents,27.4,,36.1,12.9,2021-2025 against 2016-2020
-Edmonton,Canada,2019-2023,16,not stated,people killed,1128811,1.42,,,,,residents,26.9,,23.8,20,2021-2023 against 2018-2020
-Montréal,Canada,2017-2021,24.4,not stated,people killed,1762949,1.38,1896933,1.076,2021 Census residents and places of work,1.29,workday population,,,66.4,8.9,2017-2021 against 2012-2016
-Ottawa,Canada,2018-2022,24.2,not stated,people killed,1017449,2.38,1058147,1.04,2021 Census residents and places of work,2.29,workday population,14.7,14.1,,-11.7,2018-2022 against 2013-2017
-Toronto,Canada,2021-2025,49.2,30 days,people killed,2794356,1.76,2897747,1.037,2021 Census residents and places of work,1.7,workday population,,,53.3,-20.9,2021-2025 against 2016-2020
+Edmonton,Canada,2019-2023,16,not stated,people killed,1128811,1.42,1155902,1.024,the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown),1.38,workday population,26.9,26.3,23.8,20,2021-2023 against 2018-2020
+Montréal,Canada,2017-2021,24.4,not stated,people killed,1762949,1.38,2034443,1.154,the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown),1.2,workday population,,,66.4,8.9,2017-2021 against 2012-2016
+Ottawa,Canada,2018-2022,24.2,not stated,people killed,1017449,2.38,1093758,1.075,the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown),2.21,workday population,14.7,13.6,,-11.7,2018-2022 against 2013-2017
+Toronto,Canada,2021-2025,49.2,30 days,people killed,2794356,1.76,3048642,1.091,the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown),1.61,workday population,,,53.3,-20.9,2021-2025 against 2016-2020
 Bogotá,Colombia,2021-2025,536.6,30 days,people killed,8034649,6.68,,,,,residents,,,37.8,10.4,2021-2025 against 2016-2020
 Tallinn,Estonia,2021-2025,6,30 days,people killed,456518,1.31,,,,,residents,,,50,-18.9,2021-2025 against 2016-2020
 Espoo,Finland,2020-2024,2.8,30 days,people killed,300175,0.93,280664,0.935,"Paavo 2024: residents, minus employed residents, plus jobs",1,workday population,3.3,3.5,0,-17.6,2020-2024 against 2015-2019
@@ -80,26 +80,26 @@ Würzburg,Germany,2021-2025,2.6,30 days,people killed,133258,1.95,174435,1.309,"
 Hong Kong,Hong Kong,2021-2025,93.2,30 days,people killed,7497800,1.24,,,,,residents,,,56.9,-1.8,2023-2025 against 2020-2022
 Bologna,Italy,2020-2024,16.2,not stated,people killed,392791,4.12,,,,,residents,,,17.3,25,2022-2024 against 2019-2021
 Milan,Italy,2020-2024,36.6,not stated,people killed,1399079,2.62,,,,,residents,,,,,
-Chiba,Japan,2021-2025,18.4,24 hours,people killed,994846,1.85,,,,,residents,,,45.7,0,2023-2025 against 2020-2022
-Fukuoka,Japan,2021-2025,17.6,24 hours,people killed,1662793,1.06,,,,,residents,,,42,55,2023-2025 against 2020-2022
-Hiroshima,Japan,2021-2025,18.8,24 hours,people killed,1171915,1.6,,,,,residents,,,36.2,-5.2,2023-2025 against 2020-2022
-Kawasaki,Japan,2021-2025,19.4,24 hours,people killed,1559571,1.24,,,,,residents,,,41.2,8.8,2023-2025 against 2020-2022
-Kitakyushu,Japan,2021-2025,15.8,24 hours,people killed,903592,1.75,,,,,residents,,,50.6,-25.9,2023-2025 against 2020-2022
-Kobe,Japan,2021-2025,26.2,24 hours,people killed,1494997,1.75,,,,,residents,,,36.6,-9.9,2023-2025 against 2020-2022
-Kumamoto,Japan,2021-2025,12.4,24 hours,people killed,730882,1.7,,,,,residents,,,38.7,25.8,2023-2025 against 2020-2022
-Kyoto,Japan,2021-2025,21.4,24 hours,people killed,1430062,1.5,,,,,residents,,,33.6,18,2023-2025 against 2020-2022
-Nagoya,Japan,2021-2025,31,24 hours,people killed,2354205,1.32,,,,,residents,,,39.4,3.1,2023-2025 against 2020-2022
-Niigata,Japan,2021-2025,12,24 hours,people killed,759139,1.58,,,,,residents,,,48.3,-13.2,2023-2025 against 2020-2022
-Okayama,Japan,2021-2025,17,24 hours,people killed,707387,2.4,,,,,residents,,,29.4,-30.6,2023-2025 against 2020-2022
-Osaka,Japan,2021-2025,43.6,24 hours,people killed,2817490,1.55,,,,,residents,,,34.4,4.8,2023-2025 against 2020-2022
-Sagamihara,Japan,2021-2025,10.8,24 hours,people killed,718908,1.5,,,,,residents,,,37,-24.3,2023-2025 against 2020-2022
-Saitama,Japan,2021-2025,12.4,24 hours,people killed,1344865,0.92,,,,,residents,,,40.3,0,2023-2025 against 2020-2022
-Sakai,Japan,2021-2025,14.6,24 hours,people killed,802648,1.82,,,,,residents,,,31.5,-13.3,2023-2025 against 2020-2022
-Sapporo,Japan,2021-2025,21.8,24 hours,people killed,1961996,1.11,,,,,residents,,,48.6,-12.2,2023-2025 against 2020-2022
-Sendai,Japan,2021-2025,11.4,24 hours,people killed,1096146,1.04,,,,,residents,,,43.9,34.5,2023-2025 against 2020-2022
-Shizuoka,Japan,2021-2025,15,24 hours,people killed,658781,2.28,,,,,residents,,,37.3,-19.2,2023-2025 against 2020-2022
-Tokyo,Japan,2021-2025,98,24 hours,people killed,9991053,0.98,,,,,residents,,,41,-0.3,2023-2025 against 2020-2022
-Yokohama,Japan,2021-2025,42.8,24 hours,people killed,3753462,1.14,,,,,residents,,,42.1,-5.1,2023-2025 against 2020-2022
+Chiba,Japan,2021-2025,18.4,24 hours,people killed,994846,1.85,961021,0.966,the 2020 Census's employed people by place of work,1.91,workday population,,,45.7,0,2023-2025 against 2020-2022
+Fukuoka,Japan,2021-2025,17.6,24 hours,people killed,1662793,1.06,1792491,1.078,the 2020 Census's employed people by place of work,0.98,workday population,,,42,55,2023-2025 against 2020-2022
+Hiroshima,Japan,2021-2025,18.8,24 hours,people killed,1171915,1.6,1177775,1.005,the 2020 Census's employed people by place of work,1.6,workday population,,,36.2,-5.2,2023-2025 against 2020-2022
+Kawasaki,Japan,2021-2025,19.4,24 hours,people killed,1559571,1.24,1334993,0.856,the 2020 Census's employed people by place of work,1.45,workday population,,,41.2,8.8,2023-2025 against 2020-2022
+Kitakyushu,Japan,2021-2025,15.8,24 hours,people killed,903592,1.75,918049,1.016,the 2020 Census's employed people by place of work,1.72,workday population,,,50.6,-25.9,2023-2025 against 2020-2022
+Kobe,Japan,2021-2025,26.2,24 hours,people killed,1494997,1.75,1515927,1.014,the 2020 Census's employed people by place of work,1.73,workday population,,,36.6,-9.9,2023-2025 against 2020-2022
+Kumamoto,Japan,2021-2025,12.4,24 hours,people killed,730882,1.7,727958,0.996,the 2020 Census's employed people by place of work,1.7,workday population,,,38.7,25.8,2023-2025 against 2020-2022
+Kyoto,Japan,2021-2025,21.4,24 hours,people killed,1430062,1.5,1508715,1.055,the 2020 Census's employed people by place of work,1.42,workday population,,,33.6,18,2023-2025 against 2020-2022
+Nagoya,Japan,2021-2025,31,24 hours,people killed,2354205,1.32,2573146,1.093,the 2020 Census's employed people by place of work,1.2,workday population,,,39.4,3.1,2023-2025 against 2020-2022
+Niigata,Japan,2021-2025,12,24 hours,people killed,759139,1.58,760657,1.002,the 2020 Census's employed people by place of work,1.58,workday population,,,48.3,-13.2,2023-2025 against 2020-2022
+Okayama,Japan,2021-2025,17,24 hours,people killed,707387,2.4,720120,1.018,the 2020 Census's employed people by place of work,2.36,workday population,,,29.4,-30.6,2023-2025 against 2020-2022
+Osaka,Japan,2021-2025,43.6,24 hours,people killed,2817490,1.55,3696547,1.312,the 2020 Census's employed people by place of work,1.18,workday population,,,34.4,4.8,2023-2025 against 2020-2022
+Sagamihara,Japan,2021-2025,10.8,24 hours,people killed,718908,1.5,622574,0.866,the 2020 Census's employed people by place of work,1.73,workday population,,,37,-24.3,2023-2025 against 2020-2022
+Saitama,Japan,2021-2025,12.4,24 hours,people killed,1344865,0.92,1227862,0.913,the 2020 Census's employed people by place of work,1.01,workday population,,,40.3,0,2023-2025 against 2020-2022
+Sakai,Japan,2021-2025,14.6,24 hours,people killed,802648,1.82,757700,0.944,the 2020 Census's employed people by place of work,1.93,workday population,,,31.5,-13.3,2023-2025 against 2020-2022
+Sapporo,Japan,2021-2025,21.8,24 hours,people killed,1961996,1.11,1956110,0.997,the 2020 Census's employed people by place of work,1.11,workday population,,,48.6,-12.2,2023-2025 against 2020-2022
+Sendai,Japan,2021-2025,11.4,24 hours,people killed,1096146,1.04,1137800,1.038,the 2020 Census's employed people by place of work,1,workday population,,,43.9,34.5,2023-2025 against 2020-2022
+Shizuoka,Japan,2021-2025,15,24 hours,people killed,658781,2.28,671298,1.019,the 2020 Census's employed people by place of work,2.23,workday population,,,37.3,-19.2,2023-2025 against 2020-2022
+Tokyo,Japan,2021-2025,98,24 hours,people killed,9991053,0.98,12988369,1.3,the 2020 Census's employed people by place of work,0.75,workday population,,,41,-0.3,2023-2025 against 2020-2022
+Yokohama,Japan,2021-2025,42.8,24 hours,people killed,3753462,1.14,3441925,0.917,the 2020 Census's employed people by place of work,1.24,workday population,,,42.1,-5.1,2023-2025 against 2020-2022
 Guadalajara,Mexico,2019-2023,188.2,at the scene,people killed,5268642,3.57,,,,,residents,,,30.7,3.6,2021-2023 against 2018-2020
 Mexico City,Mexico,2019-2023,220,at the scene,people killed,9209944,2.39,,,,,residents,,,42.8,17.5,2021-2023 against 2018-2020
 Monterrey,Mexico,2019-2023,212.2,at the scene,people killed,5322117,3.99,,,,,residents,,,37,13.7,2021-2023 against 2018-2020

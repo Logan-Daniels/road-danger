@@ -10,42 +10,42 @@
   "url": "https://www8.cao.go.jp/koutu/kihon/keikaku9/english/pdf/part1chapter1_section2.pdf"
  },
  "denominator": {
-  "cities": 136,
-  "spearman": 0.92,
-  "moved": 25,
-  "moved_threshold": 14,
+  "cities": 157,
+  "spearman": 0.91,
+  "moved": 31,
+  "moved_threshold": 16,
   "safer": [
    [
     "Melbourne",
-    106
+    127
    ],
    [
     "Sydney",
-    71
+    88
    ],
    [
     "Boston",
-    47
+    57
    ]
   ],
   "worse": [
    [
     "Almere",
-    50
+    54
    ],
    [
-    "Solingen",
-    36
+    "Kawasaki",
+    49
    ],
    [
-    "Gelsenkirchen",
-    26
+    "Sagamihara",
+    39
    ]
   ]
  },
  "windows": {
   "cities": 53,
-  "spearman": 0.8,
+  "spearman": 0.79,
   "top10_same": 8
  },
  "definitions": {
@@ -247,7 +247,7 @@
    "tests": [
     {
      "test": "Per workday population (as on the page)",
-     "result": "1.70 against 1.04",
+     "result": "1.61 against 1.04",
      "holds": true
     },
     {

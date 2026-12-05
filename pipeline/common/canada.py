@@ -57,6 +57,17 @@ def population(table: str) -> pd.Series:
     return pd.to_numeric(df.set_index("DGUID")[col], errors="coerce").dropna()  # census tables are wide: one column each
 
 
+def population_2016(table: str = "98100002") -> pd.Series:
+    """2016 Census population by 2021 DGUID, from the same full table's 2016 column (98100002: municipalities)."""
+    raw, _, _ = dirs("ca", web=False)
+    z = fetch(get_json(WDS.format(table))["object"], raw / f"{table}-eng.zip")
+    with zipfile.ZipFile(z) as f:
+        name = next(n for n in f.namelist() if n.endswith(".csv") and "MetaData" not in n)
+        df = pd.read_csv(io.BytesIO(f.read(name)), dtype=str, encoding="utf-8-sig")
+    col = next(c for c in df.columns if "Population, 2016" in c)
+    return pd.to_numeric(df.set_index("DGUID")[col], errors="coerce").dropna()
+
+
 def city_tracts(csduid: str, cmauid: str, crs: int) -> tuple[gpd.GeoDataFrame, gpd.GeoDataFrame, int]:
     """Census tracts whose interior point lies inside a municipality, with 2021 populations, the municipality, and
     the municipality's 2021 population."""

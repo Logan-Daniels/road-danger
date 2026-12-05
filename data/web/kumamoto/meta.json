@@ -72,6 +72,11 @@
    "name": "MLIT, National Land Numerical Information: administrative areas (N03)",
    "url": "https://nlftp.mlit.go.jp/ksj/",
    "licence": "Creative Commons Attribution 4.0"
+  },
+  {
+   "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+   "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+   "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
   }
  ],
  "attribution": "National Police Agency, MLIT and the city government, licensed under CC BY 4.0 or compatible terms.",
@@ -79,6 +84,7 @@
   "Deaths count only if they happen within 24 hours of the accident, so Kumamoto's figures run below those of cities that count 30 days.",
   "Japan's open data don't separate serious from slight injuries, so every injury is counted as slight and Kumamoto isn't compared on serious injuries.",
   "Each casualty goes to a road user from the accident's first two parties; further casualties, mostly passengers, go to the first party's vehicle.",
-  "There are no citywide traffic counts on the same basis, so the map has residents only."
+  "There are no citywide traffic counts on the same basis, so the map has residents only.",
+  "Workday population is residents, minus employed residents, plus the people employed in each ward, from the 2020 Census (unknown places of work imputed); each ward's 2020 commuting is added to its current residents, and the city's rates use its 2020 ratio."
  ]
 }

@@ -2166,15 +2166,26 @@
      2025
     ],
     "deaths": 18.4,
-    "deaths_per_100k": 1.85
+    "deaths_per_100k": 1.85,
+    "deaths_per_100k_w": 1.91
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.966,
+    "value": 961021,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 0.967,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -3078,15 +3089,22 @@
     "deaths": 16,
     "deaths_per_100k": 1.42,
     "ksi": 304,
-    "ksi_per_100k": 26.9
+    "ksi_per_100k": 26.9,
+    "deaths_per_100k_w": 1.38,
+    "ksi_per_100k_w": 26.3
    },
    "fatal_days": null,
    "serious": true,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.024,
+    "value": 1155902,
+    "year": 2016,
+    "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)"
+   },
    "trend": {
     "before": [
      2018,
@@ -3581,15 +3599,26 @@
      2025
     ],
     "deaths": 17.6,
-    "deaths_per_100k": 1.06
+    "deaths_per_100k": 1.06,
+    "deaths_per_100k_w": 0.98
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.078,
+    "value": 1792491,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.076,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -4523,15 +4552,26 @@
      2025
     ],
     "deaths": 18.8,
-    "deaths_per_100k": 1.6
+    "deaths_per_100k": 1.6,
+    "deaths_per_100k_w": 1.6
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.005,
+    "value": 1177775,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.005,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -4970,15 +5010,26 @@
      2025
     ],
     "deaths": 19.4,
-    "deaths_per_100k": 1.24
+    "deaths_per_100k": 1.24,
+    "deaths_per_100k_w": 1.45
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.856,
+    "value": 1334993,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 0.858,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -5094,15 +5145,26 @@
      2025
     ],
     "deaths": 15.8,
-    "deaths_per_100k": 1.75
+    "deaths_per_100k": 1.75,
+    "deaths_per_100k_w": 1.72
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.016,
+    "value": 918049,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.017,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -5152,15 +5214,26 @@
      2025
     ],
     "deaths": 26.2,
-    "deaths_per_100k": 1.75
+    "deaths_per_100k": 1.75,
+    "deaths_per_100k_w": 1.73
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.014,
+    "value": 1515927,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.014,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -5276,15 +5349,26 @@
      2025
     ],
     "deaths": 12.4,
-    "deaths_per_100k": 1.7
+    "deaths_per_100k": 1.7,
+    "deaths_per_100k_w": 1.7
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.996,
+    "value": 727958,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 0.996,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -5401,15 +5485,26 @@
      2025
     ],
     "deaths": 21.4,
-    "deaths_per_100k": 1.5
+    "deaths_per_100k": 1.5,
+    "deaths_per_100k_w": 1.42
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.055,
+    "value": 1508715,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.056,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -6986,7 +7081,7 @@
     ],
     "deaths": 24.4,
     "deaths_per_100k": 1.38,
-    "deaths_per_100k_w": 1.29
+    "deaths_per_100k_w": 1.2
    },
    "fatal_days": null,
    "serious": false,
@@ -6995,10 +7090,15 @@
    "fatal_rule": null,
    "denom": "w",
    "workday": {
-    "ratio": 1.076,
-    "value": 1896933,
-    "year": 2021,
-    "when": "2021 Census residents and places of work"
+    "ratio": 1.154,
+    "value": 2034443,
+    "year": 2016,
+    "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)",
+    "areas": {
+     "ratio": 1.076,
+     "year": 2021,
+     "when": "2021 Census residents and places of work"
+    }
    },
    "trend": {
     "before": [
@@ -7245,15 +7345,26 @@
      2025
     ],
     "deaths": 31,
-    "deaths_per_100k": 1.32
+    "deaths_per_100k": 1.32,
+    "deaths_per_100k_w": 1.2
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.093,
+    "value": 2573146,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.092,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -7497,15 +7608,26 @@
      2025
     ],
     "deaths": 12,
-    "deaths_per_100k": 1.58
+    "deaths_per_100k": 1.58,
+    "deaths_per_100k_w": 1.58
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.002,
+    "value": 760657,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.002,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -7946,15 +8068,26 @@
      2025
     ],
     "deaths": 17,
-    "deaths_per_100k": 2.4
+    "deaths_per_100k": 2.4,
+    "deaths_per_100k_w": 2.36
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.018,
+    "value": 720120,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.018,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -8004,15 +8137,26 @@
      2025
     ],
     "deaths": 43.6,
-    "deaths_per_100k": 1.55
+    "deaths_per_100k": 1.55,
+    "deaths_per_100k_w": 1.18
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.312,
+    "value": 3696547,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.304,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -8065,8 +8209,8 @@
     "deaths_per_100k": 2.38,
     "ksi": 149.2,
     "ksi_per_100k": 14.7,
-    "deaths_per_100k_w": 2.29,
-    "ksi_per_100k_w": 14.1
+    "deaths_per_100k_w": 2.21,
+    "ksi_per_100k_w": 13.6
    },
    "fatal_days": null,
    "serious": true,
@@ -8075,10 +8219,15 @@
    "fatal_rule": null,
    "denom": "w",
    "workday": {
-    "ratio": 1.04,
-    "value": 1058147,
-    "year": 2021,
-    "when": "2021 Census residents and places of work"
+    "ratio": 1.075,
+    "value": 1093758,
+    "year": 2016,
+    "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)",
+    "areas": {
+     "ratio": 1.04,
+     "year": 2021,
+     "when": "2021 Census residents and places of work"
+    }
    },
    "trend": {
     "before": [
@@ -8769,15 +8918,26 @@
      2025
     ],
     "deaths": 10.8,
-    "deaths_per_100k": 1.5
+    "deaths_per_100k": 1.5,
+    "deaths_per_100k_w": 1.73
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.866,
+    "value": 622574,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 0.865,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -8827,15 +8987,26 @@
      2025
     ],
     "deaths": 12.4,
-    "deaths_per_100k": 0.92
+    "deaths_per_100k": 0.92,
+    "deaths_per_100k_w": 1.01
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.913,
+    "value": 1227862,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 0.914,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -8885,15 +9056,26 @@
      2025
     ],
     "deaths": 14.6,
-    "deaths_per_100k": 1.82
+    "deaths_per_100k": 1.82,
+    "deaths_per_100k_w": 1.93
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.944,
+    "value": 757700,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 0.943,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -9070,15 +9252,26 @@
      2025
     ],
     "deaths": 21.8,
-    "deaths_per_100k": 1.11
+    "deaths_per_100k": 1.11,
+    "deaths_per_100k_w": 1.11
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.997,
+    "value": 1956110,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 0.997,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -9193,15 +9386,26 @@
      2025
     ],
     "deaths": 11.4,
-    "deaths_per_100k": 1.04
+    "deaths_per_100k": 1.04,
+    "deaths_per_100k_w": 1
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.038,
+    "value": 1137800,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.038,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -9385,15 +9589,26 @@
      2025
     ],
     "deaths": 15,
-    "deaths_per_100k": 2.28
+    "deaths_per_100k": 2.28,
+    "deaths_per_100k_w": 2.23
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.019,
+    "value": 671298,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.02,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -10213,15 +10428,26 @@
      2025
     ],
     "deaths": 98,
-    "deaths_per_100k": 0.98
+    "deaths_per_100k": 0.98,
+    "deaths_per_100k_w": 0.75
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.3,
+    "value": 12988369,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 1.292,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,
@@ -10272,7 +10498,7 @@
     ],
     "deaths": 49.2,
     "deaths_per_100k": 1.76,
-    "deaths_per_100k_w": 1.7
+    "deaths_per_100k_w": 1.61
    },
    "fatal_days": 30,
    "serious": true,
@@ -10281,10 +10507,15 @@
    "fatal_rule": null,
    "denom": "w",
    "workday": {
-    "ratio": 1.037,
-    "value": 2897747,
-    "year": 2021,
-    "when": "2021 Census residents and places of work"
+    "ratio": 1.091,
+    "value": 3048642,
+    "year": 2016,
+    "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)",
+    "areas": {
+     "ratio": 1.037,
+     "year": 2021,
+     "when": "2021 Census residents and places of work"
+    }
    },
    "trend": {
     "before": [
@@ -11017,15 +11248,26 @@
      2025
     ],
     "deaths": 42.8,
-    "deaths_per_100k": 1.14
+    "deaths_per_100k": 1.14,
+    "deaths_per_100k_w": 1.24
    },
    "fatal_days": 1,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 0.917,
+    "value": 3441925,
+    "year": 2020,
+    "when": "the 2020 Census's employed people by place of work",
+    "areas": {
+     "ratio": 0.917,
+     "year": 2020,
+     "when": "2020 Census place of work, with current residents"
+    }
+   },
    "trend": {
     "before": [
      2020,

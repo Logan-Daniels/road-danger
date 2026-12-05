@@ -72,6 +72,11 @@
    "name": "dataofjapan/land, Tokyo municipal boundaries",
    "url": "https://github.com/dataofjapan/land",
    "licence": "CC BY 4.0 (GSI data)"
+  },
+  {
+   "name": "Statistics Bureau of Japan, 2020 Census, tables 0004003061 and 0004019522 (population and employed people by place of residence and of work, unknowns imputed), via the e-Stat API",
+   "url": "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004019522",
+   "licence": "Government of Japan Standard Terms of Use (compatible with CC BY 4.0)"
   }
  ],
  "attribution": "National Police Agency and Tokyo Metropolitan Government, licensed under CC BY 4.0 or compatible terms.",
@@ -80,6 +85,7 @@
   "Japan's open data don't separate serious from slight injuries, so every injury is counted as slight and Tokyo isn't compared on serious injuries.",
   "Each casualty goes to a road user from the accident's first two parties; further casualties, mostly passengers, go to the first party's vehicle.",
   "Daytime population (12,501,467 in the 23 wards) is the Tokyo Metropolitan Government's figure for 2020: residents, minus those who work or study elsewhere, plus those who come in.",
-  "There are no citywide traffic counts on the same basis, so the map has residents and daytime population only."
+  "There are no citywide traffic counts on the same basis, so the map has residents and daytime population only.",
+  "Workday population is residents, minus employed residents, plus the people employed in each ward, from the 2020 Census (unknown places of work imputed); each ward's 2020 commuting is added to its current residents, and the city's rates use its 2020 ratio."
  ]
 }

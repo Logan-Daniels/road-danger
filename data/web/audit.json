@@ -294,6 +294,7 @@
   },
   "chiba": {
    "name": "Chiba",
+   "workday_ratio": 0.966,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -428,6 +429,7 @@
   },
   "edmonton": {
    "name": "Edmonton",
+   "workday_ratio": 1.024,
    "users_split": true,
    "findings": []
   },
@@ -482,6 +484,7 @@
   },
   "fukuoka": {
    "name": "Fukuoka",
+   "workday_ratio": 1.078,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -582,6 +585,7 @@
   },
   "hiroshima": {
    "name": "Hiroshima",
+   "workday_ratio": 1.005,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -629,6 +633,7 @@
   },
   "kawasaki": {
    "name": "Kawasaki",
+   "workday_ratio": 0.856,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -642,12 +647,14 @@
   },
   "kitakyushu": {
    "name": "Kitakyushu",
+   "workday_ratio": 1.016,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "kobe": {
    "name": "Kobe",
+   "workday_ratio": 1.014,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -661,6 +668,7 @@
   },
   "kumamoto": {
    "name": "Kumamoto",
+   "workday_ratio": 0.996,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -674,6 +682,7 @@
   },
   "kyoto": {
    "name": "Kyoto",
+   "workday_ratio": 1.055,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -847,7 +856,7 @@
   },
   "montreal": {
    "name": "Montréal",
-   "workday_ratio": 1.076,
+   "workday_ratio": 1.154,
    "placed": 1.03,
    "users_split": true,
    "findings": []
@@ -874,6 +883,7 @@
   },
   "nagoya": {
    "name": "Nagoya",
+   "workday_ratio": 1.093,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -907,6 +917,7 @@
   },
   "niigata": {
    "name": "Niigata",
+   "workday_ratio": 1.002,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -955,6 +966,7 @@
   },
   "okayama": {
    "name": "Okayama",
+   "workday_ratio": 1.018,
    "placed": 1,
    "users_split": true,
    "findings": [
@@ -967,13 +979,14 @@
   },
   "osaka": {
    "name": "Osaka",
+   "workday_ratio": 1.312,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "ottawa": {
    "name": "Ottawa",
-   "workday_ratio": 1.04,
+   "workday_ratio": 1.075,
    "placed": 1,
    "users_split": false,
    "findings": []
@@ -1049,18 +1062,21 @@
   },
   "sagamihara": {
    "name": "Sagamihara",
+   "workday_ratio": 0.866,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "saitama": {
    "name": "Saitama",
+   "workday_ratio": 0.913,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "sakai": {
    "name": "Sakai",
+   "workday_ratio": 0.944,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -1106,6 +1122,7 @@
   },
   "sapporo": {
    "name": "Sapporo",
+   "workday_ratio": 0.997,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -1119,6 +1136,7 @@
   },
   "sendai": {
    "name": "Sendai",
+   "workday_ratio": 1.038,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -1139,6 +1157,7 @@
   },
   "shizuoka": {
    "name": "Shizuoka",
+   "workday_ratio": 1.019,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -1244,13 +1263,14 @@
   },
   "tokyo": {
    "name": "Tokyo",
+   "workday_ratio": 1.3,
    "placed": 1,
    "users_split": true,
    "findings": []
   },
   "toronto": {
    "name": "Toronto",
-   "workday_ratio": 1.037,
+   "workday_ratio": 1.091,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -1331,6 +1351,7 @@
   },
   "yokohama": {
    "name": "Yokohama",
+   "workday_ratio": 0.917,
    "placed": 1,
    "users_split": true,
    "findings": []

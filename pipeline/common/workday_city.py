@@ -154,6 +154,39 @@ def _ch(bfs: int) -> float:
     return float(d[(d.PERSPECTIVE == "W") & (d.GEO_COMM_WORK == bfs)].VALUE.sum() - d[(d.PERSPECTIVE == "R") & (d.GEO_COMM_RESID == bfs)].VALUE.sum())
 
 
+CA = {"toronto": "3520005", "montreal": "2466023", "ottawa": "3506008", "edmonton": "4811061"}  # census subdivisions
+CA_FLOWS = ROOT / "data" / "raw" / "ca" / "2016" / "98-400-X2016325_English_CSV_data.csv"
+CA_SOURCE = {"name": "Statistics Canada, 2016 Census, Commuting Flow from Geography of Residence to Geography of Work: Census Subdivisions (98-400-X2016325)",
+             "url": "https://www150.statcan.gc.ca/n1/en/catalogue/98-400-X2016325", "licence": "Statistics Canada Open Licence"}
+
+
+@functools.cache
+def _ca_flows() -> "pd.DataFrame | None":
+    # Statistics Canada's site refuses scripts, so the table is downloaded by hand (PROGRESS.md, Needs Logan)
+    if not CA_FLOWS.exists():
+        print(f"  {CA_FLOWS.name} isn't in data/raw/ca/2016/, so Canada keeps the 2021 Census's ratios")
+        return None
+    d = pd.read_csv(CA_FLOWS, dtype=str, encoding="utf-8-sig")
+    return pd.DataFrame({"por": d["GEO_CODE (POR)"], "pow": d["GEO_CODE (POW)"],
+                         "n": pd.to_numeric(d[next(c for c in d.columns if "Total - Sex" in c)], errors="coerce").fillna(0)})
+
+
+def _ca(csd: str) -> tuple[float, float] | None:
+    """Workers commuting in minus residents commuting out (employed people with a usual place of work, 2016), and the
+    municipality's 2016 population."""
+    d = _ca_flows()
+    if d is None:
+        return None
+    from .canada import population_2016
+    net = d[(d["pow"] == csd) & (d["por"] != csd)].n.sum() - d[(d["por"] == csd) & (d["pow"] != csd)].n.sum()
+    return float(net), float(population_2016()[f"2021A0005{csd}"])
+
+
+JP = {"sapporo": "01100", "sendai": "04100", "saitama": "11100", "chiba": "12100", "tokyo": "13100", "yokohama": "14100", "kawasaki": "14130",
+      "sagamihara": "14150", "niigata": "15100", "shizuoka": "22100", "nagoya": "23100", "kyoto": "26100", "osaka": "27100", "sakai": "27140",
+      "kobe": "28100", "okayama": "33100", "hiroshima": "34100", "kitakyushu": "40100", "fukuoka": "40130", "kumamoto": "43100"}  # 13100: the 23 wards
+
+
 def override(slug: str, population: int) -> dict | None:
     """The city's ratio of workday population to residents from a source other than its map areas, or None."""
     if slug in AU:  # the whole city's 2016 ratio, as Britain's 2011 ratios are used; the map's areas add their 2016 commuting
@@ -162,6 +195,14 @@ def override(slug: str, population: int) -> dict | None:
         net, year = _nl(NL[slug])
         return {"ratio": round(1 + net / population, 3), "year": year, "source": NL_SOURCE,
                 "when": f"Statistics Netherlands' employee jobs, December {year} (the self-employed aren't counted)"}
+    if slug in JP:
+        from . import estat
+        if (ratio := estat.city_ratio(JP[slug])) is not None:
+            return {"ratio": round(ratio, 3), "year": 2020, "source": estat.SOURCE, "when": "the 2020 Census's employed people by place of work"}
+    if slug in CA and (got := _ca(CA[slug])):
+        net, pop16 = got
+        return {"ratio": round(1 + net / pop16, 3), "year": 2016, "source": CA_SOURCE,
+                "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)"}
     if slug in CH:
         return {"ratio": round(1 + _ch(CH[slug]) / population, 3), "year": 2018, "source": CH_SOURCE,
                 "when": "the Federal Statistical Office's employed people by commune of residence and of work, 2018 (people commuting from abroad aren't counted)"}
