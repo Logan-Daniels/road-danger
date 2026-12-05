@@ -45,6 +45,8 @@ def facts(cities: list[dict]) -> dict:
         "workday": sum(1 for c in cities if c.get("denom") == "w"), "road_by_road": sum(1 for c in cities if c["links"]),
         "people_mapped": round(people), "collisions_mapped": round(collisions), "areas": areas, "years": [first, last],
         "stretches": stretches, "sources": len(sources), "python_lines": lines, "modules": len(files), "builders": len(builders),
+        # unit tests of the method, run by GitHub Actions on every push
+        "tests": sum(f.read_text(encoding="utf-8").count("\ndef test_") for f in sorted((WEB.parents[1] / "tests").glob("test_*.py"))),
         "audit": {k: audit.get(k) for k in ("cities_checked", "cities_flagged", "explained")},
     }
 

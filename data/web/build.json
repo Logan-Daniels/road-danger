@@ -13,9 +13,10 @@
  ],
  "stretches": 4393,
  "sources": 171,
- "python_lines": 11278,
- "modules": 90,
+ "python_lines": 11389,
+ "modules": 91,
  "builders": 47,
+ "tests": 8,
  "audit": {
   "cities_checked": 183,
   "cities_flagged": 0,
