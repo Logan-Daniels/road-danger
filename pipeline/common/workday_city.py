@@ -284,6 +284,45 @@ def _at(code: str) -> tuple[float, int]:
     return float(w - h), year
 
 
+IT = {"milan": ("015", "146", 1_242_123), "bologna": ("037", "006", 371_337)}  # province, municipality, 2011 census legal population
+IT_URL = "https://www.istat.it/storage/cartografia/matrici_pendolarismo/matrici_pendolarismo_2011.zip"
+IT_SOURCE = {"name": "Istat, 15th Population Census 2011, commuting matrix (matrice del pendolarismo 2011) and legal population",
+             "url": "https://www.istat.it/notizia/matrici-di-contiguita-distanza-e-pendolarismo/", "licence": "Creative Commons Attribution 4.0"}
+
+
+@functools.cache
+def _it(prov: str, com: str) -> float:
+    """Workers coming in minus residents working in another municipality or abroad, 9 October 2011, from the matrix's
+    stratum totals (record type S): the weighted estimate for people in households, the count for people in institutions."""
+    import zipfile
+    d = ROOT / "data" / "raw" / "it_pend"
+    cache = d / f"net_{prov}{com}.json"
+    if cache.exists():
+        return json.loads(cache.read_text())["net"]
+    z = d / "matrici_pendolarismo_2011.zip"
+    if not z.exists():
+        d.mkdir(parents=True, exist_ok=True)
+        r = requests.get(IT_URL, headers=BROWSER, timeout=900)
+        r.raise_for_status()
+        z.write_bytes(r.content)
+    inn = out = 0.0
+    with zipfile.ZipFile(z) as f, f.open(next(n for n in f.namelist() if n.endswith(".txt"))) as fh:
+        for raw in fh:
+            ln = raw.decode("latin-1")
+            if ln[0] != "S" or ln[15] != "2":  # stratum totals, going to work
+                continue
+            est = ln[38:50].strip()
+            n = float(est) if est and est != "ND" else float(ln[50:60].strip() or 0)
+            home = ln[4:7] == prov and ln[8:11] == com
+            work = ln[19:22] == prov and ln[23:26] == com
+            if home and ln[17] in "23":
+                out += n
+            elif work and not home and ln[17] == "2":
+                inn += n
+    cache.write_text(json.dumps({"in": round(inn), "out": round(out), "net": inn - out}))
+    return inn - out
+
+
 def override(slug: str, population: int) -> dict | None:
     """The city's ratio of workday population to residents from a source other than its map areas, or None."""
     if slug in AU:  # the whole city's 2016 ratio, as Britain's 2011 ratios are used; the map's areas add their 2016 commuting
@@ -300,6 +339,10 @@ def override(slug: str, population: int) -> dict | None:
         net, pop16 = got
         return {"ratio": round(1 + net / pop16, 3), "year": 2016, "source": CA_SOURCE,
                 "when": "the 2016 Census's commuting between municipalities (the 2021 Census fell during a lockdown)"}
+    if slug in IT:
+        prov, com, pop11 = IT[slug]
+        return {"ratio": round(1 + _it(prov, com) / pop11, 3), "year": 2011, "source": IT_SOURCE,
+                "when": "Istat's 2011 Census commuting matrix (the last before the pandemic)"}
     if slug in AT:
         net, year = _at(AT[slug])
         return {"ratio": round(1 + net / population, 3), "year": year, "source": AT_SOURCE,

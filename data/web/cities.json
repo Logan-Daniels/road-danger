@@ -1221,15 +1221,21 @@
      2024
     ],
     "deaths": 16.2,
-    "deaths_per_100k": 4.12
+    "deaths_per_100k": 4.12,
+    "deaths_per_100k_w": 3.73
    },
    "fatal_days": null,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.107,
+    "value": 434820,
+    "year": 2011,
+    "when": "Istat's 2011 Census commuting matrix (the last before the pandemic)"
+   },
    "trend": {
     "before": [
      2019,
@@ -6897,15 +6903,21 @@
      2024
     ],
     "deaths": 36.6,
-    "deaths_per_100k": 2.62
+    "deaths_per_100k": 2.62,
+    "deaths_per_100k_w": 2.13
    },
    "fatal_days": null,
    "serious": false,
    "unit": "people",
    "totals_unit": "people",
    "fatal_rule": null,
-   "denom": "r",
-   "workday": null,
+   "denom": "w",
+   "workday": {
+    "ratio": 1.227,
+    "value": 1716670,
+    "year": 2011,
+    "when": "Istat's 2011 Census commuting matrix (the last before the pandemic)"
+   },
    "trend": null,
    "shares": null
   },

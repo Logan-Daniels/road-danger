@@ -10,10 +10,10 @@
   "url": "https://www8.cao.go.jp/koutu/kihon/keikaku9/english/pdf/part1chapter1_section2.pdf"
  },
  "denominator": {
-  "cities": 164,
+  "cities": 166,
   "spearman": 0.92,
-  "moved": 33,
-  "moved_threshold": 16,
+  "moved": 31,
+  "moved_threshold": 17,
   "safer": [
    [
     "Melbourne",
