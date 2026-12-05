@@ -156,7 +156,7 @@
   },
   "bologna": {
    "name": "Bologna",
-   "workday_ratio": 1.107,
+   "workday_ratio": 1.104,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -837,7 +837,7 @@
   },
   "milan": {
    "name": "Milan",
-   "workday_ratio": 1.227,
+   "workday_ratio": 1.205,
    "placed": 0.978,
    "users_split": false,
    "findings": []

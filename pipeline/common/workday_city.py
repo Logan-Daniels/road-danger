@@ -284,43 +284,32 @@ def _at(code: str) -> tuple[float, int]:
     return float(w - h), year
 
 
-IT = {"milan": ("015", "146", 1_242_123), "bologna": ("037", "006", 371_337)}  # province, municipality, 2011 census legal population
-IT_URL = "https://www.istat.it/storage/cartografia/matrici_pendolarismo/matrici_pendolarismo_2011.zip"
-IT_SOURCE = {"name": "Istat, 15th Population Census 2011, commuting matrix (matrice del pendolarismo 2011) and legal population",
-             "url": "https://www.istat.it/notizia/matrici-di-contiguita-distanza-e-pendolarismo/", "licence": "Creative Commons Attribution 4.0"}
+IT = {"milan": "015146", "bologna": "037006"}  # Istat municipality codes
+IT_URL = "https://esploradati.istat.it/databrowser/DWL/PERMPOP/MATPEN/matrix_pendoLAVORO_2021.zip"
+IT_SOURCE = {"name": "Istat, commuting matrix for work 2021 (matrice di pendolarismo per lavoro, permanent census, from administrative records)",
+             "url": "https://www.istat.it/notizia/matrice-di-pendolarismo-per-lavoro/", "licence": "Creative Commons Attribution 4.0"}
 
 
 @functools.cache
-def _it(prov: str, com: str) -> float:
-    """Workers coming in minus residents working in another municipality or abroad, 9 October 2011, from the matrix's
-    stratum totals (record type S): the weighted estimate for people in households, the count for people in institutions."""
+def _it_matrix() -> "pd.DataFrame":
     import zipfile
-    d = ROOT / "data" / "raw" / "it_pend"
-    cache = d / f"net_{prov}{com}.json"
-    if cache.exists():
-        return json.loads(cache.read_text())["net"]
-    z = d / "matrici_pendolarismo_2011.zip"
+    z = ROOT / "data" / "raw" / "it_pend" / "matrix_pendoLAVORO_2021.zip"
     if not z.exists():
-        d.mkdir(parents=True, exist_ok=True)
+        z.parent.mkdir(parents=True, exist_ok=True)
         r = requests.get(IT_URL, headers=BROWSER, timeout=900)
         r.raise_for_status()
         z.write_bytes(r.content)
-    inn = out = 0.0
-    with zipfile.ZipFile(z) as f, f.open(next(n for n in f.namelist() if n.endswith(".txt"))) as fh:
-        for raw in fh:
-            ln = raw.decode("latin-1")
-            if ln[0] != "S" or ln[15] != "2":  # stratum totals, going to work
-                continue
-            est = ln[38:50].strip()
-            n = float(est) if est and est != "ND" else float(ln[50:60].strip() or 0)
-            home = ln[4:7] == prov and ln[8:11] == com
-            work = ln[19:22] == prov and ln[23:26] == com
-            if home and ln[17] in "23":
-                out += n
-            elif work and not home and ln[17] == "2":
-                inn += n
-    cache.write_text(json.dumps({"in": round(inn), "out": round(out), "net": inn - out}))
-    return inn - out
+    with zipfile.ZipFile(z) as f:
+        return pd.read_csv(f.open(next(n for n in f.namelist() if n.endswith(".txt"))), sep="\t", dtype=str)
+
+
+def _it(code: str) -> float:
+    """Workers coming in minus residents working in another Italian municipality, 2021, from Istat's matrix built from
+    employer, social security and tax records (so lockdowns don't affect it; work abroad isn't in it)."""
+    d = _it_matrix()
+    n = pd.to_numeric(d["Pendolari"], errors="coerce").fillna(0)
+    res, lav = d["Procom_res"].str.zfill(6), d["Procom_lav"].str.zfill(6)
+    return float(n[(lav == code) & (res != code)].sum() - n[(res == code) & (lav != code)].sum())
 
 
 EE = {"tallinn": "..Tallinn"}
@@ -380,9 +369,8 @@ def override(slug: str, population: int) -> dict | None:
         return {"ratio": round(1 + _ee(EE[slug]) / population, 3), "year": 2021, "source": EE_SOURCE,
                 "when": "Statistics Estonia's 2021 Census, employed people by place of residence and of work (a register count, so lockdowns don't affect it)"}
     if slug in IT:
-        prov, com, pop11 = IT[slug]
-        return {"ratio": round(1 + _it(prov, com) / pop11, 3), "year": 2011, "source": IT_SOURCE,
-                "when": "Istat's 2011 Census commuting matrix (the last before the pandemic)"}
+        return {"ratio": round(1 + _it(IT[slug]) / population, 3), "year": 2021, "source": IT_SOURCE,
+                "when": "Istat's 2021 commuting matrix for work, from employer and tax records (so lockdowns don't affect it)"}
     if slug in AT:
         net, year = _at(AT[slug])
         return {"ratio": round(1 + net / population, 3), "year": year, "source": AT_SOURCE,

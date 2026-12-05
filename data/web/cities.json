@@ -1224,7 +1224,7 @@
     ],
     "deaths": 16.2,
     "deaths_per_100k": 4.12,
-    "deaths_per_100k_w": 3.73
+    "deaths_per_100k_w": 3.74
    },
    "fatal_days": null,
    "serious": false,
@@ -1233,10 +1233,10 @@
    "fatal_rule": null,
    "denom": "w",
    "workday": {
-    "ratio": 1.107,
-    "value": 434820,
-    "year": 2011,
-    "when": "Istat's 2011 Census commuting matrix (the last before the pandemic)"
+    "ratio": 1.104,
+    "value": 433641,
+    "year": 2021,
+    "when": "Istat's 2021 commuting matrix for work, from employer and tax records (so lockdowns don't affect it)"
    },
    "trend": {
     "before": [
@@ -6911,7 +6911,7 @@
     ],
     "deaths": 36.6,
     "deaths_per_100k": 2.62,
-    "deaths_per_100k_w": 2.13
+    "deaths_per_100k_w": 2.17
    },
    "fatal_days": null,
    "serious": false,
@@ -6920,10 +6920,10 @@
    "fatal_rule": null,
    "denom": "w",
    "workday": {
-    "ratio": 1.227,
-    "value": 1716670,
-    "year": 2011,
-    "when": "Istat's 2011 Census commuting matrix (the last before the pandemic)"
+    "ratio": 1.205,
+    "value": 1685890,
+    "year": 2021,
+    "when": "Istat's 2021 commuting matrix for work, from employer and tax records (so lockdowns don't affect it)"
    },
    "trend": null,
    "shares": null
