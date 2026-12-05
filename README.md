@@ -21,7 +21,7 @@ Every number on the page comes from the files this pipeline writes; nothing is t
 flowchart LR
     S["Each city's sources<br/>police and city records, censuses,<br/>commuting registers, traffic counts"] --> B["Builders<br/>pipeline/cities/"]
     C["Shared loaders and maths<br/>pipeline/common/"] --> B
-    B --> W["One data contract per city<br/>data/web/&lt;slug&gt;/<br/>(SCHEMA.md)"]
+    B --> W["One data contract per city<br/>data/web/{slug}/<br/>(SCHEMA.md)"]
     W --> V["Schema check<br/>pipeline.common.validate"]
     W --> I["City index, workday rates<br/>pipeline.index"]
     I --> A["Data audit<br/>pipeline.audit"]
