@@ -38,7 +38,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.118,
-    "value": 257444,
+    "value": 257341,
     "year": 2022,
     "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
    },
@@ -94,8 +94,8 @@
     "deaths_per_100k": 2.8,
     "ksi": 545.8,
     "ksi_per_100k": 36.6,
-    "deaths_per_100k_w": 2.87,
-    "ksi_per_100k_w": 37.5
+    "deaths_per_100k_w": 2.86,
+    "ksi_per_100k_w": 37.4
    },
    "fatal_days": 30,
    "serious": true,
@@ -104,10 +104,15 @@
    "fatal_rule": null,
    "denom": "w",
    "workday": {
-    "ratio": 0.977,
-    "value": 1456525,
-    "year": 2021,
-    "when": "2021 Census place of work with June 2025 residents"
+    "ratio": 0.979,
+    "value": 1459704,
+    "year": 2016,
+    "when": "the 2016 Census",
+    "areas": {
+     "ratio": 0.977,
+     "year": 2021,
+     "when": "2021 Census place of work with June 2025 residents"
+    }
    },
    "trend": {
     "before": [
@@ -516,7 +521,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.003,
-    "value": 1661925,
+    "value": 1661386,
     "year": 2023,
     "when": "2023 Census residents and travel to work"
    },
@@ -631,7 +636,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.379,
-    "value": 1326238,
+    "value": 1326398,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -967,7 +972,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.06,
-    "value": 1213834,
+    "value": 1213614,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -1264,7 +1269,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.525,
-    "value": 1030315,
+    "value": 1030362,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -1318,7 +1323,7 @@
     "ksi": 322.1,
     "ksi_per_100k": 58.9,
     "deaths_per_100k_w": 2.11,
-    "ksi_per_100k_w": 59.6
+    "ksi_per_100k_w": 59.5
    },
    "fatal_days": 30,
    "serious": true,
@@ -1328,7 +1333,7 @@
    "denom": "w",
    "workday": {
     "ratio": 0.99,
-    "value": 540744,
+    "value": 540948,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -1570,7 +1575,7 @@
    "denom": "w",
    "workday": {
     "ratio": 0.98,
-    "value": 271598,
+    "value": 271561,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -1626,8 +1631,8 @@
     "deaths_per_100k": 1.92,
     "ksi": 1521.8,
     "ksi_per_100k": 110.7,
-    "deaths_per_100k_w": 1.73,
-    "ksi_per_100k_w": 99.7
+    "deaths_per_100k_w": 1.7,
+    "ksi_per_100k_w": 98.2
    },
    "fatal_days": 30,
    "serious": true,
@@ -1636,10 +1641,15 @@
    "fatal_rule": null,
    "denom": "w",
    "workday": {
-    "ratio": 1.11,
-    "value": 1526758,
-    "year": 2021,
-    "when": "2021 Census place of work with June 2025 residents"
+    "ratio": 1.127,
+    "value": 1549677,
+    "year": 2016,
+    "when": "the 2016 Census",
+    "areas": {
+     "ratio": 1.11,
+     "year": 2021,
+     "when": "2021 Census place of work with June 2025 residents"
+    }
    },
    "trend": {
     "before": [
@@ -1693,7 +1703,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.061,
-    "value": 501427,
+    "value": 501285,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -1879,7 +1889,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.116,
-    "value": 404388,
+    "value": 404336,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -2112,7 +2122,7 @@
     "ksi": 2237.4,
     "ksi_per_100k": 81.5,
     "deaths_per_100k_w": 4.51,
-    "ksi_per_100k_w": 74.4
+    "ksi_per_100k_w": 74.3
    },
    "fatal_days": 30,
    "serious": true,
@@ -2122,7 +2132,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.096,
-    "value": 3009204,
+    "value": 3010041,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -2189,7 +2199,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.056,
-    "value": 413307,
+    "value": 413275,
     "year": 2023,
     "when": "2023 Census residents and travel to work"
    },
@@ -2304,7 +2314,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.034,
-    "value": 357011,
+    "value": 357066,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -2371,7 +2381,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.491,
-    "value": 1027824,
+    "value": 1028112,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -2436,7 +2446,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.254,
-    "value": 897470,
+    "value": 897265,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -2492,7 +2502,7 @@
     "ksi": 117.4,
     "ksi_per_100k": 44.9,
     "deaths_per_100k_w": 1.39,
-    "ksi_per_100k_w": 42.9
+    "ksi_per_100k_w": 43
    },
    "fatal_days": 30,
    "serious": true,
@@ -2502,7 +2512,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.046,
-    "value": 273457,
+    "value": 273387,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -2746,7 +2756,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.153,
-    "value": 171051,
+    "value": 171094,
     "year": 2022,
     "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
    },
@@ -2872,7 +2882,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.117,
-    "value": 593471,
+    "value": 593540,
     "year": 2022,
     "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
    },
@@ -3619,7 +3629,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.129,
-    "value": 738803,
+    "value": 738739,
     "year": 2022,
     "when": "Scotland's Census 2022 daytime population, with mid-2020 children"
    },
@@ -3676,7 +3686,7 @@
     "ksi": 815.8,
     "ksi_per_100k": 118,
     "deaths_per_100k_w": 2.76,
-    "ksi_per_100k_w": 123.5
+    "ksi_per_100k_w": 123.6
    },
    "fatal_days": 30,
    "serious": true,
@@ -3685,10 +3695,15 @@
    "fatal_rule": null,
    "denom": "w",
    "workday": {
-    "ratio": 0.956,
-    "value": 660487,
-    "year": 2021,
-    "when": "2021 Census place of work with June 2025 residents"
+    "ratio": 0.955,
+    "value": 660125,
+    "year": 2016,
+    "when": "the 2016 Census",
+    "areas": {
+     "ratio": 0.956,
+     "year": 2021,
+     "when": "2021 Census place of work with June 2025 residents"
+    }
    },
    "trend": {
     "before": [
@@ -4382,7 +4397,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.053,
-    "value": 281181,
+    "value": 281166,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -5212,7 +5227,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.073,
-    "value": 871049,
+    "value": 871229,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -5279,7 +5294,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.078,
-    "value": 397468,
+    "value": 397320,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -5523,7 +5538,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.084,
-    "value": 527063,
+    "value": 526919,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -5650,7 +5665,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.062,
-    "value": 9341199,
+    "value": 9345388,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -5776,7 +5791,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.004,
-    "value": 226121,
+    "value": 226163,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -5832,7 +5847,7 @@
     "deaths_per_100k": 2.16,
     "ksi": 138,
     "ksi_per_100k": 26.6,
-    "deaths_per_100k_w": 1.8,
+    "deaths_per_100k_w": 1.79,
     "ksi_per_100k_w": 22.1
    },
    "fatal_days": 30,
@@ -5843,7 +5858,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.202,
-    "value": 623902,
+    "value": 623991,
     "year": 2022,
     "when": "INSEE 2022 census home-to-work flows"
    },
@@ -6077,7 +6092,7 @@
     "deaths_per_100k": 2.14,
     "ksi": 233.4,
     "ksi_per_100k": 42.3,
-    "deaths_per_100k_w": 1.76,
+    "deaths_per_100k_w": 1.77,
     "ksi_per_100k_w": 34.9
    },
    "fatal_days": 30,
@@ -6088,7 +6103,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.211,
-    "value": 668636,
+    "value": 668397,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -6214,7 +6229,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.04,
-    "value": 921296,
+    "value": 921482,
     "year": 2022,
     "when": "INSEE 2022 census home-to-work flows"
    },
@@ -6281,7 +6296,7 @@
    "denom": "w",
    "workday": {
     "ratio": 3.409,
-    "value": 604684,
+    "value": 604763,
     "year": 2024,
     "when": "CLUE 2024 jobs with 2023 residents"
    },
@@ -6440,7 +6455,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.065,
-    "value": 305828,
+    "value": 305719,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -6620,7 +6635,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.076,
-    "value": 1897234,
+    "value": 1896933,
     "year": 2021,
     "when": "2021 Census residents and places of work"
    },
@@ -6907,7 +6922,7 @@
     ],
     "deaths": 124.2,
     "deaths_per_100k": 18.01,
-    "deaths_per_100k_w": 13.6
+    "deaths_per_100k_w": 13.61
    },
    "fatal_days": null,
    "serious": false,
@@ -6917,7 +6932,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.324,
-    "value": 913066,
+    "value": 912828,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -6980,7 +6995,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.18,
-    "value": 354204,
+    "value": 354148,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -7037,7 +7052,7 @@
     "ksi": 70.7,
     "ksi_per_100k": 44.3,
     "deaths_per_100k_w": 2.13,
-    "ksi_per_100k_w": 41.7
+    "ksi_per_100k_w": 41.8
    },
    "fatal_days": 30,
    "serious": true,
@@ -7047,7 +7062,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.061,
-    "value": 169401,
+    "value": 169327,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -7219,7 +7234,7 @@
     "ksi": 201.6,
     "ksi_per_100k": 84.7,
     "deaths_per_100k_w": 8.07,
-    "ksi_per_100k_w": 72.7
+    "ksi_per_100k_w": 72.6
    },
    "fatal_days": 30,
    "serious": true,
@@ -7229,7 +7244,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.166,
-    "value": 277457,
+    "value": 277514,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -7294,7 +7309,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.167,
-    "value": 377743,
+    "value": 377679,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -7417,7 +7432,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.084,
-    "value": 9545637,
+    "value": 9543742,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -7659,7 +7674,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.04,
-    "value": 1058189,
+    "value": 1058147,
     "year": 2021,
     "when": "2021 Census residents and places of work"
    },
@@ -7774,7 +7789,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.399,
-    "value": 2942886,
+    "value": 2943185,
     "year": 2022,
     "when": "INSEE 2022 census home-to-work flows"
    },
@@ -7840,10 +7855,15 @@
    "fatal_rule": null,
    "denom": "w",
    "workday": {
-    "ratio": 0.965,
-    "value": 2366037,
-    "year": 2021,
-    "when": "2021 Census place of work with June 2025 residents"
+    "ratio": 0.964,
+    "value": 2364465,
+    "year": 2016,
+    "when": "the 2016 Census",
+    "areas": {
+     "ratio": 0.965,
+     "year": 2021,
+     "when": "2021 Census place of work with June 2025 residents"
+    }
    },
    "trend": null,
    "shares": {
@@ -7884,7 +7904,7 @@
     "ksi": 546,
     "ksi_per_100k": 34,
     "deaths_per_100k_w": 7.69,
-    "ksi_per_100k_w": 32.4
+    "ksi_per_100k_w": 32.5
    },
    "fatal_days": 30,
    "serious": true,
@@ -7894,7 +7914,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.049,
-    "value": 1682866,
+    "value": 1682383,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -7960,7 +7980,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.535,
-    "value": 464985,
+    "value": 465060,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -8026,7 +8046,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.018,
-    "value": 269371,
+    "value": 269460,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -8093,7 +8113,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.06,
-    "value": 184638,
+    "value": 184677,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -8160,7 +8180,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.282,
-    "value": 290523,
+    "value": 290514,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -8505,7 +8525,7 @@
     "ksi": 101,
     "ksi_per_100k": 37.4,
     "deaths_per_100k_w": 2.16,
-    "ksi_per_100k_w": 36.3
+    "ksi_per_100k_w": 36.4
    },
    "fatal_days": 30,
    "serious": true,
@@ -8515,7 +8535,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.029,
-    "value": 277859,
+    "value": 277751,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -8700,7 +8720,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.33,
-    "value": 980587,
+    "value": 980230,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -8823,7 +8843,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.338,
-    "value": 1169598,
+    "value": 1169365,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -8880,7 +8900,7 @@
     "ksi": 288.3,
     "ksi_per_100k": 51.8,
     "deaths_per_100k_w": 1.99,
-    "ksi_per_100k_w": 50.3
+    "ksi_per_100k_w": 50.2
    },
    "fatal_days": 30,
    "serious": true,
@@ -8890,7 +8910,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.031,
-    "value": 573731,
+    "value": 573773,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -9074,7 +9094,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.001,
-    "value": 249197,
+    "value": 249171,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -9141,7 +9161,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.024,
-    "value": 264681,
+    "value": 264567,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -9257,7 +9277,7 @@
     "ksi": 79.6,
     "ksi_per_100k": 29,
     "deaths_per_100k_w": 2.15,
-    "ksi_per_100k_w": 28.6
+    "ksi_per_100k_w": 28.5
    },
    "fatal_days": 30,
    "serious": true,
@@ -9267,7 +9287,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.017,
-    "value": 278731,
+    "value": 278833,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -9334,7 +9354,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.032,
-    "value": 246149,
+    "value": 246122,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -9390,8 +9410,8 @@
     "deaths_per_100k": 1.77,
     "ksi": 119,
     "ksi_per_100k": 47.8,
-    "deaths_per_100k_w": 0.67,
-    "ksi_per_100k_w": 18.1
+    "deaths_per_100k_w": 0.63,
+    "ksi_per_100k_w": 16.9
    },
    "fatal_days": 30,
    "serious": true,
@@ -9400,10 +9420,15 @@
    "fatal_rule": null,
    "denom": "w",
    "workday": {
-    "ratio": 2.649,
-    "value": 658853,
-    "year": 2021,
-    "when": "2021 Census place of work with June 2025 residents"
+    "ratio": 2.829,
+    "value": 703589,
+    "year": 2016,
+    "when": "the 2016 Census",
+    "areas": {
+     "ratio": 2.649,
+     "year": 2021,
+     "when": "2021 Census place of work with June 2025 residents"
+    }
    },
    "trend": {
     "before": [
@@ -9802,7 +9827,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.037,
-    "value": 2899019,
+    "value": 2897747,
     "year": 2021,
     "when": "2021 Census residents and places of work"
    },
@@ -10092,7 +10117,7 @@
    "denom": "w",
    "workday": {
     "ratio": 0.964,
-    "value": 442737,
+    "value": 442929,
     "year": 2023,
     "when": "LODES 2023 jobs with 2019 to 2023 American Community Survey residents"
    },
@@ -10157,7 +10182,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.117,
-    "value": 226365,
+    "value": 226397,
     "year": 2023,
     "when": "2023 Census residents and travel to work"
    },
@@ -10307,7 +10332,7 @@
     "deaths_per_100k": 1.37,
     "ksi": 83.4,
     "ksi_per_100k": 31.6,
-    "deaths_per_100k_w": 1.35,
+    "deaths_per_100k_w": 1.34,
     "ksi_per_100k_w": 31.2
    },
    "fatal_days": 30,
@@ -10318,7 +10343,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.015,
-    "value": 267647,
+    "value": 267683,
     "year": 2011,
     "when": "2011 Census"
    },
@@ -10550,7 +10575,7 @@
     "deaths_per_100k": 1.58,
     "ksi": 69.5,
     "ksi_per_100k": 34.3,
-    "deaths_per_100k_w": 1.54,
+    "deaths_per_100k_w": 1.55,
     "ksi_per_100k_w": 33.6
    },
    "fatal_days": 30,
@@ -10561,7 +10586,7 @@
    "denom": "w",
    "workday": {
     "ratio": 1.021,
-    "value": 207122,
+    "value": 207080,
     "year": 2011,
     "when": "2011 Census"
    },

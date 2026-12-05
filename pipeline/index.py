@@ -8,6 +8,7 @@ import json
 
 from .common.export import write_json
 from .common.schema import SCHEMA_VERSION, WEB
+from .common import workday_city
 from .tidy import tidy
 
 
@@ -17,24 +18,28 @@ HOLD: set[str] = set()
 
 
 def workday(d, population: int) -> dict | None:
-    """The city's workday population, where its map has one (population key "w": residents, minus employed residents,
-    plus the people who work in the area; see SCHEMA.md). The census or survey gives the ratio of workday population to
-    residents over the map's areas; applied to the city's headline residents, it gives a workday population on the same
-    footing as the per-resident rates (DECISIONS.md, 2026-12-05)."""
-    if not (d / "map.json").exists():
-        return None
-    m = json.loads((d / "map.json").read_text(encoding="utf-8"))
-    keys = [p["key"] for p in m["population"]]
-    if "w" not in keys or "r" not in keys:
-        return None
-    iw, ir = keys.index("w"), keys.index("r")
-    areas = m["levels"][0]["areas"].values()
-    w, r = sum(a["pop"][iw] for a in areas), sum(a["pop"][ir] for a in areas)
-    if r <= 0 or w <= 0:
-        return None
-    entry = m["population"][iw]
-    return {"ratio": round(w / r, 3), "value": int(round(population * w / r)), "year": entry.get("year"),
-            "when": entry.get("when") or f"{entry.get('year')} Census"}
+    """The city's workday population (population key "w": residents, minus employed residents, plus the people who
+    work in the area; see SCHEMA.md). The census or survey gives the ratio of workday population to residents over the
+    map's areas; applied to the city's headline residents, it gives a workday population on the same footing as the
+    per-resident rates (DECISIONS.md, 2026-12-05). Where the map's areas have only a census taken during lockdowns, the
+    whole city's ratio from the census before the pandemic replaces it (common/workday_city.py), and `areas` keeps the
+    map's own."""
+    areas = None
+    if (d / "map.json").exists():
+        m = json.loads((d / "map.json").read_text(encoding="utf-8"))
+        keys = [p["key"] for p in m["population"]]
+        if "w" in keys and "r" in keys:
+            iw, ir = keys.index("w"), keys.index("r")
+            lv = m["levels"][0]["areas"].values()
+            w, r = sum(a["pop"][iw] for a in lv), sum(a["pop"][ir] for a in lv)
+            if r > 0 and w > 0:
+                entry = m["population"][iw]
+                areas = {"ratio": round(w / r, 3), "year": entry.get("year"), "when": entry.get("when") or f"{entry.get('year')} Census"}
+    ov = workday_city.override(d.name)
+    if ov:
+        out = {"ratio": ov["ratio"], "value": int(round(population * ov["ratio"])), "year": ov["year"], "when": ov["when"]}
+        return {**out, "areas": areas} if areas else out
+    return {"ratio": areas["ratio"], "value": int(round(population * areas["ratio"])), "year": areas["year"], "when": areas["when"]} if areas else None
 
 
 def per_workday(s: dict, wd: dict) -> dict:

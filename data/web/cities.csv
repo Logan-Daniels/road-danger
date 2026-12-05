@@ -1,11 +1,11 @@
 city,country,years,deaths_a_year,deaths_counted_within,deaths_are,residents,deaths_per_100k_residents,workday_population,workday_ratio,workday_source,deaths_per_100k_workday,default_denominator,ksi_per_100k_residents,ksi_per_100k_workday,pedestrians_share_of_deaths_pct,change_in_deaths_pct,change_compares
 Buenos Aires,Argentina,2021-2025,103.4,30 days,people killed,3121707,3.31,,,,,residents,19.7,,39.7,7.3,2023-2025 against 2020-2022
-Adelaide,Australia,2021-2025,41.8,30 days,people killed,1491015,2.8,1456525,0.977,2021 Census place of work with June 2025 residents,2.87,workday population,36.6,37.5,25.4,4,2021-2025 against 2016-2020
-Brisbane,Australia,2020-2024,26.4,30 days,people killed,1375046,1.92,1526758,1.11,2021 Census place of work with June 2025 residents,1.73,workday population,110.7,99.7,,2.3,2020-2024 against 2015-2019
-Gold Coast,Australia,2020-2024,18.2,30 days,people killed,691230,2.63,660487,0.956,2021 Census place of work with June 2025 residents,2.76,workday population,118,123.5,,28.2,2020-2024 against 2015-2019
-Melbourne,Australia,2021-2025,4.4,30 days,people killed,177402,2.48,604684,3.409,CLUE 2024 jobs with 2023 residents,0.73,workday population,134.9,39.6,27.3,46.7,2021-2025 against 2016-2020
-Perth,Australia,2021-2025,67.4,30 days,fatal collisions,2452765,2.75,2366037,0.965,2021 Census place of work with June 2025 residents,2.85,workday population,42.8,44.4,21.4,,
-Sydney,Australia,2021-2025,4.4,30 days,people killed,248706,1.77,658853,2.649,2021 Census place of work with June 2025 residents,0.67,workday population,47.8,18.1,,-18.8,2023-2025 against 2020-2022
+Adelaide,Australia,2021-2025,41.8,30 days,people killed,1491015,2.8,1459704,0.979,the 2016 Census,2.86,workday population,36.6,37.4,25.4,4,2021-2025 against 2016-2020
+Brisbane,Australia,2020-2024,26.4,30 days,people killed,1375046,1.92,1549677,1.127,the 2016 Census,1.7,workday population,110.7,98.2,,2.3,2020-2024 against 2015-2019
+Gold Coast,Australia,2020-2024,18.2,30 days,people killed,691230,2.63,660125,0.955,the 2016 Census,2.76,workday population,118,123.6,,28.2,2020-2024 against 2015-2019
+Melbourne,Australia,2021-2025,4.4,30 days,people killed,177402,2.48,604763,3.409,CLUE 2024 jobs with 2023 residents,0.73,workday population,134.9,39.6,27.3,46.7,2021-2025 against 2016-2020
+Perth,Australia,2021-2025,67.4,30 days,fatal collisions,2452765,2.75,2364465,0.964,the 2016 Census,2.85,workday population,42.8,44.4,21.4,,
+Sydney,Australia,2021-2025,4.4,30 days,people killed,248706,1.77,703589,2.829,the 2016 Census,0.63,workday population,47.8,16.9,,-18.8,2023-2025 against 2020-2022
 Vienna,Austria,2020-2024,15.6,30 days,people killed,2028289,0.77,,,,,residents,,,,-4.9,2020-2024 against 2015-2019
 Antwerp,Belgium,2020-2024,12.6,30 days,fatal collisions,544027,2.32,,,,,residents,29.9,,28.6,-29.5,2022-2024 against 2019-2021
 Brussels,Belgium,2020-2024,13,30 days,people killed,1255795,1.04,,,,,residents,14.5,,39.1,-6.8,2022-2024 against 2019-2021
@@ -14,9 +14,9 @@ Ghent,Belgium,2020-2024,8.4,30 days,fatal collisions,269299,3.12,,,,,residents,3
 Liège,Belgium,2020-2024,6.8,30 days,fatal collisions,195659,3.48,,,,,residents,16.9,,20.6,38.9,2022-2024 against 2019-2021
 São Paulo,Brazil,2021-2025,922.8,30 days,people killed,11451999,8.06,,,,,residents,27.4,,36.1,12.9,2021-2025 against 2016-2020
 Edmonton,Canada,2019-2023,16,not stated,people killed,1128811,1.42,,,,,residents,26.9,,23.8,20,2021-2023 against 2018-2020
-Montréal,Canada,2017-2021,24.4,not stated,people killed,1762949,1.38,1897234,1.076,2021 Census residents and places of work,1.29,workday population,,,66.4,8.9,2017-2021 against 2012-2016
-Ottawa,Canada,2018-2022,24.2,not stated,people killed,1017449,2.38,1058189,1.04,2021 Census residents and places of work,2.29,workday population,14.7,14.1,,-11.7,2018-2022 against 2013-2017
-Toronto,Canada,2021-2025,49.2,30 days,people killed,2794356,1.76,2899019,1.037,2021 Census residents and places of work,1.7,workday population,,,53.3,-20.9,2021-2025 against 2016-2020
+Montréal,Canada,2017-2021,24.4,not stated,people killed,1762949,1.38,1896933,1.076,2021 Census residents and places of work,1.29,workday population,,,66.4,8.9,2017-2021 against 2012-2016
+Ottawa,Canada,2018-2022,24.2,not stated,people killed,1017449,2.38,1058147,1.04,2021 Census residents and places of work,2.29,workday population,14.7,14.1,,-11.7,2018-2022 against 2013-2017
+Toronto,Canada,2021-2025,49.2,30 days,people killed,2794356,1.76,2897747,1.037,2021 Census residents and places of work,1.7,workday population,,,53.3,-20.9,2021-2025 against 2016-2020
 Bogotá,Colombia,2021-2025,536.6,30 days,people killed,8034649,6.68,,,,,residents,,,37.8,10.4,2021-2025 against 2016-2020
 Tallinn,Estonia,2021-2025,6,30 days,people killed,456518,1.31,,,,,residents,,,50,-18.9,2021-2025 against 2016-2020
 Espoo,Finland,2020-2024,2.8,30 days,people killed,300175,0.93,,,,,residents,3.3,,0,-17.6,2020-2024 against 2015-2019
@@ -28,9 +28,9 @@ Oulu,Finland,2020-2024,3.8,30 days,people killed,210459,1.81,,,,,residents,6.1,,
 Tampere,Finland,2020-2024,3.4,30 days,people killed,247564,1.37,,,,,residents,5.9,,23.5,-5.6,2020-2024 against 2015-2019
 Turku,Finland,2020-2024,3,30 days,people killed,197801,1.52,,,,,residents,4.7,,40,15.4,2020-2024 against 2015-2019
 Vantaa,Finland,2020-2024,4.2,30 days,people killed,237836,1.77,,,,,residents,5.2,,28.6,40,2020-2024 against 2015-2019
-Lyon,France,2021-2025,11.2,30 days,people killed,519127,2.16,623902,1.202,INSEE 2022 census home-to-work flows,1.8,workday population,26.6,22.1,35.7,44,2023-2025 against 2020-2022
-Marseille,France,2021-2025,29.2,30 days,people killed,886040,3.3,921296,1.04,INSEE 2022 census home-to-work flows,3.17,workday population,34.3,33,26,19.5,2023-2025 against 2020-2022
-Paris,France,2021-2025,35.8,30 days,people killed,2103778,1.7,2942886,1.399,INSEE 2022 census home-to-work flows,1.22,workday population,19.2,13.7,46.9,-25,2023-2025 against 2020-2022
+Lyon,France,2021-2025,11.2,30 days,people killed,519127,2.16,623991,1.202,INSEE 2022 census home-to-work flows,1.79,workday population,26.6,22.1,35.7,44,2023-2025 against 2020-2022
+Marseille,France,2021-2025,29.2,30 days,people killed,886040,3.3,921482,1.04,INSEE 2022 census home-to-work flows,3.17,workday population,34.3,33,26,19.5,2023-2025 against 2020-2022
+Paris,France,2021-2025,35.8,30 days,people killed,2103778,1.7,2943185,1.399,INSEE 2022 census home-to-work flows,1.22,workday population,19.2,13.7,46.9,-25,2023-2025 against 2020-2022
 Augsburg,Germany,2021-2025,4.4,30 days,people killed,301105,1.46,,,,,residents,38.6,,27.3,-7.1,2023-2025 against 2020-2022
 Berlin,Germany,2021-2025,39.8,30 days,people killed,3685265,1.08,,,,,residents,55.2,,40.8,0.8,2023-2025 against 2020-2022
 Bielefeld,Germany,2021-2025,6.6,30 days,people killed,331419,1.99,,,,,residents,66.1,,25.3,50,2023-2025 against 2020-2022
@@ -118,9 +118,9 @@ Rotterdam,Netherlands,2021-2025,14.6,30 days,fatal collisions,670595,2.18,,,,,re
 The Hague,Netherlands,2021-2025,10.4,30 days,fatal collisions,566210,1.84,,,,,residents,,,21.2,30,2021-2025 against 2016-2020
 Tilburg,Netherlands,2021-2025,8,30 days,fatal collisions,229845,3.48,,,,,residents,,,7.5,33.3,2021-2025 against 2016-2020
 Utrecht,Netherlands,2021-2025,6,30 days,fatal collisions,374215,1.6,,,,,residents,,,20,-9.1,2021-2025 against 2016-2020
-Auckland,New Zealand,2021-2025,45.8,30 days,people killed,1656417,2.77,1661925,1.003,2023 Census residents and travel to work,2.76,workday population,37.5,37.4,,-5,2021-2025 against 2016-2020
-Christchurch,New Zealand,2021-2025,9.8,30 days,people killed,391359,2.5,413307,1.056,2023 Census residents and travel to work,2.37,workday population,35.6,33.7,,-31.9,2021-2025 against 2016-2020
-Wellington,New Zealand,2021-2025,3.8,30 days,people killed,202683,1.87,226365,1.117,2023 Census residents and travel to work,1.68,workday population,30.2,27,,58.3,2021-2025 against 2016-2020
+Auckland,New Zealand,2021-2025,45.8,30 days,people killed,1656417,2.77,1661386,1.003,2023 Census residents and travel to work,2.76,workday population,37.5,37.4,,-5,2021-2025 against 2016-2020
+Christchurch,New Zealand,2021-2025,9.8,30 days,people killed,391359,2.5,413275,1.056,2023 Census residents and travel to work,2.37,workday population,35.6,33.7,,-31.9,2021-2025 against 2016-2020
+Wellington,New Zealand,2021-2025,3.8,30 days,people killed,202683,1.87,226397,1.117,2023 Census residents and travel to work,1.68,workday population,30.2,27,,58.3,2021-2025 against 2016-2020
 Ljubljana,Slovenia,2021-2025,4.8,not stated,people killed,294115,1.63,,,,,residents,40.3,,12.5,-17.2,2021-2025 against 2016-2020
 Barcelona,Spain,2021-2025,18.4,24 hours,people killed,1729963,1.06,,,,,residents,13.3,,30.4,-6.1,2021-2025 against 2016-2020
 Madrid,Spain,2021-2025,27.8,24 hours,people killed,3497277,0.79,,,,,residents,15.9,,43.2,6,2023-2025 against 2020-2022
@@ -130,49 +130,49 @@ Geneva,Switzerland,2021-2025,3.2,30 days,people killed,203840,1.57,,,,,residents
 Winterthur,Switzerland,2021-2025,1.6,30 days,people killed,116906,1.37,,,,,residents,23.1,,12.5,,
 Zurich,Switzerland,2021-2025,6.4,30 days,people killed,452421,1.41,,,,,residents,40.4,,75,,
 Taipei,Taiwan,2020-2024,85.8,30 days,people killed,2418872,3.55,,,,,residents,3.5,,33.6,-9.5,2022-2024 against 2019-2021
-Aberdeen,United Kingdom,2021-2025,2.2,30 days,people killed,230180,0.96,257444,1.118,"Scotland's Census 2022 daytime population, with mid-2020 children",0.85,workday population,17.4,15.5,45.5,0,2021-2025 against 2016-2020
-Birmingham,United Kingdom,2021-2025,24,30 days,people killed,1144919,2.1,1213834,1.06,2011 Census,1.98,workday population,42.1,39.7,38.3,20,2021-2025 against 2016-2020
-Bradford,United Kingdom,2021-2025,11.4,30 days,people killed,546412,2.09,540744,0.99,2011 Census,2.11,workday population,58.9,59.6,43.9,14,2021-2025 against 2016-2020
-Brighton and Hove,United Kingdom,2021-2025,2.8,30 days,people killed,277103,1.01,271598,0.98,2011 Census,1.03,workday population,60.8,62.1,64.3,-12.5,2021-2025 against 2016-2020
-Bristol,United Kingdom,2021-2025,6.4,30 days,people killed,472465,1.35,501427,1.061,2011 Census,1.28,workday population,47.4,44.7,28.1,-3,2021-2025 against 2016-2020
-Cardiff,United Kingdom,2021-2025,3,30 days,people killed,362308,0.83,404388,1.116,2011 Census,0.74,workday population,15.9,14.2,26.7,-44.4,2021-2025 against 2016-2020
-Coventry,United Kingdom,2021-2025,4.2,30 days,people killed,345325,1.22,357011,1.034,2011 Census,1.18,workday population,27,26.1,23.8,-41.7,2021-2025 against 2016-2020
-Derby,United Kingdom,2021-2025,3.8,30 days,people killed,261364,1.45,273457,1.046,2011 Census,1.39,workday population,44.9,42.9,21.1,-26.9,2021-2025 against 2016-2020
-Dundee,United Kingdom,2021-2025,1,30 days,people killed,148390,0.67,171051,1.153,"Scotland's Census 2022 daytime population, with mid-2020 children",0.58,workday population,32.9,28.5,60,-16.7,2021-2025 against 2016-2020
-Edinburgh,United Kingdom,2021-2025,5.6,30 days,people killed,531370,1.05,593471,1.117,"Scotland's Census 2022 daytime population, with mid-2020 children",0.94,workday population,29.9,26.8,60.7,-12.5,2021-2025 against 2016-2020
-Glasgow,United Kingdom,2021-2025,9.6,30 days,people killed,654330,1.47,738803,1.129,"Scotland's Census 2022 daytime population, with mid-2020 children",1.3,workday population,36.7,32.5,66.7,-5.9,2021-2025 against 2016-2020
-Hull,United Kingdom,2021-2025,6.4,30 days,people killed,267014,2.4,281181,1.053,2011 Census,2.28,workday population,54.5,51.7,37.5,-3,2021-2025 against 2016-2020
-Leeds,United Kingdom,2021-2025,17.4,30 days,people killed,811956,2.14,871049,1.073,2011 Census,2,workday population,59.7,55.6,43.7,3.6,2021-2025 against 2016-2020
-Leicester,United Kingdom,2021-2025,4.6,30 days,people killed,368571,1.25,397468,1.078,2011 Census,1.16,workday population,34.1,31.6,26.1,-4.2,2021-2025 against 2016-2020
-Liverpool,United Kingdom,2021-2025,7.4,30 days,people killed,486088,1.52,527063,1.084,2011 Census,1.4,workday population,55.3,51,62.2,-17.8,2021-2025 against 2016-2020
-London,United Kingdom,2021-2025,97.2,30 days,people killed,8799800,1.1,9341199,1.062,2011 Census,1.04,workday population,43.2,40.6,50,-16.2,2021-2025 against 2016-2020
-Luton,United Kingdom,2021-2025,2.8,30 days,people killed,225262,1.24,226121,1.004,2011 Census,1.24,workday population,33.6,33.5,57.1,0,2021-2025 against 2016-2020
-Manchester,United Kingdom,2021-2025,11.8,30 days,people killed,551938,2.14,668636,1.211,2011 Census,1.76,workday population,42.3,34.9,57.6,1.7,2021-2025 against 2016-2020
-Milton Keynes,United Kingdom,2021-2025,5.6,30 days,people killed,287060,1.95,305828,1.065,2011 Census,1.83,workday population,23.1,21.7,21.4,-26.3,2021-2025 against 2016-2020
-Newcastle upon Tyne,United Kingdom,2021-2025,5,30 days,people killed,300125,1.67,354204,1.18,2011 Census,1.41,workday population,34.8,29.5,28,0,2021-2025 against 2016-2020
-Newport,United Kingdom,2021-2025,3.6,30 days,people killed,159592,2.26,169401,1.061,2011 Census,2.13,workday population,44.3,41.7,11.1,-33.3,2021-2025 against 2016-2020
-Nottingham,United Kingdom,2021-2025,5.6,30 days,people killed,323632,1.73,377743,1.167,2011 Census,1.48,workday population,55.5,47.5,39.3,33.3,2021-2025 against 2016-2020
-Plymouth,United Kingdom,2021-2025,3.6,30 days,people killed,264695,1.36,269371,1.018,2011 Census,1.34,workday population,27.5,27,33.3,-18.2,2021-2025 against 2016-2020
-Reading,United Kingdom,2021-2025,2.2,30 days,people killed,174224,1.26,184638,1.06,2011 Census,1.19,workday population,26.6,25.1,54.5,-21.4,2021-2025 against 2016-2020
-Salford,United Kingdom,2021-2025,6,30 days,people killed,269923,2.22,277859,1.029,2011 Census,2.16,workday population,37.4,36.3,33.3,20,2021-2025 against 2016-2020
-Sheffield,United Kingdom,2021-2025,11.4,30 days,people killed,556521,2.05,573731,1.031,2011 Census,1.99,workday population,51.8,50.3,29.8,-12.3,2021-2025 against 2016-2020
-Southampton,United Kingdom,2021-2025,1.8,30 days,people killed,248922,0.72,249197,1.001,2011 Census,0.72,workday population,41.6,41.6,22.2,-66.7,2021-2025 against 2016-2020
-Stoke-on-Trent,United Kingdom,2021-2025,5.6,30 days,people killed,258366,2.17,264681,1.024,2011 Census,2.12,workday population,23.4,22.8,39.3,75,2021-2025 against 2016-2020
-Sunderland,United Kingdom,2021-2025,6,30 days,people killed,274172,2.19,278731,1.017,2011 Census,2.15,workday population,29,28.6,30,30.4,2021-2025 against 2016-2020
-Swansea,United Kingdom,2021-2025,3.2,30 days,people killed,238490,1.34,246149,1.032,2011 Census,1.3,workday population,14.7,14.2,18.8,-33.3,2021-2025 against 2016-2020
-Wolverhampton,United Kingdom,2021-2025,3.6,30 days,people killed,263727,1.37,267647,1.015,2011 Census,1.35,workday population,31.6,31.2,27.8,-5.3,2021-2025 against 2016-2020
-York,United Kingdom,2021-2025,3.2,30 days,people killed,202821,1.58,207122,1.021,2011 Census,1.54,workday population,34.3,33.6,25,-27.3,2021-2025 against 2016-2020
-Austin,United States,2021-2025,100,30 days,people killed,961855,10.4,1326238,1.379,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,7.54,workday population,55.7,40.4,37.6,30.2,2021-2025 against 2016-2020
-Boston,United States,2021-2025,13.2,not stated,people killed,675647,1.95,1030315,1.525,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,1.28,workday population,,,62.1,-5.7,2021-2025 against 2016-2020
-Chicago,United States,2021-2025,135.8,30 days,people killed,2746388,4.94,3009204,1.096,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,4.51,workday population,81.5,74.4,29.6,-22.1,2023-2025 against 2020-2022
-Denver,United States,2021-2025,50.6,not stated,people killed,715522,7.07,897470,1.254,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,5.64,workday population,70.3,56,26.9,-12.5,2021-2025 against 2016-2020
-Nashville,United States,2021-2025,124.2,not stated,people killed,689447,18.01,913066,1.324,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,13.6,workday population,,,29.8,-3.5,2023-2025 against 2020-2022
-New York City,United States,2021-2025,272.8,not stated,people killed,8804190,3.1,9545637,1.084,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,2.86,workday population,,,45.2,9.6,2021-2025 against 2016-2020
-Norfolk,United States,2021-2025,22.4,30 days,people killed,238005,9.41,277457,1.166,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,8.07,workday population,84.7,72.7,32.1,-19.7,2023-2025 against 2020-2022
-Philadelphia,United States,2020-2024,129.4,30 days,people killed,1603797,8.07,1682866,1.049,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,7.69,workday population,34,32.4,40.5,1.9,2022-2024 against 2019-2021
-Pittsburgh,United States,2021-2025,21.8,30 days,people killed,302971,7.2,464985,1.535,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,4.69,workday population,52,33.9,27.5,10.1,2021-2025 against 2016-2020
-Richmond,United States,2021-2025,24.2,30 days,people killed,226610,10.68,290523,1.282,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,8.33,workday population,119.4,93.1,35.5,-6.6,2023-2025 against 2020-2022
-San Francisco,United States,2021-2025,31.8,30 days,people killed,873965,3.64,1169598,1.338,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,2.72,workday population,34.1,25.5,56.6,21.4,2021-2025 against 2016-2020
-Seattle,United States,2021-2025,29.6,30 days,people killed,737015,4.02,980587,1.33,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,3.02,workday population,36.4,27.4,52,28.7,2021-2025 against 2016-2020
-Virginia Beach,United States,2021-2025,30.2,30 days,people killed,459470,6.57,442737,0.964,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,6.82,workday population,52.9,54.9,21.2,-1.1,2023-2025 against 2020-2022
-"Washington, DC",United States,2021-2025,39.6,not stated,people killed,689545,5.74,1027824,1.491,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,3.85,workday population,58.8,39.4,41.9,15.1,2021-2025 against 2016-2020
+Aberdeen,United Kingdom,2021-2025,2.2,30 days,people killed,230180,0.96,257341,1.118,"Scotland's Census 2022 daytime population, with mid-2020 children",0.85,workday population,17.4,15.5,45.5,0,2021-2025 against 2016-2020
+Birmingham,United Kingdom,2021-2025,24,30 days,people killed,1144919,2.1,1213614,1.06,2011 Census,1.98,workday population,42.1,39.7,38.3,20,2021-2025 against 2016-2020
+Bradford,United Kingdom,2021-2025,11.4,30 days,people killed,546412,2.09,540948,0.99,2011 Census,2.11,workday population,58.9,59.5,43.9,14,2021-2025 against 2016-2020
+Brighton and Hove,United Kingdom,2021-2025,2.8,30 days,people killed,277103,1.01,271561,0.98,2011 Census,1.03,workday population,60.8,62.1,64.3,-12.5,2021-2025 against 2016-2020
+Bristol,United Kingdom,2021-2025,6.4,30 days,people killed,472465,1.35,501285,1.061,2011 Census,1.28,workday population,47.4,44.7,28.1,-3,2021-2025 against 2016-2020
+Cardiff,United Kingdom,2021-2025,3,30 days,people killed,362308,0.83,404336,1.116,2011 Census,0.74,workday population,15.9,14.2,26.7,-44.4,2021-2025 against 2016-2020
+Coventry,United Kingdom,2021-2025,4.2,30 days,people killed,345325,1.22,357066,1.034,2011 Census,1.18,workday population,27,26.1,23.8,-41.7,2021-2025 against 2016-2020
+Derby,United Kingdom,2021-2025,3.8,30 days,people killed,261364,1.45,273387,1.046,2011 Census,1.39,workday population,44.9,43,21.1,-26.9,2021-2025 against 2016-2020
+Dundee,United Kingdom,2021-2025,1,30 days,people killed,148390,0.67,171094,1.153,"Scotland's Census 2022 daytime population, with mid-2020 children",0.58,workday population,32.9,28.5,60,-16.7,2021-2025 against 2016-2020
+Edinburgh,United Kingdom,2021-2025,5.6,30 days,people killed,531370,1.05,593540,1.117,"Scotland's Census 2022 daytime population, with mid-2020 children",0.94,workday population,29.9,26.8,60.7,-12.5,2021-2025 against 2016-2020
+Glasgow,United Kingdom,2021-2025,9.6,30 days,people killed,654330,1.47,738739,1.129,"Scotland's Census 2022 daytime population, with mid-2020 children",1.3,workday population,36.7,32.5,66.7,-5.9,2021-2025 against 2016-2020
+Hull,United Kingdom,2021-2025,6.4,30 days,people killed,267014,2.4,281166,1.053,2011 Census,2.28,workday population,54.5,51.7,37.5,-3,2021-2025 against 2016-2020
+Leeds,United Kingdom,2021-2025,17.4,30 days,people killed,811956,2.14,871229,1.073,2011 Census,2,workday population,59.7,55.6,43.7,3.6,2021-2025 against 2016-2020
+Leicester,United Kingdom,2021-2025,4.6,30 days,people killed,368571,1.25,397320,1.078,2011 Census,1.16,workday population,34.1,31.6,26.1,-4.2,2021-2025 against 2016-2020
+Liverpool,United Kingdom,2021-2025,7.4,30 days,people killed,486088,1.52,526919,1.084,2011 Census,1.4,workday population,55.3,51,62.2,-17.8,2021-2025 against 2016-2020
+London,United Kingdom,2021-2025,97.2,30 days,people killed,8799800,1.1,9345388,1.062,2011 Census,1.04,workday population,43.2,40.6,50,-16.2,2021-2025 against 2016-2020
+Luton,United Kingdom,2021-2025,2.8,30 days,people killed,225262,1.24,226163,1.004,2011 Census,1.24,workday population,33.6,33.5,57.1,0,2021-2025 against 2016-2020
+Manchester,United Kingdom,2021-2025,11.8,30 days,people killed,551938,2.14,668397,1.211,2011 Census,1.77,workday population,42.3,34.9,57.6,1.7,2021-2025 against 2016-2020
+Milton Keynes,United Kingdom,2021-2025,5.6,30 days,people killed,287060,1.95,305719,1.065,2011 Census,1.83,workday population,23.1,21.7,21.4,-26.3,2021-2025 against 2016-2020
+Newcastle upon Tyne,United Kingdom,2021-2025,5,30 days,people killed,300125,1.67,354148,1.18,2011 Census,1.41,workday population,34.8,29.5,28,0,2021-2025 against 2016-2020
+Newport,United Kingdom,2021-2025,3.6,30 days,people killed,159592,2.26,169327,1.061,2011 Census,2.13,workday population,44.3,41.8,11.1,-33.3,2021-2025 against 2016-2020
+Nottingham,United Kingdom,2021-2025,5.6,30 days,people killed,323632,1.73,377679,1.167,2011 Census,1.48,workday population,55.5,47.5,39.3,33.3,2021-2025 against 2016-2020
+Plymouth,United Kingdom,2021-2025,3.6,30 days,people killed,264695,1.36,269460,1.018,2011 Census,1.34,workday population,27.5,27,33.3,-18.2,2021-2025 against 2016-2020
+Reading,United Kingdom,2021-2025,2.2,30 days,people killed,174224,1.26,184677,1.06,2011 Census,1.19,workday population,26.6,25.1,54.5,-21.4,2021-2025 against 2016-2020
+Salford,United Kingdom,2021-2025,6,30 days,people killed,269923,2.22,277751,1.029,2011 Census,2.16,workday population,37.4,36.4,33.3,20,2021-2025 against 2016-2020
+Sheffield,United Kingdom,2021-2025,11.4,30 days,people killed,556521,2.05,573773,1.031,2011 Census,1.99,workday population,51.8,50.2,29.8,-12.3,2021-2025 against 2016-2020
+Southampton,United Kingdom,2021-2025,1.8,30 days,people killed,248922,0.72,249171,1.001,2011 Census,0.72,workday population,41.6,41.6,22.2,-66.7,2021-2025 against 2016-2020
+Stoke-on-Trent,United Kingdom,2021-2025,5.6,30 days,people killed,258366,2.17,264567,1.024,2011 Census,2.12,workday population,23.4,22.8,39.3,75,2021-2025 against 2016-2020
+Sunderland,United Kingdom,2021-2025,6,30 days,people killed,274172,2.19,278833,1.017,2011 Census,2.15,workday population,29,28.5,30,30.4,2021-2025 against 2016-2020
+Swansea,United Kingdom,2021-2025,3.2,30 days,people killed,238490,1.34,246122,1.032,2011 Census,1.3,workday population,14.7,14.2,18.8,-33.3,2021-2025 against 2016-2020
+Wolverhampton,United Kingdom,2021-2025,3.6,30 days,people killed,263727,1.37,267683,1.015,2011 Census,1.34,workday population,31.6,31.2,27.8,-5.3,2021-2025 against 2016-2020
+York,United Kingdom,2021-2025,3.2,30 days,people killed,202821,1.58,207080,1.021,2011 Census,1.55,workday population,34.3,33.6,25,-27.3,2021-2025 against 2016-2020
+Austin,United States,2021-2025,100,30 days,people killed,961855,10.4,1326398,1.379,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,7.54,workday population,55.7,40.4,37.6,30.2,2021-2025 against 2016-2020
+Boston,United States,2021-2025,13.2,not stated,people killed,675647,1.95,1030362,1.525,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,1.28,workday population,,,62.1,-5.7,2021-2025 against 2016-2020
+Chicago,United States,2021-2025,135.8,30 days,people killed,2746388,4.94,3010041,1.096,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,4.51,workday population,81.5,74.3,29.6,-22.1,2023-2025 against 2020-2022
+Denver,United States,2021-2025,50.6,not stated,people killed,715522,7.07,897265,1.254,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,5.64,workday population,70.3,56,26.9,-12.5,2021-2025 against 2016-2020
+Nashville,United States,2021-2025,124.2,not stated,people killed,689447,18.01,912828,1.324,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,13.61,workday population,,,29.8,-3.5,2023-2025 against 2020-2022
+New York City,United States,2021-2025,272.8,not stated,people killed,8804190,3.1,9543742,1.084,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,2.86,workday population,,,45.2,9.6,2021-2025 against 2016-2020
+Norfolk,United States,2021-2025,22.4,30 days,people killed,238005,9.41,277514,1.166,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,8.07,workday population,84.7,72.6,32.1,-19.7,2023-2025 against 2020-2022
+Philadelphia,United States,2020-2024,129.4,30 days,people killed,1603797,8.07,1682383,1.049,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,7.69,workday population,34,32.5,40.5,1.9,2022-2024 against 2019-2021
+Pittsburgh,United States,2021-2025,21.8,30 days,people killed,302971,7.2,465060,1.535,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,4.69,workday population,52,33.9,27.5,10.1,2021-2025 against 2016-2020
+Richmond,United States,2021-2025,24.2,30 days,people killed,226610,10.68,290514,1.282,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,8.33,workday population,119.4,93.1,35.5,-6.6,2023-2025 against 2020-2022
+San Francisco,United States,2021-2025,31.8,30 days,people killed,873965,3.64,1169365,1.338,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,2.72,workday population,34.1,25.5,56.6,21.4,2021-2025 against 2016-2020
+Seattle,United States,2021-2025,29.6,30 days,people killed,737015,4.02,980230,1.33,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,3.02,workday population,36.4,27.4,52,28.7,2021-2025 against 2016-2020
+Virginia Beach,United States,2021-2025,30.2,30 days,people killed,459470,6.57,442929,0.964,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,6.82,workday population,52.9,54.9,21.2,-1.1,2023-2025 against 2020-2022
+"Washington, DC",United States,2021-2025,39.6,not stated,people killed,689545,5.74,1028112,1.491,LODES 2023 jobs with 2019 to 2023 American Community Survey residents,3.85,workday population,58.8,39.4,41.9,15.1,2021-2025 against 2016-2020

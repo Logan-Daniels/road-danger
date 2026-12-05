@@ -28,7 +28,7 @@
   },
   "adelaide": {
    "name": "Adelaide",
-   "workday_ratio": 0.977,
+   "workday_ratio": 0.979,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -195,7 +195,7 @@
   },
   "brisbane": {
    "name": "Brisbane",
-   "workday_ratio": 1.11,
+   "workday_ratio": 1.127,
    "placed": 1,
    "users_split": false,
    "findings": []
@@ -478,7 +478,7 @@
   },
   "goldcoast": {
    "name": "Gold Coast",
-   "workday_ratio": 0.956,
+   "workday_ratio": 0.955,
    "placed": 1,
    "users_split": false,
    "findings": []
@@ -928,7 +928,7 @@
   },
   "perth": {
    "name": "Perth",
-   "workday_ratio": 0.965,
+   "workday_ratio": 0.964,
    "placed": 1,
    "users_split": true,
    "findings": []
@@ -1122,13 +1122,13 @@
   },
   "sydney": {
    "name": "Sydney",
-   "workday_ratio": 2.649,
+   "workday_ratio": 2.829,
    "placed": 1,
    "users_split": false,
    "findings": [
     {
      "check": "workday_ratio",
-     "msg": "workday population is 2.65 times residents (plausible: 0.85 to 1.75)",
+     "msg": "workday population is 2.83 times residents (plausible: 0.85 to 1.75)",
      "explained": "The City of Sydney is the central business district's council only (about 250,000 residents), so its workday population is far above its residents."
     }
    ]
