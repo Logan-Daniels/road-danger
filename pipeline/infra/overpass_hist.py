@@ -37,20 +37,24 @@ def query(date: str, bbox: str) -> str:
             f' node["traffic_calming"]({bbox}););\nout tags geom;')
 
 
-def fetch(date: str, bbox: str, tries: int = 40) -> list[dict]:
-    """One snapshot; a busy server (502, 429, 504) is waited out, up to ten minutes between tries, since it clears."""
-    for i in range(tries):
+def fetch(date: str, bbox: str) -> list[dict]:
+    """One snapshot. A busy server (502, 429, 504) or a dropped connection is waited out, however long it lasts, up to
+    ten minutes between tries; a query the server rejects (400) stops at once, since retrying can't fix it."""
+    i = 0
+    while True:
         try:
             r = requests.post(API, data={"data": query(date, bbox)}, headers=HEADERS, timeout=1200)
             if r.status_code == 200:
                 return r.json()["elements"]
-            wait = min(60 * (i + 1), 600)
-            print(f"    {date}: HTTP {r.status_code}, retrying in {wait} s", flush=True)
+            if r.status_code == 400:
+                raise RuntimeError(f"Overpass rejected the query for {date}: {r.text[:200]}")
+            why = f"HTTP {r.status_code}"
         except (requests.RequestException, ValueError) as e:
-            wait = min(60 * (i + 1), 600)
-            print(f"    {date}: {type(e).__name__}, retrying in {wait} s", flush=True)
+            why = type(e).__name__
+        i += 1
+        wait = min(60 * i, 600)
+        print(f"    {date}: {why}, retrying in {wait} s", flush=True)
         time.sleep(wait)
-    raise RuntimeError(f"Overpass gave up on {date}")
 
 
 def measures(els: list[dict], wards: gpd.GeoDataFrame) -> dict[str, dict[str, float]]:
