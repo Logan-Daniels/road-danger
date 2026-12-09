@@ -112,7 +112,7 @@ def employed_in(areas: gpd.GeoDataFrame, crs: int) -> pd.Series:
     return bits.groupby("id").share.sum()
 
 
-# The 2016 Census, the last before the pandemic (Logan's choice, DECISIONS.md 2026-12-05): workers by place of work (WPP
+# The 2016 Census, the last before the pandemic, since the 2021 Census fell during lockdowns: workers by place of work (WPP
 # W01B) and employed residents (GCP G43B) by 2016 SA2, carried onto 2021 SA2s by the ABS's population-weighted
 # correspondence, and added to current residents. Replaces workday_sa2 (2021) in the builders; the city's rates use its
 # whole-area 2016 ratio (common/workday_city.py).

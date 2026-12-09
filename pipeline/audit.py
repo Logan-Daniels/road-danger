@@ -18,8 +18,8 @@ It looks for the kinds of mistake a builder can make without failing (validate.p
 
 Findings that are explained (a city whose council area is only its downtown, say) are listed in KNOWN with the reason,
 so they are reported but don't count as flags. The script prints every finding, writes data/web/audit.json, and exits
-with 1 if anything unexplained is flagged. It warns rather than blocks: decide, then fix the builder or add to KNOWN
-(and DECISIONS.md).
+with 1 if anything unexplained is flagged. It warns rather than blocks: decide, then fix the builder or add the
+finding to KNOWN with its reason.
 """
 from __future__ import annotations
 
@@ -38,7 +38,7 @@ LAST = 0.6                # a last year under 60% of the mean of the three befor
 PLACED = (0.85, 1.15)     # map deaths over headline deaths, same years
 OTHER_SHARE = 25          # percent of deaths in "Other"
 
-# Explained findings: (slug, check) -> reason. Each is in DECISIONS.md too.
+# Explained findings: (slug, check) -> reason.
 KNOWN = {
     ("sydney", "workday_ratio"): "The City of Sydney is the central business district's council only (about 250,000 residents), so its workday population is far above its residents.",
     ("melbourne", "workday_ratio"): "The City of Melbourne is the central business district's council only (about 180,000 residents), so its workday population is far above its residents.",

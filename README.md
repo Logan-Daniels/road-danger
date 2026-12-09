@@ -39,7 +39,7 @@ flowchart LR
 - `pipeline/infra/`: the street-changes study (20 mph limits and cycle tracks from OpenStreetMap's edit history, through the ohsome API or the Overpass API's history, against casualties).
 - `tools/`: checks of the live site: `smoke_site.py` (every city in headless Chrome), `phone_check.py` (the biggest cities on a slowed phone) and `link_check.py` (every source link).
 - `data/web/`: the files the site serves, described in [SCHEMA.md](SCHEMA.md). Raw downloads (`data/raw/`, `data/interim/`) aren't in the repo; each builder fetches what's missing.
-- [SOURCES.md](SOURCES.md) lists every dataset with its licence and attribution, and [DECISIONS.md](DECISIONS.md) every judgement call, with its reason.
+- [SOURCES.md](SOURCES.md) lists every dataset with its licence and attribution; the page's method, caveats and sensitivity sections explain the judgement calls.
 
 ## Run it
 

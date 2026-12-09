@@ -1,5 +1,5 @@
 """City-wide workday population from the last census before the pandemic, for cities whose map areas have only a
-census taken during COVID lockdowns (Logan's choice, DECISIONS.md 2026-12-05). pipeline.index applies this ratio of
+census taken during COVID lockdowns. pipeline.index applies this ratio of
 workday population to residents to the city's headline residents instead of the ratio over its map areas; the map's
 areas keep their own census, and the page says which each uses.
 
@@ -11,7 +11,7 @@ custom tabulation; the municipal commuting flows are the next lead).
 The Netherlands (city-wide only, with no figure by area): Statistics Netherlands' employee jobs by municipality of
 residence and of work (StatLine 85481NED, December): residents, minus the jobs held by residents (anywhere), plus all
 the jobs located in the city. It counts employee jobs, not the self-employed, and jobs rather than people, so it is a
-partial source, which Logan allowed with a note (DECISIONS.md, 2026-12-05).
+partial source, and the page says so.
 
 Germany (city-wide only): the Federal Employment Agency's municipal data on employees paying social insurance, by place
 of residence and of work (Gemeindedaten, 30 June): residents, minus out-commuters, plus in-commuters. It leaves out civil
@@ -162,7 +162,7 @@ CA_SOURCE = {"name": "Statistics Canada, 2016 Census, Commuting Flow from Geogra
 
 @functools.cache
 def _ca_flows() -> "pd.DataFrame | None":
-    # Statistics Canada's site refuses scripts, so the table is downloaded by hand (PROGRESS.md, Needs Logan)
+    # Statistics Canada's site refuses scripts, so the table is downloaded by hand from a browser
     if not CA_FLOWS.exists():
         print(f"  {CA_FLOWS.name} isn't in data/raw/ca/2016/, so Canada keeps the 2021 Census's ratios")
         return None

@@ -86,7 +86,7 @@ def arcgis(layer: str, where: str = "1=1", fields: str = "*", geometry: bool = F
 
 def socrata(domain: str, dataset: str, dest: Path, select: str | None = None, where: str | None = None,
             page: int = 50_000) -> Path:
-    """Page through a Socrata dataset into a CSV file, using Logan's app token when keys.env has one."""
+    """Page through a Socrata dataset into a CSV file, using an app token when keys.env has one."""
     if dest.exists() and dest.stat().st_size > 0:
         return dest
     token = keys().get("SOCRATA_APP_TOKEN")

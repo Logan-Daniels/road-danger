@@ -13,8 +13,8 @@ from .common import workday_city
 from .tidy import tidy
 
 
-# Cities built but not yet published; listed here so they stay off the site. (Taipei was held here from run 48 until
-# Logan approved publishing it on 5 December 2026.)
+# Cities built but not yet published; listed here so they stay off the site. (Taipei was held here until it was
+# checked, and published on 5 December 2026.)
 HOLD: set[str] = set()
 
 
@@ -25,7 +25,7 @@ def workday(d, population: int) -> dict | None:
     """The city's workday population (population key "w": residents, minus employed residents, plus the people who
     work in the area; see SCHEMA.md). The census or survey gives the ratio of workday population to residents over the
     map's areas; applied to the city's headline residents, it gives a workday population on the same footing as the
-    per-resident rates (DECISIONS.md, 2026-12-05). Where the map's areas have only a census taken during lockdowns, the
+    per-resident rates. Where the map's areas have only a census taken during lockdowns, the
     whole city's ratio from the census before the pandemic replaces it (common/workday_city.py), and `areas` keeps the
     map's own."""
     areas = None

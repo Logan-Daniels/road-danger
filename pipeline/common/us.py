@@ -1,5 +1,5 @@
 """United States: census tracts and city limits (Census Bureau cartographic boundary files), ACS 5-year residents
-and people who walk to work by tract, and 2020 Census city populations (Census API, with Logan's key if present)."""
+and people who walk to work by tract, and 2020 Census city populations (Census API, with a key if keys.env has one)."""
 from __future__ import annotations
 
 import geopandas as gpd

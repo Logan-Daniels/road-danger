@@ -69,7 +69,7 @@ def build() -> None:
     cw = pd.read_csv(fetch(CITYWIDE, raw / "ds175.csv"), sep=";")
     # 2025 has all twelve months and the usual injuries but 21 deaths against 43 and 38 in the two years before, which
     # looks like a provisional count that doesn't yet include people who died later, so the series ends in 2024
-    # until the Comune revises it (DECISIONS.md, 2026-12-05)
+    # until the Comune revises it
     years = sorted(int(y) for y in zm["Anno"].unique() if int(y) <= LAST_YEAR)
     zm["Municipio"] = zm["Municipio"].astype("string").str.replace(r"\.0$", "", regex=True)
     by = zm.groupby(["Anno", "Municipio"])[["Morti", "Feriti"]].sum()

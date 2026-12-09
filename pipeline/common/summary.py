@@ -11,7 +11,7 @@ def summarize(slug: str, cas: pd.DataFrame, years: list[int], users: list[str], 
     """Deaths (and KSI, where the city's definitions allow comparing it) by year, per 100,000 residents.
 
     `cas` has one row per casualty with columns "year", "road_user", "fatal" and, if `ksi`, "serious".
-    Rates use the one population figure in meta.json for every year (see DECISIONS.md)."""
+    Rates use the one population figure in meta.json for every year."""
     cols = ["fatal"] + (["serious"] if ksi else [])
     by = cas.groupby("year")[cols].sum().reindex(years, fill_value=0)
     deaths, p = by["fatal"], population / 1e5
