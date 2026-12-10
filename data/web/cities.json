@@ -10769,7 +10769,7 @@
    ],
    "population": 612663,
    "years": [
-    2018,
+    2021,
     2025
    ],
    "map": true,
@@ -10780,17 +10780,17 @@
      2021,
      2025
     ],
-    "deaths": 5.2,
-    "deaths_per_100k": 0.85,
-    "ksi": 173.8,
-    "ksi_per_100k": 28.4,
-    "deaths_per_100k_w": 0.66,
-    "ksi_per_100k_w": 22
+    "deaths": 6,
+    "deaths_per_100k": 0.98,
+    "ksi": 194.8,
+    "ksi_per_100k": 31.8,
+    "deaths_per_100k_w": 0.76,
+    "ksi_per_100k_w": 24.7
    },
    "fatal_days": 30,
    "serious": true,
    "unit": "collisions",
-   "totals_unit": "collisions",
+   "totals_unit": "people",
    "fatal_rule": null,
    "denom": "w",
    "workday": {
@@ -10804,29 +10804,17 @@
      "licence": "Free to use with the source named (Statistik der Bundesagentur für Arbeit)"
     }
    },
-   "trend": {
-    "before": [
-     2020,
-     2022
-    ],
-    "after": [
-     2023,
-     2025
-    ],
-    "deaths_before": 4.3,
-    "deaths_after": 6.3,
-    "change_pct": 46.2
-   },
+   "trend": null,
    "shares": {
     "years": [
      2021,
      2025
     ],
-    "Pedestrian": 38.5,
-    "Cyclist": 34.6,
-    "Motorcyclist": 15.4,
-    "Car occupant": 7.7,
-    "Other": 3.8
+    "Pedestrian": 38.3,
+    "Cyclist": 33.4,
+    "Motorcyclist": 15.2,
+    "Car occupant": 8.4,
+    "Other": 4.7
    }
   },
   {

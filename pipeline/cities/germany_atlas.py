@@ -30,7 +30,6 @@ START, LAST, CRS = 2018, 2025, 25832
 CUT = ROOT / "data" / "raw" / "de" / "atlas_more.parquet"
 FILES = ["areas.geojson", "districts.geojson"]
 CITIES = {
-    "stuttgart": {"name": "Stuttgart", "ags": "08111000", "centre": [48.7758, 9.1829]},
     "hanover": {"name": "Hanover", "local": "Hannover", "ags": "03241001", "centre": [52.3759, 9.7320]},
     "bremen": {"name": "Bremen", "ags": "04011000", "centre": [53.0793, 8.8017]},
     "mannheim": {"name": "Mannheim", "ags": "08222000", "centre": [49.4875, 8.4660]},

@@ -4,48 +4,47 @@
  "name": "Stuttgart",
  "country": "Germany",
  "country_code": "DE",
+ "nation": "Baden-Württemberg",
  "centre": [
   48.7758,
   9.1829
  ],
  "counts": "collisions",
- "totals": "collisions",
  "boundary": {
-  "description": "The city of Stuttgart (municipality 08111000)",
-  "source": "OpenStreetMap's administrative boundaries",
+  "description": "The City of Stuttgart, mapped by its 152 Stadtteile and 23 Stadtbezirke",
+  "source": "OpenStreetMap's administrative boundaries (admin levels 10 and 9)",
   "url": "https://www.openstreetmap.org/copyright"
  },
  "population": {
   "value": 612663,
   "year": 2025,
-  "source": "Destatis, Gemeindeverzeichnis: official population at 31 December 2025 (Census 2022 basis)",
+  "source": "Destatis, Gemeindeverzeichnis: official population at 31 December 2025 (Census 2022 basis); the map's areas use the 2022 Census's 100 m grid (610,353 residents in all)",
   "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html",
   "when": "31 December 2025"
  },
  "years": [
-  2018,
+  2021,
   2025
  ],
  "definitions": {
-  "fatal": "Fatal accident: someone died within 30 days",
+  "fatal": "Died within 30 days of the accident",
   "fatal_days": 30,
-  "serious": "Accident with someone seriously injured (in hospital for at least 24 hours)",
-  "slight": "Accident with only slight injuries",
-  "reported": "Road accidents with personal injury recorded by the police, in the statistical offices' accident atlas",
-  "map": "The map and the totals count accidents, each by its worst injury, not people"
+  "serious": "Seriously injured: admitted to hospital for at least 24 hours",
+  "slight": "Slightly injured: all other injuries",
+  "reported": "Accidents with personal injury recorded by the police; the city's totals are the police's figures for the city area",
+  "map": "The map counts accidents, each by its worst injury; the city's totals count people"
  },
  "severity_map": {
-  "fatal": "UKATEGORIE 1",
-  "serious": "UKATEGORIE 2",
-  "slight": "UKATEGORIE 3"
+  "fatal": "UKATEGORIE 1 (map); Getötete (police totals)",
+  "serious": "UKATEGORIE 2 (map); Schwerverletzte (police totals)",
+  "slight": "UKATEGORIE 3 (map); Leichtverletzte (police totals)"
  },
  "user_map": {
-  "Pedestrian": "IstFuss",
-  "Cyclist": "IstRad (and no pedestrian)",
-  "Motorcyclist": "IstKrad",
-  "Other": "IstSonstig",
-  "Car occupant": "IstPKW",
-  "Bus passenger": "not separated"
+  "Pedestrian": "accidents involving a pedestrian",
+  "Cyclist": "involving a cyclist (and no pedestrian)",
+  "Motorcyclist": "involving a motorcycle or moped",
+  "Other": "other road users, such as e-scooters, buses and trams",
+  "Car occupant": "involving cars and goods vehicles only"
  },
  "comparable": {
   "ksi": null
@@ -55,43 +54,54 @@
    "key": "small",
    "label": "Stadtteile",
    "count": 152,
-   "boundary": "OpenStreetMap's administrative boundaries"
+   "boundary": "Stuttgart's 152 Stadtteile (OpenStreetMap)"
   },
   {
    "key": "big",
    "label": "Stadtbezirke",
    "count": 23,
-   "boundary": "OpenStreetMap's administrative boundaries"
+   "boundary": "Stuttgart's 23 Stadtbezirke (OpenStreetMap)"
   }
  ],
- "match": "Accidents placed in the district their coordinates fall in (within 100 m of an edge)",
+ "match": "Accidents placed in the Stadtteil their coordinates fall in (within 100 m of an edge)",
  "sources": [
   {
    "name": "Statistische Ämter des Bundes und der Länder, Unfallatlas (accident locations)",
    "url": "https://unfallatlas.statistikportal.de/",
-   "licence": "Data licence Germany – attribution – 2.0"
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
   },
   {
-   "name": "Destatis, Gemeindeverzeichnis (official population)",
+   "name": "Polizeipräsidium Stuttgart, Verkehrsunfallstatistik 2024 (people hurt in the city area, 2020 to 2024)",
+   "url": "https://ppstuttgart.polizei-bw.de/wp-content/uploads/sites/3/2025/09/PP-Stuttgart-Broschuere-VU-Statistik-2024-6MB.pdf",
+   "licence": "Published statistics (police annual report)"
+  },
+  {
+   "name": "Polizeipräsidium Stuttgart, Verkehrsunfallbilanz 2025",
+   "url": "https://ppstuttgart.polizei-bw.de/wp-content/uploads/sites/3/2026/04/Verkehrsunfallstatistik-2025-barrierefrei-1.pdf",
+   "licence": "Published statistics (police annual report)"
+  },
+  {
+   "name": "Destatis, Gemeindeverzeichnis (GV-ISys), municipalities by area and population",
    "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html",
-   "licence": "Data licence Germany – attribution – 2.0"
-  },
-  {
-   "name": "Statistische Ämter des Bundes und der Länder, Zensus 2022, 100 m grid",
-   "url": "https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html",
-   "licence": "Data licence Germany – attribution – 2.0"
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
   },
   {
    "name": "OpenStreetMap, administrative boundaries via the Overpass API",
    "url": "https://www.openstreetmap.org/copyright",
    "licence": "Open Database License 1.0"
+  },
+  {
+   "name": "Statistische Ämter des Bundes und der Länder, Zensus 2022: population in 100 m grid cells",
+   "url": "https://www.zensus2022.de/DE/Ergebnisse-des-Zensus/_inhalt.html",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
   }
  ],
- "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas, Zensus 2022), Destatis, © OpenStreetMap contributors.",
+ "attribution": "Statistische Ämter des Bundes und der Länder (Unfallatlas, Zensus 2022), Polizeipräsidium Stuttgart, Destatis and © OpenStreetMap contributors.",
  "caveats": [
-  "The state statistics office publishes no open yearly count of people killed and injured in the city, so this map and its totals count accidents, each by its worst injury: the deaths here are fatal accidents, a little below the number of people killed.",
-  "The atlas says who was involved in each accident, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other, then car occupant.",
-  "The map's areas are OpenStreetMap's administrative boundaries, and their residents come from the 2022 Census's 100 m grid: 610,353 in all, against the official 612,663 at 31 December 2025.",
+  "The map counts accidents, each by its worst injury, not people: an accident that killed one person and seriously injured two counts once, as fatal.",
+  "The atlas records who was involved, not who was hurt, so each accident goes to its most vulnerable party: pedestrian, then cyclist, motorcyclist, other road users (such as e-scooters, buses and trams), then car. The city's totals by road user share the police's yearly counts of people out in the atlas's proportions.",
+  "The totals are the Stuttgart police's yearly figures for the city area (Gemarkung Stuttgart), from its 2024 statistics (2020 to 2024) and its 2025 review; 2021 to 2025 are used, as for the other cities.",
+  "The map's areas are OpenStreetMap's administrative boundaries, and their residents come from the 2022 Census's 100 m grid (each cell placed by its centre): 610,353 in all, against the official 612,663 at 31 December 2025.",
   "There are no citywide traffic counts on the same basis, so the map has residents only."
  ]
 }
